@@ -8,6 +8,8 @@ The existing GitHub Pages workflow retains its install, lint, typecheck, unit, t
 
 The final recovery handoff and acceptance notes describe unresolved media, device/manual checks, first-install native-media timing, mixed-candidate verification and visual limits. Existing saved sessions retain their saved content and edits; enhanced bundled content applies to fresh sessions or an explicit confirmed reset. Publishing this Preview does not establish complete requirement acceptance.
 
+The first complete optimized CI run (`48658796583`, commit `627bcf4`) passed 208 unit tests and 128 of 129 browser cases. Firefox AC-041 failed the native audio error assertion at line 160 on both attempts; its traces and logs are preserved. The explicitly approved Preview may be dispatched manually with the documented media exception: all 129 unchanged browser cases must run, and the result validator permits only this exact Firefox AC-041 assertion failure. Any other failure, skipped case, unrelated flaky case, missing report or automatic push still blocks deployment. The exception records a retained failure, not a passing test or a completed media requirement.
+
 The previously deployed Phase 1 implementation is preserved by annotated Git tag `rollback/phase-1-before-phase-1-5-preview`, pointing to `8e49ccd840dcbf68246c90f62799bfe062a9292a` (successful Pages run `48604818370`). To roll back without rewriting main, run the existing deploy workflow at that tag. Preserve user saves; no reset is part of rollback.
 
 After successful public verification, `phase-1-5-completion` will be created from the deployed version for separately supplied completion requirements. No Phase 2 or completion implementation is authorized by this publication.
