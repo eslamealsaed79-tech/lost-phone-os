@@ -4,7 +4,7 @@ A working fictional smartphone built on the existing Phase 1 React/TypeScript pr
 
 [Public demo](https://eslamealsaed79-tech.github.io/lost-phone-os/) · [Repository](https://github.com/eslamealsaed79-tech/lost-phone-os) · [Current progress](PROGRESS.md)
 
-The first public deployment is in progress; the final verification record is maintained in [QA report](docs/qa-report.md).
+The public deployment was verified on 10 December 2026. Deployment evidence, public browser results and limitations are maintained in the [QA report](docs/qa-report.md).
 
 ## Run locally
 

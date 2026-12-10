@@ -1,0 +1,47 @@
+{
+  "baseURL": "https://eslamealsaed79-tech.github.io/lost-phone-os/",
+  "deployedCommit": "8e49ccd840dcbf68246c90f62799bfe062a9292a",
+  "workflow": {
+    "url": "https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48604818370",
+    "runId": 48604818370,
+    "conclusion": "success",
+    "unitIntegrationPassed": 46,
+    "browserPassed": 75
+  },
+  "deployment": {
+    "id": 8448976241,
+    "state": "success",
+    "completedAt": "2026-12-10T17:39:33Z"
+  },
+  "publicVerification": {
+    "verifiedAt": "2026-12-10T17:50:28.786Z",
+    "browserSuite": {
+      "passed": true,
+      "startTime": "2026-12-10T17:44:40.895Z",
+      "duration": 299776.321,
+      "expected": 75,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "projects": {
+        "chromium": 31,
+        "firefox": 22,
+        "webkit": 22
+      }
+    },
+    "assetIntegrity": {
+      "passed": true,
+      "files": 48
+    },
+    "offlineChecksPerEngine": 10,
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "cachedFiles": 43,
+    "cachedBytes": 5233203,
+    "cacheVersion": "6933ae3a1184f12f5a07"
+  },
+  "scope": "Phase 1 publication; verification documentation is committed separately and changes no application payload."
+}

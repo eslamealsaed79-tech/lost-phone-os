@@ -1,6 +1,6 @@
 {
-  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
-  "verifiedAt": "2026-12-10T17:28:51.981Z",
+  "baseURL": "https://eslamealsaed79-tech.github.io/lost-phone-os/",
+  "verifiedAt": "2026-12-10T17:41:48.373Z",
   "passed": true,
   "checks": [
     "Production shell loaded under the repository subpath",
@@ -15,13 +15,13 @@
     "Audio plays again while offline"
   ],
   "measurements": {
-    "domContentLoadedMs": 126,
-    "loadMs": 138,
-    "firstContentfulPaintMs": 272,
-    "transferredBytes": 139206,
+    "domContentLoadedMs": 3510,
+    "loadMs": 3510,
+    "firstContentfulPaintMs": 3604,
+    "transferredBytes": 139970,
     "resourceCount": 3,
     "horizontalOverflow": false,
-    "offlineCacheBytes": 5233523,
+    "offlineCacheBytes": 5233203,
     "offlineCachedFiles": 43
   },
   "errors": []

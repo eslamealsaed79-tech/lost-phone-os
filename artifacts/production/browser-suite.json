@@ -1,0 +1,845 @@
+{
+  "baseURL": "https://eslamealsaed79-tech.github.io/lost-phone-os/",
+  "verifiedAt": "2026-12-10T17:49:40.752Z",
+  "passed": true,
+  "stats": {
+    "startTime": "2026-12-10T17:44:40.895Z",
+    "duration": 299776.321,
+    "expected": 75,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "projects": {
+    "chromium": 31,
+    "firefox": 22,
+    "webkit": 22
+  },
+  "cases": [
+    {
+      "title": "entry notice explains the fictional boundary",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1827
+        }
+      ]
+    },
+    {
+      "title": "entry notice explains the fictional boundary",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2619
+        }
+      ]
+    },
+    {
+      "title": "entry notice explains the fictional boundary",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4706
+        }
+      ]
+    },
+    {
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3383
+        }
+      ]
+    },
+    {
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4211
+        }
+      ]
+    },
+    {
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5971
+        }
+      ]
+    },
+    {
+      "title": "switches suspended apps and restores the selected conversation",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3628
+        }
+      ]
+    },
+    {
+      "title": "switches suspended apps and restores the selected conversation",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3493
+        }
+      ]
+    },
+    {
+      "title": "switches suspended apps and restores the selected conversation",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6029
+        }
+      ]
+    },
+    {
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3036
+        }
+      ]
+    },
+    {
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4098
+        }
+      ]
+    },
+    {
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6798
+        }
+      ]
+    },
+    {
+      "title": "Control Center settings have observable effects and persist after reload",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4083
+        }
+      ]
+    },
+    {
+      "title": "Control Center settings have observable effects and persist after reload",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6003
+        }
+      ]
+    },
+    {
+      "title": "Control Center settings have observable effects and persist after reload",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6509
+        }
+      ]
+    },
+    {
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3709
+        }
+      ]
+    },
+    {
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3831
+        }
+      ]
+    },
+    {
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3358
+        }
+      ]
+    },
+    {
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2268
+        }
+      ]
+    },
+    {
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2501
+        }
+      ]
+    },
+    {
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2791
+        }
+      ]
+    },
+    {
+      "title": "incoming fictional calls can be declined and answered with local call controls",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1381
+        }
+      ]
+    },
+    {
+      "title": "incoming fictional calls can be declined and answered with local call controls",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2357
+        }
+      ]
+    },
+    {
+      "title": "incoming fictional calls can be declined and answered with local call controls",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2478
+        }
+      ]
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3098
+        }
+      ]
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4543
+        }
+      ]
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 10801
+        }
+      ]
+    },
+    {
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2813
+        }
+      ]
+    },
+    {
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4351
+        }
+      ]
+    },
+    {
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6586
+        }
+      ]
+    },
+    {
+      "title": "edits a note and preserves its text after reload",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2026
+        }
+      ]
+    },
+    {
+      "title": "edits a note and preserves its text after reload",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2895
+        }
+      ]
+    },
+    {
+      "title": "edits a note and preserves its text after reload",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2801
+        }
+      ]
+    },
+    {
+      "title": "reset requires confirmation and restores the initial device",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1877
+        }
+      ]
+    },
+    {
+      "title": "reset requires confirmation and restores the initial device",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2808
+        }
+      ]
+    },
+    {
+      "title": "reset requires confirmation and restores the initial device",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2647
+        }
+      ]
+    },
+    {
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2555
+        }
+      ]
+    },
+    {
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4138
+        }
+      ]
+    },
+    {
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3840
+        }
+      ]
+    },
+    {
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3728
+        }
+      ]
+    },
+    {
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4580
+        }
+      ]
+    },
+    {
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 9198
+        }
+      ]
+    },
+    {
+      "title": "locked files reject a wrong passcode and retain a successful unlock",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3436
+        }
+      ]
+    },
+    {
+      "title": "locked files reject a wrong passcode and retain a successful unlock",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3783
+        }
+      ]
+    },
+    {
+      "title": "locked files reject a wrong passcode and retain a successful unlock",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3995
+        }
+      ]
+    },
+    {
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3383
+        }
+      ]
+    },
+    {
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4597
+        }
+      ]
+    },
+    {
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4928
+        }
+      ]
+    },
+    {
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3793
+        }
+      ]
+    },
+    {
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3986
+        }
+      ]
+    },
+    {
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5025
+        }
+      ]
+    },
+    {
+      "title": "social likes, comments and saved posts persist",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3216
+        }
+      ]
+    },
+    {
+      "title": "social likes, comments and saved posts persist",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5673
+        }
+      ]
+    },
+    {
+      "title": "social likes, comments and saved posts persist",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3622
+        }
+      ]
+    },
+    {
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3322
+        }
+      ]
+    },
+    {
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5832
+        }
+      ]
+    },
+    {
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5309
+        }
+      ]
+    },
+    {
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2888
+        }
+      ]
+    },
+    {
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4741
+        }
+      ]
+    },
+    {
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3609
+        }
+      ]
+    },
+    {
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5224
+        }
+      ]
+    },
+    {
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5515
+        }
+      ]
+    },
+    {
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5814
+        }
+      ]
+    },
+    {
+      "title": "maps zoom and saved place details persist without requesting location",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2386
+        }
+      ]
+    },
+    {
+      "title": "maps zoom and saved place details persist without requesting location",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3719
+        }
+      ]
+    },
+    {
+      "title": "maps zoom and saved place details persist without requesting location",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4690
+        }
+      ]
+    },
+    {
+      "title": "viewport 320x568 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2277
+        }
+      ]
+    },
+    {
+      "title": "viewport 360x800 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2649
+        }
+      ]
+    },
+    {
+      "title": "viewport 375x667 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1771
+        }
+      ]
+    },
+    {
+      "title": "viewport 390x844 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1832
+        }
+      ]
+    },
+    {
+      "title": "viewport 393x852 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2791
+        }
+      ]
+    },
+    {
+      "title": "viewport 430x932 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2088
+        }
+      ]
+    },
+    {
+      "title": "viewport 768x1024 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2127
+        }
+      ]
+    },
+    {
+      "title": "viewport 1366x768 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2358
+        }
+      ]
+    },
+    {
+      "title": "viewport 1920x1080 keeps the device and main controls inside the viewport",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3832
+        }
+      ]
+    }
+  ]
+}
