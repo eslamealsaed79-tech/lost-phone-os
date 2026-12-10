@@ -1,0 +1,28 @@
+{
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "verifiedAt": "2026-12-10T17:28:51.981Z",
+  "passed": true,
+  "checks": [
+    "Production shell loaded under the repository subpath",
+    "Arabic/English message sent and shown through the production UI",
+    "24 distinct gallery assets load from the deployed subpath",
+    "Local prerecorded audio decodes, plays and pauses",
+    "Service worker activated with 43 cached production files",
+    "Offline reload restores the suspended application",
+    "Sent message and selected conversation survive offline reload",
+    "A gallery photo opens and decodes without a network connection",
+    "Offline audio byte-range response returns the requested 32 bytes",
+    "Audio plays again while offline"
+  ],
+  "measurements": {
+    "domContentLoadedMs": 126,
+    "loadMs": 138,
+    "firstContentfulPaintMs": 272,
+    "transferredBytes": 139206,
+    "resourceCount": 3,
+    "horizontalOverflow": false,
+    "offlineCacheBytes": 5233523,
+    "offlineCachedFiles": 43
+  },
+  "errors": []
+}
