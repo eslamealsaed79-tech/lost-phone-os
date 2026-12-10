@@ -1,0 +1,25 @@
+
+Running 129 tests using 1 worker
+
+(node:14856) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/129] [chromium] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[2/129] [chromium] › e2e\phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast
+[3/129] [chromium] › e2e\phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[4/129] [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+[5/129] [chromium] › e2e\phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet
+[6/129] [chromium] › e2e\phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message
+[7/129] [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[8/129] [chromium] › e2e\phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[9/129] [chromium] › e2e\phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent
+[10/129] [chromium] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[11/129] [chromium] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[12/129] [chromium] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[13/129] [chromium] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[14/129] [chromium] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[15/129] [chromium] › e2e\phase15-supplemental.spec.ts:49:1 › AC-034 ordinary edge scrolling preserves the current app and detail route
+[16/129] [chromium] › e2e\phase15-supplemental.spec.ts:73:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[17/129] [chromium] › e2e\phase15-supplemental.spec.ts:106:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[18/129] [chromium] › e2e\phase15-supplemental.spec.ts:131:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[19/129] [chromium] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary

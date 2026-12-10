@@ -1,0 +1,4321 @@
+{
+  "url": "http://127.0.0.1:4174/lost-phone-os/",
+  "startedAt": "2026-12-10T20:32:12.688Z",
+  "environment": "Windows desktop; headless Chromium; emulated 390x844; startup CPU4x / 1.6Mbps down / 750Kbps up / 150ms latency; session unthrottled desktop; not physical phone",
+  "build": {
+    "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+    "files": [
+      {
+        "name": "assets/arrow-left-D4aInymn.js",
+        "bytes": 194,
+        "gzip": 179,
+        "sha256": "0b73d6f52193d7acea08e5bcc181f39492e213ccb27a9076815ea5fed86e9cd6"
+      },
+      {
+        "name": "assets/audio/clock-tone.wav",
+        "bytes": 25644,
+        "gzip": 2292,
+        "sha256": "7b08e6a1196d4a8d1b65f8a2c606a84a04a681a739707cab55233f1c4d152636"
+      },
+      {
+        "name": "assets/audio/memo-1.wav",
+        "bytes": 308046,
+        "gzip": 199728,
+        "sha256": "bb82cf76d4e89ece21cfab0b20bdcf7e90048cdd61f3208b74170509b4937643"
+      },
+      {
+        "name": "assets/audio/memo-2.wav",
+        "bytes": 349486,
+        "gzip": 236989,
+        "sha256": "cde82f50336c7c7b9975dec5696fa85340c61c5acf982bcd31721fa0cccb1297"
+      },
+      {
+        "name": "assets/audio/memo-3.wav",
+        "bytes": 313966,
+        "gzip": 180251,
+        "sha256": "64cf68aa210824393b11ded62d2e293fc9082907c771ebd049719a86a7beab47"
+      },
+      {
+        "name": "assets/audio/memo-4.wav",
+        "bytes": 328206,
+        "gzip": 204880,
+        "sha256": "b8d247c5078c744d8b42625b87acc173ccf3913ed1f6222bad98056f09256b32"
+      },
+      {
+        "name": "assets/audio/memo-5.wav",
+        "bytes": 368686,
+        "gzip": 228286,
+        "sha256": "816474d709dbfe327de9c5f38def45255325137c9a488e4087b95eaed2afdeb1"
+      },
+      {
+        "name": "assets/bookmark-BBoo_T1a.js",
+        "bytes": 259,
+        "gzip": 217,
+        "sha256": "ec4f4d2cbc04fc64a8f5c9a0c7626f37d961edb4a6707a2328a552c807184fc4"
+      },
+      {
+        "name": "assets/Browser-BLWhnzNV.js",
+        "bytes": 9960,
+        "gzip": 3787,
+        "sha256": "e330d56ca076fcaaa3d43361b464551dae459eb1ed1772bc8033ccb5c57a59d7"
+      },
+      {
+        "name": "assets/Browser-BykttG1w.css",
+        "bytes": 7444,
+        "gzip": 1766,
+        "sha256": "aebe65c557f632698ff7c2286e0ad8125937b8a3ede7e66347243ed59e54b795"
+      },
+      {
+        "name": "assets/Calendar-Cep-nri5.css",
+        "bytes": 3934,
+        "gzip": 1114,
+        "sha256": "9a78bdc02bc2e90f7b89d47a0b95ba716842c04f81fe9211f8c9e18cbb2c55dd"
+      },
+      {
+        "name": "assets/Calendar-CmK1VBdV.js",
+        "bytes": 12171,
+        "gzip": 4219,
+        "sha256": "c0f0cc1f1c14f957c6c800e464bdf2716ca57606bd476d74f44f124dae79cdb7"
+      },
+      {
+        "name": "assets/Clock-CV1abRKD.js",
+        "bytes": 6903,
+        "gzip": 2536,
+        "sha256": "8e14b17286d7b2c823dcee65add841b96c5fd18f96a282eff8680356969ec954"
+      },
+      {
+        "name": "assets/Clock-D7nRmS8i.css",
+        "bytes": 3728,
+        "gzip": 1015,
+        "sha256": "cc71afc4151aec0a6b313552edad3e14a2806c855fd6567a9762b36e3acd0fb6"
+      },
+      {
+        "name": "assets/DocumentPreview-CeWcP8X4.js",
+        "bytes": 4818,
+        "gzip": 2289,
+        "sha256": "6912badd8bca9b8f863acb4c602283d674001c494507a25bfc27c35483ab0690"
+      },
+      {
+        "name": "assets/DocumentPreview-D5ENDucZ.css",
+        "bytes": 4084,
+        "gzip": 1298,
+        "sha256": "5df398390c39cb55ed4637c3e20ef7c2f8a9d7ff7343a0a05d60ff1dd3e62c88"
+      },
+      {
+        "name": "assets/documents/cafe-receipt.pdf",
+        "bytes": 1877,
+        "gzip": 1122,
+        "sha256": "043b5ad6e14952535e14099c3b907a285f369d220ba867378762707a3db92a7f"
+      },
+      {
+        "name": "assets/documents/maya-cv.pdf",
+        "bytes": 2109,
+        "gzip": 1320,
+        "sha256": "d46014b063a4c8245be0c6ca6ae0f1ee8ec218c08d01ab2c98c67c5d5da17598"
+      },
+      {
+        "name": "assets/documents/pages/cafe-receipt.png",
+        "bytes": 28859,
+        "gzip": 26915,
+        "sha256": "19d516ec9db98d2256fc1f673c24c8d5826134b280a49d725528ddd372c555b7"
+      },
+      {
+        "name": "assets/documents/pages/maya-cv.png",
+        "bytes": 27559,
+        "gzip": 25599,
+        "sha256": "9d7a9516c3dd9ea48c2008b866a403f9bdcbb9780c0c972d48773fcf0213a914"
+      },
+      {
+        "name": "assets/documents/pages/seminar-notes.png",
+        "bytes": 26365,
+        "gzip": 24417,
+        "sha256": "077bb6c59af73e67391aec479806b35f11be219620bf6cf40416ca82ea03d95a"
+      },
+      {
+        "name": "assets/documents/seminar-notes.pdf",
+        "bytes": 2102,
+        "gzip": 1313,
+        "sha256": "f7fa2faba63af46ff0e56716d7c5c137d33fe942b1b2642ffbdf766e6b7f07d8"
+      },
+      {
+        "name": "assets/documents/weekend-plan.txt",
+        "bytes": 169,
+        "gzip": 149,
+        "sha256": "ab8231988002189a972b6bb3f60c269aee8f9e4dce6812f507cae5d56309499c"
+      },
+      {
+        "name": "assets/index-BsU9dJJ6.css",
+        "bytes": 83357,
+        "gzip": 17295,
+        "sha256": "a56e5cb6cdd185db71c6238d8661645417b93baebcf13f8bf550cc222fdca05e"
+      },
+      {
+        "name": "assets/index-HjXwTMJ2.js",
+        "bytes": 431193,
+        "gzip": 135382,
+        "sha256": "19a43a44b4c1263a297600525998a5cc9bb2e36a3ad47cd6c10f48902e93bd96"
+      },
+      {
+        "name": "assets/Mail-BbTYXb6o.js",
+        "bytes": 15904,
+        "gzip": 5663,
+        "sha256": "162115df3d156f4285827a59079afa2bf92a9d9ffa43f186c3a876e201e6dde2"
+      },
+      {
+        "name": "assets/Mail-pCRMzNqh.css",
+        "bytes": 7295,
+        "gzip": 1627,
+        "sha256": "8be059a1d487d8ba7de10bc8edd602192ab9b0a0679b513382e27807ba7673b6"
+      },
+      {
+        "name": "assets/map-pin-N-cQyseA.js",
+        "bytes": 288,
+        "gzip": 246,
+        "sha256": "07ea83596f9388c438b447e253df78819b4a32c46608937e04de0c0025c524ac"
+      },
+      {
+        "name": "assets/Maps-Bxd2ERId.js",
+        "bytes": 12719,
+        "gzip": 4747,
+        "sha256": "7cc45c5dba304079adccc18f481ba1b8d3c9df4000bd950664e5e7ecc6ea56c2"
+      },
+      {
+        "name": "assets/Maps-DNNfOCFY.css",
+        "bytes": 8841,
+        "gzip": 2018,
+        "sha256": "92e456acb585bf6e792b4e6928a2a1b26553286ee00a2ff31476c95705c013ad"
+      },
+      {
+        "name": "assets/Messages-7KGPCz0e.js",
+        "bytes": 15680,
+        "gzip": 5385,
+        "sha256": "b27a40399ce4fe4a7756ffab1539770190879cf40d2544677282f7cf000cbfbc"
+      },
+      {
+        "name": "assets/Messages-kC26foGi.css",
+        "bytes": 4423,
+        "gzip": 1243,
+        "sha256": "af0de7e6fceb2ab58eb91e3cecc90d850bd77caf1a506af89fbfe4320957e148"
+      },
+      {
+        "name": "assets/phase-1-5/asset-request.schema.json",
+        "bytes": 2940,
+        "gzip": 659,
+        "sha256": "025797409eff18ed0e6753b642646f0b6df238d78c220ef384bd28c5d8fea143"
+      },
+      {
+        "name": "assets/phase-1-5/baseline-waveforms.json",
+        "bytes": 4400,
+        "gzip": 1091,
+        "sha256": "c04b506d4e2d279bfa045d33fb28d769680e36b90c937b4bce82ae709d015cc7"
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced-page.png",
+        "bytes": 45487,
+        "gzip": 41608,
+        "sha256": "9fe454ddbf4297500c46e78d281dc4c6c14c94e1ecf624d997e59734a055f053"
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+        "bytes": 2182,
+        "gzip": 1266,
+        "sha256": "977cb79df8a1fee988d9531ddf12813f7aa6efcfaf4d45843df2f8e3aa6b3eb1"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+        "bytes": 15106,
+        "gzip": 14926,
+        "sha256": "7f4bc72b02bf9b1d52b327b236ee178b30f1380fc7d11cf998c10ae13b348b1e"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference.mp4",
+        "bytes": 236799,
+        "gzip": 234675,
+        "sha256": "52f2d3975a2fcaa8b1fab22020433d6647ec17e00d685569f4f7fc318560dc43"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-night.jpg",
+        "bytes": 107440,
+        "gzip": 107438,
+        "sha256": "797fa2c3abc1318dbd565fa5c47581d0b7b0696b39d00c6e6503e69dcea2186b"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-street.jpg",
+        "bytes": 220382,
+        "gzip": 220295,
+        "sha256": "499e1f91683707eb13fbbfb593292a338c9bd1dc58cc902db2aea52bbffb128a"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-traffic.jpg",
+        "bytes": 92370,
+        "gzip": 91313,
+        "sha256": "98ec18d6e932039ce6f61ed08015b85fddd175b1bd4c18f35f9fac4c12188ac2"
+      },
+      {
+        "name": "assets/phase-1-5/dayra-timetable-render.png",
+        "bytes": 48018,
+        "gzip": 43722,
+        "sha256": "d16ee459c15eb3d478e5f76e050a14a23c537281c16c05907bfad0016615ed23"
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference-poster.jpg",
+        "bytes": 16782,
+        "gzip": 16747,
+        "sha256": "b8d4ef30fcdb691ad02e21cbbc9952fc0b3743390f26d7528f8fbf9c1148c09b"
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference.mp4",
+        "bytes": 440116,
+        "gzip": 433997,
+        "sha256": "a5f86184e204de3cf79e42f2574af390e8099df133228fd5bab347d0ecd59254"
+      },
+      {
+        "name": "assets/phase-1-5/LICENSES.md",
+        "bytes": 3792,
+        "gzip": 1347,
+        "sha256": "f7498275779b154d5db60d4be2c2ee595fa78a0dd3c6ff00214f47cbed09851f"
+      },
+      {
+        "name": "assets/phase-1-5/media-manifest.json",
+        "bytes": 19147,
+        "gzip": 3986,
+        "sha256": "d0a12a22690d2d30e292ddb5703ab90167068b3f43d0c13639cdf3ad5ef00306"
+      },
+      {
+        "name": "assets/phase-1-5/metro-interior.jpg",
+        "bytes": 117457,
+        "gzip": 116829,
+        "sha256": "35f3060dbdf9c38f912734824e04416d7d8bec0e1eadf5d5cd0f2cc6414c3ea6"
+      },
+      {
+        "name": "assets/phase-1-5/pending-manifest.json",
+        "bytes": 37499,
+        "gzip": 7583,
+        "sha256": "35f061dc98c416bd3717a300ee0d0a6880e31e43f2b62800fc93d7e318533cdd"
+      },
+      {
+        "name": "assets/phase-1-5/receipt-render.png",
+        "bytes": 34730,
+        "gzip": 29418,
+        "sha256": "9c5193de530ae8dc15b2dd4ca86aae7d50b4d56388500bc72dc9fdf0321385f2"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced-page.png",
+        "bytes": 59296,
+        "gzip": 54712,
+        "sha256": "70d42f0c7e132d5cdc4aa7a582c71bdf4c42183f49b3d6e62acdfe43fb1cfd92"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+        "bytes": 2094,
+        "gzip": 1281,
+        "sha256": "60b1ef0ff98ee986c0bff8182d633c8c5166d32b950593cdb1c203bac899e2c4"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-room-render.png",
+        "bytes": 43056,
+        "gzip": 39782,
+        "sha256": "801ba53666405a5aab376e42345d67d3d3b227ba86d519cea43af0b6c33b6e9f"
+      },
+      {
+        "name": "assets/phase-1-5/shot-08-project-chat.png",
+        "bytes": 44364,
+        "gzip": 43694,
+        "sha256": "d5c27081885049df847780230a878da9eccb8d0d942c5df7f33d1caa42119433"
+      },
+      {
+        "name": "assets/phase-1-5/shot-09-calendar-reminder.png",
+        "bytes": 24069,
+        "gzip": 21435,
+        "sha256": "e044818e86c7d1cfe43b732bae41c7dacd4f93c174f055e1bcbb344ec01d0f12"
+      },
+      {
+        "name": "assets/Phone-CohWndIx.js",
+        "bytes": 11893,
+        "gzip": 4482,
+        "sha256": "bbf6ec03cfe0e3c0816717973620ae2febb843a7314cf241984051dd85b542d0"
+      },
+      {
+        "name": "assets/Phone-DUDiwyZu.css",
+        "bytes": 6576,
+        "gzip": 1643,
+        "sha256": "5f4396937cda0001070be57a12f3bcc240527fe8c5bf03507fe9155bab6d2a66"
+      },
+      {
+        "name": "assets/photos/photo-01.jpg",
+        "bytes": 77352,
+        "gzip": 76680,
+        "sha256": "7f9e9a5a31c16e7366ce981e99a98cdc27fd0027e45d141f9b8885094bc5dc59"
+      },
+      {
+        "name": "assets/photos/photo-02.jpg",
+        "bytes": 62431,
+        "gzip": 61744,
+        "sha256": "35d5ed8d17fe54deff2e4e1486e868776aa0bd337a1cdf4e32e0cb5147170f83"
+      },
+      {
+        "name": "assets/photos/photo-03.jpg",
+        "bytes": 30327,
+        "gzip": 28290,
+        "sha256": "d3bf1114005f31e6552ff04a6849fc7e74e591325b5ee4602bbd3c4fbd2579c8"
+      },
+      {
+        "name": "assets/photos/photo-04.jpg",
+        "bytes": 310728,
+        "gzip": 309500,
+        "sha256": "d8053db597bfd15e3c3cb75b1e4d9b5b12f38553091ae7f51c7cc153c72a9a28"
+      },
+      {
+        "name": "assets/photos/photo-05.jpg",
+        "bytes": 307956,
+        "gzip": 307205,
+        "sha256": "54284e223e451478f0ec20a5294cf9470b1c68c8de77488b598b3a840bcf8fd0"
+      },
+      {
+        "name": "assets/photos/photo-06.jpg",
+        "bytes": 82153,
+        "gzip": 81511,
+        "sha256": "e6b95dd6771141bf2d56e77dc3d580204813370fb62450daded4093f10bb9de2"
+      },
+      {
+        "name": "assets/photos/photo-07.jpg",
+        "bytes": 176168,
+        "gzip": 175660,
+        "sha256": "06c03177d49990dff36df6c384c24987e9ec0faba94601cebb44eff00bd7c370"
+      },
+      {
+        "name": "assets/photos/photo-08.jpg",
+        "bytes": 189894,
+        "gzip": 188081,
+        "sha256": "0cadb4b4c7cb527fe738bde99c01b89ceca9a09e7a71cfa6b81105f3cc6489c7"
+      },
+      {
+        "name": "assets/photos/photo-09.jpg",
+        "bytes": 163048,
+        "gzip": 162783,
+        "sha256": "0e8cfc689a102e7e45427db0ce0057b7ff50559e543bada78315125f81f939eb"
+      },
+      {
+        "name": "assets/photos/photo-10.jpg",
+        "bytes": 72903,
+        "gzip": 72061,
+        "sha256": "d973221d1a826f6dd0918c9e95029bba737aba0891321752fec4dfeccda66974"
+      },
+      {
+        "name": "assets/photos/photo-11.jpg",
+        "bytes": 80372,
+        "gzip": 79245,
+        "sha256": "b4d012f28bce484661f9f39752e4eb132e96ee868bfe2dfdaf72cba78fdda1ad"
+      },
+      {
+        "name": "assets/photos/photo-12.jpg",
+        "bytes": 95624,
+        "gzip": 94589,
+        "sha256": "4b7f66ea46fc50edc0684001fe7d7773e3baa28bb395238efa0cc273784e4435"
+      },
+      {
+        "name": "assets/photos/photo-13.jpg",
+        "bytes": 131165,
+        "gzip": 130931,
+        "sha256": "716327f2c2917ce91c3b6c62c65997eb5ddd8b7146db460565345cfd336656e3"
+      },
+      {
+        "name": "assets/photos/photo-14.jpg",
+        "bytes": 198054,
+        "gzip": 197538,
+        "sha256": "c34301739ac8a5d53cd9a06b62b27acc43915ba3a3ed897d65543f0a61ef0330"
+      },
+      {
+        "name": "assets/photos/photo-15.jpg",
+        "bytes": 103123,
+        "gzip": 102546,
+        "sha256": "5856df5f7d3f6c9b0e37dc43a68d7ca60c23f0b0089cb9e2a972b59622d5f429"
+      },
+      {
+        "name": "assets/photos/photo-16.jpg",
+        "bytes": 55614,
+        "gzip": 54846,
+        "sha256": "24ef9da95430b5b1b46020ec9a1e9384bdd55fd92ad140cf02a9bfccbd54783d"
+      },
+      {
+        "name": "assets/photos/photo-17.jpg",
+        "bytes": 52011,
+        "gzip": 51502,
+        "sha256": "129451b66bdbb6a38a6accd7679ff244760ae633fbc3f943e7572382094b73e1"
+      },
+      {
+        "name": "assets/photos/photo-18.jpg",
+        "bytes": 122884,
+        "gzip": 122297,
+        "sha256": "375048409d458acd790905cbe320a700b5d23bf70477f9d11ed2b31da4de9672"
+      },
+      {
+        "name": "assets/photos/photo-19.jpg",
+        "bytes": 121721,
+        "gzip": 121482,
+        "sha256": "82f35207233684cb2a3597d7a934655892d330cd8c927717ede7204118c9d1c3"
+      },
+      {
+        "name": "assets/photos/photo-20.jpg",
+        "bytes": 168142,
+        "gzip": 167206,
+        "sha256": "424b67b707f27db9cf04a73db8652bd3bf0bf9c1dadae3e5a95a4ecf9688c676"
+      },
+      {
+        "name": "assets/photos/photo-21.jpg",
+        "bytes": 180611,
+        "gzip": 180108,
+        "sha256": "ca3181f521ba95fd7a1ddfe93a344a460d2a84abeae5fd72dbc000ebfccb049c"
+      },
+      {
+        "name": "assets/photos/photo-22.jpg",
+        "bytes": 55114,
+        "gzip": 53419,
+        "sha256": "e924e0938e38e512aafd17c6226fe14fd7921c5ce37649f06dd310fbbc2da548"
+      },
+      {
+        "name": "assets/photos/photo-23.jpg",
+        "bytes": 129987,
+        "gzip": 128910,
+        "sha256": "258fadb37f4df3ac9b4bbe970edef145d25467ead2a4be494f964b52e52fde37"
+      },
+      {
+        "name": "assets/photos/photo-24.jpg",
+        "bytes": 148617,
+        "gzip": 147488,
+        "sha256": "46c9e3bd9c5613c33ff59f24f1f73392155eb19c4e9d336b7bb9e98c24a8f141"
+      },
+      {
+        "name": "assets/plus-DpWS4nUj.js",
+        "bytes": 182,
+        "gzip": 168,
+        "sha256": "4bdcd3b9d30848ba0003450e17a634bb115b8d0cbbb6a17e8e5e42e310331faa"
+      },
+      {
+        "name": "assets/PrimaryApps-BX2S2tSb.css",
+        "bytes": 11132,
+        "gzip": 2593,
+        "sha256": "30b0305e2f99f2bdb78759741143885e69e2e2a0d5f9842894a67deef44cddf3"
+      },
+      {
+        "name": "assets/PrimaryApps-DbNn0vaX.js",
+        "bytes": 32739,
+        "gzip": 10744,
+        "sha256": "7c2d28c684b23b3b182e1a66d7cac98e0f41efcee209a5c2f54ad904fe5d3613"
+      },
+      {
+        "name": "assets/ResourceControls-DfOY_E2t.js",
+        "bytes": 2268,
+        "gzip": 1114,
+        "sha256": "2737417db53289c71e95efadd86c1d158236aa348da7e48a69149def37e7489f"
+      },
+      {
+        "name": "assets/rotate-ccw-clock-Qg_fpnHO.js",
+        "bytes": 295,
+        "gzip": 239,
+        "sha256": "5be6f36c062dc81c6ae0fa8879e4f5fce46c4c5ab0519dda5bd9be1fc02555bf"
+      },
+      {
+        "name": "assets/SecondaryApps-BcQZz2Hk.css",
+        "bytes": 10061,
+        "gzip": 2784,
+        "sha256": "b4341b2dd7f5b460d312d562dcf098174592cf04228bf1e1e7dc4922a6ce3211"
+      },
+      {
+        "name": "assets/SecondaryApps-BYcYaU9i.js",
+        "bytes": 2720,
+        "gzip": 1078,
+        "sha256": "1a742fe1942f75416074656cb207b5de4504ed7149c003eaa69c3727ee2baed7"
+      },
+      {
+        "name": "assets/Social-CGrde2Jn.js",
+        "bytes": 26787,
+        "gzip": 8451,
+        "sha256": "b1fa8debd8a8360c21e59e817465b2f9861b8338ac99501b7a20542f99d5830d"
+      },
+      {
+        "name": "assets/Social-IBXg9rK2.css",
+        "bytes": 13657,
+        "gzip": 3008,
+        "sha256": "282603a352fd0cfbc5bc9b14098a88cf5278e83a5a682d31851225e062c71458"
+      },
+      {
+        "name": "assets/source-manifest.json",
+        "bytes": 12294,
+        "gzip": 2788,
+        "sha256": "bba406cb0f27918270366a3f0665a721e5c6a19817b226b647dbd43305a6e15d"
+      },
+      {
+        "name": "assets/star-BZoC4yV0.js",
+        "bytes": 491,
+        "gzip": 304,
+        "sha256": "1183163ba6e6147972994e8f3a2764eea3f5e44f8cbf9f70d71d6bed5fd463c2"
+      },
+      {
+        "name": "assets/trash-Cy1_MdP0.js",
+        "bytes": 375,
+        "gzip": 245,
+        "sha256": "b7f853bd269f1bd823b4f1b77a921fb08ba8d56ce3f87ca19d59a1ebd23f2ff8"
+      },
+      {
+        "name": "assets/users-Dd_SvLwA.js",
+        "bytes": 548,
+        "gzip": 343,
+        "sha256": "ab9f808f97a3da60ac8d65335461d61f1b59d363f6a79cc1baf4723cfcc884b6"
+      },
+      {
+        "name": "assets/useVisibleResource-D2vHVqU1.js",
+        "bytes": 630,
+        "gzip": 355,
+        "sha256": "1f9594687fb5aef5a65454c5cedaf9e44b285d38afdb3c9ab7c51bc239f521fe"
+      },
+      {
+        "name": "assets/Voice-BzyD8Jwe.css",
+        "bytes": 1172,
+        "gzip": 499,
+        "sha256": "80485d45282e43f5ccf873b2f5154beb0f4cbbf144b9ce02d06c7f23697d962f"
+      },
+      {
+        "name": "assets/Voice-COVexMFm.js",
+        "bytes": 4419,
+        "gzip": 1905,
+        "sha256": "a10b62a6ebc3c6a887025d138d1062680a17179d2a6fb7e60044b4bf2c729428"
+      },
+      {
+        "name": "favicon.svg",
+        "bytes": 280,
+        "gzip": 211,
+        "sha256": "a08c2a2ba75917ec2d96139930152bb877a0c499730f1a287b13ee7ad556378a"
+      },
+      {
+        "name": "index.html",
+        "bytes": 762,
+        "gzip": 409,
+        "sha256": "c369d355c33c9373fdba4d80ee8b10d0f00ac6825d7c38392f606e6e3c0c87c7"
+      },
+      {
+        "name": "manifest.webmanifest",
+        "bytes": 305,
+        "gzip": 197,
+        "sha256": "1bd3560c9de309a446f472e255f8e50baf5bd702075ffb050ae5edc88b2fea7b"
+      },
+      {
+        "name": "sw.js",
+        "bytes": 9783,
+        "gzip": 2671,
+        "sha256": "5279828a41c473934e6f6d3cc68a41111e2a3f4adfc3b1242cd512b708dbb975"
+      }
+    ]
+  },
+  "startup": [
+    {
+      "run": 1,
+      "kind": "cold",
+      "readyMs": 3987,
+      "fcpMs": 3652,
+      "lcpMs": 3652,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 3222.2000000476837,
+        "navigationId": 6766,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.20000004768371582,
+        "domainLookupStart": 8.900000095367432,
+        "domainLookupEnd": 10.700000047683716,
+        "connectStart": 10.700000047683716,
+        "secureConnectionStart": 0,
+        "connectEnd": 12.300000190734863,
+        "requestStart": 15.700000047683716,
+        "responseStart": 167.70000004768372,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 167.70000004768372,
+        "responseEnd": 196.80000019073486,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 317.5,
+        "domContentLoadedEventStart": 3194.7000000476837,
+        "domContentLoadedEventEnd": 3195,
+        "domComplete": 3208.9000000953674,
+        "loadEventStart": 3208.9000000953674,
+        "loadEventEnd": 3222.2000000476837,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 183904
+    },
+    {
+      "run": 1,
+      "kind": "warm",
+      "readyMs": 894,
+      "fcpMs": 664,
+      "lcpMs": 664,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 324,
+        "navigationId": 3571,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 1.7000000476837158,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 3.4000000953674316,
+        "domainLookupStart": 3.4000000953674316,
+        "domainLookupEnd": 3.4000000953674316,
+        "connectStart": 3.4000000953674316,
+        "secureConnectionStart": 0,
+        "connectEnd": 3.4000000953674316,
+        "requestStart": 3.4000000953674316,
+        "responseStart": 6.300000190734863,
+        "firstInterimResponseStart": 6.300000190734863,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 9.600000143051147,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 170.70000004768372,
+        "unloadEventEnd": 170.70000004768372,
+        "domInteractive": 229.30000019073486,
+        "domContentLoadedEventStart": 321.10000014305115,
+        "domContentLoadedEventEnd": 321.80000019073486,
+        "domComplete": 322.2000000476837,
+        "loadEventStart": 322.30000019073486,
+        "loadEventEnd": 324,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 0
+    },
+    {
+      "run": 2,
+      "kind": "cold",
+      "readyMs": 8298,
+      "fcpMs": 6564,
+      "lcpMs": 6564,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 5161.5,
+        "navigationId": 4782,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.20000004768371582,
+        "domainLookupStart": 0.7999999523162842,
+        "domainLookupEnd": 1.2999999523162842,
+        "connectStart": 1.2999999523162842,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.7999999523162842,
+        "requestStart": 1.8999998569488525,
+        "responseStart": 152.09999990463257,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 152.09999990463257,
+        "responseEnd": 161,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 223.20000004768372,
+        "domContentLoadedEventStart": 5126.5,
+        "domContentLoadedEventEnd": 5128.799999952316,
+        "domComplete": 5129.799999952316,
+        "loadEventStart": 5129.799999952316,
+        "loadEventEnd": 5161.5,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 183904
+    },
+    {
+      "run": 2,
+      "kind": "warm",
+      "readyMs": 2169,
+      "fcpMs": 1740,
+      "lcpMs": 1740,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 1223,
+        "navigationId": 2106,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 2.5,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 9.700000047683716,
+        "domainLookupStart": 9.700000047683716,
+        "domainLookupEnd": 9.700000047683716,
+        "connectStart": 9.700000047683716,
+        "secureConnectionStart": 0,
+        "connectEnd": 9.700000047683716,
+        "requestStart": 9.700000047683716,
+        "responseStart": 20,
+        "firstInterimResponseStart": 20,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 26.700000047683716,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 515.6000001430511,
+        "unloadEventEnd": 515.6000001430511,
+        "domInteractive": 902.2000000476837,
+        "domContentLoadedEventStart": 1212.5,
+        "domContentLoadedEventEnd": 1213.9000000953674,
+        "domComplete": 1218.9000000953674,
+        "loadEventStart": 1219.3000001907349,
+        "loadEventEnd": 1223,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 0
+    },
+    {
+      "run": 3,
+      "kind": "cold",
+      "readyMs": 5657,
+      "fcpMs": 4904,
+      "lcpMs": 4904,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 4072.7999999523163,
+        "navigationId": 544,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.2999999523162842,
+        "domainLookupStart": 1.5,
+        "domainLookupEnd": 2.3999998569488525,
+        "connectStart": 2.3999998569488525,
+        "secureConnectionStart": 0,
+        "connectEnd": 3.3999998569488525,
+        "requestStart": 3.700000047683716,
+        "responseStart": 154,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 154,
+        "responseEnd": 170.70000004768372,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 353.7000000476837,
+        "domContentLoadedEventStart": 4059.7999999523163,
+        "domContentLoadedEventEnd": 4062,
+        "domComplete": 4064.5999999046326,
+        "loadEventStart": 4065,
+        "loadEventEnd": 4072.7999999523163,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 183904
+    },
+    {
+      "run": 3,
+      "kind": "warm",
+      "readyMs": 2104,
+      "fcpMs": 1612,
+      "lcpMs": 1612,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 940.5,
+        "navigationId": 4311,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 1.2000000476837158,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.5,
+        "domainLookupStart": 1.5,
+        "domainLookupEnd": 1.5,
+        "connectStart": 1.5,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.5,
+        "requestStart": 1.5,
+        "responseStart": 3.5,
+        "firstInterimResponseStart": 3.5,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 8.200000047683716,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 455.5,
+        "unloadEventEnd": 455.5,
+        "domInteractive": 690.6000001430511,
+        "domContentLoadedEventStart": 931.1000001430511,
+        "domContentLoadedEventEnd": 932,
+        "domComplete": 933.7999999523163,
+        "loadEventStart": 934.9000000953674,
+        "loadEventEnd": 940.5,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 0
+    }
+  ],
+  "samples": [
+    {
+      "iteration": 1,
+      "elapsedMs": 696,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 3,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 320,
+        "Nodes": 737,
+        "TaskDuration": 0.810207,
+        "JSHeapUsedSize": 6516736
+      }
+    },
+    {
+      "iteration": 2,
+      "elapsedMs": 11607,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 6,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 1005,
+        "Nodes": 1140,
+        "TaskDuration": 1.618809,
+        "JSHeapUsedSize": 7245880
+      }
+    },
+    {
+      "iteration": 3,
+      "elapsedMs": 23988,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 12,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 2159,
+        "Nodes": 1416,
+        "TaskDuration": 3.672322,
+        "JSHeapUsedSize": 8239352
+      }
+    },
+    {
+      "iteration": 4,
+      "elapsedMs": 34411,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 3406,
+        "Nodes": 1661,
+        "TaskDuration": 4.120414,
+        "JSHeapUsedSize": 9464908
+      }
+    },
+    {
+      "iteration": 5,
+      "elapsedMs": 44656,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 4659,
+        "Nodes": 2115,
+        "TaskDuration": 4.380986,
+        "JSHeapUsedSize": 10393616
+      }
+    },
+    {
+      "iteration": 6,
+      "elapsedMs": 54891,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 721,
+        "Nodes": 1298,
+        "TaskDuration": 4.796505,
+        "JSHeapUsedSize": 7422448
+      }
+    },
+    {
+      "iteration": 7,
+      "elapsedMs": 65164,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1245,
+        "Nodes": 2100,
+        "TaskDuration": 5.158478,
+        "JSHeapUsedSize": 8475852
+      }
+    },
+    {
+      "iteration": 8,
+      "elapsedMs": 75455,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3644,
+        "Nodes": 2608,
+        "TaskDuration": 5.519285,
+        "JSHeapUsedSize": 10501596
+      }
+    },
+    {
+      "iteration": 9,
+      "elapsedMs": 85825,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 13,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2519,
+        "Nodes": 2075,
+        "TaskDuration": 5.926725,
+        "JSHeapUsedSize": 9518228
+      }
+    },
+    {
+      "iteration": 10,
+      "elapsedMs": 96473,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 19,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1702,
+        "Nodes": 2033,
+        "TaskDuration": 6.910627,
+        "JSHeapUsedSize": 12082680
+      }
+    },
+    {
+      "iteration": 11,
+      "elapsedMs": 106917,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 23,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4856,
+        "Nodes": 2264,
+        "TaskDuration": 7.714042,
+        "JSHeapUsedSize": 10773876
+      }
+    },
+    {
+      "iteration": 12,
+      "elapsedMs": 117225,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 24,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3938,
+        "Nodes": 2208,
+        "TaskDuration": 8.439291,
+        "JSHeapUsedSize": 10083892
+      }
+    },
+    {
+      "iteration": 13,
+      "elapsedMs": 127493,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 24,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 7494,
+        "Nodes": 2523,
+        "TaskDuration": 8.924065,
+        "JSHeapUsedSize": 13915712
+      }
+    },
+    {
+      "iteration": 14,
+      "elapsedMs": 137767,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 25,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4176,
+        "Nodes": 2690,
+        "TaskDuration": 9.559753,
+        "JSHeapUsedSize": 17869948
+      }
+    },
+    {
+      "iteration": 15,
+      "elapsedMs": 148142,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 27,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4654,
+        "Nodes": 2585,
+        "TaskDuration": 10.355154,
+        "JSHeapUsedSize": 19740828
+      }
+    },
+    {
+      "iteration": 16,
+      "elapsedMs": 158817,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 29,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 884,
+        "Nodes": 2469,
+        "TaskDuration": 11.247179,
+        "JSHeapUsedSize": 11610344
+      }
+    },
+    {
+      "iteration": 17,
+      "elapsedMs": 169216,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 31,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2646,
+        "TaskDuration": 11.864012,
+        "JSHeapUsedSize": 11259952
+      }
+    },
+    {
+      "iteration": 18,
+      "elapsedMs": 179466,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 33,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2814,
+        "TaskDuration": 12.411122,
+        "JSHeapUsedSize": 20653576
+      }
+    },
+    {
+      "iteration": 19,
+      "elapsedMs": 189756,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 33,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2638,
+        "TaskDuration": 13.079893,
+        "JSHeapUsedSize": 19526220
+      }
+    },
+    {
+      "iteration": 20,
+      "elapsedMs": 200199,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 35,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4288,
+        "Nodes": 2637,
+        "TaskDuration": 13.791183,
+        "JSHeapUsedSize": 28042616
+      }
+    },
+    {
+      "iteration": 21,
+      "elapsedMs": 210466,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 35,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8308,
+        "Nodes": 2805,
+        "TaskDuration": 14.338841,
+        "JSHeapUsedSize": 26123888
+      }
+    },
+    {
+      "iteration": 22,
+      "elapsedMs": 221052,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 36,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1227,
+        "Nodes": 2726,
+        "TaskDuration": 15.218578,
+        "JSHeapUsedSize": 13235860
+      }
+    },
+    {
+      "iteration": 23,
+      "elapsedMs": 231316,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 36,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5247,
+        "Nodes": 2895,
+        "TaskDuration": 15.735754,
+        "JSHeapUsedSize": 33453876
+      }
+    },
+    {
+      "iteration": 24,
+      "elapsedMs": 241569,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 37,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9267,
+        "Nodes": 3063,
+        "TaskDuration": 16.31243,
+        "JSHeapUsedSize": 30380076
+      }
+    },
+    {
+      "iteration": 25,
+      "elapsedMs": 251829,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 37,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3056,
+        "Nodes": 2637,
+        "TaskDuration": 16.992687,
+        "JSHeapUsedSize": 23402088
+      }
+    },
+    {
+      "iteration": 26,
+      "elapsedMs": 262143,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 38,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 7384,
+        "Nodes": 2805,
+        "TaskDuration": 17.554038,
+        "JSHeapUsedSize": 21600032
+      }
+    },
+    {
+      "iteration": 27,
+      "elapsedMs": 272398,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 39,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 11404,
+        "Nodes": 2978,
+        "TaskDuration": 18.110862,
+        "JSHeapUsedSize": 20243016
+      }
+    },
+    {
+      "iteration": 28,
+      "elapsedMs": 282758,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 41,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 18.878136,
+        "JSHeapUsedSize": 30806628
+      }
+    },
+    {
+      "iteration": 29,
+      "elapsedMs": 293045,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 41,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 19.462239,
+        "JSHeapUsedSize": 29078712
+      }
+    },
+    {
+      "iteration": 30,
+      "elapsedMs": 303296,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 41,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12944,
+        "Nodes": 2973,
+        "TaskDuration": 19.953126,
+        "JSHeapUsedSize": 27658308
+      }
+    },
+    {
+      "iteration": 31,
+      "elapsedMs": 313560,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 42,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2637,
+        "TaskDuration": 20.607642,
+        "JSHeapUsedSize": 33487480
+      }
+    },
+    {
+      "iteration": 32,
+      "elapsedMs": 323833,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 42,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8925,
+        "Nodes": 2814,
+        "TaskDuration": 21.102227,
+        "JSHeapUsedSize": 30421788
+      }
+    },
+    {
+      "iteration": 33,
+      "elapsedMs": 334108,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 42,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3980,
+        "Nodes": 2637,
+        "TaskDuration": 21.808815,
+        "JSHeapUsedSize": 27076264
+      }
+    },
+    {
+      "iteration": 34,
+      "elapsedMs": 344359,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 42,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8000,
+        "Nodes": 2806,
+        "TaskDuration": 22.282848,
+        "JSHeapUsedSize": 25363896
+      }
+    },
+    {
+      "iteration": 35,
+      "elapsedMs": 354608,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 42,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2440,
+        "Nodes": 2637,
+        "TaskDuration": 22.910207,
+        "JSHeapUsedSize": 21026564
+      }
+    },
+    {
+      "iteration": 36,
+      "elapsedMs": 364888,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 45,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6460,
+        "Nodes": 2805,
+        "TaskDuration": 23.567108,
+        "JSHeapUsedSize": 41132508
+      }
+    },
+    {
+      "iteration": 37,
+      "elapsedMs": 375533,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 47,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 887,
+        "Nodes": 2505,
+        "TaskDuration": 24.56772,
+        "JSHeapUsedSize": 12208020
+      }
+    },
+    {
+      "iteration": 38,
+      "elapsedMs": 385820,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 47,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4907,
+        "Nodes": 2674,
+        "TaskDuration": 25.107318,
+        "JSHeapUsedSize": 32532620
+      }
+    },
+    {
+      "iteration": 39,
+      "elapsedMs": 396160,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 49,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9233,
+        "Nodes": 2842,
+        "TaskDuration": 25.803664,
+        "JSHeapUsedSize": 23708672
+      }
+    },
+    {
+      "iteration": 40,
+      "elapsedMs": 406711,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 49,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 884,
+        "Nodes": 2469,
+        "TaskDuration": 26.62103,
+        "JSHeapUsedSize": 12065844
+      }
+    },
+    {
+      "iteration": 41,
+      "elapsedMs": 417258,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 54,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2637,
+        "TaskDuration": 27.389619,
+        "JSHeapUsedSize": 33649364
+      }
+    },
+    {
+      "iteration": 42,
+      "elapsedMs": 427616,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 60,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2810,
+        "TaskDuration": 28.246462,
+        "JSHeapUsedSize": 23613176
+      }
+    },
+    {
+      "iteration": 43,
+      "elapsedMs": 438209,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 62,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1213,
+        "Nodes": 2609,
+        "TaskDuration": 29.172951,
+        "JSHeapUsedSize": 13469144
+      }
+    },
+    {
+      "iteration": 44,
+      "elapsedMs": 448748,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 65,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5233,
+        "Nodes": 2777,
+        "TaskDuration": 29.797849,
+        "JSHeapUsedSize": 33880152
+      }
+    },
+    {
+      "iteration": 45,
+      "elapsedMs": 459111,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 65,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9561,
+        "Nodes": 2945,
+        "TaskDuration": 30.388271,
+        "JSHeapUsedSize": 25008876
+      }
+    },
+    {
+      "iteration": 46,
+      "elapsedMs": 469370,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 70,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2440,
+        "Nodes": 2637,
+        "TaskDuration": 31.184448,
+        "JSHeapUsedSize": 22958420
+      }
+    },
+    {
+      "iteration": 47,
+      "elapsedMs": 479695,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 70,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6461,
+        "Nodes": 2814,
+        "TaskDuration": 31.709387,
+        "JSHeapUsedSize": 12510848
+      }
+    },
+    {
+      "iteration": 48,
+      "elapsedMs": 489939,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 71,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 10481,
+        "Nodes": 2982,
+        "TaskDuration": 32.20058,
+        "JSHeapUsedSize": 32639276
+      }
+    },
+    {
+      "iteration": 49,
+      "elapsedMs": 500206,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 72,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2638,
+        "TaskDuration": 32.875451,
+        "JSHeapUsedSize": 31520080
+      }
+    },
+    {
+      "iteration": 50,
+      "elapsedMs": 510495,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 76,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8616,
+        "Nodes": 2806,
+        "TaskDuration": 33.550798,
+        "JSHeapUsedSize": 21617416
+      }
+    },
+    {
+      "iteration": 51,
+      "elapsedMs": 520742,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 77,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12636,
+        "Nodes": 2974,
+        "TaskDuration": 34.074109,
+        "JSHeapUsedSize": 41800100
+      }
+    },
+    {
+      "iteration": 52,
+      "elapsedMs": 531067,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 77,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2638,
+        "TaskDuration": 34.881638,
+        "JSHeapUsedSize": 37168496
+      }
+    },
+    {
+      "iteration": 53,
+      "elapsedMs": 541320,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 78,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2807,
+        "TaskDuration": 35.429406,
+        "JSHeapUsedSize": 26796124
+      }
+    },
+    {
+      "iteration": 54,
+      "elapsedMs": 551567,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 78,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3364,
+        "Nodes": 2637,
+        "TaskDuration": 36.06786,
+        "JSHeapUsedSize": 25586240
+      }
+    },
+    {
+      "iteration": 55,
+      "elapsedMs": 561845,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 78,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 7384,
+        "Nodes": 2805,
+        "TaskDuration": 36.578307,
+        "JSHeapUsedSize": 15813944
+      }
+    },
+    {
+      "iteration": 56,
+      "elapsedMs": 572202,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 81,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 11710,
+        "Nodes": 2973,
+        "TaskDuration": 37.194485,
+        "JSHeapUsedSize": 37213368
+      }
+    },
+    {
+      "iteration": 57,
+      "elapsedMs": 582743,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 85,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2642,
+        "TaskDuration": 38.141276,
+        "JSHeapUsedSize": 30560580
+      }
+    },
+    {
+      "iteration": 58,
+      "elapsedMs": 593382,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 95,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8936,
+        "Nodes": 2810,
+        "TaskDuration": 39.225909,
+        "JSHeapUsedSize": 23302860
+      }
+    },
+    {
+      "iteration": 59,
+      "elapsedMs": 604499,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 104,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1192,
+        "Nodes": 2469,
+        "TaskDuration": 40.752278,
+        "JSHeapUsedSize": 14120384
+      }
+    },
+    {
+      "iteration": 60,
+      "elapsedMs": 614921,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 108,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2637,
+        "TaskDuration": 41.443155,
+        "JSHeapUsedSize": 34598804
+      }
+    },
+    {
+      "iteration": 61,
+      "elapsedMs": 625272,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 110,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9848,
+        "Nodes": 2805,
+        "TaskDuration": 42.145388,
+        "JSHeapUsedSize": 29759584
+      }
+    },
+    {
+      "iteration": 62,
+      "elapsedMs": 635521,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 110,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1517,
+        "Nodes": 2646,
+        "TaskDuration": 42.985321,
+        "JSHeapUsedSize": 12371252
+      }
+    },
+    {
+      "iteration": 63,
+      "elapsedMs": 645879,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 111,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2132,
+        "Nodes": 2637,
+        "TaskDuration": 43.58012,
+        "JSHeapUsedSize": 14105976
+      }
+    },
+    {
+      "iteration": 64,
+      "elapsedMs": 656169,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1836,
+        "Nodes": 2638,
+        "TaskDuration": 44.261455,
+        "JSHeapUsedSize": 13623080
+      }
+    },
+    {
+      "iteration": 65,
+      "elapsedMs": 666463,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1516,
+        "Nodes": 2637,
+        "TaskDuration": 44.794822,
+        "JSHeapUsedSize": 11422188
+      }
+    },
+    {
+      "iteration": 66,
+      "elapsedMs": 676781,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3056,
+        "Nodes": 2637,
+        "TaskDuration": 45.356794,
+        "JSHeapUsedSize": 17554744
+      }
+    },
+    {
+      "iteration": 67,
+      "elapsedMs": 687125,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 7692,
+        "Nodes": 2806,
+        "TaskDuration": 45.933546,
+        "JSHeapUsedSize": 13281616
+      }
+    },
+    {
+      "iteration": 68,
+      "elapsedMs": 697376,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2638,
+        "TaskDuration": 46.507251,
+        "JSHeapUsedSize": 15135384
+      }
+    },
+    {
+      "iteration": 69,
+      "elapsedMs": 707683,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 112,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 47.054899,
+        "JSHeapUsedSize": 15177744
+      }
+    },
+    {
+      "iteration": 70,
+      "elapsedMs": 718099,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 117,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 47.843128,
+        "JSHeapUsedSize": 23470684
+      }
+    },
+    {
+      "iteration": 71,
+      "elapsedMs": 728392,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 120,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2748,
+        "Nodes": 2637,
+        "TaskDuration": 48.700102,
+        "JSHeapUsedSize": 23394416
+      }
+    },
+    {
+      "iteration": 72,
+      "elapsedMs": 738794,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 123,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6768,
+        "Nodes": 2810,
+        "TaskDuration": 49.354489,
+        "JSHeapUsedSize": 12849536
+      }
+    },
+    {
+      "iteration": 73,
+      "elapsedMs": 749285,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 126,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1191,
+        "Nodes": 2506,
+        "TaskDuration": 50.165695,
+        "JSHeapUsedSize": 14646492
+      }
+    },
+    {
+      "iteration": 74,
+      "elapsedMs": 759544,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 127,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5211,
+        "Nodes": 2674,
+        "TaskDuration": 50.66349,
+        "JSHeapUsedSize": 20824244
+      }
+    },
+    {
+      "iteration": 75,
+      "elapsedMs": 770081,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 131,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9539,
+        "Nodes": 2842,
+        "TaskDuration": 51.431857,
+        "JSHeapUsedSize": 28749544
+      }
+    },
+    {
+      "iteration": 76,
+      "elapsedMs": 780503,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 132,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 884,
+        "Nodes": 2469,
+        "TaskDuration": 52.479794,
+        "JSHeapUsedSize": 12934104
+      }
+    },
+    {
+      "iteration": 77,
+      "elapsedMs": 790758,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 132,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4905,
+        "Nodes": 2646,
+        "TaskDuration": 52.948999,
+        "JSHeapUsedSize": 32616268
+      }
+    },
+    {
+      "iteration": 78,
+      "elapsedMs": 801059,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9233,
+        "Nodes": 2814,
+        "TaskDuration": 53.584785,
+        "JSHeapUsedSize": 23796472
+      }
+    },
+    {
+      "iteration": 79,
+      "elapsedMs": 811327,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1824,
+        "Nodes": 2638,
+        "TaskDuration": 54.340608,
+        "JSHeapUsedSize": 19457484
+      }
+    },
+    {
+      "iteration": 80,
+      "elapsedMs": 821576,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5844,
+        "Nodes": 2806,
+        "TaskDuration": 54.804705,
+        "JSHeapUsedSize": 38921824
+      }
+    },
+    {
+      "iteration": 81,
+      "elapsedMs": 831825,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9864,
+        "Nodes": 2974,
+        "TaskDuration": 55.304155,
+        "JSHeapUsedSize": 27807000
+      }
+    },
+    {
+      "iteration": 82,
+      "elapsedMs": 842143,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2638,
+        "TaskDuration": 55.957772,
+        "JSHeapUsedSize": 38303800
+      }
+    },
+    {
+      "iteration": 83,
+      "elapsedMs": 852390,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 133,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2807,
+        "TaskDuration": 56.460634,
+        "JSHeapUsedSize": 27421248
+      }
+    },
+    {
+      "iteration": 84,
+      "elapsedMs": 862728,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 136,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 3672,
+        "Nodes": 2637,
+        "TaskDuration": 57.41191,
+        "JSHeapUsedSize": 27203400
+      }
+    },
+    {
+      "iteration": 85,
+      "elapsedMs": 873091,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 139,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8000,
+        "Nodes": 2805,
+        "TaskDuration": 58.108528,
+        "JSHeapUsedSize": 20283068
+      }
+    },
+    {
+      "iteration": 86,
+      "elapsedMs": 883908,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 146,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 884,
+        "Nodes": 2469,
+        "TaskDuration": 59.287564,
+        "JSHeapUsedSize": 13128144
+      }
+    },
+    {
+      "iteration": 87,
+      "elapsedMs": 894171,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 149,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5224,
+        "Nodes": 2642,
+        "TaskDuration": 59.88019,
+        "JSHeapUsedSize": 36812892
+      }
+    },
+    {
+      "iteration": 88,
+      "elapsedMs": 904454,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 149,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9244,
+        "Nodes": 2810,
+        "TaskDuration": 60.415967,
+        "JSHeapUsedSize": 26322028
+      }
+    },
+    {
+      "iteration": 89,
+      "elapsedMs": 915256,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 151,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1499,
+        "Nodes": 2508,
+        "TaskDuration": 61.48047,
+        "JSHeapUsedSize": 17713748
+      }
+    },
+    {
+      "iteration": 90,
+      "elapsedMs": 925555,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 152,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5519,
+        "Nodes": 2676,
+        "TaskDuration": 62.013978,
+        "JSHeapUsedSize": 40034228
+      }
+    },
+    {
+      "iteration": 91,
+      "elapsedMs": 936067,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 154,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1192,
+        "Nodes": 2469,
+        "TaskDuration": 62.797198,
+        "JSHeapUsedSize": 14439280
+      }
+    },
+    {
+      "iteration": 92,
+      "elapsedMs": 946385,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 156,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5213,
+        "Nodes": 2646,
+        "TaskDuration": 63.338456,
+        "JSHeapUsedSize": 35231340
+      }
+    },
+    {
+      "iteration": 93,
+      "elapsedMs": 956655,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 156,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9233,
+        "Nodes": 2814,
+        "TaskDuration": 63.845127,
+        "JSHeapUsedSize": 26830576
+      }
+    },
+    {
+      "iteration": 94,
+      "elapsedMs": 966918,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 156,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1516,
+        "Nodes": 2638,
+        "TaskDuration": 64.497271,
+        "JSHeapUsedSize": 18774836
+      }
+    },
+    {
+      "iteration": 95,
+      "elapsedMs": 977203,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 156,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5844,
+        "Nodes": 2806,
+        "TaskDuration": 65.01689,
+        "JSHeapUsedSize": 40723488
+      }
+    },
+    {
+      "iteration": 96,
+      "elapsedMs": 987468,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 157,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9864,
+        "Nodes": 2974,
+        "TaskDuration": 65.566036,
+        "JSHeapUsedSize": 32848096
+      }
+    },
+    {
+      "iteration": 97,
+      "elapsedMs": 997864,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 161,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2638,
+        "TaskDuration": 66.358348,
+        "JSHeapUsedSize": 35828904
+      }
+    },
+    {
+      "iteration": 98,
+      "elapsedMs": 1008308,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 164,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9244,
+        "Nodes": 2807,
+        "TaskDuration": 67.093296,
+        "JSHeapUsedSize": 26471884
+      }
+    },
+    {
+      "iteration": 99,
+      "elapsedMs": 1018584,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 165,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 67.82974,
+        "JSHeapUsedSize": 32683444
+      }
+    },
+    {
+      "iteration": 100,
+      "elapsedMs": 1028815,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 167,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8616,
+        "Nodes": 2805,
+        "TaskDuration": 68.379537,
+        "JSHeapUsedSize": 22587088
+      }
+    },
+    {
+      "iteration": 101,
+      "elapsedMs": 1039405,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 170,
+      "longTaskMaxMs": 280,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1193,
+        "Nodes": 2509,
+        "TaskDuration": 69.270316,
+        "JSHeapUsedSize": 16377140
+      }
+    },
+    {
+      "iteration": 102,
+      "elapsedMs": 1049811,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 174,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5213,
+        "Nodes": 2682,
+        "TaskDuration": 70.136677,
+        "JSHeapUsedSize": 38630120
+      }
+    },
+    {
+      "iteration": 103,
+      "elapsedMs": 1060290,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 181,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9539,
+        "Nodes": 2850,
+        "TaskDuration": 71.006218,
+        "JSHeapUsedSize": 28900416
+      }
+    },
+    {
+      "iteration": 104,
+      "elapsedMs": 1070690,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 185,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 71.84142,
+        "JSHeapUsedSize": 31224252
+      }
+    },
+    {
+      "iteration": 105,
+      "elapsedMs": 1081061,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 190,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 72.654878,
+        "JSHeapUsedSize": 23981148
+      }
+    },
+    {
+      "iteration": 106,
+      "elapsedMs": 1091851,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 193,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 884,
+        "Nodes": 2469,
+        "TaskDuration": 73.720587,
+        "JSHeapUsedSize": 13266504
+      }
+    },
+    {
+      "iteration": 107,
+      "elapsedMs": 1102214,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 196,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5225,
+        "Nodes": 2646,
+        "TaskDuration": 74.36304,
+        "JSHeapUsedSize": 35408520
+      }
+    },
+    {
+      "iteration": 108,
+      "elapsedMs": 1112463,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 196,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9245,
+        "Nodes": 2814,
+        "TaskDuration": 74.923991,
+        "JSHeapUsedSize": 26925456
+      }
+    },
+    {
+      "iteration": 109,
+      "elapsedMs": 1122728,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 196,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2638,
+        "TaskDuration": 75.56073,
+        "JSHeapUsedSize": 31200892
+      }
+    },
+    {
+      "iteration": 110,
+      "elapsedMs": 1133063,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 197,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2806,
+        "TaskDuration": 76.232889,
+        "JSHeapUsedSize": 22796760
+      }
+    },
+    {
+      "iteration": 111,
+      "elapsedMs": 1143339,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 197,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12944,
+        "Nodes": 2974,
+        "TaskDuration": 76.732901,
+        "JSHeapUsedSize": 15035852
+      }
+    },
+    {
+      "iteration": 112,
+      "elapsedMs": 1153693,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 198,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2638,
+        "TaskDuration": 77.52419,
+        "JSHeapUsedSize": 35914060
+      }
+    },
+    {
+      "iteration": 113,
+      "elapsedMs": 1163947,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 198,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2807,
+        "TaskDuration": 78.09085,
+        "JSHeapUsedSize": 25258684
+      }
+    },
+    {
+      "iteration": 114,
+      "elapsedMs": 1174455,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 208,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 79.080328,
+        "JSHeapUsedSize": 32802564
+      }
+    },
+    {
+      "iteration": 115,
+      "elapsedMs": 1184775,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 214,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8616,
+        "Nodes": 2805,
+        "TaskDuration": 79.854935,
+        "JSHeapUsedSize": 22688392
+      }
+    },
+    {
+      "iteration": 116,
+      "elapsedMs": 1195581,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 222,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 887,
+        "Nodes": 2505,
+        "TaskDuration": 80.998919,
+        "JSHeapUsedSize": 13324124
+      }
+    },
+    {
+      "iteration": 117,
+      "elapsedMs": 1205887,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 223,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4907,
+        "Nodes": 2678,
+        "TaskDuration": 81.56147,
+        "JSHeapUsedSize": 35923168
+      }
+    },
+    {
+      "iteration": 118,
+      "elapsedMs": 1216339,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 226,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9235,
+        "Nodes": 2846,
+        "TaskDuration": 82.25562,
+        "JSHeapUsedSize": 26663156
+      }
+    },
+    {
+      "iteration": 119,
+      "elapsedMs": 1227038,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 228,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1501,
+        "Nodes": 2508,
+        "TaskDuration": 83.251634,
+        "JSHeapUsedSize": 18017088
+      }
+    },
+    {
+      "iteration": 120,
+      "elapsedMs": 1237345,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 231,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5521,
+        "Nodes": 2676,
+        "TaskDuration": 83.851742,
+        "JSHeapUsedSize": 40663192
+      }
+    },
+    {
+      "iteration": 121,
+      "elapsedMs": 1248113,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 234,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1195,
+        "Nodes": 2503,
+        "TaskDuration": 84.92672,
+        "JSHeapUsedSize": 15193936
+      }
+    },
+    {
+      "iteration": 122,
+      "elapsedMs": 1258448,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 236,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5216,
+        "Nodes": 2680,
+        "TaskDuration": 85.467299,
+        "JSHeapUsedSize": 36104044
+      }
+    },
+    {
+      "iteration": 123,
+      "elapsedMs": 1268691,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 237,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9236,
+        "Nodes": 2848,
+        "TaskDuration": 85.993614,
+        "JSHeapUsedSize": 26965612
+      }
+    },
+    {
+      "iteration": 124,
+      "elapsedMs": 1278959,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 237,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2638,
+        "TaskDuration": 86.568706,
+        "JSHeapUsedSize": 31474272
+      }
+    },
+    {
+      "iteration": 125,
+      "elapsedMs": 1289221,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 237,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2806,
+        "TaskDuration": 87.119845,
+        "JSHeapUsedSize": 23118088
+      }
+    },
+    {
+      "iteration": 126,
+      "elapsedMs": 1299494,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 238,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12944,
+        "Nodes": 2974,
+        "TaskDuration": 87.626554,
+        "JSHeapUsedSize": 15228352
+      }
+    },
+    {
+      "iteration": 127,
+      "elapsedMs": 1309950,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 241,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2638,
+        "TaskDuration": 88.451376,
+        "JSHeapUsedSize": 36307392
+      }
+    },
+    {
+      "iteration": 128,
+      "elapsedMs": 1320223,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 241,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2807,
+        "TaskDuration": 88.983134,
+        "JSHeapUsedSize": 26741104
+      }
+    },
+    {
+      "iteration": 129,
+      "elapsedMs": 1330475,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 241,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 89.581836,
+        "JSHeapUsedSize": 33406276
+      }
+    },
+    {
+      "iteration": 130,
+      "elapsedMs": 1340840,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 243,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8616,
+        "Nodes": 2805,
+        "TaskDuration": 90.211833,
+        "JSHeapUsedSize": 23318756
+      }
+    },
+    {
+      "iteration": 131,
+      "elapsedMs": 1351128,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 246,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12942,
+        "Nodes": 2973,
+        "TaskDuration": 90.851065,
+        "JSHeapUsedSize": 15359968
+      }
+    },
+    {
+      "iteration": 132,
+      "elapsedMs": 1361444,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 246,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2642,
+        "TaskDuration": 91.567347,
+        "JSHeapUsedSize": 33342664
+      }
+    },
+    {
+      "iteration": 133,
+      "elapsedMs": 1371704,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 246,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8616,
+        "Nodes": 2810,
+        "TaskDuration": 92.067176,
+        "JSHeapUsedSize": 23301716
+      }
+    },
+    {
+      "iteration": 134,
+      "elapsedMs": 1382080,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 248,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12944,
+        "Nodes": 2978,
+        "TaskDuration": 92.635492,
+        "JSHeapUsedSize": 15331788
+      }
+    },
+    {
+      "iteration": 135,
+      "elapsedMs": 1392410,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 249,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 93.469638,
+        "JSHeapUsedSize": 33267652
+      }
+    },
+    {
+      "iteration": 136,
+      "elapsedMs": 1402757,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 250,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 94.06689,
+        "JSHeapUsedSize": 26205700
+      }
+    },
+    {
+      "iteration": 137,
+      "elapsedMs": 1413233,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 254,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2145,
+        "Nodes": 2646,
+        "TaskDuration": 96.616852,
+        "JSHeapUsedSize": 21658816
+      }
+    },
+    {
+      "iteration": 138,
+      "elapsedMs": 1423586,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 259,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6165,
+        "Nodes": 2814,
+        "TaskDuration": 97.356766,
+        "JSHeapUsedSize": 44436488
+      }
+    },
+    {
+      "iteration": 139,
+      "elapsedMs": 1433903,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 260,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 10185,
+        "Nodes": 2983,
+        "TaskDuration": 97.945908,
+        "JSHeapUsedSize": 33710872
+      }
+    },
+    {
+      "iteration": 140,
+      "elapsedMs": 1444251,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 262,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4903,
+        "Nodes": 2637,
+        "TaskDuration": 98.697323,
+        "JSHeapUsedSize": 32525960
+      }
+    },
+    {
+      "iteration": 141,
+      "elapsedMs": 1454517,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 262,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8923,
+        "Nodes": 2805,
+        "TaskDuration": 99.310527,
+        "JSHeapUsedSize": 24186400
+      }
+    },
+    {
+      "iteration": 142,
+      "elapsedMs": 1465168,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 266,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1192,
+        "Nodes": 2470,
+        "TaskDuration": 100.375717,
+        "JSHeapUsedSize": 14878736
+      }
+    },
+    {
+      "iteration": 143,
+      "elapsedMs": 1475530,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 268,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2639,
+        "TaskDuration": 101.018997,
+        "JSHeapUsedSize": 35000216
+      }
+    },
+    {
+      "iteration": 144,
+      "elapsedMs": 1485834,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 271,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2807,
+        "TaskDuration": 101.698245,
+        "JSHeapUsedSize": 24684556
+      }
+    },
+    {
+      "iteration": 145,
+      "elapsedMs": 1496153,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 273,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4902,
+        "Nodes": 2637,
+        "TaskDuration": 102.484732,
+        "JSHeapUsedSize": 31767792
+      }
+    },
+    {
+      "iteration": 146,
+      "elapsedMs": 1506445,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 274,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8922,
+        "Nodes": 2805,
+        "TaskDuration": 103.020773,
+        "JSHeapUsedSize": 21196672
+      }
+    },
+    {
+      "iteration": 147,
+      "elapsedMs": 1516737,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 277,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12942,
+        "Nodes": 2978,
+        "TaskDuration": 103.626579,
+        "JSHeapUsedSize": 42833616
+      }
+    },
+    {
+      "iteration": 148,
+      "elapsedMs": 1527119,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 279,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2637,
+        "TaskDuration": 104.420136,
+        "JSHeapUsedSize": 33031508
+      }
+    },
+    {
+      "iteration": 149,
+      "elapsedMs": 1537400,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 281,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 105.050801,
+        "JSHeapUsedSize": 23531076
+      }
+    },
+    {
+      "iteration": 150,
+      "elapsedMs": 1547938,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 281,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1516,
+        "Nodes": 2637,
+        "TaskDuration": 105.88536,
+        "JSHeapUsedSize": 19154456
+      }
+    },
+    {
+      "iteration": 151,
+      "elapsedMs": 1558266,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 282,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6152,
+        "Nodes": 2805,
+        "TaskDuration": 106.440081,
+        "JSHeapUsedSize": 44556236
+      }
+    },
+    {
+      "iteration": 152,
+      "elapsedMs": 1568526,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 282,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 10173,
+        "Nodes": 2982,
+        "TaskDuration": 107.013116,
+        "JSHeapUsedSize": 33451396
+      }
+    },
+    {
+      "iteration": 153,
+      "elapsedMs": 1579062,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 288,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2637,
+        "TaskDuration": 107.968169,
+        "JSHeapUsedSize": 35065004
+      }
+    },
+    {
+      "iteration": 154,
+      "elapsedMs": 1589333,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 288,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2806,
+        "TaskDuration": 108.548132,
+        "JSHeapUsedSize": 24894572
+      }
+    },
+    {
+      "iteration": 155,
+      "elapsedMs": 1599670,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 295,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 12944,
+        "Nodes": 2974,
+        "TaskDuration": 109.236269,
+        "JSHeapUsedSize": 15612404
+      }
+    },
+    {
+      "iteration": 156,
+      "elapsedMs": 1610022,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 295,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4904,
+        "Nodes": 2637,
+        "TaskDuration": 110.088985,
+        "JSHeapUsedSize": 35119840
+      }
+    },
+    {
+      "iteration": 157,
+      "elapsedMs": 1620828,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 301,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 886,
+        "Nodes": 2474,
+        "TaskDuration": 111.262063,
+        "JSHeapUsedSize": 12323244
+      }
+    },
+    {
+      "iteration": 158,
+      "elapsedMs": 1631170,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 306,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5212,
+        "Nodes": 2643,
+        "TaskDuration": 111.983465,
+        "JSHeapUsedSize": 34927024
+      }
+    },
+    {
+      "iteration": 159,
+      "elapsedMs": 1641425,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 308,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2811,
+        "TaskDuration": 112.575611,
+        "JSHeapUsedSize": 27312876
+      }
+    },
+    {
+      "iteration": 160,
+      "elapsedMs": 1651716,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 310,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 113.270476,
+        "JSHeapUsedSize": 31998904
+      }
+    },
+    {
+      "iteration": 161,
+      "elapsedMs": 1662040,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 310,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8924,
+        "Nodes": 2805,
+        "TaskDuration": 113.884798,
+        "JSHeapUsedSize": 23577592
+      }
+    },
+    {
+      "iteration": 162,
+      "elapsedMs": 1672802,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 314,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1193,
+        "Nodes": 2513,
+        "TaskDuration": 114.933548,
+        "JSHeapUsedSize": 17378800
+      }
+    },
+    {
+      "iteration": 163,
+      "elapsedMs": 1683114,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 315,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5521,
+        "Nodes": 2681,
+        "TaskDuration": 115.552649,
+        "JSHeapUsedSize": 39739260
+      }
+    },
+    {
+      "iteration": 164,
+      "elapsedMs": 1693398,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 317,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9541,
+        "Nodes": 2849,
+        "TaskDuration": 116.164248,
+        "JSHeapUsedSize": 28143092
+      }
+    },
+    {
+      "iteration": 165,
+      "elapsedMs": 1703720,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 319,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 116.919187,
+        "JSHeapUsedSize": 34113476
+      }
+    },
+    {
+      "iteration": 166,
+      "elapsedMs": 1714075,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 320,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9232,
+        "Nodes": 2805,
+        "TaskDuration": 117.540798,
+        "JSHeapUsedSize": 28349076
+      }
+    },
+    {
+      "iteration": 167,
+      "elapsedMs": 1724364,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 321,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4597,
+        "Nodes": 2646,
+        "TaskDuration": 118.267184,
+        "JSHeapUsedSize": 32166628
+      }
+    },
+    {
+      "iteration": 168,
+      "elapsedMs": 1734644,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 321,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 8617,
+        "Nodes": 2814,
+        "TaskDuration": 118.838626,
+        "JSHeapUsedSize": 24010220
+      }
+    },
+    {
+      "iteration": 169,
+      "elapsedMs": 1744943,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 322,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1824,
+        "Nodes": 2638,
+        "TaskDuration": 119.554656,
+        "JSHeapUsedSize": 20952520
+      }
+    },
+    {
+      "iteration": 170,
+      "elapsedMs": 1755262,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 323,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6152,
+        "Nodes": 2806,
+        "TaskDuration": 120.110394,
+        "JSHeapUsedSize": 43485288
+      }
+    },
+    {
+      "iteration": 171,
+      "elapsedMs": 1765788,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 323,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 1193,
+        "Nodes": 2508,
+        "TaskDuration": 120.855824,
+        "JSHeapUsedSize": 17510116
+      }
+    },
+    {
+      "iteration": 172,
+      "elapsedMs": 1776194,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 325,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 5827,
+        "Nodes": 2677,
+        "TaskDuration": 121.471639,
+        "JSHeapUsedSize": 45408520
+      }
+    },
+    {
+      "iteration": 173,
+      "elapsedMs": 1786476,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 329,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 9847,
+        "Nodes": 2846,
+        "TaskDuration": 122.116346,
+        "JSHeapUsedSize": 33786420
+      }
+    },
+    {
+      "iteration": 174,
+      "elapsedMs": 1796814,
+      "fcpMs": 480,
+      "lcpMs": 480,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 331,
+      "longTaskMaxMs": 295,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 4596,
+        "Nodes": 2637,
+        "TaskDuration": 123.008711,
+        "JSHeapUsedSize": 34237220
+      }
+    }
+  ],
+  "errors": [],
+  "status": "complete",
+  "sessionStartedAt": "2026-12-10T20:32:37.573Z",
+  "sessionElapsedMs": 1806820,
+  "afterGC": {
+    "elapsedMs": 1806968,
+    "fcpMs": 480,
+    "lcpMs": 480,
+    "intervals": 1,
+    "timeouts": 0,
+    "playing": 0,
+    "longTaskCount": 331,
+    "longTaskMaxMs": 295,
+    "overflow": false,
+    "metrics": {
+      "Documents": 1,
+      "JSEventListeners": 576,
+      "Nodes": 2469,
+      "TaskDuration": 123.594053,
+      "JSHeapUsedSize": 10225036
+    }
+  },
+  "endedAt": "2026-12-10T21:02:44.784Z"
+}

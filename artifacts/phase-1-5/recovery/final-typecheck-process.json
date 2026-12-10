@@ -1,0 +1,18 @@
+{
+  "label": "final-typecheck",
+  "startedAt": "2026-12-10T21:12:14.148Z",
+  "limitMs": 120000,
+  "args": [
+    "node_modules/typescript/bin/tsc",
+    "-b",
+    "--pretty",
+    "false"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 21024,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-10T21:12:14.857Z",
+  "elapsedMs": 709
+}

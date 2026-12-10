@@ -1,0 +1,62 @@
+
+Running 52 tests using 1 worker
+
+(node:42740) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/52] [firefox] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[2/52] [firefox] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[3/52] [firefox] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[4/52] [firefox] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[5/52] [firefox] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary
+[6/52] [firefox] › e2e\phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload
+[7/52] [firefox] › e2e\phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation
+[8/52] [firefox] › e2e\phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state
+[9/52] [firefox] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+[10/52] [firefox] › e2e\phone-smoke.spec.ts:93:1 › notification deep links to a conversation and dismissal survives reload
+[11/52] [firefox] › e2e\phone-smoke.spec.ts:107:1 › Do Not Disturb suppresses banners while retaining fictional message notifications
+[12/52] [firefox] › e2e\phone-smoke.spec.ts:121:1 › fictional call controls preserve contact and speaker state
+[13/52] [firefox] › e2e\phone-smoke.spec.ts:156:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+[14/52] [firefox] › e2e\phone-smoke.spec.ts:179:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[15/52] [firefox] › e2e\phone-smoke.spec.ts:196:1 › edits a note and preserves its text after reload
+[16/52] [firefox] › e2e\phone-smoke.spec.ts:205:1 › reset requires confirmation and restores the initial device
+[17/52] [firefox] › e2e\phone-smoke.spec.ts:217:1 › language changes preserve natural Arabic and mixed content directions
+[18/52] [firefox] › e2e\phone-smoke.spec.ts:231:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+[19/52] [firefox] › e2e\phone-smoke.spec.ts:254:1 › locked files reject a wrong passcode and recheck session access after reload
+[20/52] [firefox] › e2e\phone-smoke.spec.ts:272:1 › mail compose sends locally, stores the thread, archives and restores it
+[21/52] [firefox] › e2e\phone-smoke.spec.ts:298:1 › fictional browser supports back, forward, bookmarks and independent tabs
+[22/52] [firefox] › e2e\phone-smoke.spec.ts:326:1 › social likes, comments and saved posts persist
+[23/52] [firefox] › e2e\phone-smoke.spec.ts:347:1 › voice memos decode local audio, play, pause, seek and retain a renamed title
+[24/52] [firefox] › e2e\phone-smoke.spec.ts:367:1 › calendar creates an event using virtual time, edits it and deletes it
+[25/52] [firefox] › e2e\phone-smoke.spec.ts:386:1 › clock stopwatch pauses and timer completes inside the fictional phone
+[26/52] [firefox] › e2e\phone-smoke.spec.ts:402:1 › maps zoom and saved place details persist without requesting location
+(node:30532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[27/52] [webkit] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[28/52] [webkit] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[29/52] [webkit] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[30/52] [webkit] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[31/52] [webkit] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary
+[32/52] [webkit] › e2e\phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload
+[33/52] [webkit] › e2e\phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation
+[34/52] [webkit] › e2e\phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state
+[35/52] [webkit] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+[36/52] [webkit] › e2e\phone-smoke.spec.ts:93:1 › notification deep links to a conversation and dismissal survives reload
+[37/52] [webkit] › e2e\phone-smoke.spec.ts:107:1 › Do Not Disturb suppresses banners while retaining fictional message notifications
+[38/52] [webkit] › e2e\phone-smoke.spec.ts:121:1 › fictional call controls preserve contact and speaker state
+[39/52] [webkit] › e2e\phone-smoke.spec.ts:156:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+[40/52] [webkit] › e2e\phone-smoke.spec.ts:179:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[41/52] [webkit] › e2e\phone-smoke.spec.ts:196:1 › edits a note and preserves its text after reload
+[42/52] [webkit] › e2e\phone-smoke.spec.ts:205:1 › reset requires confirmation and restores the initial device
+[43/52] [webkit] › e2e\phone-smoke.spec.ts:217:1 › language changes preserve natural Arabic and mixed content directions
+[44/52] [webkit] › e2e\phone-smoke.spec.ts:231:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+[45/52] [webkit] › e2e\phone-smoke.spec.ts:254:1 › locked files reject a wrong passcode and recheck session access after reload
+[46/52] [webkit] › e2e\phone-smoke.spec.ts:272:1 › mail compose sends locally, stores the thread, archives and restores it
+[47/52] [webkit] › e2e\phone-smoke.spec.ts:298:1 › fictional browser supports back, forward, bookmarks and independent tabs
+[48/52] [webkit] › e2e\phone-smoke.spec.ts:326:1 › social likes, comments and saved posts persist
+[49/52] [webkit] › e2e\phone-smoke.spec.ts:347:1 › voice memos decode local audio, play, pause, seek and retain a renamed title
+[50/52] [webkit] › e2e\phone-smoke.spec.ts:367:1 › calendar creates an event using virtual time, edits it and deletes it
+[51/52] [webkit] › e2e\phone-smoke.spec.ts:386:1 › clock stopwatch pauses and timer completes inside the fictional phone
+[52/52] [webkit] › e2e\phone-smoke.spec.ts:402:1 › maps zoom and saved place details persist without requesting location
+  52 passed (6.4m)

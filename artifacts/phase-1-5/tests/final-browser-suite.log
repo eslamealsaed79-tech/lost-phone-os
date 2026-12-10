@@ -1,0 +1,144 @@
+
+Running 114 tests using 1 worker
+
+(node:24136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/114] [chromium] › e2e\phase15-accessibility.spec.ts:33:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[2/114] [chromium] › e2e\phase15-accessibility.spec.ts:56:1 › dark incoming messages, recording titles and mail body meet normal text contrast
+[3/114] [chromium] › e2e\phase15-accessibility.spec.ts:71:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[4/114] [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+[5/114] [chromium] › e2e\phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet
+[6/114] [chromium] › e2e\phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message
+[7/114] [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[8/114] [chromium] › e2e\phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[9/114] [chromium] › e2e\phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent
+[10/114] [chromium] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[11/114] [chromium] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[12/114] [chromium] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[13/114] [chromium] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[14/114] [chromium] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary
+[15/114] [chromium] › e2e\phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload
+[16/114] [chromium] › e2e\phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation
+[17/114] [chromium] › e2e\phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state
+[18/114] [chromium] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+[19/114] [chromium] › e2e\phone-smoke.spec.ts:93:1 › notification deep links to a conversation and dismissal survives reload
+[20/114] [chromium] › e2e\phone-smoke.spec.ts:107:1 › Do Not Disturb suppresses banners while retaining fictional message notifications
+[21/114] [chromium] › e2e\phone-smoke.spec.ts:121:1 › fictional call controls preserve contact and speaker state
+[22/114] [chromium] › e2e\phone-smoke.spec.ts:156:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+[23/114] [chromium] › e2e\phone-smoke.spec.ts:179:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[24/114] [chromium] › e2e\phone-smoke.spec.ts:196:1 › edits a note and preserves its text after reload
+[25/114] [chromium] › e2e\phone-smoke.spec.ts:205:1 › reset requires confirmation and restores the initial device
+[26/114] [chromium] › e2e\phone-smoke.spec.ts:217:1 › language changes preserve natural Arabic and mixed content directions
+[27/114] [chromium] › e2e\phone-smoke.spec.ts:231:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+  1) [chromium] › e2e\phone-smoke.spec.ts:231:1 › photo viewer zoom, metadata, favorites, deletion and restore persist 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 33
+    Received:    0
+
+      234 |   // Capture additions extend the enhanced library without changing this deletion/restore contract.
+      235 |   const initialCount = await page.locator('.photo-grid button').count();
+    > 236 |   expect(initialCount).toBeGreaterThanOrEqual(33);
+          |                        ^
+      237 |   await page.locator('.photo-grid button').first().click();
+      238 |   await expect(page.locator('.photo-viewer img')).toBeVisible();
+      239 |   await page.getByRole('button', { name: 'Zoom photo', exact: true }).click();
+        at C:\Users\eslam\Desktop\Game\e2e\phone-smoke.spec.ts:236:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-photo-viewer-z-cc59b-eletion-and-restore-persist-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-photo-viewer-z-cc59b-eletion-and-restore-persist-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-photo-viewer-z-cc59b-eletion-and-restore-persist-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-photo-viewer-z-cc59b-eletion-and-restore-persist-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:10356) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[28/114] [chromium] › e2e\phone-smoke.spec.ts:256:1 › locked files reject a wrong passcode and recheck session access after reload
+[29/114] [chromium] › e2e\phone-smoke.spec.ts:274:1 › mail compose sends locally, stores the thread, archives and restores it
+[30/114] [chromium] › e2e\phone-smoke.spec.ts:300:1 › fictional browser supports back, forward, bookmarks and independent tabs
+[31/114] [chromium] › e2e\phone-smoke.spec.ts:328:1 › social likes, comments and saved posts persist
+[32/114] [chromium] › e2e\phone-smoke.spec.ts:349:1 › voice memos decode local audio, play, pause, seek and retain a renamed title
+[33/114] [chromium] › e2e\phone-smoke.spec.ts:369:1 › calendar creates an event using virtual time, edits it and deletes it
+[34/114] [chromium] › e2e\phone-smoke.spec.ts:388:1 › clock stopwatch pauses and timer completes inside the fictional phone
+[35/114] [chromium] › e2e\phone-smoke.spec.ts:404:1 › maps zoom and saved place details persist without requesting location
+[36/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 320x568 keeps the device and main controls inside the viewport
+[37/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 360x800 keeps the device and main controls inside the viewport
+[38/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 375x667 keeps the device and main controls inside the viewport
+[39/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 390x844 keeps the device and main controls inside the viewport
+[40/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 393x852 keeps the device and main controls inside the viewport
+[41/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 430x932 keeps the device and main controls inside the viewport
+[42/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 768x1024 keeps the device and main controls inside the viewport
+[43/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 1366x768 keeps the device and main controls inside the viewport
+[44/114] [chromium] › e2e\responsive.spec.ts:6:3 › viewport 1920x1080 keeps the device and main controls inside the viewport
+(node:20944) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[45/114] [firefox] › e2e\phase15-accessibility.spec.ts:33:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[46/114] [firefox] › e2e\phase15-accessibility.spec.ts:56:1 › dark incoming messages, recording titles and mail body meet normal text contrast
+[47/114] [firefox] › e2e\phase15-accessibility.spec.ts:71:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[48/114] [firefox] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+[49/114] [firefox] › e2e\phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet
+[50/114] [firefox] › e2e\phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message
+[51/114] [firefox] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[52/114] [firefox] › e2e\phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[53/114] [firefox] › e2e\phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent
+[54/114] [firefox] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[55/114] [firefox] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[56/114] [firefox] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[57/114] [firefox] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[58/114] [firefox] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary
+[59/114] [firefox] › e2e\phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload
+[60/114] [firefox] › e2e\phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation
+[61/114] [firefox] › e2e\phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state
+[62/114] [firefox] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+  2) [firefox] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Control Center', exact: true })
+
+
+      86 |   await page.reload();
+      87 |   await expect(page.locator('.device')).toHaveAttribute('data-theme', 'dark');
+    > 88 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();
+         |                                                                           ^
+      89 |   await expect(panel.getByRole('slider', { name: 'Brightness', exact: true })).toHaveValue('0.65');
+      90 |   await expect(panel.getByRole('button', { name: /Wi.Fi/i })).toHaveAttribute('aria-pressed', 'false');
+      91 | });
+        at C:\Users\eslam\Desktop\Game\e2e\phone-smoke.spec.ts:88:75
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-Control-Center-9e7a1-ts-and-persist-after-reload-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-Control-Center-9e7a1-ts-and-persist-after-reload-firefox\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-Control-Center-9e7a1-ts-and-persist-after-reload-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\final-browser-suite\phone-smoke-Control-Center-9e7a1-ts-and-persist-after-reload-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:30668) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[63/114] [firefox] › e2e\phone-smoke.spec.ts:93:1 › notification deep links to a conversation and dismissal survives reload
+[64/114] [firefox] › e2e\phone-smoke.spec.ts:107:1 › Do Not Disturb suppresses banners while retaining fictional message notifications
+[65/114] [firefox] › e2e\phone-smoke.spec.ts:121:1 › fictional call controls preserve contact and speaker state

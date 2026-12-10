@@ -1,0 +1,28 @@
+{
+  "label": "focus-repair-browser",
+  "startedAt": "2026-12-10T21:12:53.989Z",
+  "limitMs": 420000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "phase15-shell.spec.ts",
+    "phase15-supplemental.spec.ts",
+    "phase15-accessibility.spec.ts",
+    "phone-smoke.spec.ts",
+    "--grep",
+    "modal keyboard|home hierarchy|localized settings|switcher previews|AC-027|AC-034|AC-036|AC-037|AC-041|pointer gestures",
+    "--workers=1",
+    "--retries=0",
+    "--global-timeout=360000",
+    "--reporter=line,json",
+    "--output",
+    "artifacts/phase-1-5/recovery/focus-repair-results"
+  ],
+  "workers": 1,
+  "status": "failed",
+  "pid": 21224,
+  "code": 1,
+  "signal": null,
+  "endedAt": "2026-12-10T21:16:14.669Z",
+  "elapsedMs": 200680
+}

@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+
+[1/1] [chromium] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+  1 passed (7.7s)

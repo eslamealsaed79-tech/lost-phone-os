@@ -1,0 +1,377 @@
+{
+  "capturedAt": "2026-12-10T20:14:31.750Z",
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "browser": "Chromium headless",
+  "source": "optimized localhost preview; actual normal UI; no debug controls or state injection",
+  "captures": [
+    {
+      "name": "mobile-ar-dark-home",
+      "path": "mobile-ar-dark-home.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "home",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-messages-root",
+      "path": "mobile-ar-dark-messages-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-messages-detail",
+      "path": "mobile-ar-dark-messages-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-messages-group",
+      "path": "mobile-ar-dark-messages-group.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-group",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-photos-root",
+      "path": "mobile-ar-dark-photos-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "photos-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-photos-detail",
+      "path": "mobile-ar-dark-photos-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "photos-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-notes-root",
+      "path": "mobile-ar-dark-notes-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "notes-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [
+        {
+          "tag": "BUTTON",
+          "className": "",
+          "text": "المحذوفة مؤخرًا",
+          "left": -3,
+          "right": 103
+        }
+      ],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-notes-detail",
+      "path": "mobile-ar-dark-notes-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "notes-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-mail-root",
+      "path": "mobile-ar-dark-mail-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [
+        {
+          "tag": "BUTTON",
+          "className": "",
+          "text": "المحذوفات",
+          "left": -26,
+          "right": 43
+        }
+      ],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-mail-detail",
+      "path": "mobile-ar-dark-mail-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-mail-attachment",
+      "path": "mobile-ar-dark-mail-attachment.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-attachment",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-voice-memos-root",
+      "path": "mobile-ar-dark-voice-memos-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "voice-memos-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-voice-memos-detail",
+      "path": "mobile-ar-dark-voice-memos-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "voice-memos-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-calendar-root",
+      "path": "mobile-ar-dark-calendar-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "calendar-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-calendar-detail",
+      "path": "mobile-ar-dark-calendar-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "calendar-detail",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-settings-root",
+      "path": "mobile-ar-dark-settings-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "settings-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-settings-about",
+      "path": "mobile-ar-dark-settings-about.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "settings-about",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "build": {
+    "before": {
+      "sha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+      "files": 100
+    },
+    "after": {
+      "sha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+      "files": 100
+    },
+    "changedDuringCapture": false
+  }
+}

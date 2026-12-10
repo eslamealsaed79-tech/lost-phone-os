@@ -1,0 +1,148 @@
+
+Running 68 tests using 1 worker
+
+
+[1/68] [chromium] › e2e\phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+
+[2/68] [firefox] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[3/68] [firefox] › e2e\phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast
+[4/68] [firefox] › e2e\phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[5/68] [firefox] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[6/68] [firefox] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[7/68] [firefox] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[8/68] [firefox] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[9/68] [firefox] › e2e\phase15-supplemental.spec.ts:49:1 › AC-034 ordinary edge scrolling preserves the current app and detail route
+[10/68] [firefox] › e2e\phase15-supplemental.spec.ts:73:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[11/68] [firefox] › e2e\phase15-supplemental.spec.ts:106:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[12/68] [firefox] › e2e\phase15-supplemental.spec.ts:131:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[13/68] [firefox] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+[14/68] [firefox] › e2e\phone-smoke.spec.ts:122:1 › fictional call controls preserve contact and speaker state
+[15/68] [firefox] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+[16/68] [firefox] › e2e\phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[17/68] [firefox] › e2e\phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload
+[18/68] [firefox] › e2e\phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device
+[19/68] [firefox] › e2e\phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions
+[20/68] [firefox] › e2e\phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+[21/68] [firefox] › e2e\phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload
+[22/68] [firefox] › e2e\phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it
+[23/68] [firefox] › e2e\phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs
+[24/68] [firefox] › e2e\phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist
+[25/68] [firefox] › e2e\phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title
+[26/68] [firefox] › e2e\phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it
+[27/68] [firefox] › e2e\phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone
+[28/68] [firefox] › e2e\phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location
+
+[29/68] [webkit] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+  1) [webkit] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('button', { name: 'Control Center', exact: true })
+    Expected: focused
+    Received: inactive
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('button', { name: 'Control Center', exact: true }) with timeout 7000ms
+      - waiting for getByRole('button', { name: 'Control Center', exact: true })
+        17 × locator resolved to <button class="status-right" aria-label="Control Center">…</button>
+           - unexpected value "inactive"
+
+
+      50 |   await page.keyboard.press('Escape');
+      51 |   await expect(dialog).toHaveCount(0);
+    > 52 |   await expect(trigger).toBeFocused();
+         |                         ^
+      53 |   for (let index = 0; index < 16; index++) {
+      54 |     await page.keyboard.press('Tab');
+      55 |     expect(await page.evaluate(() => !!document.activeElement?.closest('[inert],[hidden],[aria-hidden="true"]'))).toBe(false);
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-accessibility.spec.ts:52:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\browser-results\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\recovery\browser-results\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-webkit\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\browser-results\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\recovery\browser-results\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[30/68] [webkit] › e2e\phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast
+[31/68] [webkit] › e2e\phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[32/68] [webkit] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+[33/68] [webkit] › e2e\phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet
+[34/68] [webkit] › e2e\phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message
+[35/68] [webkit] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[36/68] [webkit] › e2e\phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[37/68] [webkit] › e2e\phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent
+[38/68] [webkit] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[39/68] [webkit] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[40/68] [webkit] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[41/68] [webkit] › e2e\phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages
+[42/68] [webkit] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[43/68] [webkit] › e2e\phase15-supplemental.spec.ts:49:1 › AC-034 ordinary edge scrolling preserves the current app and detail route
+  2) [webkit] › e2e\phase15-supplemental.spec.ts:49:1 › AC-034 ordinary edge scrolling preserves the current app and detail route 
+
+    Error: mouse.wheel: Mouse wheel is not supported in mobile WebKit
+
+      54 |   const before = await messages.evaluate(element => element.scrollTop);
+      55 |   await page.mouse.move(box.x + 10, box.y + box.height - 12);
+    > 56 |   await page.mouse.wheel(0, -470);
+         |                    ^
+      57 |   await expect.poll(() => messages.evaluate(element => element.scrollTop)).toBeLessThan(before - 30);
+      58 |   await expect(page.locator('.app-messages .thread')).toBeVisible();
+      59 |   // A vertical pointer stroke near the left edge must not become horizontal Back.
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-supplemental.spec.ts:56:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\browser-results\phase15-supplemental-AC-03-aa654-urrent-app-and-detail-route-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\recovery\browser-results\phase15-supplemental-AC-03-aa654-urrent-app-and-detail-route-webkit\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\browser-results\phase15-supplemental-AC-03-aa654-urrent-app-and-detail-route-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\recovery\browser-results\phase15-supplemental-AC-03-aa654-urrent-app-and-detail-route-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[44/68] [webkit] › e2e\phase15-supplemental.spec.ts:73:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[45/68] [webkit] › e2e\phase15-supplemental.spec.ts:106:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[46/68] [webkit] › e2e\phase15-supplemental.spec.ts:131:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[47/68] [webkit] › e2e\phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary
+[48/68] [webkit] › e2e\phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload
+[49/68] [webkit] › e2e\phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation
+[50/68] [webkit] › e2e\phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state
+[51/68] [webkit] › e2e\phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload
+[52/68] [webkit] › e2e\phone-smoke.spec.ts:94:1 › notification deep links to a conversation and dismissal survives reload
+[53/68] [webkit] › e2e\phone-smoke.spec.ts:108:1 › Do Not Disturb suppresses banners while retaining fictional message notifications
+[54/68] [webkit] › e2e\phone-smoke.spec.ts:122:1 › fictional call controls preserve contact and speaker state
+[55/68] [webkit] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+[56/68] [webkit] › e2e\phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[57/68] [webkit] › e2e\phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload
+[58/68] [webkit] › e2e\phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device
+[59/68] [webkit] › e2e\phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions
+[60/68] [webkit] › e2e\phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist
+[61/68] [webkit] › e2e\phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload
+[62/68] [webkit] › e2e\phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it
+[63/68] [webkit] › e2e\phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs
+[64/68] [webkit] › e2e\phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist
+[65/68] [webkit] › e2e\phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title
+[66/68] [webkit] › e2e\phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it
+[67/68] [webkit] › e2e\phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone
+[68/68] [webkit] › e2e\phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location
+  2 failed
+    [webkit] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps 
+    [webkit] › e2e\phase15-supplemental.spec.ts:49:1 › AC-034 ordinary edge scrolling preserves the current app and detail route 
+  66 passed (5.7m)

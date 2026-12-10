@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cafe-receipt-enhanced",
+    "kind": "document",
+    "status": "ready",
+    "role": "original-document",
+    "file": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+    "mime": "application/pdf",
+    "pages": 1,
+    "width": 360,
+    "height": 560,
+    "bytes": 2182,
+    "sha256": "977cb79df8a1fee988d9531ddf12813f7aa6efcfaf4d45843df2f8e3aa6b3eb1",
+    "title": "Bean & Brick receipt BB-0415-1722",
+    "source": "Original code-authored fictional PDF",
+    "author": "Qamar project",
+    "license": "Original project content",
+    "changes": "Created with standard PDF fonts, no scripts/external resources",
+    "text": "BEAN & BRICK\n COFFEE - BAKERY\nCampus district\n15 APR 2025  17:22\nBB-0415-1722\n2 x Iced latte\n150.00\n1 x Cinnamon pastry\n35.00\nTOTAL - EGP\n185.00\nThanks for stopping by.\n See you next time.\nPlease keep this copy\nBean & Brick - Campus district\n",
+    "sourceCode": "artifacts/phase-1-5/assets/create-fictional-pdfs.py"
+  },
+  {
+    "id": "seminar-notice-enhanced",
+    "kind": "document",
+    "status": "ready",
+    "role": "original-document",
+    "file": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+    "mime": "application/pdf",
+    "pages": 1,
+    "width": 650,
+    "height": 760,
+    "bytes": 2094,
+    "sha256": "60b1ef0ff98ee986c0bff8182d633c8c5166d32b950593cdb1c203bac899e2c4",
+    "title": "Nour Institute seminar room update",
+    "source": "Original code-authored fictional PDF",
+    "author": "Qamar project",
+    "license": "Original project content",
+    "changes": "Created with standard PDF fonts, no scripts/external resources",
+    "text": "NOUR INSTITUTE - DEPARTMENT BULLETIN\nThursday 17 April\n11:00 - 12:30\nA102  >\nB204\nBring the final slides.\nSurvey charts + route notes.\nCheck the updated department email.\nRoom update - 15 April 2025, 16:00\nThe previous room A102 is no longer available.\nDepartment office - Spring semester 2025\n",
+    "sourceCode": "artifacts/phase-1-5/assets/create-fictional-pdfs.py"
+  }
+]

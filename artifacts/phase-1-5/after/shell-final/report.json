@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10T20:26:37.477Z",
+  "url": "http://127.0.0.1:4174/lost-phone-os/",
+  "serviceWorkerSha256": "5279828a41c473934e6f6d3cc68a41111e2a3f4adfc3b1242cd512b708dbb975",
+  "browser": "Chromium headless",
+  "mode": "normal optimized UI, no debug/state injection",
+  "captures": [
+    {
+      "variant": "en-light",
+      "screen": "welcome",
+      "path": "en-light-welcome.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "home-page1",
+      "path": "en-light-home-page1.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "home-page2",
+      "path": "en-light-home-page2.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "utilities-folder",
+      "path": "en-light-utilities-folder.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "search",
+      "path": "en-light-search.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "search-empty",
+      "path": "en-light-search-empty.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "notifications",
+      "path": "en-light-notifications.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "control-center",
+      "path": "en-light-control-center.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "switcher",
+      "path": "en-light-switcher.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "help",
+      "path": "en-light-help.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "reset-confirmation",
+      "path": "en-light-reset-confirmation.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "lock-resting",
+      "path": "en-light-lock-resting.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "passcode",
+      "path": "en-light-passcode.png"
+    },
+    {
+      "variant": "en-light",
+      "screen": "passcode-error",
+      "path": "en-light-passcode-error.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "welcome",
+      "path": "ar-dark-welcome.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "home-page1",
+      "path": "ar-dark-home-page1.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "home-page2",
+      "path": "ar-dark-home-page2.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "utilities-folder",
+      "path": "ar-dark-utilities-folder.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "search",
+      "path": "ar-dark-search.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "search-empty",
+      "path": "ar-dark-search-empty.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "notifications",
+      "path": "ar-dark-notifications.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "control-center",
+      "path": "ar-dark-control-center.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "switcher",
+      "path": "ar-dark-switcher.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "help",
+      "path": "ar-dark-help.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "reset-confirmation",
+      "path": "ar-dark-reset-confirmation.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "lock-resting",
+      "path": "ar-dark-lock-resting.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "passcode",
+      "path": "ar-dark-passcode.png"
+    },
+    {
+      "variant": "ar-dark",
+      "screen": "passcode-error",
+      "path": "ar-dark-passcode-error.png"
+    }
+  ],
+  "errors": [],
+  "serviceWorkerUnchanged": true
+}

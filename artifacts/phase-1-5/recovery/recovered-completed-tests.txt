@@ -1,0 +1,18 @@
+[chromium] › phase15-accessibility.spec.ts › modal keyboard scope wraps, returns focus and excludes suspended apps
+[chromium] › phase15-accessibility.spec.ts › dark incoming messages, recording titles and mail body meet normal text contrast
+[chromium] › phase15-accessibility.spec.ts › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[chromium] › phase15-messages.spec.ts › text, reply and attachment drafts remain independent across threads and reload
+[chromium] › phase15-messages.spec.ts › Arabic normalization finds the matching older message and jumps to its snippet
+[chromium] › phase15-messages.spec.ts › reply, reaction, forwarding and local deletion persist with the correct message
+[chromium] › phase15-messages.spec.ts › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[chromium] › phase15-messages.spec.ts › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[chromium] › phase15-messages.spec.ts › group participants, gated attachment picker and local document route are consistent
+[chromium] › phase15-shell.spec.ts › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[chromium] › phase15-shell.spec.ts › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[chromium] › phase15-shell.spec.ts › switcher previews preserve selected chat and photo without extra media players
+[chromium] › phase15-social.spec.ts › Midan displays independent real story media and keeps its DMs separate from Messages
+[chromium] › phase15-supplemental.spec.ts › AC-027 selected wallpaper and theme persist with legible Home controls
+[chromium] › phase15-supplemental.spec.ts › AC-034 ordinary edge scrolling preserves the current app and detail route
+[chromium] › phase15-supplemental.spec.ts › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[chromium] › phase15-supplemental.spec.ts › AC-037 locked notification defers its exact deep link until unlock and emits once
+[chromium] › phase15-supplemental.spec.ts › AC-041 Control Center pauses and resumes the actual Voice Memos player

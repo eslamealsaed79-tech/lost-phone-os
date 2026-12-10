@@ -1,0 +1,18 @@
+{
+  "label": "repair-typecheck",
+  "startedAt": "2026-12-10T21:11:46.170Z",
+  "limitMs": 120000,
+  "args": [
+    "node_modules/typescript/bin/tsc",
+    "-b",
+    "--pretty",
+    "false"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 41772,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-10T21:11:46.804Z",
+  "elapsedMs": 634
+}

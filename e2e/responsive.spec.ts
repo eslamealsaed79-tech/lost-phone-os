@@ -20,7 +20,7 @@ for (const [width, height] of sizes) {
     await page.locator('.search-overlay input').fill('Messages');
     await page.locator('.search-results').getByRole('button', { name: 'Messages', exact: true }).click();
     await page.locator('.conversation-row').first().click();
-    const input = await page.locator('.compose input').boundingBox();
+    const input = await page.locator('.compose textarea').boundingBox();
     expect(input!.y + input!.height).toBeLessThanOrEqual(height);
     await expect(page.getByRole('button', { name: 'Go home', exact: true })).toBeVisible();
   });

@@ -1,0 +1,49 @@
+
+Running 2 tests using 1 worker
+
+(node:30376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/2] [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+[2/2] [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+  1) [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.bubble').filter({ hasText: 'صباح الخير — مراجعة الاتصال' }).getByLabel('delivered', { exact: true })
+    Expected: visible
+    Timeout: 7000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('.bubble').filter({ hasText: 'صباح الخير — مراجعة الاتصال' }).getByLabel('delivered', { exact: true }) with timeout 7000ms
+      - waiting for locator('.bubble').filter({ hasText: 'صباح الخير — مراجعة الاتصال' }).getByLabel('delivered', { exact: true })
+
+
+      94 |   await page.getByRole('button', { name: 'Airplane mode', exact: true }).click();
+      95 |   await page.getByRole('button', { name: 'Close', exact: true }).click();
+    > 96 |   await expect(outgoing.getByLabel('delivered', { exact: true })).toBeVisible();
+         |                                                                   ^
+      97 |   const messages = page.locator('.app-messages .message-list');
+      98 |   await messages.evaluate(element => { element.scrollTop = 0; });
+      99 |   await expect(page.getByRole('button', { name: 'New messages ↓', exact: true })).toBeVisible({ timeout: 14000 });
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-messages.spec.ts:96:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-corrections\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\messages-corrections\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-corrections\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\messages-corrections\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  1 failed
+    [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position 
+  1 passed (38.5s)

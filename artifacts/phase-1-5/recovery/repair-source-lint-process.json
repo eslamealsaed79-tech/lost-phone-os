@@ -1,0 +1,21 @@
+{
+  "label": "repair-source-lint",
+  "startedAt": "2026-12-10T21:11:45.487Z",
+  "limitMs": 90000,
+  "args": [
+    "node_modules/oxlint/bin/oxlint",
+    "src",
+    "e2e",
+    "scripts",
+    "playwright.config.ts",
+    "vite.config.ts",
+    "vitest.config.ts"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 20104,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-10T21:11:45.685Z",
+  "elapsedMs": 198
+}

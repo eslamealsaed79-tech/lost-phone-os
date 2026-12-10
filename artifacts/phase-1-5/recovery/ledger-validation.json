@@ -1,0 +1,25 @@
+{
+    "atUtc":  "2026-12-10T21:21:24.1735715Z",
+    "originalRequirementsUnchanged":  true,
+    "rows":  122,
+    "dispositions":  [
+                         {
+                             "Name":  "PASS",
+                             "Count":  85
+                         },
+                         {
+                             "Name":  "PARTIAL",
+                             "Count":  21
+                         },
+                         {
+                             "Name":  "BLOCKED",
+                             "Count":  13
+                         },
+                         {
+                             "Name":  "PENDING_APPROVAL",
+                             "Count":  3
+                         }
+                     ],
+    "blockedMediaRequests":  27,
+    "emptyEvidenceRows":  0
+}

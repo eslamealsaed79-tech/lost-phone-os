@@ -1,0 +1,27 @@
+{
+  "capturedAt": "2026-12-10T18:31:44.919Z",
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "measurements": [
+    {
+      "viewport": "mobile",
+      "url": "http://127.0.0.1:4174/lost-phone-os/",
+      "domContentLoadedMs": 218,
+      "loadMs": 233,
+      "firstContentfulPaintMs": 480,
+      "transferredBytes": 139206,
+      "resourceCount": 3,
+      "hasHorizontalOverflow": false
+    },
+    {
+      "viewport": "desktop",
+      "url": "http://127.0.0.1:4174/lost-phone-os/",
+      "domContentLoadedMs": 120,
+      "loadMs": 121,
+      "firstContentfulPaintMs": 324,
+      "transferredBytes": 139206,
+      "resourceCount": 3,
+      "hasHorizontalOverflow": false
+    }
+  ],
+  "errors": []
+}

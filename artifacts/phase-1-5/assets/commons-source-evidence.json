@@ -1,0 +1,560 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "56339274": {
+        "pageid": 56339274,
+        "ns": 6,
+        "title": "File:Inside Cairo underground train.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1517209,
+            "width": 1536,
+            "height": 2560,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Inside_Cairo_underground_train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Inside_Cairo_underground_train.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56339274",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-02-16 21:56:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Inside Cairo underground train",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Samsung Galaxy Tab E 9.6|Cairo Metro|Rail vehicle seats|Self-published work|Rolling stock of Cairo Metro",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Inside a carriage in an underground (metro) train in Cairo, Egypt.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-12-09 16:11:02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Reem_Al-Kashif\" title=\"User:Reem Al-Kashif\">Reem Al-Kashif</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "85672409": {
+        "pageid": 85672409,
+        "ns": 6,
+        "title": "File:Cairo traffic near Mohamed Naguib station in Egypt.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8188370,
+            "width": 4928,
+            "height": 2228,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Cairo_traffic_near_Mohamed_Naguib_station_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cairo_traffic_near_Mohamed_Naguib_station_in_Egypt.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85672409",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-01-06 18:34:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cairo traffic near Mohamed Naguib station in Egypt",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mohamed Naguib|Urban squares in Cairo|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cairo traffic near Mohamed Naguib station in Egypt",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-12-24 11:13:22",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tim_Adams\" title=\"User:Tim Adams\">Tim Adams</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "89170738": {
+        "pageid": 89170738,
+        "ns": 6,
+        "title": "File:Cairo Wakes Up.webm",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57593723,
+            "width": 1280,
+            "height": 720,
+            "duration": 110.283,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Cairo_Wakes_Up.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cairo_Wakes_Up.webm",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89170738",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-16 00:42:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cairo Wakes Up",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Transport in Cairo|Images from Wiki Loves Africa 2020|Self-published work|Sunrises of Egypt|Videos from Egypt|Best videos from Wiki Loves Africa 2020|Images from Wiki Loves Africa 2020 to check|Uploaded via Campaign:wlafrica|Images from Wiki Loves Africa 2020 in Egypt|Maintenance for Wiki Loves Africa 2020|Videos from Wiki Loves Africa 2020",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<table cellspacing=\"0\" style=\"width:425px; text-align:left; color:#000; background:#ddd; border:1px solid #bbb; margin:1px;\" dir=\"ltr\" lang=\"en\" class=\"layouttemplate\">\n<tbody><tr>\n<td style=\"width:22px; height:22px;\">\n</td>\n<td style=\"font-size:8pt; padding:1pt; line-height:1.1em;\">\n<p>This is an image with the theme \"<i>Africa on the Move or Transport</i>\" from: <a href=\"https://en.wikipedia.org/wiki/en:Egypt\" class=\"extiw\" title=\"w:en:Egypt\"><span title=\"country in Northeast Africa and Southwest Asia\">Egypt</span></a> \n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-04-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wex_Major_98&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wex Major 98 (page does not exist)\">Wex Major 98</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "121354648": {
+        "pageid": 121354648,
+        "ns": 6,
+        "title": "File:Cairo, Night in Cairo, Egypt.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4923912,
+            "width": 3072,
+            "height": 2048,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cairo%2C_Night_in_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cairo,_Night_in_Cairo,_Egypt.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/121354648",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-08-02 19:34:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cairo, Night in Cairo, Egypt",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photos by Vyacheslav Argenberg|Talaat Harb Street|Downtown Cairo|Self-published work|2007 in Cairo|Night in Cairo|Photos by Vyacheslav Argenberg in Egypt|Photos by Vyacheslav Argenberg in 2007",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cairo, Talaat Harb Street late at night. Cairo, Egypt.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-06-14 23:56:14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "131652922": {
+        "pageid": 131652922,
+        "ns": 6,
+        "title": "File:Cairo streets (52781489878).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2814092,
+            "width": 3024,
+            "height": 3322,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cairo_streets_%2852781489878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cairo_streets_(52781489878).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131652922",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-08 02:26:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cairo streets (52781489878)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "2023 in Egypt|Flickr images reviewed by FlickreviewR 2",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cairo streets",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-03-22 11:09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/doudoroff/52781489878/\">Cairo streets</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44693372@N07\">Martin Doudoroff</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "134291483": {
+        "pageid": 134291483,
+        "ns": 6,
+        "title": "File:Cairo–Alexandria Desert Road-2019.webm",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1608476,
+            "width": 1920,
+            "height": 1080,
+            "duration": 10.144,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cairo%E2%80%93Alexandria_Desert_Road-2019.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cairo%E2%80%93Alexandria_Desert_Road-2019.webm",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/134291483",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-11 22:57:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cairo–Alexandria Desert Road-2019",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Cairo Alexandria desert road|Beheira Governorate|Self-published work|Works by Faris El-Gwely",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "طريق القاهرة - الإسكندرية الصحراوي، تجاه الإسكندرية.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-12-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117800644\" class=\"extiw\" title=\"d:Q117800644\"><span title=\"Egyptian geographer, teacher and Wikipedian\">Faris El-Gwely</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

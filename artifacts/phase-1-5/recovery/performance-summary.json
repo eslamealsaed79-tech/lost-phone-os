@@ -1,0 +1,678 @@
+{
+  "generatedAt": "2026-12-10T21:07:12.224Z",
+  "method": "Recovered persistent results and read-only local file hashing; no performance rerun, rebuild, browser launch, or process termination.",
+  "status": "COMPLETE_WITH_ENVIRONMENT_LIMITS",
+  "evidence": "artifacts/phase-1-5/performance/session.json",
+  "startedAt": "2026-12-10T20:32:12.688Z",
+  "sessionStartedAt": "2026-12-10T20:32:37.573Z",
+  "endedAt": "2026-12-10T21:02:44.784Z",
+  "sessionElapsedMs": 1806820,
+  "sampleCount": 174,
+  "environment": "Windows desktop; headless Chromium; emulated 390x844; startup CPU4x / 1.6Mbps down / 750Kbps up / 150ms latency; session unthrottled desktop; not physical phone",
+  "candidate": {
+    "sourceCommit": "d93a3d4bdf304b4833f2974493c1dc4622a6a07d",
+    "branch": "phase-1-5-realism",
+    "mainCommit": "19c0fef87b2c2bb22c859c6b70fd166e18860df5",
+    "buildSha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+    "serviceWorkerVersion": "390068bf132324d021a1",
+    "serviceWorkerSha256": "5279828a41c473934e6f6d3cc68a41111e2a3f4adfc3b1242cd512b708dbb975",
+    "precacheFiles": 97
+  },
+  "distIntegrity": {
+    "checkedAt": "2026-12-10T21:07:12.228Z",
+    "filesChecked": 100,
+    "expectedFiles": 100,
+    "actualSha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+    "matchesBuildReport": true,
+    "matchesPerformanceReport": true,
+    "mismatches": [],
+    "missing": []
+  },
+  "startup": [
+    {
+      "run": 1,
+      "kind": "cold",
+      "readyMs": 3987,
+      "fcpMs": 3652,
+      "lcpMs": 3652,
+      "transferBytes": 183904
+    },
+    {
+      "run": 1,
+      "kind": "warm",
+      "readyMs": 894,
+      "fcpMs": 664,
+      "lcpMs": 664,
+      "transferBytes": 0
+    },
+    {
+      "run": 2,
+      "kind": "cold",
+      "readyMs": 8298,
+      "fcpMs": 6564,
+      "lcpMs": 6564,
+      "transferBytes": 183904
+    },
+    {
+      "run": 2,
+      "kind": "warm",
+      "readyMs": 2169,
+      "fcpMs": 1740,
+      "lcpMs": 1740,
+      "transferBytes": 0
+    },
+    {
+      "run": 3,
+      "kind": "cold",
+      "readyMs": 5657,
+      "fcpMs": 4904,
+      "lcpMs": 4904,
+      "transferBytes": 183904
+    },
+    {
+      "run": 3,
+      "kind": "warm",
+      "readyMs": 2104,
+      "fcpMs": 1612,
+      "lcpMs": 1612,
+      "transferBytes": 0
+    }
+  ],
+  "startupMedians": {
+    "cold": {
+      "readyMs": 5657,
+      "fcpMs": 4904,
+      "lcpMs": 4904
+    },
+    "warm": {
+      "readyMs": 2104,
+      "fcpMs": 1612,
+      "lcpMs": 1612
+    }
+  },
+  "heap": {
+    "firstBytes": 6516736,
+    "minimumBytes": 6516736,
+    "maximumBytes": 45408520,
+    "lastBeforeGCBytes": 34237220,
+    "afterGCBytes": 10225036,
+    "afterGCMinusFirstBytes": 3708300
+  },
+  "invariants": {
+    "intervalCounts": [
+      1
+    ],
+    "timeoutCounts": [
+      0
+    ],
+    "playingMediaCounts": [
+      0
+    ],
+    "overflowSamples": 0,
+    "pageErrors": [],
+    "afterGC": {
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "overflow": false
+    },
+    "lastLongTaskCount": 331,
+    "longTaskMaximumMs": 295
+  },
+  "budgets": [
+    {
+      "metric": "entryGzipBytes",
+      "bytes": 135382,
+      "limitBytes": 150000,
+      "headroomBytes": 14618,
+      "status": "PASS"
+    },
+    {
+      "metric": "maxAppGzipBytes",
+      "bytes": 10744,
+      "limitBytes": 80000,
+      "headroomBytes": 69256,
+      "status": "PASS"
+    },
+    {
+      "metric": "totalCssGzipBytes",
+      "bytes": 37903,
+      "limitBytes": 45000,
+      "headroomBytes": 7097,
+      "status": "PASS"
+    },
+    {
+      "metric": "essentialCacheBytes",
+      "bytes": 7282648,
+      "limitBytes": 8000000,
+      "headroomBytes": 717352,
+      "status": "PASS"
+    }
+  ],
+  "archives": [
+    {
+      "file": "artifacts/phase-1-5/performance/harness-route-correction.json",
+      "storedStatus": "failed",
+      "classification": "FAILED_HARNESS",
+      "startedAt": "2026-12-10T20:15:51.023Z",
+      "sessionStartedAt": "2026-12-10T20:16:26.203Z",
+      "endedAt": "2026-12-10T20:19:46.415Z",
+      "lastWriteAt": "2026-12-10T20:19:46.474Z",
+      "sampleCount": 15,
+      "lastSampleElapsedMs": 158041,
+      "buildSha256": "c31fe48adc89ed906d850a4103c16499afc91af537ede54c74fefde7c9bcb564",
+      "failure": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.conversation-row').first()\u001b[22m\n\n    at C:\\Users\\eslam\\Desktop\\Game\\scripts\\phase15-performance.mjs:72:90",
+      "countsToward30MinuteAcceptance": false,
+      "notes": "Recorded 30-second locator timeout while looking for a conversation row; harness route guard was corrected in later script."
+    },
+    {
+      "file": "artifacts/phase-1-5/performance/host-interrupted-session.json",
+      "storedStatus": "running",
+      "classification": "INTERRUPTED_OR_SUPERSEDED",
+      "startedAt": "2026-12-10T20:25:11.760Z",
+      "sessionStartedAt": "2026-12-10T20:25:21.460Z",
+      "endedAt": null,
+      "lastWriteAt": "2026-12-10T20:29:27.791Z",
+      "sampleCount": 21,
+      "lastSampleElapsedMs": 245883,
+      "buildSha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+      "failure": null,
+      "countsToward30MinuteAcceptance": false,
+      "notes": "No finalized completion/error and less than 30 minutes saved; file status running is historical, not proof of an active process. Exact termination mechanism is not recorded."
+    },
+    {
+      "file": "artifacts/phase-1-5/performance/pre-focus-fix-session.json",
+      "storedStatus": "running",
+      "classification": "INTERRUPTED_OR_SUPERSEDED",
+      "startedAt": "2026-12-10T20:20:19.465Z",
+      "sessionStartedAt": "2026-12-10T20:20:46.366Z",
+      "endedAt": null,
+      "lastWriteAt": "2026-12-10T20:24:27.748Z",
+      "sampleCount": 21,
+      "lastSampleElapsedMs": 221356,
+      "buildSha256": "c31fe48adc89ed906d850a4103c16499afc91af537ede54c74fefde7c9bcb564",
+      "failure": null,
+      "countsToward30MinuteAcceptance": false,
+      "notes": "No finalized completion/error and less than 30 minutes saved; file status running is historical, not proof of an active process. Exact termination mechanism is not recorded."
+    },
+    {
+      "file": "artifacts/phase-1-5/performance/superseded-short-session.json",
+      "storedStatus": "running",
+      "classification": "INTERRUPTED_OR_SUPERSEDED",
+      "startedAt": "2026-12-10T20:12:35.575Z",
+      "sessionStartedAt": "2026-12-10T20:12:55.512Z",
+      "endedAt": null,
+      "lastWriteAt": "2026-12-10T20:14:19.782Z",
+      "sampleCount": 8,
+      "lastSampleElapsedMs": 84261,
+      "buildSha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+      "failure": null,
+      "countsToward30MinuteAcceptance": false,
+      "notes": "No finalized completion/error and less than 30 minutes saved; file status running is historical, not proof of an active process. Exact termination mechanism is not recorded."
+    }
+  ],
+  "media": {
+    "readyFiles": 17,
+    "readyBytes": 1549748,
+    "pending": 27,
+    "pendingStatus": "BLOCKED",
+    "pendingKinds": {
+      "image": 17,
+      "audio": 8,
+      "video": 2
+    },
+    "blockedRequests": [
+      {
+        "id": "maya-reference-front",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "maya-reference-side",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "sara-reference-front",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "sara-reference-side",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-01",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-02",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-05",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-06",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-10",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-11",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-12",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-13",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-14",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-15",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-16",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-17",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "shot-20",
+        "kind": "image",
+        "status": "blocked"
+      },
+      {
+        "id": "voice-01",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "voice-02",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "voice-03",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "voice-04",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "voice-05",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "call-sara-01",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "call-mama-01",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "voicemail-omar-01",
+        "kind": "audio",
+        "status": "blocked"
+      },
+      {
+        "id": "vid-01",
+        "kind": "video",
+        "status": "blocked"
+      },
+      {
+        "id": "vid-02",
+        "kind": "video",
+        "status": "blocked"
+      }
+    ],
+    "pipelineEvidence": "artifacts/phase-1-5/assets/pipeline-verification.json",
+    "pipelineStatus": "PASS",
+    "retainedDecodeEvidence": "artifacts/phase-1-5/assets/decode-verification.json",
+    "newImageDecodes": 6
+  },
+  "visualEvidence": [
+    {
+      "report": "artifacts/phase-1-5/after/apps/report.json",
+      "date": "2026-12-10T20:03:15.650Z",
+      "captures": 18,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+          "files": 98
+        }
+      },
+      "recordedClippingFlags": [
+        {
+          "name": "mobile-en-light-notes-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "Personal",
+              "left": 382,
+              "right": 744
+            },
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "Work & study",
+              "left": 750,
+              "right": 1112
+            },
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "Recently deleted",
+              "left": 1118,
+              "right": 1480
+            }
+          ],
+          "brokenVisibleImages": []
+        }
+      ]
+    },
+    {
+      "report": "artifacts/phase-1-5/after/browser-error-final/report.json",
+      "date": "2026-12-10T20:25:30.107Z",
+      "captures": 8,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+          "files": 100
+        },
+        "after": {
+          "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+          "files": 100
+        },
+        "changedDuringCapture": false
+      },
+      "recordedClippingFlags": []
+    },
+    {
+      "report": "artifacts/phase-1-5/after/shell-final/report.json",
+      "date": "2026-12-10T20:26:37.477Z",
+      "captures": 28,
+      "errors": [],
+      "serviceWorkerSha256": "5279828a41c473934e6f6d3cc68a41111e2a3f4adfc3b1242cd512b708dbb975",
+      "recordedClippingFlags": []
+    },
+    {
+      "report": "artifacts/phase-1-5/after/visual-continuation/report.json",
+      "date": "2026-12-10T20:03:34.824Z",
+      "captures": 74,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+          "files": 98
+        },
+        "after": {
+          "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+          "files": 98
+        },
+        "changedDuringCapture": false
+      },
+      "recordedClippingFlags": [
+        {
+          "name": "mobile-ar-dark-notes-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "شخصي",
+              "left": -354,
+              "right": 8
+            },
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "شغل ودراسة",
+              "left": -722,
+              "right": -360
+            },
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "المحذوفة مؤخرًا",
+              "left": -1090,
+              "right": -728
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "mobile-ar-dark-mail-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "المحذوفات",
+              "left": -26,
+              "right": 43
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "desktop-en-light-maps-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "district-pin ",
+              "text": "Campus Station",
+              "left": 511,
+              "right": 608
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "desktop-en-light-maps-place",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "district-pin ",
+              "text": "Campus Station",
+              "left": 511,
+              "right": 608
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "small-ar-dark-clock-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "المؤقت",
+              "left": -35,
+              "right": 25
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "small-ar-dark-clock-timer",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "الساعة العالمية",
+              "left": 244,
+              "right": 345
+            }
+          ],
+          "brokenVisibleImages": []
+        }
+      ]
+    },
+    {
+      "report": "artifacts/phase-1-5/after/visual-en-completion/report.json",
+      "date": "2026-12-10T20:04:53.556Z",
+      "captures": 5,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+          "files": 98
+        },
+        "after": {
+          "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+          "files": 98
+        },
+        "changedDuringCapture": false
+      },
+      "recordedClippingFlags": []
+    },
+    {
+      "report": "artifacts/phase-1-5/after/visual-final-ar/report.json",
+      "date": "2026-12-10T20:14:31.750Z",
+      "captures": 17,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+          "files": 100
+        },
+        "after": {
+          "sha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+          "files": 100
+        },
+        "changedDuringCapture": false
+      },
+      "recordedClippingFlags": [
+        {
+          "name": "mobile-ar-dark-notes-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "المحذوفة مؤخرًا",
+              "left": -3,
+              "right": 103
+            }
+          ],
+          "brokenVisibleImages": []
+        },
+        {
+          "name": "mobile-ar-dark-mail-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "المحذوفات",
+              "left": -26,
+              "right": 43
+            }
+          ],
+          "brokenVisibleImages": []
+        }
+      ]
+    },
+    {
+      "report": "artifacts/phase-1-5/after/visual-final-en/report.json",
+      "date": "2026-12-10T20:15:43.720Z",
+      "captures": 14,
+      "errors": [],
+      "failures": [],
+      "build": {
+        "before": {
+          "sha256": "c31fe48adc89ed906d850a4103c16499afc91af537ede54c74fefde7c9bcb564",
+          "files": 100
+        },
+        "after": {
+          "sha256": "c31fe48adc89ed906d850a4103c16499afc91af537ede54c74fefde7c9bcb564",
+          "files": 100
+        },
+        "changedDuringCapture": false
+      },
+      "recordedClippingFlags": [
+        {
+          "name": "mobile-en-light-notes-root",
+          "documentOverflow": false,
+          "contentOverflow": false,
+          "clippedControls": [
+            {
+              "tag": "BUTTON",
+              "className": "",
+              "text": "Recently deleted",
+              "left": 281,
+              "right": 400
+            }
+          ],
+          "brokenVisibleImages": []
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Windows desktop headless Chromium only; emulated 390x844 viewport is not a physical Android or iPhone test.",
+    "Startup used 4x CPU slowdown, 1.6Mbps down/750Kbps up/150ms network latency; the 30-minute session was unthrottled desktop and reduced motion.",
+    "Session rotates 15 app opens and returns Home before each sample; no claim of continuous rich media playback, every app action, or universal absence of leaks.",
+    "Heap after GC is above the initial sample before all apps were mounted; one session does not establish long-term leak freedom.",
+    "No explicit FCP/LCP or heap ceiling is asserted by this runner; slow cold starts and 295ms long tasks are reported measurements, not a passing threshold.",
+    "Timer/media instrumentation covers the page realm at sample times and does not prove all service-worker, browser or between-sample activity is absent.",
+    "Existing clipping flags in visual capture reports require contextual review; errors[] alone is not a comprehensive visual pass.",
+    "All 27 missing media requests, physical Android Chrome, physical iPhone Safari, manual screen reader and human Egyptian editorial review remain blocked or pending.",
+    "A WebKit modal focus-return defect was reproduced during the later scoped browser recovery. Its subsequent source repair and rebuilt candidate are not covered by this recovered 30-minute e78fb478 measurement; no repeat of that completed session is implied."
+  ]
+}

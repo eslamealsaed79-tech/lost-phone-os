@@ -1,0 +1,121 @@
+{
+  "capturedAt": "2026-12-10T20:04:53.556Z",
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "browser": "Chromium headless",
+  "source": "optimized localhost preview; actual normal UI; no debug controls or state injection",
+  "captures": [
+    {
+      "name": "mobile-en-light-home",
+      "path": "mobile-en-light-home.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "home",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-calculator-root",
+      "path": "mobile-en-light-calculator-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "calculator-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-calculator-history",
+      "path": "mobile-en-light-calculator-history.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "calculator-history",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-settings-root",
+      "path": "mobile-en-light-settings-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "settings-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-settings-about",
+      "path": "mobile-en-light-settings-about.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "settings-about",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "build": {
+    "before": {
+      "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+      "files": 98
+    },
+    "after": {
+      "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+      "files": 98
+    },
+    "changedDuringCapture": false
+  }
+}

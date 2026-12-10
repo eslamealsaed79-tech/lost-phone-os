@@ -1,0 +1,494 @@
+{
+  "testedAt": "2026-12-10T20:11:38.291Z",
+  "environment": "Windows; local files; three Playwright headless engines for newly delivered UI images; retained hash-matched prior media decode coverage",
+  "checks": [
+    {
+      "id": "cairo-street",
+      "file": "assets/phase-1-5/cairo-street.jpg",
+      "bytes": 220382,
+      "sha256": "499e1f91683707eb13fbbfb593292a338c9bd1dc58cc902db2aea52bbffb128a",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "cairo-night",
+      "file": "assets/phase-1-5/cairo-night.jpg",
+      "bytes": 107440,
+      "sha256": "797fa2c3abc1318dbd565fa5c47581d0b7b0696b39d00c6e6503e69dcea2186b",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "metro-interior",
+      "file": "assets/phase-1-5/metro-interior.jpg",
+      "bytes": 117457,
+      "sha256": "35f3060dbdf9c38f912734824e04416d7d8bec0e1eadf5d5cd0f2cc6414c3ea6",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "cairo-traffic",
+      "file": "assets/phase-1-5/cairo-traffic.jpg",
+      "bytes": 92370,
+      "sha256": "98ec18d6e932039ce6f61ed08015b85fddd175b1bd4c18f35f9fac4c12188ac2",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "receipt-render",
+      "file": "assets/phase-1-5/receipt-render.png",
+      "bytes": 34730,
+      "sha256": "9c5193de530ae8dc15b2dd4ca86aae7d50b4d56388500bc72dc9fdf0321385f2",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "seminar-room-render",
+      "file": "assets/phase-1-5/seminar-room-render.png",
+      "bytes": 43056,
+      "sha256": "801ba53666405a5aab376e42345d67d3d3b227ba86d519cea43af0b6c33b6e9f",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "dayra-timetable-render",
+      "file": "assets/phase-1-5/dayra-timetable-render.png",
+      "bytes": 48018,
+      "sha256": "d16ee459c15eb3d478e5f76e050a14a23c537281c16c05907bfad0016615ed23",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "cafe-receipt-enhanced",
+      "file": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+      "bytes": 2182,
+      "sha256": "977cb79df8a1fee988d9531ddf12813f7aa6efcfaf4d45843df2f8e3aa6b3eb1",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": null
+    },
+    {
+      "id": "seminar-notice-enhanced",
+      "file": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+      "bytes": 2094,
+      "sha256": "60b1ef0ff98ee986c0bff8182d633c8c5166d32b950593cdb1c203bac899e2c4",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": null
+    },
+    {
+      "id": "shot-08",
+      "file": "assets/phase-1-5/shot-08-project-chat.png",
+      "bytes": 44364,
+      "sha256": "d5c27081885049df847780230a878da9eccb8d0d942c5df7f33d1caa42119433",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": null
+    },
+    {
+      "id": "shot-09",
+      "file": "assets/phase-1-5/shot-09-calendar-reminder.png",
+      "bytes": 24069,
+      "sha256": "e044818e86c7d1cfe43b732bae41c7dacd4f93c174f055e1bcbb344ec01d0f12",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": null
+    },
+    {
+      "id": "cafe-receipt-enhanced-page",
+      "file": "assets/phase-1-5/cafe-receipt-enhanced-page.png",
+      "bytes": 45487,
+      "sha256": "9fe454ddbf4297500c46e78d281dc4c6c14c94e1ecf624d997e59734a055f053",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "seminar-notice-enhanced-page",
+      "file": "assets/phase-1-5/seminar-notice-enhanced-page.png",
+      "bytes": 59296,
+      "sha256": "70d42f0c7e132d5cdc4aa7a582c71bdf4c42183f49b3d6e62acdfe43fb1cfd92",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "cairo-dawn-reference",
+      "file": "assets/phase-1-5/cairo-dawn-reference.mp4",
+      "bytes": 236799,
+      "sha256": "52f2d3975a2fcaa8b1fab22020433d6647ec17e00d685569f4f7fc318560dc43",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "cairo-dawn-reference-poster",
+      "file": "assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+      "bytes": 15106,
+      "sha256": "7f4bc72b02bf9b1d52b327b236ee178b30f1380fc7d11cf998c10ae13b348b1e",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "desert-road-reference",
+      "file": "assets/phase-1-5/desert-road-reference.mp4",
+      "bytes": 440116,
+      "sha256": "a5f86184e204de3cf79e42f2574af390e8099df133228fd5bab347d0ecd59254",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    },
+    {
+      "id": "desert-road-reference-poster",
+      "file": "assets/phase-1-5/desert-road-reference-poster.jpg",
+      "bytes": 16782,
+      "sha256": "b8d4ef30fcdb691ad02e21cbbc9952fc0b3743390f26d7528f8fbf9c1148c09b",
+      "provenance": "PASS",
+      "retainedDecodeEvidence": "decode-verification.json (same SHA256)"
+    }
+  ],
+  "newImageDecodes": [
+    {
+      "engine": "chromium",
+      "id": "shot-08",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "id": "shot-09",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "id": "shot-08",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "id": "shot-09",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "id": "shot-08",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "id": "shot-09",
+      "width": 390,
+      "height": 760,
+      "status": "PASS"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "maya-reference-front",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "maya-reference-side",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "sara-reference-front",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "sara-reference-side",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-01",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-02",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-05",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-06",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-10",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-11",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-12",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-13",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-14",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-15",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-16",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-17",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "shot-20",
+      "kind": "image",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "reason": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied."
+    },
+    {
+      "id": "voice-01",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "voice-02",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "voice-03",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "voice-04",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "voice-05",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "call-sara-01",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "call-mama-01",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "voicemail-omar-01",
+      "kind": "audio",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "reason": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request."
+    },
+    {
+      "id": "vid-01",
+      "kind": "video",
+      "acceptanceIds": [
+        "AC-067",
+        "AC-101",
+        "AC-104"
+      ],
+      "reason": "No video generation tool or consented footage of the fictional cafe/commute scene available. Licensed historical reference clips are separate assets and do not complete these exact scenes."
+    },
+    {
+      "id": "vid-02",
+      "kind": "video",
+      "acceptanceIds": [
+        "AC-067",
+        "AC-101",
+        "AC-104"
+      ],
+      "reason": "No video generation tool or consented footage of the fictional cafe/commute scene available. Licensed historical reference clips are separate assets and do not complete these exact scenes."
+    }
+  ],
+  "content": {
+    "messages": 107,
+    "photos": 35,
+    "blockedPathsReferenced": 0,
+    "readyPhotoReferences": 11
+  },
+  "waveforms": {
+    "files": 5,
+    "status": "PASS",
+    "evidence": "Exact hash match to measured PCM sample count/duration/RMS metadata; no substitute character voice claim"
+  },
+  "status": "PASS"
+}

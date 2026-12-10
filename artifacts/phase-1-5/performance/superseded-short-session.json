@@ -1,0 +1,1147 @@
+{
+  "url": "http://127.0.0.1:4174/lost-phone-os/",
+  "startedAt": "2026-12-10T20:12:35.575Z",
+  "environment": "Windows desktop; headless Chromium; emulated 390x844; startup CPU4x / 1.6Mbps down / 750Kbps up / 150ms latency; session unthrottled desktop; not physical phone",
+  "build": {
+    "sha256": "b1b732586cf03e2032b448d14a48da043e321d3ff1dd681afd6136d3711398bc",
+    "files": [
+      {
+        "name": "assets/arrow-left-4LmI2VNC.js",
+        "bytes": 194,
+        "gzip": 179,
+        "sha256": "b9a58e66b4d4ca19c8b76465451693e3718c82e734859a69b230871e6b49237c"
+      },
+      {
+        "name": "assets/audio/clock-tone.wav",
+        "bytes": 25644,
+        "gzip": 2292,
+        "sha256": "7b08e6a1196d4a8d1b65f8a2c606a84a04a681a739707cab55233f1c4d152636"
+      },
+      {
+        "name": "assets/audio/memo-1.wav",
+        "bytes": 308046,
+        "gzip": 199728,
+        "sha256": "bb82cf76d4e89ece21cfab0b20bdcf7e90048cdd61f3208b74170509b4937643"
+      },
+      {
+        "name": "assets/audio/memo-2.wav",
+        "bytes": 349486,
+        "gzip": 236989,
+        "sha256": "cde82f50336c7c7b9975dec5696fa85340c61c5acf982bcd31721fa0cccb1297"
+      },
+      {
+        "name": "assets/audio/memo-3.wav",
+        "bytes": 313966,
+        "gzip": 180251,
+        "sha256": "64cf68aa210824393b11ded62d2e293fc9082907c771ebd049719a86a7beab47"
+      },
+      {
+        "name": "assets/audio/memo-4.wav",
+        "bytes": 328206,
+        "gzip": 204880,
+        "sha256": "b8d247c5078c744d8b42625b87acc173ccf3913ed1f6222bad98056f09256b32"
+      },
+      {
+        "name": "assets/audio/memo-5.wav",
+        "bytes": 368686,
+        "gzip": 228286,
+        "sha256": "816474d709dbfe327de9c5f38def45255325137c9a488e4087b95eaed2afdeb1"
+      },
+      {
+        "name": "assets/bookmark-CFzFTjh-.js",
+        "bytes": 259,
+        "gzip": 218,
+        "sha256": "eafc7754e32ba26d1561daba407e6c6fa9c12973d31144c1ce7c0be09a387f17"
+      },
+      {
+        "name": "assets/Browser-BykttG1w.css",
+        "bytes": 7444,
+        "gzip": 1766,
+        "sha256": "aebe65c557f632698ff7c2286e0ad8125937b8a3ede7e66347243ed59e54b795"
+      },
+      {
+        "name": "assets/Browser-Ddcz52CI.js",
+        "bytes": 9960,
+        "gzip": 3789,
+        "sha256": "504c104443d53e272f7c04ccf1adcfda43a008a9510af0565623af91d772099f"
+      },
+      {
+        "name": "assets/Calendar-B8yTbzDK.js",
+        "bytes": 12171,
+        "gzip": 4220,
+        "sha256": "9a24b3623206e41b85d6b609424228d24a8681f34a13fa6eea14dd0e70150f02"
+      },
+      {
+        "name": "assets/Calendar-Cep-nri5.css",
+        "bytes": 3934,
+        "gzip": 1114,
+        "sha256": "9a78bdc02bc2e90f7b89d47a0b95ba716842c04f81fe9211f8c9e18cbb2c55dd"
+      },
+      {
+        "name": "assets/Clock-D7nRmS8i.css",
+        "bytes": 3728,
+        "gzip": 1015,
+        "sha256": "cc71afc4151aec0a6b313552edad3e14a2806c855fd6567a9762b36e3acd0fb6"
+      },
+      {
+        "name": "assets/Clock-zAnpQWn8.js",
+        "bytes": 6903,
+        "gzip": 2535,
+        "sha256": "1100d2ae356bff3692373afb74aa473a99eca0901bfc963e39ecd709f389e54e"
+      },
+      {
+        "name": "assets/DocumentPreview-Bm-32_8v.js",
+        "bytes": 4818,
+        "gzip": 2287,
+        "sha256": "271b6f2899ae1e617255c453f13f040228824e90367dfdc8bc492fca30f331ac"
+      },
+      {
+        "name": "assets/DocumentPreview-D5ENDucZ.css",
+        "bytes": 4084,
+        "gzip": 1298,
+        "sha256": "5df398390c39cb55ed4637c3e20ef7c2f8a9d7ff7343a0a05d60ff1dd3e62c88"
+      },
+      {
+        "name": "assets/documents/cafe-receipt.pdf",
+        "bytes": 1877,
+        "gzip": 1122,
+        "sha256": "043b5ad6e14952535e14099c3b907a285f369d220ba867378762707a3db92a7f"
+      },
+      {
+        "name": "assets/documents/maya-cv.pdf",
+        "bytes": 2109,
+        "gzip": 1320,
+        "sha256": "d46014b063a4c8245be0c6ca6ae0f1ee8ec218c08d01ab2c98c67c5d5da17598"
+      },
+      {
+        "name": "assets/documents/pages/cafe-receipt.png",
+        "bytes": 28859,
+        "gzip": 26915,
+        "sha256": "19d516ec9db98d2256fc1f673c24c8d5826134b280a49d725528ddd372c555b7"
+      },
+      {
+        "name": "assets/documents/pages/maya-cv.png",
+        "bytes": 27559,
+        "gzip": 25599,
+        "sha256": "9d7a9516c3dd9ea48c2008b866a403f9bdcbb9780c0c972d48773fcf0213a914"
+      },
+      {
+        "name": "assets/documents/pages/seminar-notes.png",
+        "bytes": 26365,
+        "gzip": 24417,
+        "sha256": "077bb6c59af73e67391aec479806b35f11be219620bf6cf40416ca82ea03d95a"
+      },
+      {
+        "name": "assets/documents/seminar-notes.pdf",
+        "bytes": 2102,
+        "gzip": 1313,
+        "sha256": "f7fa2faba63af46ff0e56716d7c5c137d33fe942b1b2642ffbdf766e6b7f07d8"
+      },
+      {
+        "name": "assets/documents/weekend-plan.txt",
+        "bytes": 169,
+        "gzip": 149,
+        "sha256": "ab8231988002189a972b6bb3f60c269aee8f9e4dce6812f507cae5d56309499c"
+      },
+      {
+        "name": "assets/index-BsU9dJJ6.css",
+        "bytes": 83357,
+        "gzip": 17295,
+        "sha256": "a56e5cb6cdd185db71c6238d8661645417b93baebcf13f8bf550cc222fdca05e"
+      },
+      {
+        "name": "assets/index-DQDokZGh.js",
+        "bytes": 431085,
+        "gzip": 135342,
+        "sha256": "e25e22f20c4d4f8b3b13a031af0a7e57148349f03d3d325746e95d1eb4775844"
+      },
+      {
+        "name": "assets/Mail-D1ba_2eD.js",
+        "bytes": 15904,
+        "gzip": 5663,
+        "sha256": "280224d4edd28cf7ddf9ac227e96362f6164dbf29a3665ed26b8e498e4ec714d"
+      },
+      {
+        "name": "assets/Mail-pCRMzNqh.css",
+        "bytes": 7295,
+        "gzip": 1627,
+        "sha256": "8be059a1d487d8ba7de10bc8edd602192ab9b0a0679b513382e27807ba7673b6"
+      },
+      {
+        "name": "assets/map-pin-BufAjxNN.js",
+        "bytes": 288,
+        "gzip": 244,
+        "sha256": "00e7e835fdcc3ed74e0741f46b01460cd688488c60cebfd7dbd4acbd5c9c0728"
+      },
+      {
+        "name": "assets/Maps-DNNfOCFY.css",
+        "bytes": 8841,
+        "gzip": 2018,
+        "sha256": "92e456acb585bf6e792b4e6928a2a1b26553286ee00a2ff31476c95705c013ad"
+      },
+      {
+        "name": "assets/Maps-R_wHrZ7R.js",
+        "bytes": 12719,
+        "gzip": 4749,
+        "sha256": "8447287dc2081b102819592348424cd94f4f42429d8558786980a6d8d56c3e36"
+      },
+      {
+        "name": "assets/Messages-Czr4mhcQ.js",
+        "bytes": 15680,
+        "gzip": 5385,
+        "sha256": "c3ac11da885a0164f0fa3b5215c8fd59aa010868f1660003a6362f0365b2871a"
+      },
+      {
+        "name": "assets/Messages-kC26foGi.css",
+        "bytes": 4423,
+        "gzip": 1243,
+        "sha256": "af0de7e6fceb2ab58eb91e3cecc90d850bd77caf1a506af89fbfe4320957e148"
+      },
+      {
+        "name": "assets/phase-1-5/asset-request.schema.json",
+        "bytes": 2940,
+        "gzip": 659,
+        "sha256": "025797409eff18ed0e6753b642646f0b6df238d78c220ef384bd28c5d8fea143"
+      },
+      {
+        "name": "assets/phase-1-5/baseline-waveforms.json",
+        "bytes": 4400,
+        "gzip": 1091,
+        "sha256": "c04b506d4e2d279bfa045d33fb28d769680e36b90c937b4bce82ae709d015cc7"
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced-page.png",
+        "bytes": 45487,
+        "gzip": 41608,
+        "sha256": "9fe454ddbf4297500c46e78d281dc4c6c14c94e1ecf624d997e59734a055f053"
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+        "bytes": 2182,
+        "gzip": 1266,
+        "sha256": "977cb79df8a1fee988d9531ddf12813f7aa6efcfaf4d45843df2f8e3aa6b3eb1"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+        "bytes": 15106,
+        "gzip": 14926,
+        "sha256": "7f4bc72b02bf9b1d52b327b236ee178b30f1380fc7d11cf998c10ae13b348b1e"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference.mp4",
+        "bytes": 236799,
+        "gzip": 234675,
+        "sha256": "52f2d3975a2fcaa8b1fab22020433d6647ec17e00d685569f4f7fc318560dc43"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-night.jpg",
+        "bytes": 107440,
+        "gzip": 107438,
+        "sha256": "797fa2c3abc1318dbd565fa5c47581d0b7b0696b39d00c6e6503e69dcea2186b"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-street.jpg",
+        "bytes": 220382,
+        "gzip": 220295,
+        "sha256": "499e1f91683707eb13fbbfb593292a338c9bd1dc58cc902db2aea52bbffb128a"
+      },
+      {
+        "name": "assets/phase-1-5/cairo-traffic.jpg",
+        "bytes": 92370,
+        "gzip": 91313,
+        "sha256": "98ec18d6e932039ce6f61ed08015b85fddd175b1bd4c18f35f9fac4c12188ac2"
+      },
+      {
+        "name": "assets/phase-1-5/dayra-timetable-render.png",
+        "bytes": 48018,
+        "gzip": 43722,
+        "sha256": "d16ee459c15eb3d478e5f76e050a14a23c537281c16c05907bfad0016615ed23"
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference-poster.jpg",
+        "bytes": 16782,
+        "gzip": 16747,
+        "sha256": "b8d4ef30fcdb691ad02e21cbbc9952fc0b3743390f26d7528f8fbf9c1148c09b"
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference.mp4",
+        "bytes": 440116,
+        "gzip": 433997,
+        "sha256": "a5f86184e204de3cf79e42f2574af390e8099df133228fd5bab347d0ecd59254"
+      },
+      {
+        "name": "assets/phase-1-5/LICENSES.md",
+        "bytes": 3792,
+        "gzip": 1347,
+        "sha256": "f7498275779b154d5db60d4be2c2ee595fa78a0dd3c6ff00214f47cbed09851f"
+      },
+      {
+        "name": "assets/phase-1-5/media-manifest.json",
+        "bytes": 19147,
+        "gzip": 3989,
+        "sha256": "7bc778095724fcb490fdcc415415f36fd35addbb3efa3f578e1ee930fd914ed2"
+      },
+      {
+        "name": "assets/phase-1-5/metro-interior.jpg",
+        "bytes": 117457,
+        "gzip": 116829,
+        "sha256": "35f3060dbdf9c38f912734824e04416d7d8bec0e1eadf5d5cd0f2cc6414c3ea6"
+      },
+      {
+        "name": "assets/phase-1-5/pending-manifest.json",
+        "bytes": 37499,
+        "gzip": 7583,
+        "sha256": "35f061dc98c416bd3717a300ee0d0a6880e31e43f2b62800fc93d7e318533cdd"
+      },
+      {
+        "name": "assets/phase-1-5/receipt-render.png",
+        "bytes": 34730,
+        "gzip": 29418,
+        "sha256": "9c5193de530ae8dc15b2dd4ca86aae7d50b4d56388500bc72dc9fdf0321385f2"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced-page.png",
+        "bytes": 59296,
+        "gzip": 54712,
+        "sha256": "70d42f0c7e132d5cdc4aa7a582c71bdf4c42183f49b3d6e62acdfe43fb1cfd92"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+        "bytes": 2094,
+        "gzip": 1281,
+        "sha256": "60b1ef0ff98ee986c0bff8182d633c8c5166d32b950593cdb1c203bac899e2c4"
+      },
+      {
+        "name": "assets/phase-1-5/seminar-room-render.png",
+        "bytes": 43056,
+        "gzip": 39782,
+        "sha256": "801ba53666405a5aab376e42345d67d3d3b227ba86d519cea43af0b6c33b6e9f"
+      },
+      {
+        "name": "assets/phase-1-5/shot-08-project-chat.png",
+        "bytes": 44364,
+        "gzip": 43694,
+        "sha256": "d5c27081885049df847780230a878da9eccb8d0d942c5df7f33d1caa42119433"
+      },
+      {
+        "name": "assets/phase-1-5/shot-09-calendar-reminder.png",
+        "bytes": 24069,
+        "gzip": 21435,
+        "sha256": "e044818e86c7d1cfe43b732bae41c7dacd4f93c174f055e1bcbb344ec01d0f12"
+      },
+      {
+        "name": "assets/Phone-ClYlWpBM.js",
+        "bytes": 11893,
+        "gzip": 4482,
+        "sha256": "7a5b500c752d20a00b7322417fab64717bf2c277cae278af309a452eea056895"
+      },
+      {
+        "name": "assets/Phone-DUDiwyZu.css",
+        "bytes": 6576,
+        "gzip": 1643,
+        "sha256": "5f4396937cda0001070be57a12f3bcc240527fe8c5bf03507fe9155bab6d2a66"
+      },
+      {
+        "name": "assets/photos/photo-01.jpg",
+        "bytes": 77352,
+        "gzip": 76680,
+        "sha256": "7f9e9a5a31c16e7366ce981e99a98cdc27fd0027e45d141f9b8885094bc5dc59"
+      },
+      {
+        "name": "assets/photos/photo-02.jpg",
+        "bytes": 62431,
+        "gzip": 61744,
+        "sha256": "35d5ed8d17fe54deff2e4e1486e868776aa0bd337a1cdf4e32e0cb5147170f83"
+      },
+      {
+        "name": "assets/photos/photo-03.jpg",
+        "bytes": 30327,
+        "gzip": 28290,
+        "sha256": "d3bf1114005f31e6552ff04a6849fc7e74e591325b5ee4602bbd3c4fbd2579c8"
+      },
+      {
+        "name": "assets/photos/photo-04.jpg",
+        "bytes": 310728,
+        "gzip": 309500,
+        "sha256": "d8053db597bfd15e3c3cb75b1e4d9b5b12f38553091ae7f51c7cc153c72a9a28"
+      },
+      {
+        "name": "assets/photos/photo-05.jpg",
+        "bytes": 307956,
+        "gzip": 307205,
+        "sha256": "54284e223e451478f0ec20a5294cf9470b1c68c8de77488b598b3a840bcf8fd0"
+      },
+      {
+        "name": "assets/photos/photo-06.jpg",
+        "bytes": 82153,
+        "gzip": 81511,
+        "sha256": "e6b95dd6771141bf2d56e77dc3d580204813370fb62450daded4093f10bb9de2"
+      },
+      {
+        "name": "assets/photos/photo-07.jpg",
+        "bytes": 176168,
+        "gzip": 175660,
+        "sha256": "06c03177d49990dff36df6c384c24987e9ec0faba94601cebb44eff00bd7c370"
+      },
+      {
+        "name": "assets/photos/photo-08.jpg",
+        "bytes": 189894,
+        "gzip": 188081,
+        "sha256": "0cadb4b4c7cb527fe738bde99c01b89ceca9a09e7a71cfa6b81105f3cc6489c7"
+      },
+      {
+        "name": "assets/photos/photo-09.jpg",
+        "bytes": 163048,
+        "gzip": 162783,
+        "sha256": "0e8cfc689a102e7e45427db0ce0057b7ff50559e543bada78315125f81f939eb"
+      },
+      {
+        "name": "assets/photos/photo-10.jpg",
+        "bytes": 72903,
+        "gzip": 72061,
+        "sha256": "d973221d1a826f6dd0918c9e95029bba737aba0891321752fec4dfeccda66974"
+      },
+      {
+        "name": "assets/photos/photo-11.jpg",
+        "bytes": 80372,
+        "gzip": 79245,
+        "sha256": "b4d012f28bce484661f9f39752e4eb132e96ee868bfe2dfdaf72cba78fdda1ad"
+      },
+      {
+        "name": "assets/photos/photo-12.jpg",
+        "bytes": 95624,
+        "gzip": 94589,
+        "sha256": "4b7f66ea46fc50edc0684001fe7d7773e3baa28bb395238efa0cc273784e4435"
+      },
+      {
+        "name": "assets/photos/photo-13.jpg",
+        "bytes": 131165,
+        "gzip": 130931,
+        "sha256": "716327f2c2917ce91c3b6c62c65997eb5ddd8b7146db460565345cfd336656e3"
+      },
+      {
+        "name": "assets/photos/photo-14.jpg",
+        "bytes": 198054,
+        "gzip": 197538,
+        "sha256": "c34301739ac8a5d53cd9a06b62b27acc43915ba3a3ed897d65543f0a61ef0330"
+      },
+      {
+        "name": "assets/photos/photo-15.jpg",
+        "bytes": 103123,
+        "gzip": 102546,
+        "sha256": "5856df5f7d3f6c9b0e37dc43a68d7ca60c23f0b0089cb9e2a972b59622d5f429"
+      },
+      {
+        "name": "assets/photos/photo-16.jpg",
+        "bytes": 55614,
+        "gzip": 54846,
+        "sha256": "24ef9da95430b5b1b46020ec9a1e9384bdd55fd92ad140cf02a9bfccbd54783d"
+      },
+      {
+        "name": "assets/photos/photo-17.jpg",
+        "bytes": 52011,
+        "gzip": 51502,
+        "sha256": "129451b66bdbb6a38a6accd7679ff244760ae633fbc3f943e7572382094b73e1"
+      },
+      {
+        "name": "assets/photos/photo-18.jpg",
+        "bytes": 122884,
+        "gzip": 122297,
+        "sha256": "375048409d458acd790905cbe320a700b5d23bf70477f9d11ed2b31da4de9672"
+      },
+      {
+        "name": "assets/photos/photo-19.jpg",
+        "bytes": 121721,
+        "gzip": 121482,
+        "sha256": "82f35207233684cb2a3597d7a934655892d330cd8c927717ede7204118c9d1c3"
+      },
+      {
+        "name": "assets/photos/photo-20.jpg",
+        "bytes": 168142,
+        "gzip": 167206,
+        "sha256": "424b67b707f27db9cf04a73db8652bd3bf0bf9c1dadae3e5a95a4ecf9688c676"
+      },
+      {
+        "name": "assets/photos/photo-21.jpg",
+        "bytes": 180611,
+        "gzip": 180108,
+        "sha256": "ca3181f521ba95fd7a1ddfe93a344a460d2a84abeae5fd72dbc000ebfccb049c"
+      },
+      {
+        "name": "assets/photos/photo-22.jpg",
+        "bytes": 55114,
+        "gzip": 53419,
+        "sha256": "e924e0938e38e512aafd17c6226fe14fd7921c5ce37649f06dd310fbbc2da548"
+      },
+      {
+        "name": "assets/photos/photo-23.jpg",
+        "bytes": 129987,
+        "gzip": 128910,
+        "sha256": "258fadb37f4df3ac9b4bbe970edef145d25467ead2a4be494f964b52e52fde37"
+      },
+      {
+        "name": "assets/photos/photo-24.jpg",
+        "bytes": 148617,
+        "gzip": 147488,
+        "sha256": "46c9e3bd9c5613c33ff59f24f1f73392155eb19c4e9d336b7bb9e98c24a8f141"
+      },
+      {
+        "name": "assets/plus-Dz_Grgn_.js",
+        "bytes": 182,
+        "gzip": 168,
+        "sha256": "a8ee6c23e0cbad372201de2a97adf4b22afaa6394d524d1c7fb8d067ab7e190d"
+      },
+      {
+        "name": "assets/PrimaryApps-BX2S2tSb.css",
+        "bytes": 11132,
+        "gzip": 2593,
+        "sha256": "30b0305e2f99f2bdb78759741143885e69e2e2a0d5f9842894a67deef44cddf3"
+      },
+      {
+        "name": "assets/PrimaryApps-DLKAb9LW.js",
+        "bytes": 32739,
+        "gzip": 10743,
+        "sha256": "781d533df689371ddc475dbbe9a0dfeff96de40c597919798025dbc417dcfc19"
+      },
+      {
+        "name": "assets/ResourceControls-BxDX3Cdf.js",
+        "bytes": 2268,
+        "gzip": 1112,
+        "sha256": "dd033c8f72a6d1957d2a89f7b563f40e840fdd51bd871a589142b77fbd0f4fdd"
+      },
+      {
+        "name": "assets/rotate-ccw-clock-fbdP--e3.js",
+        "bytes": 295,
+        "gzip": 239,
+        "sha256": "06c3f47456dcfda608af3274198b182c9a5e3ebe0be3cef448ea950982ddfef8"
+      },
+      {
+        "name": "assets/SecondaryApps-BcQZz2Hk.css",
+        "bytes": 10061,
+        "gzip": 2784,
+        "sha256": "b4341b2dd7f5b460d312d562dcf098174592cf04228bf1e1e7dc4922a6ce3211"
+      },
+      {
+        "name": "assets/SecondaryApps-C7Q7ecaj.js",
+        "bytes": 2720,
+        "gzip": 1077,
+        "sha256": "07579841cc809e64acc5136fc804e1e68631822efa63d82fc368df27030cbcd9"
+      },
+      {
+        "name": "assets/Social-asvMSJ-m.js",
+        "bytes": 26787,
+        "gzip": 8452,
+        "sha256": "36de084d014ec8cf1b0f4a75807d59431481ff12cd309b5e8f8aac22fc7f4aa9"
+      },
+      {
+        "name": "assets/Social-IBXg9rK2.css",
+        "bytes": 13657,
+        "gzip": 3008,
+        "sha256": "282603a352fd0cfbc5bc9b14098a88cf5278e83a5a682d31851225e062c71458"
+      },
+      {
+        "name": "assets/source-manifest.json",
+        "bytes": 12294,
+        "gzip": 2788,
+        "sha256": "bba406cb0f27918270366a3f0665a721e5c6a19817b226b647dbd43305a6e15d"
+      },
+      {
+        "name": "assets/star-Cqfu-e_i.js",
+        "bytes": 491,
+        "gzip": 305,
+        "sha256": "9a965bc3c81467c59f5d22a1bad59d5fc0bae5e4a7a3c5070c21b584cc8a412f"
+      },
+      {
+        "name": "assets/trash-D-V40_EG.js",
+        "bytes": 375,
+        "gzip": 248,
+        "sha256": "0e2f1146efc2a9799e0c397066b4001829363a63654bd9ebccd3ebdf67b4b324"
+      },
+      {
+        "name": "assets/users-BU83BWHv.js",
+        "bytes": 548,
+        "gzip": 344,
+        "sha256": "af2ec4ceb720017ba8e20d040750df374cfd004393f4763fd5f37e2b911f9b26"
+      },
+      {
+        "name": "assets/useVisibleResource-CEPdcKe5.js",
+        "bytes": 630,
+        "gzip": 352,
+        "sha256": "f4a3fcda3460549a8c26ece7feedf72fc73ddf6b6dad150069f7bd284704fc21"
+      },
+      {
+        "name": "assets/Voice-BzyD8Jwe.css",
+        "bytes": 1172,
+        "gzip": 499,
+        "sha256": "80485d45282e43f5ccf873b2f5154beb0f4cbbf144b9ce02d06c7f23697d962f"
+      },
+      {
+        "name": "assets/Voice-rkDRQp6a.js",
+        "bytes": 4419,
+        "gzip": 1905,
+        "sha256": "e47bf9b922a8c23b6d583dea100fe393aaf73c5728ca6e0feeb8c76c53f02f57"
+      },
+      {
+        "name": "favicon.svg",
+        "bytes": 280,
+        "gzip": 211,
+        "sha256": "a08c2a2ba75917ec2d96139930152bb877a0c499730f1a287b13ee7ad556378a"
+      },
+      {
+        "name": "index.html",
+        "bytes": 762,
+        "gzip": 407,
+        "sha256": "27d1b2a6429f20b493a1c1ca5d3d9264b0aad502ac47e890542110dea4deb957"
+      },
+      {
+        "name": "manifest.webmanifest",
+        "bytes": 305,
+        "gzip": 197,
+        "sha256": "1bd3560c9de309a446f472e255f8e50baf5bd702075ffb050ae5edc88b2fea7b"
+      },
+      {
+        "name": "sw.js",
+        "bytes": 9783,
+        "gzip": 2672,
+        "sha256": "b73202aa1e889fcdcc9295324ce9a356000f56668cfd62145ce051849d95bd58"
+      }
+    ]
+  },
+  "startup": [
+    {
+      "run": 1,
+      "kind": "cold",
+      "readyMs": 5229,
+      "fcpMs": 4376,
+      "lcpMs": 4376,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 3696.2999999523163,
+        "navigationId": 9407,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.5,
+        "domainLookupStart": 10.200000047683716,
+        "domainLookupEnd": 79.5,
+        "connectStart": 79.5,
+        "secureConnectionStart": 0,
+        "connectEnd": 83.79999995231628,
+        "requestStart": 84.09999990463257,
+        "responseStart": 234.5,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 234.5,
+        "responseEnd": 271.7000000476837,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 562.0999999046326,
+        "domContentLoadedEventStart": 3685.0999999046326,
+        "domContentLoadedEventEnd": 3686.2999999523163,
+        "domComplete": 3686.5,
+        "loadEventStart": 3686.5,
+        "loadEventEnd": 3696.2999999523163,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 183864
+    },
+    {
+      "run": 1,
+      "kind": "warm",
+      "readyMs": 937,
+      "fcpMs": 608,
+      "lcpMs": 608,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 406.10000014305115,
+        "navigationId": 2538,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 4.299999952316284,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 12.200000047683716,
+        "domainLookupStart": 12.200000047683716,
+        "domainLookupEnd": 12.200000047683716,
+        "connectStart": 12.200000047683716,
+        "secureConnectionStart": 0,
+        "connectEnd": 12.200000047683716,
+        "requestStart": 12.200000047683716,
+        "responseStart": 24.200000047683716,
+        "firstInterimResponseStart": 24.200000047683716,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 28.5,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 290.40000009536743,
+        "unloadEventEnd": 290.40000009536743,
+        "domInteractive": 361.7999999523163,
+        "domContentLoadedEventStart": 405.10000014305115,
+        "domContentLoadedEventEnd": 405.2000000476837,
+        "domComplete": 405.2999999523163,
+        "loadEventStart": 405.40000009536743,
+        "loadEventEnd": 406.10000014305115,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 0
+    },
+    {
+      "run": 2,
+      "kind": "cold",
+      "readyMs": 4911,
+      "fcpMs": 2580,
+      "lcpMs": 2580,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 2295,
+        "navigationId": 2217,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.20000004768371582,
+        "domainLookupStart": 1.2999999523162842,
+        "domainLookupEnd": 2.700000047683716,
+        "connectStart": 2.700000047683716,
+        "secureConnectionStart": 0,
+        "connectEnd": 3.5999999046325684,
+        "requestStart": 3.799999952316284,
+        "responseStart": 154,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 154,
+        "responseEnd": 172.29999995231628,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 234.59999990463257,
+        "domContentLoadedEventStart": 2293,
+        "domContentLoadedEventEnd": 2293.2000000476837,
+        "domComplete": 2293.2999999523163,
+        "loadEventStart": 2293.2999999523163,
+        "loadEventEnd": 2295,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 183864
+    },
+    {
+      "run": 2,
+      "kind": "warm",
+      "readyMs": 1075,
+      "fcpMs": 816,
+      "lcpMs": 816,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 609.5,
+        "navigationId": 1435,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0.9000000953674316,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.2000000476837158,
+        "domainLookupStart": 1.2000000476837158,
+        "domainLookupEnd": 1.2000000476837158,
+        "connectStart": 1.2000000476837158,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.2000000476837158,
+        "requestStart": 1.2000000476837158,
+        "responseStart": 22.200000047683716,
+        "firstInterimResponseStart": 22.200000047683716,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 26,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 241.20000004768372,
+        "unloadEventEnd": 241.20000004768372,
+        "domInteractive": 343.5,
+        "domContentLoadedEventStart": 573,
+        "domContentLoadedEventEnd": 573.1000001430511,
+        "domComplete": 606.2000000476837,
+        "loadEventStart": 606.5,
+        "loadEventEnd": 609.5,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "transferBytes": 0
+    },
+    {
+      "run": 3,
+      "kind": "cold",
+      "readyMs": 3738,
+      "fcpMs": 3228,
+      "lcpMs": 3228,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 2516.4000000953674,
+        "navigationId": 7616,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.2999999523162842,
+        "domainLookupStart": 1.5,
+        "domainLookupEnd": 2.1000001430511475,
+        "connectStart": 2.1000001430511475,
+        "secureConnectionStart": 0,
+        "connectEnd": 3,
+        "requestStart": 3.1000001430511475,
+        "responseStart": 153.29999995231628,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 153.29999995231628,
+        "responseEnd": 174,
+        "transferSize": 1062,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 241.70000004768372,
+        "domContentLoadedEventStart": 2511.4000000953674,
+        "domContentLoadedEventEnd": 2512,
+        "domComplete": 2512.2000000476837,
+        "loadEventStart": 2512.2000000476837,
+        "loadEventEnd": 2516.4000000953674,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "transferBytes": 183864
+    },
+    {
+      "run": 3,
+      "kind": "warm",
+      "readyMs": 1315,
+      "fcpMs": 1060,
+      "lcpMs": 1060,
+      "navigation": {
+        "name": "http://127.0.0.1:4174/lost-phone-os/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 764.5999999046326,
+        "navigationId": 985,
+        "initiatorType": "navigation",
+        "deliveryType": "cache-storage",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0.40000009536743164,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.7999999523162842,
+        "domainLookupStart": 0.7999999523162842,
+        "domainLookupEnd": 0.7999999523162842,
+        "connectStart": 0.7999999523162842,
+        "secureConnectionStart": 0,
+        "connectEnd": 0.7999999523162842,
+        "requestStart": 0.7999999523162842,
+        "responseStart": 1.9000000953674316,
+        "firstInterimResponseStart": 1.9000000953674316,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 4,
+        "transferSize": 0,
+        "encodedBodySize": 762,
+        "decodedBodySize": 762,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 416,
+        "unloadEventEnd": 416,
+        "domInteractive": 608.2999999523163,
+        "domContentLoadedEventStart": 759.7999999523163,
+        "domContentLoadedEventEnd": 760.5999999046326,
+        "domComplete": 762.2999999523163,
+        "loadEventStart": 762.2999999523163,
+        "loadEventEnd": 764.5999999046326,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "transferBytes": 0
+    }
+  ],
+  "samples": [
+    {
+      "iteration": 1,
+      "elapsedMs": 1296,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 5,
+      "longTaskMaxMs": 244,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 513,
+        "Nodes": 793,
+        "TaskDuration": 1.232698,
+        "JSHeapUsedSize": 8462844
+      }
+    },
+    {
+      "iteration": 2,
+      "elapsedMs": 11614,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 5,
+      "longTaskMaxMs": 244,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 1275,
+        "Nodes": 1196,
+        "TaskDuration": 1.507686,
+        "JSHeapUsedSize": 9286444
+      }
+    },
+    {
+      "iteration": 3,
+      "elapsedMs": 22138,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 6,
+      "longTaskMaxMs": 244,
+      "overflow": false,
+      "metrics": {
+        "Documents": 4,
+        "JSEventListeners": 2508,
+        "Nodes": 1472,
+        "TaskDuration": 1.942462,
+        "JSHeapUsedSize": 9622792
+      }
+    },
+    {
+      "iteration": 4,
+      "elapsedMs": 32817,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 8,
+      "longTaskMaxMs": 563,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 953,
+        "Nodes": 1020,
+        "TaskDuration": 3.862749,
+        "JSHeapUsedSize": 8334972
+      }
+    },
+    {
+      "iteration": 5,
+      "elapsedMs": 43473,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 1,
+      "playing": 0,
+      "longTaskCount": 9,
+      "longTaskMaxMs": 563,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2437,
+        "Nodes": 1472,
+        "TaskDuration": 4.504479,
+        "JSHeapUsedSize": 8056536
+      }
+    },
+    {
+      "iteration": 6,
+      "elapsedMs": 55570,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 16,
+      "longTaskMaxMs": 563,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 642,
+        "Nodes": 1133,
+        "TaskDuration": 6.907097,
+        "JSHeapUsedSize": 7130444
+      }
+    },
+    {
+      "iteration": 7,
+      "elapsedMs": 71357,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 32,
+      "longTaskMaxMs": 1718,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 2855,
+        "Nodes": 1311,
+        "TaskDuration": 14.134979,
+        "JSHeapUsedSize": 8417800
+      }
+    },
+    {
+      "iteration": 8,
+      "elapsedMs": 84261,
+      "fcpMs": 452,
+      "lcpMs": 452,
+      "intervals": 1,
+      "timeouts": 0,
+      "playing": 0,
+      "longTaskCount": 48,
+      "longTaskMaxMs": 1718,
+      "overflow": false,
+      "metrics": {
+        "Documents": 1,
+        "JSEventListeners": 6037,
+        "Nodes": 2261,
+        "TaskDuration": 19.441862,
+        "JSHeapUsedSize": 10499708
+      }
+    }
+  ],
+  "errors": [],
+  "status": "running",
+  "sessionStartedAt": "2026-12-10T20:12:55.512Z"
+}

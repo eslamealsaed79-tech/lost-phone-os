@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:e2e": "playwright test",
+    "verify:media": "node scripts/verify-media-pipeline.mjs",
     "lint": "oxlint",
     "typecheck": "tsc -b --pretty false"
   },

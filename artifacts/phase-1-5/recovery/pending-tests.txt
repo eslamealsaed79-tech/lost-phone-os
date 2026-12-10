@@ -1,0 +1,68 @@
+[webkit] › phase15-accessibility.spec.ts › modal keyboard scope wraps, returns focus and excludes suspended apps
+[webkit] › phase15-accessibility.spec.ts › dark incoming messages, recording titles and mail body meet normal text contrast
+[webkit] › phase15-accessibility.spec.ts › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[webkit] › phase15-messages.spec.ts › text, reply and attachment drafts remain independent across threads and reload
+[webkit] › phase15-messages.spec.ts › Arabic normalization finds the matching older message and jumps to its snippet
+[webkit] › phase15-messages.spec.ts › reply, reaction, forwarding and local deletion persist with the correct message
+[webkit] › phase15-messages.spec.ts › virtual airplane queue reconnects once and incoming messages preserve older reading position
+[webkit] › phase15-messages.spec.ts › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[webkit] › phase15-messages.spec.ts › group participants, gated attachment picker and local document route are consistent
+[webkit] › phase15-shell.spec.ts › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[webkit] › phase15-shell.spec.ts › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[webkit] › phase15-shell.spec.ts › switcher previews preserve selected chat and photo without extra media players
+[webkit] › phase15-social.spec.ts › Midan displays independent real story media and keeps its DMs separate from Messages
+[firefox] › phase15-supplemental.spec.ts › AC-027 selected wallpaper and theme persist with legible Home controls
+[webkit] › phase15-supplemental.spec.ts › AC-027 selected wallpaper and theme persist with legible Home controls
+[firefox] › phase15-supplemental.spec.ts › AC-034 ordinary edge scrolling preserves the current app and detail route
+[webkit] › phase15-supplemental.spec.ts › AC-034 ordinary edge scrolling preserves the current app and detail route
+[firefox] › phase15-supplemental.spec.ts › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[webkit] › phase15-supplemental.spec.ts › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[firefox] › phase15-supplemental.spec.ts › AC-037 locked notification defers its exact deep link until unlock and emits once
+[webkit] › phase15-supplemental.spec.ts › AC-037 locked notification defers its exact deep link until unlock and emits once
+[firefox] › phase15-supplemental.spec.ts › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[webkit] › phase15-supplemental.spec.ts › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[webkit] › phone-smoke.spec.ts › entry notice explains the fictional boundary
+[webkit] › phone-smoke.spec.ts › sends Arabic and English messages and preserves the thread across Home and reload
+[webkit] › phone-smoke.spec.ts › switches suspended apps and restores the selected conversation
+[webkit] › phone-smoke.spec.ts › rejects an incorrect fictional passcode and unlocks without losing app state
+[firefox] › phone-smoke.spec.ts › Control Center settings have observable effects and persist after reload
+[webkit] › phone-smoke.spec.ts › Control Center settings have observable effects and persist after reload
+[webkit] › phone-smoke.spec.ts › notification deep links to a conversation and dismissal survives reload
+[webkit] › phone-smoke.spec.ts › Do Not Disturb suppresses banners while retaining fictional message notifications
+[firefox] › phone-smoke.spec.ts › fictional call controls preserve contact and speaker state
+[webkit] › phone-smoke.spec.ts › fictional call controls preserve contact and speaker state
+[firefox] › phone-smoke.spec.ts › pointer gestures page Home, return Home, open multitasking and pull notifications
+[webkit] › phone-smoke.spec.ts › pointer gestures page Home, return Home, open multitasking and pull notifications
+[firefox] › phone-smoke.spec.ts › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[webkit] › phone-smoke.spec.ts › calculator handles subtraction, repeated multiplication, decimals and invalid division
+[firefox] › phone-smoke.spec.ts › edits a note and preserves its text after reload
+[webkit] › phone-smoke.spec.ts › edits a note and preserves its text after reload
+[firefox] › phone-smoke.spec.ts › reset requires confirmation and restores the initial device
+[webkit] › phone-smoke.spec.ts › reset requires confirmation and restores the initial device
+[firefox] › phone-smoke.spec.ts › language changes preserve natural Arabic and mixed content directions
+[webkit] › phone-smoke.spec.ts › language changes preserve natural Arabic and mixed content directions
+[chromium] › phone-smoke.spec.ts › photo viewer zoom, metadata, favorites, deletion and restore persist
+[firefox] › phone-smoke.spec.ts › photo viewer zoom, metadata, favorites, deletion and restore persist
+[webkit] › phone-smoke.spec.ts › photo viewer zoom, metadata, favorites, deletion and restore persist
+[firefox] › phone-smoke.spec.ts › locked files reject a wrong passcode and recheck session access after reload
+[webkit] › phone-smoke.spec.ts › locked files reject a wrong passcode and recheck session access after reload
+[firefox] › phone-smoke.spec.ts › mail compose sends locally, stores the thread, archives and restores it
+[webkit] › phone-smoke.spec.ts › mail compose sends locally, stores the thread, archives and restores it
+[firefox] › phone-smoke.spec.ts › fictional browser supports back, forward, bookmarks and independent tabs
+[webkit] › phone-smoke.spec.ts › fictional browser supports back, forward, bookmarks and independent tabs
+[firefox] › phone-smoke.spec.ts › social likes, comments and saved posts persist
+[webkit] › phone-smoke.spec.ts › social likes, comments and saved posts persist
+[firefox] › phone-smoke.spec.ts › voice memos decode local audio, play, pause, seek and retain a renamed title
+[webkit] › phone-smoke.spec.ts › voice memos decode local audio, play, pause, seek and retain a renamed title
+[firefox] › phone-smoke.spec.ts › calendar creates an event using virtual time, edits it and deletes it
+[webkit] › phone-smoke.spec.ts › calendar creates an event using virtual time, edits it and deletes it
+[firefox] › phone-smoke.spec.ts › clock stopwatch pauses and timer completes inside the fictional phone
+[webkit] › phone-smoke.spec.ts › clock stopwatch pauses and timer completes inside the fictional phone
+[firefox] › phone-smoke.spec.ts › maps zoom and saved place details persist without requesting location
+[webkit] › phone-smoke.spec.ts › maps zoom and saved place details persist without requesting location
+[firefox] › phase15-accessibility.spec.ts › modal keyboard scope wraps, returns focus and excludes suspended apps
+[firefox] › phase15-accessibility.spec.ts › dark incoming messages, recording titles and mail body meet normal text contrast
+[firefox] › phase15-accessibility.spec.ts › reduced motion and responsive 200 percent zoom equivalent retain working controls
+[firefox] › phase15-shell.spec.ts › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[firefox] › phase15-shell.spec.ts › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[firefox] › phase15-shell.spec.ts › switcher previews preserve selected chat and photo without extra media players
