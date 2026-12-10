@@ -1,0 +1,439 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\Desktop\\Game\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "e2e/phase15-messages.spec.ts",
+      "--project",
+      "chromium",
+      "--workers",
+      "1",
+      "--reporter",
+      "json",
+      "--output",
+      "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance"
+    ],
+    "configFile": "C:\\Users\\eslam\\Desktop\\Game\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/Desktop/Game/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/messages-acceptance",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/messages-acceptance",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/messages-acceptance",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "phase15-messages.spec.ts",
+      "file": "phase15-messages.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "text, reply and attachment drafts remain independent across threads and reload",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13784,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.attachment-drafts')\nTimeout: 7000ms\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Saved inspiration · Morning coffee\u001b[39m\n\u001b[32m- ×\u001b[39m\n\u001b[31m+ Saved inspiration · Morning coffee×\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.attachment-drafts') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.attachment-drafts')\u001b[22m\n\u001b[2m    17 × locator resolved to <div class=\"attachment-drafts\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Saved inspiration · Morning coffee×\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.attachment-drafts')\nTimeout: 7000ms\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Saved inspiration · Morning coffee\u001b[39m\n\u001b[32m- ×\u001b[39m\n\u001b[31m+ Saved inspiration · Morning coffee×\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.attachment-drafts') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.attachment-drafts')\u001b[22m\n\u001b[2m    17 × locator resolved to <div class=\"attachment-drafts\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Saved inspiration · Morning coffee×\"\u001b[22m\n\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts:37:52",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts",
+                      "column": 52,
+                      "line": 37
+                    },
+                    "snippet": " \u001b[90m 35 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'textbox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Message text'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'مسودة سارة — coffee later'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.reply-preview'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(quote)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.attachment-drafts'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(attachment)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m   \u001b[36mawait\u001b[39m list(page)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m thread(page\u001b[33m,\u001b[39m \u001b[32m'Omar Khaled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'textbox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Message text'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'مسودة عمر — final slide'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts",
+                        "column": 52,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.attachment-drafts')\nTimeout: 7000ms\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Saved inspiration · Morning coffee\u001b[39m\n\u001b[32m- ×\u001b[39m\n\u001b[31m+ Saved inspiration · Morning coffee×\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.attachment-drafts') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.attachment-drafts')\u001b[22m\n\u001b[2m    17 × locator resolved to <div class=\"attachment-drafts\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Saved inspiration · Morning coffee×\"\u001b[22m\n\n\n  35 |   await expect(page.getByRole('textbox', { name: 'Message text', exact: true })).toHaveValue('مسودة سارة — coffee later');\n  36 |   await expect(page.locator('.reply-preview')).toContainText(quote);\n> 37 |   await expect(page.locator('.attachment-drafts')).toHaveText(attachment);\n     |                                                    ^\n  38 |   await list(page); await thread(page, 'Omar Khaled');\n  39 |   await expect(page.getByRole('textbox', { name: 'Message text', exact: true })).toHaveValue('مسودة عمر — final slide');\n  40 | });\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts:37:52"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:10:52.535Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts",
+                    "column": 52,
+                    "line": 37
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-36703dd4a9c4e040d343",
+          "file": "phase15-messages.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "Arabic normalization finds the matching older message and jumps to its snippet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3820,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:11:10.975Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-25132148ffb066b0aafe",
+          "file": "phase15-messages.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "reply, reaction, forwarding and local deletion persist with the correct message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:11:15.664Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-15368078e4cc1567a2be",
+          "file": "phase15-messages.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "virtual airplane queue reconnects once and incoming messages preserve older reading position",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 40895,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts",
+                        "column": 74,
+                        "line": 84
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Airplane Mode', exact: true })\u001b[22m\n\n\n  82 |   await enter(page); await thread(page, 'Sara Hassan');\n  83 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();\n> 84 |   await page.getByRole('button', { name: 'Airplane Mode', exact: true }).click();\n     |                                                                          ^\n  85 |   await page.getByRole('button', { name: 'Close', exact: true }).click();\n  86 |   const text = 'صباح الخير — مراجعة الاتصال';\n  87 |   await page.getByRole('textbox', { name: 'Message text', exact: true }).fill(text);\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-messages.spec.ts:84:74"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:11:22.145Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\messages-acceptance\\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-5ecc7558e05d1a8c5c19",
+          "file": "phase15-messages.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "composition Enter, Home and Escape preserve the Arabic draft and do not send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9134,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:12:11.613Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-93af34f28607c9d88983",
+          "file": "phase15-messages.spec.ts",
+          "line": 107,
+          "column": 1
+        },
+        {
+          "title": "group participants, gated attachment picker and local document route are consistent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5544,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:12:21.731Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b62d7062745887aa5abf-77854986eaf58e1aca97",
+          "file": "phase15-messages.spec.ts",
+          "line": 124,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T20:10:51.016Z",
+    "duration": 97251.81599999999,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

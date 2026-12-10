@@ -1,3 +1,5 @@
+> **Phase 1.5 Preview** — production publication is explicitly approved with documented partial and blocked requirements. See [preview release scope and rollback](docs/phase-1-5-preview-release.md) and [final acceptance notes](docs/phase-1-5-acceptance-notes.md).
+
 # Qamar OS · Lost Phone
 
 A working fictional smartphone built on the existing Phase 1 React/TypeScript project. Explore Maya Hassan’s ordinary Egyptian daily life through conversations, photographs, notes, files, calls, mail and an original social app. All interactions stay in the simulated device and local browser storage.

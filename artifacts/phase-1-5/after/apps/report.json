@@ -1,0 +1,398 @@
+{
+  "capturedAt": "2026-12-10T20:03:15.650Z",
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "browser": "Chromium headless",
+  "source": "optimized localhost preview; actual normal UI; no debug controls or state injection",
+  "captures": [
+    {
+      "name": "mobile-en-light-home",
+      "path": "mobile-en-light-home.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "home",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-messages-root",
+      "path": "mobile-en-light-messages-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-messages-detail",
+      "path": "mobile-en-light-messages-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-messages-group",
+      "path": "mobile-en-light-messages-group.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "messages-group",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-photos-root",
+      "path": "mobile-en-light-photos-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "photos-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-photos-detail",
+      "path": "mobile-en-light-photos-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "photos-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-notes-root",
+      "path": "mobile-en-light-notes-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "notes-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [
+        {
+          "tag": "BUTTON",
+          "className": "",
+          "text": "Personal",
+          "left": 382,
+          "right": 744
+        },
+        {
+          "tag": "BUTTON",
+          "className": "",
+          "text": "Work & study",
+          "left": 750,
+          "right": 1112
+        },
+        {
+          "tag": "BUTTON",
+          "className": "",
+          "text": "Recently deleted",
+          "left": 1118,
+          "right": 1480
+        }
+      ],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-notes-detail",
+      "path": "mobile-en-light-notes-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "notes-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-files-root",
+      "path": "mobile-en-light-files-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "files-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-files-pdf-detail",
+      "path": "mobile-en-light-files-pdf-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "files-pdf-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-phone-root",
+      "path": "mobile-en-light-phone-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "phone-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-phone-detail",
+      "path": "mobile-en-light-phone-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "phone-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-contacts-root",
+      "path": "mobile-en-light-contacts-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "contacts-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-contacts-detail",
+      "path": "mobile-en-light-contacts-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "contacts-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-mail-root",
+      "path": "mobile-en-light-mail-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-mail-detail",
+      "path": "mobile-en-light-mail-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-detail",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-mail-attachment",
+      "path": "mobile-en-light-mail-attachment.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "mail-attachment",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-browser-root",
+      "path": "mobile-en-light-browser-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "build": {
+    "before": {
+      "sha256": "9033c4a18de05082b9755c1fd5d596d2834e530c71e39b992af65c66307a6a05",
+      "files": 98
+    }
+  }
+}

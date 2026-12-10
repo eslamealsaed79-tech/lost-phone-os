@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-10T20:07:16.110Z",
+  "environment": "Windows; optimized local build; isolated fault-injecting HTTP server; no production writes",
+  "engines": [],
+  "checks": [],
+  "errors": [],
+  "passed": false,
+  "failure": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.offline-summary [role=status]').filter({ hasText: 'Ready for offline use' }) to be visible\u001b[22m\n\n    at ready (C:\\Users\\eslam\\Desktop\\Game\\scripts\\phase15-offline.mjs:28:216)\n    at async file:///C:/Users/eslam/Desktop/Game/scripts/phase15-offline.mjs:59:92"
+}

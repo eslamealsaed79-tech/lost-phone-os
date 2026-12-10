@@ -19,7 +19,7 @@ async function filesIn(directory, prefix = '') {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const relative = prefix + entry.name;
     if (entry.isDirectory()) files.push(...await filesIn(path.join(directory, entry.name), relative + '/'));
-    else if (entry.isFile() && relative !== 'sw.js' && !relative.endsWith('.map')) files.push(relative);
+    else if (entry.isFile() && relative !== 'sw.js' && !relative.endsWith('.map') && !/\.(?:md|schema\.json)$/.test(relative)) files.push(relative);
   }
   return files;
 }
@@ -38,14 +38,25 @@ const CACHE_NAME = CACHE_PREFIX + ${JSON.stringify(version)};
 const PRECACHE = ${JSON.stringify(precache)};
 const BASE = ${JSON.stringify(base)};
 const INDEX = BASE + 'index.html';
+async function progress(completed, ready = false, error) {
+  for (const client of await self.clients.matchAll({ includeUncontrolled: true })) client.postMessage({ type: 'QAMAR_CACHE_PROGRESS', completed, total: PRECACHE.length, ready, error });
+}
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     try {
       const cache = await caches.open(CACHE_NAME);
-      await cache.addAll(PRECACHE.map(url => new Request(url, { cache: 'reload' })));
+      let completed = 0;
+      for (const url of PRECACHE) {
+        const response = await fetch(new Request(url, { cache: 'reload' }));
+        if (!response.ok) throw new Error('Offline resource unavailable: ' + url);
+        await cache.put(url, response);
+        await progress(++completed);
+      }
+      await progress(completed, true);
     } catch (error) {
       await caches.delete(CACHE_NAME);
+      await progress(0, false, 'Offline download interrupted. Retry while online.');
       throw error;
     }
     // Updated workers wait for existing tabs to close, keeping each build consistent.
@@ -59,10 +70,45 @@ self.addEventListener('activate', event => {
   })());
 });
 
+self.addEventListener('message', event => {
+  if (event.data?.type === 'QAMAR_REPAIR_CACHE') event.waitUntil((async () => {
+    try {
+      const cache = await caches.open(CACHE_NAME);
+      let completed = 0;
+      for (const url of PRECACHE) {
+        if (!(await cache.match(url))) {
+          const response = await fetch(new Request(url, { cache: 'reload' }));
+          if (!response.ok) throw new Error('Offline resource unavailable: ' + url);
+          await cache.put(url, response);
+        }
+        await progress(++completed);
+      }
+      await progress(completed, true);
+      event.ports[0]?.postMessage({ ready: true });
+    } catch {
+      await progress(0, false, 'Offline repair interrupted. Retry while online.');
+      event.ports[0]?.postMessage({ ready: false });
+    }
+  })());
+  if (event.data?.type === 'QAMAR_CACHE_STATUS') event.waitUntil((async () => {
+    try {
+      const cache = await caches.open(CACHE_NAME);
+      const present = await Promise.all(PRECACHE.map(url => cache.match(url)));
+      const completed = present.filter(Boolean).length;
+      event.ports[0]?.postMessage({ completed, total: PRECACHE.length, ready: completed === PRECACHE.length, error: completed === PRECACHE.length ? undefined : 'Some required resources are unavailable. Retry online.' });
+    } catch { event.ports[0]?.postMessage({ completed: 0, total: PRECACHE.length, ready: false, error: 'Offline storage unavailable.' }); }
+  })());
+  if (event.data?.type === 'QAMAR_CLIENT_COUNT') event.waitUntil((async () => {
+    const clients = (await self.clients.matchAll({ includeUncontrolled: true })).filter(c => new URL(c.url).pathname.startsWith(BASE));
+    event.ports[0]?.postMessage({ clients: clients.length });
+  })());
+  if (event.data?.type === 'QAMAR_ACTIVATE') event.waitUntil(self.skipWaiting());
+});
+
 async function rangeResponse(response, range) {
   // Safari and other media elements may request byte ranges even while offline.
   const match = /^bytes=(\\d*)-(\\d*)$/.exec(range);
-  if (!match) return response;
+  if (!match || (!match[1] && !match[2])) return new Response(null, { status: 416 });
   const data = await response.arrayBuffer();
   const size = data.byteLength;
   let start = match[1] ? Number(match[1]) : 0;

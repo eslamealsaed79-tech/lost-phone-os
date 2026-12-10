@@ -1,0 +1,99 @@
+
+Running 6 tests using 1 worker
+
+(node:32372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/6] [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload
+  1) [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('.attachment-drafts')
+    Timeout: 7000ms
+    - Expected  - 2
+    + Received  + 1
+
+    - Saved inspiration · Morning coffee
+    - ×
+    + Saved inspiration · Morning coffee×
+
+    Call log:
+      - Expect "toHaveText" locator('.attachment-drafts') with timeout 7000ms
+      - waiting for locator('.attachment-drafts')
+        17 × locator resolved to <div class="attachment-drafts">…</div>
+           - unexpected value "Saved inspiration · Morning coffee×"
+
+
+      35 |   await expect(page.getByRole('textbox', { name: 'Message text', exact: true })).toHaveValue('مسودة سارة — coffee later');
+      36 |   await expect(page.locator('.reply-preview')).toContainText(quote);
+    > 37 |   await expect(page.locator('.attachment-drafts')).toHaveText(attachment);
+         |                                                    ^
+      38 |   await list(page); await thread(page, 'Omar Khaled');
+      39 |   await expect(page.getByRole('textbox', { name: 'Message text', exact: true })).toHaveValue('مسودة عمر — final slide');
+      40 | });
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-messages.spec.ts:37:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-text-repl-4b350-t-across-threads-and-reload-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:40192) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[2/6] [chromium] › e2e\phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet
+[3/6] [chromium] › e2e\phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message
+[4/6] [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position
+  2) [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Airplane Mode', exact: true })
+
+
+      82 |   await enter(page); await thread(page, 'Sara Hassan');
+      83 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();
+    > 84 |   await page.getByRole('button', { name: 'Airplane Mode', exact: true }).click();
+         |                                                                          ^
+      85 |   await page.getByRole('button', { name: 'Close', exact: true }).click();
+      86 |   const text = 'صباح الخير — مراجعة الاتصال';
+      87 |   await page.getByRole('textbox', { name: 'Message text', exact: true }).fill(text);
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-messages.spec.ts:84:74
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\messages-acceptance\phase15-messages-virtual-a-99ab8-erve-older-reading-position-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:30544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/6] [chromium] › e2e\phase15-messages.spec.ts:107:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send
+[6/6] [chromium] › e2e\phase15-messages.spec.ts:124:1 › group participants, gated attachment picker and local document route are consistent
+  2 failed
+    [chromium] › e2e\phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload 
+    [chromium] › e2e\phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position 
+  4 passed (1.6m)

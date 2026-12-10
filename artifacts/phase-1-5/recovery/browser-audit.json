@@ -1,0 +1,2047 @@
+{
+  "auditedAt": "2026-12-10T21:04:04.251Z",
+  "policy": "Read existing evidence first; no tests, browsers or servers started by audit. Preserve originals. Root runs only pending68 with workers1 and bounded sequential commands.",
+  "candidates": {
+    "preFocus": {
+      "serviceWorkerVersion": "0db097be0cea5f0d5e05",
+      "entry": "assets/index-BwtgTZ5r.js",
+      "supportingDigest": "c31fe48adc89ed906d850a4103c16499afc91af537ede54c74fefde7c9bcb564",
+      "binding": "SW from retained browser handoff; entry from interrupted suite network traces; digest from contemporaneous pre-focus-fix-session.json with matching entry. Full per-case byte-for-byte binding was not captured."
+    },
+    "currentFocus": {
+      "sourceCommit": "d93a3d4bdf304b4833f2974493c1dc4622a6a07d",
+      "serviceWorkerVersion": "390068bf132324d021a1",
+      "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+      "createdAt": "2026-12-10T20:25:21.950Z",
+      "entry": "assets/index-HjXwTMJ2.js",
+      "binding": "build.json plus matching entry filenames in focused-run network traces; same optimized localhost URL; full finalized suite JSON absent."
+    }
+  },
+  "counts": {
+    "currentInventory": 129,
+    "recoveredUnique": 67,
+    "recoveredCurrentFocus": 18,
+    "recoveredPreFocusOnly": 49,
+    "genuinelyUnresolved": 62,
+    "changedCodeScopedFirefox": 6,
+    "resumeTotal": 68
+  },
+  "completedRuns": [
+    {
+      "report": "artifacts/phase-1-5/tests/chromium-integration.json",
+      "encoding": "UTF-16LE BOM",
+      "stats": {
+        "startTime": "2026-12-10T19:52:10.066Z",
+        "duration": 127458.117,
+        "expected": 26,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "candidate": "earlier candidate; not final exact build"
+    },
+    {
+      "report": "artifacts/phase-1-5/tests/remaining-engines.json",
+      "stats": {
+        "startTime": "2026-12-10T20:03:01.487Z",
+        "duration": 385025.09,
+        "expected": 52,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "candidate": "earlier candidate before final media/focus changes"
+    }
+  ],
+  "interruptedRuns": [
+    {
+      "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+      "lastStarted": 65,
+      "total": 114,
+      "state": "INTERRUPTED",
+      "reason": "log ends during Firefox call controls; no terminal summary/.last-run; see old failures",
+      "mtime": "2026-12-10T20:24:27.389Z"
+    },
+    {
+      "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+      "lastStarted": 19,
+      "total": 129,
+      "state": "INTERRUPTED_INFRASTRUCTURE_ERROR",
+      "reason": "18 cases complete; entry assertions reached, teardown context close failed with UNKNOWN unknown error, write; no terminal summary/.last-run",
+      "mtime": "2026-12-10T20:28:45.914Z"
+    },
+    {
+      "report": "artifacts/phase-1-5/tests/supplemental-final.json",
+      "state": "INTERRUPTED",
+      "reason": "zero-byte JSON; trace stops in first wallpaper case; all 5 Chromium cases superseded by completed focused run"
+    },
+    {
+      "report": "artifacts/phase-1-5/tests/supplemental-chromium.json",
+      "state": "INTERRUPTED",
+      "reason": "zero-byte JSON; first dev-server wallpaper case reached last assertion; not optimized final evidence"
+    },
+    {
+      "report": "artifacts/phase-1-5/tests/accessibility-focus-corrected",
+      "state": "INTERRUPTED",
+      "reason": "WebKit trace stops during initial app-navigation Search click; no completed summary"
+    }
+  ],
+  "failures": [
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "source": "final-browser-suite.log case27",
+      "error": "Expected >=33 gallery buttons, received0",
+      "classification": "test harness readiness race",
+      "correction": "uncommitted explicit first-button visibility wait retains count/deletion assertions",
+      "verified": "pending targeted recovery; no corrected pass yet"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "Control Center settings have observable effects and persist after reload",
+      "source": "final-browser-suite.log case62",
+      "error": "30000ms timeout waiting Control Center click after reload",
+      "classification": "timeout under prior concurrent QA; root must verify isolated run",
+      "correction": "uncommitted timeout45s; no production app behavior change",
+      "verified": "pending targeted recovery; no corrected pass yet"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+      "source": "accessibility-webkit-final.json",
+      "error": "30000ms navigation timeout in retained JSON. Separately, browser-regression-handoff.md records owner reproduction of genuine WebKit opener-focus return defect.",
+      "classification": "retained automated run timed out; independently reproduced focus defect documented in handoff",
+      "correction": "d93a3d4 focuses button opener on pointerdown",
+      "verified": "Chromium corrected scoped flow recovered; WebKit scoped recheck unfinished"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+      "source": "accessibility-webkit-final.json",
+      "error": "navigation/load timeout (see JSON result), contrast not proven failed",
+      "classification": "incomplete cross-engine flow",
+      "correction": "accessibility spec timeout60s, isolated recovery pending",
+      "verified": "Chromium current-focus dark contrast pass recovered"
+    }
+  ],
+  "recovered": [
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 1,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/fe902f86503d99b8bcb6-06f3f9111a5dc9dafd8d.trace",
+          "startedAt": "2026-12-10T20:26:01.821Z",
+          "finalWallTime": "2026-12-10T20:26:06.750Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "keyboardPress",
+              "params": {
+                "key": "Tab"
+              }
+            },
+            {
+              "method": "evaluateExpression",
+              "params": {
+                "expression": "() => {\n      var _document$activeEleme;\n      return !!((_document$activeEleme = document.activeElement) !== null && _document$activeEleme !== void 0 && _document$activeEleme.closest('[inert],[hidden],[aria-hidden=\"true\"]'));\n    }",
+                "isFunction": true,
+                "arg": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                }
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 2,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/fe902f86503d99b8bcb6-481751198a87a89a397a-recording2.trace",
+          "startedAt": "2026-12-10T20:26:07.425Z",
+          "finalWallTime": "2026-12-10T20:26:15.584Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": ".app-mail .mail-row >> internal:has-text=\"Updated seminar room\"i",
+                "strict": true
+              }
+            },
+            {
+              "method": "waitForSelector",
+              "params": {
+                "selector": ".app-mail .mail-body >> nth=0",
+                "strict": true,
+                "state": "attached"
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "reduced motion and responsive 200 percent zoom equivalent retain working controls",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 3,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/fe902f86503d99b8bcb6-2cbc026ed1592f53427c-recording4.trace",
+          "startedAt": "2026-12-10T20:26:16.065Z",
+          "finalWallTime": "2026-12-10T20:26:19.231Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "waitForSelector",
+              "params": {
+                "selector": ".help-overlay",
+                "strict": true,
+                "state": "attached"
+              }
+            },
+            {
+              "method": "evaluateExpression",
+              "params": {
+                "expression": "() => document.documentElement.scrollWidth > innerWidth + 1",
+                "isFunction": true,
+                "arg": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                }
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "text, reply and attachment drafts remain independent across threads and reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 4,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-36703dd4a9c4e040d343-recording6.trace",
+          "startedAt": "2026-12-10T20:26:20.208Z",
+          "finalWallTime": "2026-12-10T20:26:24.126Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": ".conversation-row >> internal:has-text=\"Omar Khaled\"i",
+                "strict": true
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": "internal:role=textbox[name=\"Message text\"s]",
+                "expression": "to.have.value",
+                "expectedText": [
+                  {
+                    "string": "مسودة عمر — final slide"
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "Arabic normalization finds the matching older message and jumps to its snippet",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 5,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-25132148ffb066b0aafe-recording8.trace",
+          "startedAt": "2026-12-10T20:26:24.483Z",
+          "finalWallTime": "2026-12-10T20:26:26.591Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".matched-message",
+                "expression": "to.have.count",
+                "expectedNumber": 1,
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".matched-message",
+                "expression": "to.have.text",
+                "expectedText": [
+                  {
+                    "string": "أسماء",
+                    "matchSubstring": true,
+                    "normalizeWhiteSpace": true
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "reply, reaction, forwarding and local deletion persist with the correct message",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 6,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-15368078e4cc1567a2be-recording10.trace",
+          "startedAt": "2026-12-10T20:26:26.955Z",
+          "finalWallTime": "2026-12-10T20:26:31.294Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": ".conversation-row >> internal:has-text=\"Sara Hassan\"i",
+                "strict": true
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".bubble >> internal:has-text=\"رد على الملاحظة المحددة\"i >> blockquote",
+                "expression": "to.have.text",
+                "expectedText": [
+                  {
+                    "string": "ملاحظة تحقق مستقلة — regression 15",
+                    "normalizeWhiteSpace": true
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "virtual airplane queue reconnects once and incoming messages preserve older reading position",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 7,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-5ecc7558e05d1a8c5c19-recording12.trace",
+          "startedAt": "2026-12-10T20:26:31.595Z",
+          "finalWallTime": "2026-12-10T20:26:45.132Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".bubble >> internal:has-text=\"انتي نزلتي ولا لسه؟\"i",
+                "expression": "to.have.count",
+                "expectedNumber": 1,
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 14000
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".bubble >> internal:has-text=\"صباح الخير — مراجعة الاتصال\"i >> internal:label=\"read\"s",
+                "expression": "to.be.visible",
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "composition Enter, Home and Escape preserve the Arabic draft and do not send",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 8,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-93af34f28607c9d88983-recording14.trace",
+          "startedAt": "2026-12-10T20:26:46.123Z",
+          "finalWallTime": "2026-12-10T20:26:52.218Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "press",
+              "params": {
+                "selector": "internal:role=textbox[name=\"Message text\"s]",
+                "strict": true,
+                "key": "Shift+Enter"
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": "internal:role=textbox[name=\"Message text\"s]",
+                "expression": "to.have.value",
+                "expectedText": [
+                  {
+                    "string": "تكوين عربي لم يكتمل\n"
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "title": "group participants, gated attachment picker and local document route are consistent",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 9,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/b62d7062745887aa5abf-77854986eaf58e1aca97-recording16.trace",
+          "startedAt": "2026-12-10T20:26:53.599Z",
+          "finalWallTime": "2026-12-10T20:26:59.130Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-files .file-preview .document-pages img >> nth=0",
+                "expression": "to.be.visible",
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-files",
+                "expression": "to.have.text",
+                "expectedText": [
+                  {
+                    "string": "Updated seminar room",
+                    "matchSubstring": true,
+                    "normalizeWhiteSpace": true
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "title": "home hierarchy, independent lock keypad, wrong PIN and preserved route",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 10,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/a30ee4ebb06e2b8806fa-d31ec60546fe12b6ee62-recording18.trace",
+          "startedAt": "2026-12-10T20:26:59.677Z",
+          "finalWallTime": "2026-12-10T20:27:06.041Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": "internal:role=button[name=\"Unlock\"s]",
+                "strict": true
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-messages .thread",
+                "expression": "to.have.text",
+                "expectedText": [
+                  {
+                    "string": " MessagesSHSara HassanContact information14/04/2025يا بنتي فين الشاحن اللي كان معاكي18:22···بتاع اللابتوب مش الموبايل 😂18:23···في الشنطة الزرقا، هجيبه بكرة18:40✓✓···15/04/2025أنا عند الكافيه خلاص، خدي وقتك16:41···نازلة من المحطة، عشر دقايق16:48✓✓···طلبتلك آيس لاتيه، نفس بتاع كل مرة17:05···وصلت البيت؟18:37✓✓···لسه في الطريق 😭 الزحمة فظيعة19:12···انتي صاحية22:43···مايااا22:44···ايه ياعم 😂22:47✓✓😂···هتنزلي بكرة؟22:48···غالبا اه بس عندي تسليم23:02✓✓···طب السبت تلاتة ونص زي ما اتفقنا23:03···16/04/2025صباح الخير يا نومة09:14···بصي الإيصال ده، نسينا نطلب حاجة لمريم 😂09:42···هكلمك بعد ما اخلص09:43···",
+                    "normalizeWhiteSpace": true
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "title": "localized settings, Arabic direction, separate Help reset and accessible cancellation",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 11,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/a30ee4ebb06e2b8806fa-b13786e86a72d0ab5448-recording20.trace",
+          "startedAt": "2026-12-10T20:27:06.952Z",
+          "finalWallTime": "2026-12-10T20:27:13.443Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "keyboardPress",
+              "params": {
+                "key": "Escape"
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".help-overlay",
+                "expression": "to.have.count",
+                "expectedNumber": 0,
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "title": "switcher previews preserve selected chat and photo without extra media players",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 12,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/a30ee4ebb06e2b8806fa-a0c94c6b54c0a6b37b72-recording22.trace",
+          "startedAt": "2026-12-10T20:27:14.780Z",
+          "finalWallTime": "2026-12-10T20:27:19.349Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": "internal:role=button[name=\"Open Messages\"s]",
+                "strict": true
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-messages .thread",
+                "expression": "to.be.visible",
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-social.spec.ts",
+      "title": "Midan displays independent real story media and keeps its DMs separate from Messages",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 13,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/6984582f9530b78c2f3c-d9d40bb2764e1e0a335d-recording24.trace",
+          "startedAt": "2026-12-10T20:27:20.056Z",
+          "finalWallTime": "2026-12-10T20:27:26.427Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-messages .conversation-row",
+                "expression": "to.have.count",
+                "expectedNumber": 11,
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-messages",
+                "expression": "to.have.text",
+                "expectedText": [
+                  {
+                    "string": "رسالة ميدان مستقلة — see you soon",
+                    "matchSubstring": true,
+                    "normalizeWhiteSpace": true
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": true,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "entry notice explains the fictional boundary",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 14,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 15,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "switches suspended apps and restores the selected conversation",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 16,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 17,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "Control Center settings have observable effects and persist after reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 18,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 19,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 20,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional call controls preserve contact and speaker state",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 21,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 22,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 23,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "edits a note and preserves its text after reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 24,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "reset requires confirmation and restores the initial device",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 25,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 26,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "locked files reject a wrong passcode and recheck session access after reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 28,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 29,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 30,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "social likes, comments and saved posts persist",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 31,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 32,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 33,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 34,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "maps zoom and saved place details persist without requesting location",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 35,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 320x568 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 36,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 360x800 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 37,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 375x667 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 38,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 390x844 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 39,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 393x852 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 40,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 430x932 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 41,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 768x1024 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 42,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 1366x768 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 43,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "title": "viewport 1920x1080 keeps the device and main controls inside the viewport",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 44,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 45,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 46,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "reduced motion and responsive 200 percent zoom equivalent retain working controls",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 47,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "text, reply and attachment drafts remain independent across threads and reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 48,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "Arabic normalization finds the matching older message and jumps to its snippet",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 49,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "reply, reaction, forwarding and local deletion persist with the correct message",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 50,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "virtual airplane queue reconnects once and incoming messages preserve older reading position",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 51,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "composition Enter, Home and Escape preserve the Arabic draft and do not send",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 52,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "title": "group participants, gated attachment picker and local document route are consistent",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 53,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "home hierarchy, independent lock keypad, wrong PIN and preserved route",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 54,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "localized settings, Arabic direction, separate Help reset and accessible cancellation",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 55,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "switcher previews preserve selected chat and photo without extra media players",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 56,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-social.spec.ts",
+      "title": "Midan displays independent real story media and keeps its DMs separate from Messages",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 57,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "entry notice explains the fictional boundary",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 58,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 59,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "switches suspended apps and restores the selected conversation",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 60,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 61,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 63,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "status": "RECOVERED_PASS",
+      "candidate": "pre-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-browser-suite.log",
+        "ordinal": 64,
+        "kind": "one-worker line reporter advanced beyond case without a failure block; no terminal suite result"
+      },
+      "retainedScope": "historical optimized behavior; cumulative coverage only"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-027 selected wallpaper and theme persist with legible Home controls",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 14,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/cc13fa68c650788b6482-e0b4b040f5bc4d03d225-recording26.trace",
+          "startedAt": "2026-12-10T20:27:27.102Z",
+          "finalWallTime": "2026-12-10T20:27:37.824Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": ".search-results >> internal:role=button[name=\"Settings\"s]",
+                "strict": true
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": "internal:role=button[name=\"Set wallpaper photo-4\"s]",
+                "expression": "to.have.attribute.value",
+                "expressionArg": "aria-pressed",
+                "expectedText": [
+                  {
+                    "string": "true"
+                  }
+                ],
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-034 ordinary edge scrolling preserves the current app and detail route",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 15,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/cc13fa68c650788b6482-d6ed8a0f8e306aa32778-recording28.trace",
+          "startedAt": "2026-12-10T20:27:39.668Z",
+          "finalWallTime": "2026-12-10T20:27:49.705Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".app-messages .thread",
+                "expression": "to.be.visible",
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            },
+            {
+              "method": "screenshot",
+              "params": {
+                "type": "png"
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-036 dismiss clears app route and reset clears stale cards and pending timer",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 16,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/cc13fa68c650788b6482-8801f32de43630cc8a60-recording30.trace",
+          "startedAt": "2026-12-10T20:27:50.901Z",
+          "finalWallTime": "2026-12-10T20:28:13.118Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "evaluateExpression",
+              "params": {
+                "expression": "() => {\n    var _localStorage$getItem;\n    return JSON.parse((_localStorage$getItem = localStorage.getItem('qamar-runtime-v2')) !== null && _localStorage$getItem !== void 0 ? _localStorage$getItem : '{}');\n  }",
+                "isFunction": true,
+                "arg": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                }
+              }
+            },
+            {
+              "method": "expect",
+              "params": {
+                "selector": ".notification-banner,.clock-alert",
+                "expression": "to.have.count",
+                "expectedNumber": 0,
+                "expectedValue": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                },
+                "isNot": false,
+                "timeout": 7000
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-037 locked notification defers its exact deep link until unlock and emits once",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 17,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/cc13fa68c650788b6482-e02d61df033b99a16aee-recording32.trace",
+          "startedAt": "2026-12-10T20:28:16.197Z",
+          "finalWallTime": "2026-12-10T20:28:25.073Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "evaluateExpression",
+              "params": {
+                "expression": "() => {\n    var _localStorage$getItem;\n    return JSON.parse((_localStorage$getItem = localStorage.getItem('qamar-runtime-v2')) !== null && _localStorage$getItem !== void 0 ? _localStorage$getItem : '{}');\n  }",
+                "isFunction": true,
+                "arg": {
+                  "value": {
+                    "v": "undefined"
+                  },
+                  "handles": []
+                }
+              }
+            },
+            {
+              "method": "screenshot",
+              "params": {
+                "type": "png"
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-041 Control Center pauses and resumes the actual Voice Memos player",
+      "status": "RECOVERED_PASS",
+      "candidate": "current-focus",
+      "proof": {
+        "log": "artifacts/phase-1-5/tests/final-focus-browser-suite.log",
+        "ordinal": 18,
+        "kind": "trace final assertions complete, no pending API calls/errors; runner advanced to next test",
+        "trace": {
+          "path": "artifacts/phase-1-5/tests/final-focus-browser-suite/.playwright-artifacts-0/traces/cc13fa68c650788b6482-c795a2da8be91b29af09-recording34.trace",
+          "startedAt": "2026-12-10T20:28:25.515Z",
+          "finalWallTime": "2026-12-10T20:28:42.442Z",
+          "pendingCalls": 0,
+          "errors": 0,
+          "finalCalls": [
+            {
+              "method": "click",
+              "params": {
+                "selector": "internal:role=button[name=\"Pause current media\"s]",
+                "strict": true
+              }
+            },
+            {
+              "method": "screenshot",
+              "params": {
+                "type": "png"
+              }
+            }
+          ]
+        }
+      },
+      "retainedScope": "current optimized candidate behavior"
+    }
+  ],
+  "pending": [
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "reduced motion and responsive 200 percent zoom equivalent retain working controls",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "text, reply and attachment drafts remain independent across threads and reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "Arabic normalization finds the matching older message and jumps to its snippet",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "reply, reaction, forwarding and local deletion persist with the correct message",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "virtual airplane queue reconnects once and incoming messages preserve older reading position",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "composition Enter, Home and Escape preserve the Arabic draft and do not send",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "title": "group participants, gated attachment picker and local document route are consistent",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "title": "home hierarchy, independent lock keypad, wrong PIN and preserved route",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "title": "localized settings, Arabic direction, separate Help reset and accessible cancellation",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "title": "switcher previews preserve selected chat and photo without extra media players",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-social.spec.ts",
+      "title": "Midan displays independent real story media and keeps its DMs separate from Messages",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-027 selected wallpaper and theme persist with legible Home controls",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-027 selected wallpaper and theme persist with legible Home controls",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-034 ordinary edge scrolling preserves the current app and detail route",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-034 ordinary edge scrolling preserves the current app and detail route",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-036 dismiss clears app route and reset clears stale cards and pending timer",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-036 dismiss clears app route and reset clears stale cards and pending timer",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-037 locked notification defers its exact deep link until unlock and emits once",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-037 locked notification defers its exact deep link until unlock and emits once",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-041 Control Center pauses and resumes the actual Voice Memos player",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "title": "AC-041 Control Center pauses and resumes the actual Voice Memos player",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "entry notice explains the fictional boundary",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "sends Arabic and English messages and preserves the thread across Home and reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "switches suspended apps and restores the selected conversation",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "rejects an incorrect fictional passcode and unlocks without losing app state",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "Control Center settings have observable effects and persist after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "Control Center settings have observable effects and persist after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "notification deep links to a conversation and dismissal survives reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "Do Not Disturb suppresses banners while retaining fictional message notifications",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional call controls preserve contact and speaker state",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional call controls preserve contact and speaker state",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "calculator handles subtraction, repeated multiplication, decimals and invalid division",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "edits a note and preserves its text after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "edits a note and preserves its text after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "reset requires confirmation and restores the initial device",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "reset requires confirmation and restores the initial device",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "language changes preserve natural Arabic and mixed content directions",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "photo viewer zoom, metadata, favorites, deletion and restore persist",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "locked files reject a wrong passcode and recheck session access after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "locked files reject a wrong passcode and recheck session access after reload",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "mail compose sends locally, stores the thread, archives and restores it",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "fictional browser supports back, forward, bookmarks and independent tabs",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "social likes, comments and saved posts persist",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "social likes, comments and saved posts persist",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "voice memos decode local audio, play, pause, seek and retain a renamed title",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "calendar creates an event using virtual time, edits it and deletes it",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "clock stopwatch pauses and timer completes inside the fictional phone",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "title": "maps zoom and saved place details persist without requesting location",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "title": "maps zoom and saved place details persist without requesting location",
+      "reason": "not completed or recorded failure in last comprehensive attempt"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "title": "reduced motion and responsive 200 percent zoom equivalent retain working controls",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "home hierarchy, independent lock keypad, wrong PIN and preserved route",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "localized settings, Arabic direction, separate Help reset and accessible cancellation",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "title": "switcher previews preserve selected chat and photo without extra media players",
+      "reason": "shell pointer focus changed in d93a3d4; verify affected keyboard and modal/navigation behavior"
+    }
+  ],
+  "limits": [
+    "Cumulative behavior evidence spans builds and does not establish one complete all-pass129 run on exact final bytes. AC106 must describe this limit or remain PARTIAL.",
+    "Browser trace completion plus runner advancement recovers individual results without manufacturing finalized Playwright JSON.",
+    "The 27 missing media requests remain blocked; supplied reference playback does not satisfy realism.",
+    "Physical Android Chrome/iPhone Safari and manual assistive-technology checks remain blocked/pending.",
+    "No Phase2, main merge or production deployment."
+  ]
+}

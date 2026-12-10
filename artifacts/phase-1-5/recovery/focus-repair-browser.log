@@ -1,0 +1,73 @@
+
+Running 30 tests using 1 worker
+
+
+[1/30] [chromium] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[2/30] [chromium] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[3/30] [chromium] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[4/30] [chromium] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[5/30] [chromium] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[6/30] [chromium] › e2e\phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route
+[7/30] [chromium] › e2e\phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[8/30] [chromium] › e2e\phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[9/30] [chromium] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+  1) [chromium] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Pause current media', exact: true })
+
+
+      145 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();
+      146 |   await expect(page.locator('.cc-track')).toContainText('English synthetic sample');
+    > 147 |   await page.getByRole('button', { name: 'Pause current media', exact: true }).click();
+          |                                                                                ^
+      148 |   await expect.poll(() => audio.evaluate(element => (element as HTMLAudioElement).paused)).toBe(true);
+      149 |   const pausedAt = await audio.evaluate(element => (element as HTMLAudioElement).currentTime);
+      150 |   await page.waitForTimeout(300);
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-supplemental.spec.ts:147:80
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\focus-repair-results\phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\recovery\focus-repair-results\phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\recovery\focus-repair-results\phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\recovery\focus-repair-results\phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[10/30] [chromium] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+
+[11/30] [firefox] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[12/30] [firefox] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[13/30] [firefox] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[14/30] [firefox] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[15/30] [firefox] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[16/30] [firefox] › e2e\phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route
+[17/30] [firefox] › e2e\phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[18/30] [firefox] › e2e\phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[19/30] [firefox] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[20/30] [firefox] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+
+[21/30] [webkit] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps
+[22/30] [webkit] › e2e\phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route
+[23/30] [webkit] › e2e\phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation
+[24/30] [webkit] › e2e\phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players
+[25/30] [webkit] › e2e\phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls
+[26/30] [webkit] › e2e\phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route
+[27/30] [webkit] › e2e\phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer
+[28/30] [webkit] › e2e\phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once
+[29/30] [webkit] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+[30/30] [webkit] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications
+  1 failed
+    [chromium] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player 
+  29 passed (3.3m)

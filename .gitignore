@@ -8,3 +8,11 @@ test-results/
 .env.*
 !.env.example
 *.tsbuildinfo
+
+# Publication excludes transient browser artifacts and machine-wide diagnostics.
+**/.playwright-artifacts-*/
+artifacts/phase-1-5/recovery/processes-initial.json
+artifacts/phase-1-5/recovery/process-summary.json
+artifacts/phase-1-5/recovery/processes-final.json
+artifacts/phase-1-5/recovery/evidence-initial.json
+Phase-1-5-Review-Package.zip

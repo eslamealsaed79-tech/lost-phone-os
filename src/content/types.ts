@@ -86,17 +86,24 @@ export interface Contact {
   favorite?: boolean;
   online?: boolean;
   note?: string;
+  avatar?: string;
+  nickname?: string;
 }
 
-export type MessageStatus = 'sending' | 'sent' | 'delivered' | 'read';
+export type MessageStatus = 'queued' | 'sending' | 'sent' | 'delivered' | 'read' | 'failed';
 
 export interface MessageAttachment {
   id: string;
-  kind: 'image' | 'audio' | 'document';
+  kind: 'image' | 'audio' | 'document' | 'video' | 'link' | 'location' | 'story';
   name: string;
   src?: string;
   sizeLabel?: string;
   durationSeconds?: number;
+  fileId?: string;
+  photoId?: string;
+  pageId?: string;
+  placeId?: string;
+  storyId?: string;
 }
 
 export interface Message {
@@ -110,6 +117,9 @@ export interface Message {
   replyToId?: string;
   reactions?: string[];
   attachments?: MessageAttachment[];
+  deletedAt?: string;
+  editedAt?: string;
+  forwardedFromId?: string;
 }
 
 export interface Conversation {
@@ -123,6 +133,7 @@ export interface Conversation {
   unreadCount?: number;
   typing?: boolean;
   predefinedReplies?: string[];
+  channel?: 'messages' | 'midan';
 }
 
 export interface PhotoAsset {
@@ -137,6 +148,12 @@ export interface PhotoAsset {
   deleted?: boolean;
   width: number;
   height: number;
+  kind?: 'photo' | 'video';
+  posterSrc?: string;
+  durationSeconds?: number;
+  placeId?: string;
+  category?: 'camera' | 'screenshot' | 'inspiration';
+  assetId?: string;
 }
 
 export interface PhotoAlbum {
@@ -164,6 +181,8 @@ export interface Note {
   locked?: boolean;
   lockedPasscode?: string;
   checklist?: ChecklistItem[];
+  deletedAt?: string;
+  attachments?: { id: string; name: string; fileId?: string; photoId?: string }[];
 }
 
 export interface NoteFolder {
@@ -175,7 +194,7 @@ export interface NoteFolder {
 export interface FileEntry {
   id: string;
   name: string;
-  kind: 'folder' | 'pdf' | 'document' | 'image' | 'text';
+  kind: 'folder' | 'pdf' | 'document' | 'image' | 'text' | 'audio' | 'video';
   parentId?: string;
   sizeLabel?: string;
   modifiedAt: string;
@@ -183,6 +202,7 @@ export interface FileEntry {
   src?: string;
   locked?: boolean;
   lockedPasscode?: string;
+  previewPages?: string[];
 }
 
 export interface EmailAttachment {
@@ -216,6 +236,9 @@ export interface BrowserPage {
   summary: string;
   body: string;
   accent: string;
+  layout?: 'transit' | 'cafe' | 'campus' | 'news' | 'shop' | 'forum';
+  sections?: { title: string; body: string; rows?: string[] }[];
+  links?: { label: string; pageId?: string; fileId?: string; placeId?: string }[];
 }
 
 export interface BrowserBookmark {
@@ -243,6 +266,9 @@ export interface SocialPost {
   liked?: boolean;
   saved?: boolean;
   comments: { id: string; authorName: string; text: string }[];
+  taggedIds?: string[];
+  archived?: boolean;
+  visibility?: 'public' | 'private';
 }
 
 export interface MapPlace {
@@ -273,6 +299,11 @@ export interface CalendarEvent {
   calendar: 'personal' | 'university' | 'work';
   color: string;
   notes?: string;
+  placeId?: string;
+  reminderMinutes?: number;
+  status?: 'scheduled' | 'cancelled';
+  previousStartsAt?: string;
+  allDay?: boolean;
 }
 
 export interface CallRecord {
@@ -281,6 +312,7 @@ export interface CallRecord {
   direction: 'incoming' | 'outgoing' | 'missed';
   startedAt: string;
   durationSeconds: number;
+  outcome?: string;
 }
 
 export interface NotificationRecord {
@@ -291,6 +323,7 @@ export interface NotificationRecord {
   createdAt: string;
   read?: boolean;
   conversationId?: string;
+  resourceId?: string;
 }
 
 export interface DeviceContentPackage {
@@ -325,6 +358,11 @@ export interface DeviceContentPackage {
   calendarEvents: CalendarEvent[];
   callHistory: CallRecord[];
   notifications: NotificationRecord[];
+  socialProfiles?: { id: string; contactId?: string; name: string; handle: string; bio: string; followingIds: string[]; private?: boolean }[];
+  socialStories?: { id: string; authorId: string; mediaSrc: string; mediaKind: 'photo' | 'video'; caption: string; createdAt: string; expiresAt: string; durationSeconds: number; viewed?: boolean; highlight?: boolean }[];
+  mapRoutes?: { id: string; fromPlaceId: string; toPlaceId: string; mode: 'walk' | 'shuttle'; durationMinutes: number; distanceKm: number; points: { x: number; y: number }[] }[];
+  mapVisits?: { id: string; placeId: string; arrivedAt: string; departedAt: string }[];
+  pendingAssets?: { id: string; kind: 'image' | 'audio' | 'video'; status: 'blocked' | 'requested'; expectedFile: string; reason: string }[];
 }
 
 export interface ContentValidationResult {
@@ -342,17 +380,219 @@ const duplicateIds = (values: { id: string }[], label: string, errors: string[])
 
 const isRecord = (value: unknown): value is Record<string, unknown> => value !== null && typeof value === 'object' && !Array.isArray(value);
 
+function validTimestamp(value: unknown): value is string {
+  if (typeof value !== 'string' || value.length > 40) return false;
+  const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d{1,9})?)?(?:Z|[+-](\d{2}):(\d{2}))$/.exec(value);
+  if (!match || !Number.isFinite(Date.parse(value))) return false;
+  const [, year, month, day, hour, minute, second, offsetHour, offsetMinute] = match;
+  const days = new Date(Date.UTC(Number(year), Number(month), 0)).getUTCDate();
+  return Number(month) >= 1 && Number(month) <= 12 && Number(day) >= 1 && Number(day) <= days
+    && Number(hour) < 24 && Number(minute) < 60 && Number(second ?? 0) < 60 && Number(offsetHour ?? 0) < 24 && Number(offsetMinute ?? 0) < 60;
+}
+
+function localAsset(value: unknown): boolean {
+  if (typeof value !== 'string' || !value || value.length > 2048) return false;
+  let path: string;
+  try { path = decodeURIComponent(value); } catch { return false; }
+  return !/^[a-z][a-z\d+.-]*:|^\/|\\/i.test(path) && ![...path].some(character => character.charCodeAt(0) < 32 || character.charCodeAt(0) === 127)
+    && !path.split(/[/?#]/).some(part => part === '.' || part === '..');
+}
+
+/** Optional Phase 1.5 data is validated as unknown before any view can consume it. */
+function validatePhase15Extensions(content: DeviceContentPackage, errors: string[], runtime: boolean): void {
+  const text = (value: unknown, label: string, max = 30000, required = true): value is string => {
+    if (value === undefined && !required) return true;
+    if (typeof value !== 'string' || value.length > max || required && !value.trim()) { errors.push(`${label} must be text of at most ${max} characters`); return false; }
+    return true;
+  };
+  const boolean = (value: unknown, label: string) => { if (value !== undefined && typeof value !== 'boolean') errors.push(`${label} must be boolean`); };
+  const color = (value: unknown, label: string) => { if (typeof value !== 'string' || !/^(?:#[\da-f]{3,4}|#[\da-f]{6}|#[\da-f]{8}|[a-z]{1,20})$/i.test(value)) errors.push(`${label} must be a color`); };
+  const body = (value: unknown, label: string, max = 30000) => {
+    if (typeof value !== 'string') errors.push(`${label} must be text`); else text(value, label, max, false);
+  };
+  const number = (value: unknown, label: string, min: number, max: number, integer = false) => {
+    if (typeof value !== 'number' || !Number.isFinite(value) || value < min || value > max || integer && !Number.isInteger(value)) errors.push(`${label} must be ${integer ? 'an integer' : 'a number'} between ${min} and ${max}`);
+  };
+  const list = (value: unknown, label: string, max = 5000): unknown[] => {
+    if (value === undefined) return [];
+    if (!Array.isArray(value) || value.length > max) { errors.push(`${label} must be an array of at most ${max} entries`); return []; }
+    return value;
+  };
+  const records = (value: unknown, label: string, max = 5000, identified = true): Record<string, unknown>[] => {
+    const values = list(value, label, max);
+    const result: Record<string, unknown>[] = [];
+    const seen = new Set<string>();
+    for (const item of values) {
+      if (!isRecord(item)) { errors.push(`${label} must contain records`); continue; }
+      if (identified && !text(item.id, `${label} id`, 256)) continue;
+      if (identified && typeof item.id === 'string') {
+        if (seen.has(item.id)) errors.push(`${label} contains duplicate id: ${item.id}`);
+        seen.add(item.id);
+      }
+      result.push(item);
+    }
+    return result;
+  };
+  const asset = (value: unknown, label: string, required = false) => { if ((required || value !== undefined) && !localAsset(value)) errors.push(`${label} must use a local relative asset path`); };
+  const date = (value: unknown, label: string) => { if (!validTimestamp(value)) errors.push(`${label} must be a valid timestamp with timezone`); };
+  const past = (value: unknown, label: string) => { date(value, label); if (!runtime && typeof value === 'string' && Date.parse(value) > Date.parse(content.system.startedAt)) errors.push(`${label} occurs after the initial device clock`); };
+  const ref = (value: unknown, label: string, ids: ReadonlySet<string>, required = false) => {
+    if (value === undefined && !required) return;
+    if (typeof value !== 'string' || !ids.has(value)) errors.push(`${label} references missing resource: ${typeof value === 'string' ? value.slice(0, 256) : typeof value}`);
+  };
+  const refs = (value: unknown, label: string, ids: ReadonlySet<string>, required = false) => {
+    if (value === undefined && required) errors.push(`${label} must be an array of ids`);
+    const values = list(value, label); const seen = new Set<string>();
+    for (const item of values) {
+      ref(item, label, ids, true);
+      if (typeof item === 'string') { if (seen.has(item)) errors.push(`${label} contains duplicate reference: ${item}`); seen.add(item); }
+    }
+  };
+  const contacts = new Set([content.owner.id, ...content.contacts.map(item => item.id)]);
+  const files = new Set(content.files.map(item => item.id));
+  const photos = new Set(content.photos.map(item => item.id));
+  const places = new Set(content.mapPlaces.map(item => item.id));
+  const pages = new Set(content.browserPages.map(item => item.id));
+  const messages = new Set(content.messages.map(item => item.id));
+  const profiles = records(content.socialProfiles, 'socialProfiles');
+  const profileIds = new Set(profiles.flatMap(item => typeof item.id === 'string' ? [item.id] : []));
+  const socialIds = profileIds.size ? profileIds : contacts;
+  const handles = new Set<string>();
+  for (const profile of profiles) {
+    text(profile.name, `Profile ${profile.id} name`, 200); body(profile.bio, `Profile ${profile.id} bio`, 10000);
+    if (text(profile.handle, `Profile ${profile.id} handle`, 100)) {
+      const handle = profile.handle.toLowerCase(); if (handles.has(handle)) errors.push(`socialProfiles contains duplicate handle: ${handle}`); handles.add(handle);
+    }
+    ref(profile.contactId, `Profile ${profile.id} contact`, contacts); refs(profile.followingIds, `Profile ${profile.id} following`, profileIds, true); boolean(profile.private, `Profile ${profile.id} private`);
+  }
+  const stories = records(content.socialStories, 'socialStories');
+  const storyIds = new Set(stories.flatMap(item => typeof item.id === 'string' ? [item.id] : []));
+  for (const story of stories) {
+    ref(story.authorId, `Story ${story.id} author`, socialIds, true); asset(story.mediaSrc, `Story ${story.id} media`, true);
+    if (typeof story.mediaKind !== 'string' || !['photo', 'video'].includes(story.mediaKind)) errors.push(`Story ${story.id} has invalid media kind`);
+    body(story.caption, `Story ${story.id} caption`); past(story.createdAt, `Story ${story.id} creation`); date(story.expiresAt, `Story ${story.id} expiry`);
+    if (typeof story.createdAt === 'string' && typeof story.expiresAt === 'string' && Date.parse(story.expiresAt) <= Date.parse(story.createdAt)) errors.push(`Story ${story.id} expires before creation`);
+    number(story.durationSeconds, `Story ${story.id} duration`, .01, 3600); boolean(story.viewed, `Story ${story.id} viewed`); boolean(story.highlight, `Story ${story.id} highlight`);
+  }
+  for (const post of content.socialPosts) {
+    past(post.createdAt, `Post ${post.id} creation`); number(post.likes, `Post ${post.id} likes`, 0, 1e9, true);
+    for (const key of ['liked', 'saved', 'archived'] as const) boolean(post[key], `Post ${post.id} ${key}`);
+    if (post.visibility !== undefined && !['public', 'private'].includes(post.visibility)) errors.push(`Post ${post.id} has invalid visibility`);
+    refs(post.taggedIds, `Post ${post.id} tags`, socialIds);
+    for (const comment of records(post.comments, `Post ${post.id} comments`, 5000)) { text(comment.authorName, `Comment ${comment.id} author`, 200); text(comment.text, `Comment ${comment.id} text`); }
+  }
+  const point = (value: unknown, label: string): value is { x: number; y: number } => {
+    if (!isRecord(value)) { errors.push(`${label} must be a point`); return false; }
+    number(value.x, `${label} x`, 0, 100); number(value.y, `${label} y`, 0, 100);
+    return typeof value.x === 'number' && typeof value.y === 'number' && Number.isFinite(value.x) && Number.isFinite(value.y);
+  };
+  for (const place of content.mapPlaces) { point(place, `Place ${place.id}`); boolean(place.favorite, `Place ${place.id} favorite`); }
+  for (const route of records(content.mapRoutes, 'mapRoutes')) {
+    ref(route.fromPlaceId, `Route ${route.id} origin`, places, true); ref(route.toPlaceId, `Route ${route.id} destination`, places, true);
+    if (typeof route.mode !== 'string' || !['walk', 'shuttle'].includes(route.mode)) errors.push(`Route ${route.id} has invalid mode`);
+    number(route.durationMinutes, `Route ${route.id} duration`, .01, 525600); number(route.distanceKm, `Route ${route.id} distance`, .001, 100000);
+    const points = list(route.points, `Route ${route.id} points`, 10000);
+    if (points.length < 2) errors.push(`Route ${route.id} needs at least two points`);
+    points.forEach((item, index) => point(item, `Route ${route.id} point ${index}`));
+    for (const [id, index] of [[route.fromPlaceId, 0], [route.toPlaceId, points.length - 1]] as const) {
+      const endpoint = content.mapPlaces.find(item => item.id === id); const p = points[index];
+      if (endpoint && isRecord(p) && (Math.abs(Number(p.x) - endpoint.x) > .001 || Math.abs(Number(p.y) - endpoint.y) > .001)) errors.push(`Route ${route.id} endpoint does not match its place`);
+    }
+  }
+  for (const visit of records(content.mapVisits, 'mapVisits')) {
+    ref(visit.placeId, `Visit ${visit.id} place`, places, true); past(visit.arrivedAt, `Visit ${visit.id} arrival`); past(visit.departedAt, `Visit ${visit.id} departure`);
+    if (typeof visit.arrivedAt === 'string' && typeof visit.departedAt === 'string' && Date.parse(visit.departedAt) <= Date.parse(visit.arrivedAt)) errors.push(`Visit ${visit.id} departs before arrival`);
+  }
+  for (const page of content.browserPages) {
+    text(page.url, `Page ${page.id} URL`, 2048); text(page.host, `Page ${page.id} host`, 253);
+    color(page.accent, `Page ${page.id} accent`);
+    try {
+      const url = new URL(/^[a-z][a-z\d+.-]*:/i.test(page.url) ? page.url : `https://${page.url}`);
+      if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password || url.port || url.hostname.toLowerCase() !== page.host.toLowerCase()
+        || !/\.(?:example|test|invalid|local)$|^example\.(?:com|org|net)$/i.test(url.hostname) || /^\//.test(page.url) || /\\/.test(page.url)
+        || [...page.url].some(character => character.charCodeAt(0) <= 32 || character.charCodeAt(0) === 127)) throw new Error('unsafe');
+    } catch { errors.push(`Page ${page.id} needs a local fictional URL and matching host`); }
+    if (page.layout !== undefined && !['transit', 'cafe', 'campus', 'news', 'shop', 'forum'].includes(page.layout)) errors.push(`Page ${page.id} has invalid layout`);
+    for (const section of records(page.sections, `Page ${page.id} sections`, 100, false)) {
+      text(section.title, `Page ${page.id} section title`, 500); body(section.body, `Page ${page.id} section body`, 100000);
+      list(section.rows, `Page ${page.id} rows`, 500).forEach(row => text(row, `Page ${page.id} row`, 10000));
+    }
+    for (const link of records(page.links, `Page ${page.id} links`, 500, false)) {
+      text(link.label, `Page ${page.id} link label`, 500);
+      ref(link.pageId, `Page ${page.id} link page`, pages); ref(link.fileId, `Page ${page.id} link file`, files); ref(link.placeId, `Page ${page.id} link place`, places);
+      if ([link.pageId, link.fileId, link.placeId].filter(value => value !== undefined).length !== 1) errors.push(`Page ${page.id} link needs exactly one registered target`);
+    }
+  }
+  for (const message of content.messages) {
+    text(message.text, `Message ${message.id} text`, 100000, false); text(message.textAr, `Message ${message.id} Arabic text`, 100000, false);
+    ref(message.forwardedFromId, `Message ${message.id} forward`, messages);
+    if (message.editedAt !== undefined) date(message.editedAt, `Message ${message.id} edit`);
+    if (message.deletedAt !== undefined) date(message.deletedAt, `Message ${message.id} deletion`);
+    list(message.reactions, `Message ${message.id} reactions`, 100).forEach(value => text(value, `Message ${message.id} reaction`, 100));
+    for (const attachment of records(message.attachments, `Message ${message.id} attachments`, 100)) {
+      text(attachment.name, `Attachment ${attachment.id} name`, 1000); asset(attachment.src, `Attachment ${attachment.id}`);
+      text(attachment.sizeLabel, `Attachment ${attachment.id} size`, 100, false);
+      if (typeof attachment.kind !== 'string' || !['image', 'audio', 'document', 'video', 'link', 'location', 'story'].includes(attachment.kind)) errors.push(`Attachment ${attachment.id} has invalid kind`);
+      ref(attachment.fileId, `Attachment ${attachment.id} file`, files); ref(attachment.photoId, `Attachment ${attachment.id} photo`, photos);
+      ref(attachment.pageId, `Attachment ${attachment.id} page`, pages, attachment.kind === 'link'); ref(attachment.placeId, `Attachment ${attachment.id} place`, places, attachment.kind === 'location'); ref(attachment.storyId, `Attachment ${attachment.id} story`, storyIds, attachment.kind === 'story');
+      if (attachment.durationSeconds !== undefined) number(attachment.durationSeconds, `Attachment ${attachment.id} duration`, .001, 86400);
+      const referenced = attachment.fileId !== undefined ? content.files.find(item => item.id === attachment.fileId)
+        : attachment.photoId !== undefined ? content.photos.find(item => item.id === attachment.photoId) : undefined;
+      if (attachment.src !== undefined && referenced?.src !== undefined && attachment.src !== referenced.src) errors.push(`Attachment ${attachment.id} source does not match its resource`);
+    }
+  }
+  for (const conversation of content.conversations) {
+    if (conversation.channel !== undefined && !['messages', 'midan'].includes(conversation.channel)) errors.push(`Conversation ${conversation.id} has invalid channel`);
+    for (const key of ['muted', 'pinned', 'typing'] as const) boolean(conversation[key], `Conversation ${conversation.id} ${key}`);
+  }
+  for (const email of content.emails) {
+    boolean(email.unread, `Email ${email.id} unread`);
+    for (const attachment of records(email.attachments, `Email ${email.id} attachments`, 100)) {
+      text(attachment.name, `Email attachment ${attachment.id} name`, 1000); body(attachment.sizeLabel, `Email attachment ${attachment.id} size`, 100); asset(attachment.src, `Email attachment ${attachment.id}`);
+      if (typeof attachment.kind !== 'string' || !['pdf', 'image', 'document'].includes(attachment.kind)) errors.push(`Email attachment ${attachment.id} has invalid kind`);
+      if (typeof attachment.id === 'string' && attachment.id.startsWith('file:')) {
+        const id = attachment.id.slice(5); ref(id, `Email attachment ${attachment.id} file`, files, true);
+        const file = content.files.find(item => item.id === id);
+        if (attachment.src !== undefined && file?.src !== undefined && attachment.src !== file.src) errors.push(`Email attachment ${attachment.id} source does not match its resource`);
+      }
+    }
+  }
+  for (const note of content.notes) for (const attachment of records(note.attachments, `Note ${note.id} attachments`, 100)) {
+    text(attachment.name, `Note attachment ${attachment.id} name`, 1000); ref(attachment.fileId, `Note attachment ${attachment.id} file`, files); ref(attachment.photoId, `Note attachment ${attachment.id} photo`, photos);
+    if ([attachment.fileId, attachment.photoId].filter(value => value !== undefined).length !== 1) errors.push(`Note attachment ${attachment.id} needs exactly one target`);
+  }
+  for (const file of content.files) list(file.previewPages, `File ${file.id} preview pages`, 500).forEach(src => asset(src, `File ${file.id} preview page`, true));
+  for (const photo of content.photos) {
+    ref(photo.placeId, `Photo ${photo.id} place`, places); number(photo.width, `Photo ${photo.id} width`, 1, 200000, true); number(photo.height, `Photo ${photo.id} height`, 1, 200000, true);
+    if (photo.category !== undefined && !['camera', 'screenshot', 'inspiration'].includes(photo.category)) errors.push(`Photo ${photo.id} has invalid category`);
+  }
+  for (const event of content.calendarEvents) {
+    ref(event.placeId, `Event ${event.id} place`, places); boolean(event.allDay, `Event ${event.id} allDay`);
+    text(event.location, `Event ${event.id} location`, 1000, false); text(event.notes, `Event ${event.id} notes`, 30000, false); color(event.color, `Event ${event.id} color`);
+    if (event.status !== undefined && !['scheduled', 'cancelled'].includes(event.status)) errors.push(`Event ${event.id} has invalid status`);
+    if (!['personal', 'university', 'work'].includes(event.calendar)) errors.push(`Event ${event.id} has invalid calendar`);
+    if (event.previousStartsAt !== undefined) date(event.previousStartsAt, `Event ${event.id} previous start`);
+    if (event.reminderMinutes !== undefined) number(event.reminderMinutes, `Event ${event.id} reminder`, 0, 525600, true);
+  }
+  for (const pending of records(content.pendingAssets, 'pendingAssets')) {
+    if (typeof pending.kind !== 'string' || !['image', 'audio', 'video'].includes(pending.kind) || typeof pending.status !== 'string' || !['blocked', 'requested'].includes(pending.status)) errors.push(`Pending asset ${pending.id} has invalid kind/status`);
+    asset(pending.expectedFile, `Pending asset ${pending.id} expected file`, true); text(pending.reason, `Pending asset ${pending.id} reason`, 10000);
+    if (pending.src !== undefined || pending.file !== undefined) errors.push(`Pending asset ${pending.id} cannot expose a runtime source`);
+  }
+  asset(content.owner.avatar, 'Owner avatar'); content.contacts.forEach(contact => asset(contact.avatar, `Contact ${contact.id} avatar`));
+}
+
 /** Validate an untrusted JSON package and its cross-app references before mounting it. */
 export function validateContentPackage(input: unknown, options: { runtime?: boolean } = {}): ContentValidationResult {
   const errors: string[] = [];
   const result = () => ({ valid: errors.length === 0, errors });
   if (!isRecord(input)) return { valid: false, errors: ['Content package must be an object'] };
   if (input.schemaVersion !== 1) errors.push('Unsupported content schema version');
-  if (typeof input.id !== 'string' || !input.id.trim()) errors.push('Content package needs a stable id');
+  if (typeof input.id !== 'string' || !input.id.trim() || input.id.length > 256) errors.push('Content package needs a stable id');
   const sections = ['apps', 'contacts', 'conversations', 'messages', 'photos', 'albums', 'notes', 'noteFolders', 'files', 'emails', 'browserPages', 'browserBookmarks', 'browserHistory', 'socialPosts', 'mapPlaces', 'voiceMemos', 'calendarEvents', 'callHistory', 'notifications'] as const;
   for (const section of sections) {
     const records = input[section];
-    if (!Array.isArray(records) || records.some(value => !isRecord(value) || typeof value.id !== 'string' || !value.id.trim())) errors.push(`${section} must contain records with stable ids`);
+    if (!Array.isArray(records) || records.length > 50000 || records.some(value => !isRecord(value) || typeof value.id !== 'string' || !value.id.trim() || value.id.length > 256)) errors.push(`${section} must contain at most 50000 records with stable ids`);
   }
   for (const section of ['owner', 'system', 'appearance', 'settings', 'homeScreen']) {
     if (!isRecord(input[section])) errors.push(`${section} must be an object`);
@@ -384,10 +624,10 @@ export function validateContentPackage(input: unknown, options: { runtime?: bool
     if (!Array.isArray(value) || value.some(id => typeof id !== 'string')) { errors.push(`${label} must be an array of ids`); return []; }
     return value;
   };
-  const date = (value: unknown, label: string) => { if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T/.test(value) || !Number.isFinite(Date.parse(value))) errors.push(`${label} must be a valid timestamp`); };
+  const date = (value: unknown, label: string) => { if (!validTimestamp(value)) errors.push(`${label} must be a valid timestamp`); };
   const asset = (value: unknown, label: string) => {
     if (value === undefined) return;
-    if (typeof value !== 'string' || !value || /^(?:[a-z]+:|\/|\\)/i.test(value) || value.split(/[\\/]/).includes('..')) errors.push(`${label} must use a local relative asset path`);
+    if (!localAsset(value)) errors.push(`${label} must use a local relative asset path`);
   };
   if (typeof content.owner.id !== 'string' || !content.owner.id) errors.push('Owner needs a stable id');
   date(content.system.startedAt, 'System start');
@@ -431,7 +671,7 @@ export function validateContentPackage(input: unknown, options: { runtime?: bool
     });
   });
   content.messages.forEach((message) => {
-    if (!['sending', 'sent', 'delivered', 'read'].includes(message.status)) errors.push(`Message ${message.id} has an invalid status`);
+    if (!['queued', 'sending', 'sent', 'delivered', 'read', 'failed'].includes(message.status)) errors.push(`Message ${message.id} has an invalid status`);
     if (!conversationIds.has(message.conversationId)) errors.push(`Message ${message.id} references missing conversation: ${message.conversationId}`);
     if (!contactIds.has(message.senderId) && message.senderId !== content.owner.id) errors.push(`Message ${message.id} references missing sender: ${message.senderId}`);
     const conversation = content.conversations.find(item => item.id === message.conversationId);
@@ -448,6 +688,9 @@ export function validateContentPackage(input: unknown, options: { runtime?: bool
   const albumIds = new Set(content.albums.map(album => album.id));
   content.photos.forEach(photo => {
     asset(photo.src, `Photo ${photo.id}`); date(photo.capturedAt, `Photo ${photo.id}`);
+    asset(photo.posterSrc, `Poster ${photo.id}`);
+    if (photo.kind !== undefined && !['photo', 'video'].includes(photo.kind)) errors.push(`Photo ${photo.id} has an invalid media kind`);
+    if (photo.kind === 'video' && !(Number.isFinite(photo.durationSeconds) && photo.durationSeconds! > 0)) errors.push(`Video ${photo.id} needs a measured duration`);
     if (!(photo.width > 0 && photo.height > 0)) errors.push(`Photo ${photo.id} needs positive dimensions`);
     references(photo.albumIds, `Photo ${photo.id} albums`).forEach(id => { if (!albumIds.has(id)) errors.push(`Photo ${photo.id} references missing album: ${id}`); });
   });
@@ -460,7 +703,7 @@ export function validateContentPackage(input: unknown, options: { runtime?: bool
   });
   const fileMap = new Map(content.files.map(file => [file.id, file]));
   content.files.forEach(file => {
-    if (!['folder', 'pdf', 'document', 'image', 'text'].includes(file.kind)) errors.push(`File ${file.id} has an invalid kind`);
+    if (!['folder', 'pdf', 'document', 'image', 'text', 'audio', 'video'].includes(file.kind)) errors.push(`File ${file.id} has an invalid kind`);
     if (file.parentId && fileMap.get(file.parentId)?.kind !== 'folder') errors.push(`File ${file.id} references missing parent folder: ${file.parentId}`);
     const visited = new Set([file.id]);
     let parentId = file.parentId;
@@ -486,5 +729,6 @@ export function validateContentPackage(input: unknown, options: { runtime?: bool
     if (!appIds.has(notification.appId)) errors.push(`Notification ${notification.id} references missing app: ${notification.appId}`);
     if (notification.conversationId && !conversationIds.has(notification.conversationId)) errors.push(`Notification ${notification.id} references missing conversation: ${notification.conversationId}`);
   });
+  validatePhase15Extensions(content, errors, !!options.runtime);
   return result();
 }

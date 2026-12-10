@@ -1,14 +1,9 @@
 import type { FileEntry } from '../content';
+import { fileAccessPath } from './access';
 
 /** The outermost locked ancestor gates every entry path, including search/recents. */
-export function lockedFileGate(files: FileEntry[], fileId: string): FileEntry | undefined {
-  const path: FileEntry[] = [];
-  const seen = new Set<string>();
-  let entry = files.find(file => file.id === fileId);
-  while (entry && !seen.has(entry.id)) {
-    seen.add(entry.id);
-    path.unshift(entry);
-    entry = files.find(file => file.id === entry?.parentId);
-  }
-  return path.find(file => file.locked);
+export function lockedFileGate(files: FileEntry[], fileId: string, unlockedFileIds: readonly string[] = []): FileEntry | undefined {
+  // Compatibility helper answers which lock to prompt, not whether an ID is valid.
+  // New entry points must use accessDecision/canView, which deny missing/corrupt paths.
+  return fileAccessPath(files, fileId)?.find(file => file.locked && !unlockedFileIds.includes(file.id));
 }

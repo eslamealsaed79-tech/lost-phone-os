@@ -1,0 +1,27 @@
+{
+  "label": "media-confirmation",
+  "startedAt": "2026-12-10T21:18:11.060Z",
+  "limitMs": 120000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "phase15-supplemental.spec.ts",
+    "--grep",
+    "AC-041",
+    "--project=chromium",
+    "--workers=1",
+    "--retries=0",
+    "--global-timeout=90000",
+    "--trace=on",
+    "--reporter=line,json",
+    "--output",
+    "artifacts/phase-1-5/recovery/media-confirmation-results"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 7860,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-10T21:18:19.845Z",
+  "elapsedMs": 8785
+}

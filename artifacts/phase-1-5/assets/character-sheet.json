@@ -1,0 +1,89 @@
+[
+  {
+    "id": "maya",
+    "pronouns": "she/her",
+    "nameVariants": [
+      "Maya Hassan",
+      "مايا",
+      "ميرو"
+    ],
+    "role": "Owner, adult media student and part-time designer",
+    "voice": "Short casual Egyptian, English project terms, practical with work and warm with family",
+    "hours": "08:00–23:30",
+    "identityId": "char-maya-v1",
+    "portraitStatus": "blocked",
+    "voiceStatus": "blocked"
+  },
+  {
+    "id": "sara",
+    "pronouns": "she/her",
+    "nameVariants": [
+      "Sara Hassan",
+      "سارة"
+    ],
+    "role": "Close friend",
+    "voice": "Energetic double texting, يا بنتي, occasional emoji without every message being a joke",
+    "hours": "09:00–23:30",
+    "identityId": "char-sara-v1",
+    "portraitStatus": "blocked",
+    "voiceStatus": "blocked"
+  },
+  {
+    "id": "mama",
+    "pronouns": "she/her",
+    "nameVariants": [
+      "Mama",
+      "ماما"
+    ],
+    "role": "Mother, adult age51",
+    "voice": "Caring practical Egyptian, limited English, short calls",
+    "hours": "07:00–22:00",
+    "voiceStatus": "blocked"
+  },
+  {
+    "id": "omar",
+    "pronouns": "he/him",
+    "nameVariants": [
+      "Omar Khaled",
+      "عمر"
+    ],
+    "role": "Classmate, project partner",
+    "voice": "Concise logistical Egyptian, exact room/times, no romantic tone",
+    "hours": "08:00–21:30; unavailable morning section",
+    "voiceStatus": "blocked"
+  },
+  {
+    "id": "kareem",
+    "pronouns": "he/him",
+    "nameVariants": [
+      "Kareem Mostafa",
+      "كريم"
+    ],
+    "role": "Work coordinator, adult age29",
+    "voice": "Human professional English, occasional Egyptian Arabic, no repeated canned praise",
+    "hours": "10:00–18:00",
+    "voiceStatus": "blocked"
+  },
+  {
+    "id": "laila",
+    "pronouns": "she/her",
+    "nameVariants": [
+      "Laila Magdy",
+      "ليلى"
+    ],
+    "role": "Book-loving friend, independent Midan account/DM",
+    "voice": "Longer gaps, practical details and dry humor",
+    "hours": "10:00–22:30"
+  },
+  {
+    "id": "nada",
+    "pronouns": "she/her",
+    "nameVariants": [
+      "Nada Samir",
+      "ندى"
+    ],
+    "role": "Friend who bakes and experiments with photos",
+    "voice": "Quick self-deprecating Egyptian, informal online captions",
+    "hours": "11:00–23:00"
+  }
+]

@@ -1,0 +1,335 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\Desktop\\Game\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "e2e/phase15-accessibility.spec.ts",
+      "--project=chromium",
+      "--reporter=list,json",
+      "--output=artifacts/phase-1-5/tests/accessibility-chromium"
+    ],
+    "configFile": "C:\\Users\\eslam\\Desktop\\Game\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/Desktop/Game/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/accessibility-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/accessibility-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/tests/accessibility-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "phase15-accessibility.spec.ts",
+      "file": "phase15-accessibility.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 42176,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts",
+                        "column": 17,
+                        "line": 39
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Open Control Center', exact: true })\u001b[22m\n\n\n  37 |   await expect(page.locator('.app-notes')).toHaveAttribute('inert', '');\n  38 |   const trigger = page.getByRole('button', { name: 'Open Control Center', exact: true });\n> 39 |   await trigger.click();\n     |                 ^\n  40 |   const dialog = page.getByRole('dialog', { name: 'Control Center', exact: true });\n  41 |   const controls = dialog.locator('button:visible:not(:disabled),input:visible:not(:disabled)');\n  42 |   await expect(controls.first()).toBeFocused();\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts:39:17"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:11:19.815Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fe902f86503d99b8bcb6-06f3f9111a5dc9dafd8d",
+          "file": "phase15-accessibility.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "dark incoming messages, recording titles and mail body meet normal text contrast",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:12:11.513Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe902f86503d99b8bcb6-481751198a87a89a397a",
+          "file": "phase15-accessibility.spec.ts",
+          "line": 56,
+          "column": 1
+        },
+        {
+          "title": "reduced motion and responsive 200 percent zoom equivalent retain working controls",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13827,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Help and game controls', exact: true })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Help and game controls', exact: true }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Help and game controls', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Help and game controls', exact: true })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Help and game controls', exact: true }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Help and game controls', exact: true })\u001b[22m\n\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts:85:91",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts",
+                      "column": 91,
+                      "line": 85
+                    },
+                    "snippet": " \u001b[90m 83 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.app-calculator .calc-display b'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'56'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Help and game controls'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 85 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'dialog'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Help and game controls'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 86 |\u001b[39m   expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.help-overlay'\u001b[39m)\u001b[33m.\u001b[39mevaluate(element \u001b[33m=>\u001b[39m getComputedStyle(element)\u001b[33m.\u001b[39manimationName))\u001b[33m.\u001b[39mtoBe(\u001b[32m'none'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth \u001b[33m>\u001b[39m innerWidth \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 88 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts",
+                        "column": 91,
+                        "line": 85
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Help and game controls', exact: true })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Help and game controls', exact: true }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Help and game controls', exact: true })\u001b[22m\n\n\n  83 |   await expect(page.locator('.app-calculator .calc-display b')).toHaveText('56');\n  84 |   await page.getByRole('button', { name: 'Help and game controls', exact: true }).click();\n> 85 |   await expect(page.getByRole('dialog', { name: 'Help and game controls', exact: true })).toBeVisible();\n     |                                                                                           ^\n  86 |   expect(await page.locator('.help-overlay').evaluate(element => getComputedStyle(element).animationName)).toBe('none');\n  87 |   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)).toBe(false);\n  88 | });\n    at C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts:85:91"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T20:12:23.785Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-redu-5705b-ent-retain-working-controls-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-redu-5705b-ent-retain-working-controls-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\tests\\accessibility-chromium\\phase15-accessibility-redu-5705b-ent-retain-working-controls-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\Desktop\\Game\\e2e\\phase15-accessibility.spec.ts",
+                    "column": 91,
+                    "line": 85
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fe902f86503d99b8bcb6-2cbc026ed1592f53427c",
+          "file": "phase15-accessibility.spec.ts",
+          "line": 71,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T20:11:15.447Z",
+    "duration": 84054.13900000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

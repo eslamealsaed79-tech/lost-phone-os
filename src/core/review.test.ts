@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { demoContent } from '../content';
+import { enhanceDemoContent } from '../content/phase-1-5-fixture';
 import type { AppId, FileEntry } from '../content';
 import { lockedFileGate } from './file-access';
 
@@ -75,7 +76,7 @@ describe('runtime persistence regressions', () => {
     const { useDevice } = await import('./device');
     expect(useDevice.getState().current).toBeNull();
     expect(useDevice.getState().settings.theme).toBe('light');
-    expect(useDevice.getState().notifications).toEqual(demoContent.notifications);
+    expect(useDevice.getState().notifications).toEqual(enhanceDemoContent(demoContent).notifications);
   });
 
   it('rejects a foreground app absent from recents instead of restoring a blank workspace', async () => {

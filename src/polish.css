@@ -1180,3 +1180,5 @@ button:disabled {
     scroll-behavior: auto !important;
   }
 }
+.storage-notice { position: absolute; inset: 52px 12px auto; z-index: 150; background: var(--surface, #fff); color: var(--text, #17191e); padding: 16px; border: 2px solid #b66b13; border-radius: 14px; box-shadow: 0 8px 32px #0005; font-size: 15px; }
+.storage-notice button { display: block; min-height: 44px; padding: 10px; text-align: start; color: #1768c5; }

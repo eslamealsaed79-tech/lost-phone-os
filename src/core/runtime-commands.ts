@@ -1,93 +1,54 @@
-import type {
-  CalendarEvent,
-  DeviceContentPackage,
-  FileEntry,
-  Message,
-  NotificationRecord,
-} from "../content";
-import { useDevice } from "./device";
-import { deviceEvents } from "./events";
-import { playAudio } from "./media";
+import type { CalendarEvent, DeviceContentPackage, FileEntry, Message, NotificationRecord } from '../content';
+import { runtimeTransaction, useDevice, validNotification } from './device';
+import { playAudio } from './media';
 
-/** Live command boundary. No React component is required to invoke these commands. */
+export interface CommandContext { commandId?: string; sessionId?: string; packageId?: string; epoch?: number }
+/** Compatibility boundary. All adapters now use the same live transaction/journal. */
 export const deviceCommands = {
-  deliverMessage(message: Message, notification?: NotificationRecord) {
+  deliverMessage(message: Message, notification?: NotificationRecord, context: CommandContext = {}): boolean {
     const s = useDevice.getState();
-    if (
-      !s.content.conversations.some((c) => c.id === message.conversationId) ||
-      s.content.messages.some((m) => m.id === message.id)
-    )
-      return false;
-    const reading =
-      !s.locked &&
-      s.current === "messages" &&
-      s.appState.messages?.selected === message.conversationId;
-    s.mutateContent((c) => {
-      c.messages.push(reading ? { ...message, status: "read" } : message);
-      const conversation = c.conversations.find(
-        (c) => c.id === message.conversationId,
-      )!;
+    const thread = s.content.conversations.find(c => c.id === message?.conversationId);
+    if (!thread || !message || typeof message.id !== 'string' || !message.id || !thread.participantIds.includes(message.senderId) || s.content.messages.some(m => m.id === message.id) || !Number.isFinite(Date.parse(message.createdAt)) || !['queued', 'sending', 'sent', 'delivered', 'read', 'failed'].includes(message.status) || (notification && !validNotification(notification, s))) return false;
+    const incoming = message.senderId !== s.content.owner.id;
+    // Receipt never proves visibility. Only the mounted visible-message observer reads it.
+    const ok = runtimeTransaction({ ...context, commandId: context.commandId ?? 'deliver:' + message.id, kind: 'DELIVER_MESSAGE', update(d) {
+      if (d.content.messages.some(m => m.id === message.id)) return false;
+      const conversation = d.content.conversations.find(c => c.id === message.conversationId);
+      if (!conversation || !conversation.participantIds.includes(message.senderId)) return false;
+      d.content.messages.push({ ...message, status: incoming && message.status === 'read' ? 'delivered' : message.status });
       conversation.messageIds.push(message.id);
-      conversation.unreadCount = reading
-        ? 0
-        : (conversation.unreadCount ?? 0) + 1;
-    });
-    if (notification && !reading) s.notify(notification);
-    if (reading)
-      deviceEvents.emit({
-        type: "MESSAGE_READ",
-        conversationId: message.conversationId,
-        messageId: message.id,
-        at: s.now,
-      });
-    return true;
+      conversation.unreadCount = d.content.messages.filter(m => m.conversationId === conversation.id && m.senderId !== d.content.owner.id && m.status !== 'read').length;
+      if (notification && !d.notifications.some(n => n.id === notification.id)) d.notifications.unshift(notification);
+    }, events: [{ type: incoming ? 'MESSAGE_DELIVERED' : 'MESSAGE_SENT', conversationId: message.conversationId, messageId: message.id, at: s.now }] });
+    if (ok && notification && !s.locked && !s.settings.doNotDisturb && !(s.current === 'messages' && s.appState.messages?.selected === message.conversationId)) useDevice.setState({ banner: notification });
+    return ok;
   },
-  createNotification(record: NotificationRecord) {
-    useDevice.getState().notify(record);
-  },
-  initiateIncomingCall(contactId: string) {
-    useDevice.getState().startCall(contactId, undefined, true);
-  },
-  unlockContent(id: string) {
+  createNotification(record: NotificationRecord): void { useDevice.getState().notify(record); },
+  initiateIncomingCall(contactId: string): void { useDevice.getState().startCall(contactId, undefined, true); },
+  unlockContent(id: string, context: CommandContext = {}): boolean {
     const s = useDevice.getState();
-    if (!s.content.files.some((f) => f.id === id)) return false;
-    s.mutateContent((c) => {
-      c.files.find((f) => f.id === id)!.locked = false;
-    });
-    deviceEvents.emit({ type: "FILE_UNLOCKED", fileId: id, at: s.now });
-    return true;
+    if (!s.content.files.some(f => f.id === id && f.locked)) return false;
+    return runtimeTransaction({ ...context, kind: 'UNLOCK_FILE', update(d) { const file = d.content.files.find(f => f.id === id); if (!file || !file.locked) return false; file.locked = false; }, events: [{ type: 'FILE_UNLOCKED', fileId: id, at: s.now }, { type: 'ACCESS_GRANTED', resourceId: id, at: s.now }] });
   },
-  addFile(file: FileEntry) {
-    const s = useDevice.getState();
-    if (!s.content.files.some((f) => f.id === file.id))
-      s.mutateContent((c) => c.files.push(file));
+  addFile(file: FileEntry, context: CommandContext = {}): boolean {
+    if (!file || useDevice.getState().content.files.some(f => f.id === file.id)) return false;
+    return runtimeTransaction({ ...context, commandId: context.commandId ?? 'file:' + file.id, kind: 'ADD_FILE', update(d) { d.content.files.push(file); } });
   },
-  addCalendarEvent(event: CalendarEvent) {
-    const s = useDevice.getState();
-    if (!s.content.calendarEvents.some((e) => e.id === event.id))
-      s.mutateContent((c) => c.calendarEvents.push(event));
+  addCalendarEvent(event: CalendarEvent, context: CommandContext = {}): boolean {
+    if (!event || useDevice.getState().content.calendarEvents.some(e => e.id === event.id)) return false;
+    return runtimeTransaction({ ...context, commandId: context.commandId ?? 'calendar:' + event.id, kind: 'ADD_CALENDAR_EVENT', update(d) { d.content.calendarEvents.push(event); } });
   },
-  updateContactAvailability(contactId: string, online: boolean) {
-    useDevice.getState().mutateContent((c) => {
-      const contact = c.contacts.find((c) => c.id === contactId);
-      if (contact) contact.online = online;
-    });
+  updateContactAvailability(contactId: string, online: boolean): boolean {
+    if (typeof online !== 'boolean') return false;
+    return runtimeTransaction({ kind: 'CONTACT_AVAILABILITY', update(d) { const contact = d.content.contacts.find(c => c.id === contactId); if (!contact) return false; contact.online = online; } });
   },
-  updateVirtualTime(iso: string) {
-    useDevice.getState().setNow(iso);
-  },
-  modifyContent(update: (content: DeviceContentPackage) => void) {
-    useDevice.getState().mutateContent(update);
-  },
-  loadPackage(content: DeviceContentPackage) {
-    useDevice.getState().loadPackage(content);
-  },
-  playAudio(id: string) {
-    const s = useDevice.getState();
-    const memo = s.content.voiceMemos.find((m) => m.id === id);
-    if (memo?.src) {
-      playAudio(id, memo.src);
-      deviceEvents.emit({ type: "AUDIO_PLAYED", audioId: id, at: s.now });
-    }
+  updateVirtualTime(iso: string): void { useDevice.getState().setNow(iso); },
+  modifyContent(update: (content: DeviceContentPackage) => void): boolean { return useDevice.getState().mutateContent(update); },
+  loadPackage(content: DeviceContentPackage): void { useDevice.getState().loadPackage(content); },
+  async playAudio(id: string): Promise<boolean> {
+    const s = useDevice.getState(); const memo = s.content.voiceMemos.find(m => m.id === id);
+    if (!memo?.src) return false;
+    // The media coordinator reports actual started/completed/failed events.
+    return playAudio(id, memo.src, { sessionId: s.sessionId });
   },
 };

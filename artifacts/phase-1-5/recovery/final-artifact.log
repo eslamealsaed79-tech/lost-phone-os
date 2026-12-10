@@ -1,0 +1,1 @@
+{"sha256":"c9839dfa328ed6eccce7212941f8b4c2b58c6ab36c447a4e4622bfe0df3ff47c","sw":"a480b098368fa505d5dc","budget":{"entryGzipBytes":135536,"entryLimit":150000,"maxAppGzipBytes":10745,"appLimit":80000,"totalCssGzipBytes":37903,"cssLimit":45000,"essentialCacheBytes":7283094,"cacheLimit":8000000},"httpFiles":100}

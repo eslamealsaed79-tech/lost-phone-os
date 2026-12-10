@@ -17,6 +17,12 @@ function sameShape(value: unknown, sample: unknown): boolean {
  */
 export function sanitizeAppValue<T>(appId: AppId, key: string, value: unknown, fallback: T): T {
   if (value === undefined) return fallback;
+  if (['drafts', 'replyDrafts'].includes(key)) {
+    if (!record(value) || Object.values(value).some(item => typeof item !== 'string')) return fallback;
+  }
+  if (key === 'attachmentDrafts') {
+    if (!record(value) || Object.values(value).some(items => !Array.isArray(items) || items.some(item => !record(item) || typeof item.id !== 'string' || typeof item.kind !== 'string' || typeof item.name !== 'string'))) return fallback;
+  }
   if (fallback === null && (key === 'compose' || key === 'editor')) {
     const required = key === 'compose' ? ['to', 'subject', 'body'] : ['title', 'location', 'startsAt', 'endsAt', 'notes'];
     if (value === null) return fallback;

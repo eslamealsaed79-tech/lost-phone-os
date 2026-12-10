@@ -1,0 +1,181 @@
+{
+  "capturedAt": "2026-12-10T20:25:30.107Z",
+  "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+  "browser": "Chromium headless",
+  "source": "optimized localhost preview; actual normal UI; no debug controls or state injection",
+  "captures": [
+    {
+      "name": "mobile-en-light-home",
+      "path": "mobile-en-light-home.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "home",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-browser-root",
+      "path": "mobile-en-light-browser-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-root",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-browser-page",
+      "path": "mobile-en-light-browser-page.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-page",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-en-light-browser-unavailable",
+      "path": "mobile-en-light-browser-unavailable.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-unavailable",
+      "language": "en",
+      "direction": "ltr",
+      "theme": "light",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-home",
+      "path": "mobile-ar-dark-home.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "home",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-browser-root",
+      "path": "mobile-ar-dark-browser-root.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-root",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-browser-page",
+      "path": "mobile-ar-dark-browser-page.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-page",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-ar-dark-browser-unavailable",
+      "path": "mobile-ar-dark-browser-unavailable.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "browser-unavailable",
+      "language": "ar",
+      "direction": "rtl",
+      "theme": "dark",
+      "documentOverflow": false,
+      "contentOverflow": false,
+      "clippedControls": [],
+      "brokenVisibleImages": [],
+      "device": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "build": {
+    "before": {
+      "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+      "files": 100
+    },
+    "after": {
+      "sha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+      "files": 100
+    },
+    "changedDuringCapture": false
+  }
+}

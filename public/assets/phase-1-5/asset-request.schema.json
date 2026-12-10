@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Qamar pending asset requests",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "requests"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "expectedFile",
+          "blocker",
+          "acceptanceIds",
+          "format"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          "status": {
+            "enum": [
+              "blocked",
+              "requested"
+            ]
+          },
+          "expectedFile": {
+            "type": "string",
+            "pattern": "^assets/phase-1-5/[a-z0-9-]+\\.(jpg|png|wav|mp4)$"
+          },
+          "blocker": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "script": {
+            "type": "string"
+          },
+          "delivery": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "acceptanceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^AC-[0-9]{3}$"
+            }
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "src"
+              ]
+            },
+            {
+              "required": [
+                "file"
+              ]
+            }
+          ]
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "audio"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "script",
+                "delivery",
+                "duration",
+                "character"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "image",
+                    "video"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "prompt",
+                "width",
+                "height"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

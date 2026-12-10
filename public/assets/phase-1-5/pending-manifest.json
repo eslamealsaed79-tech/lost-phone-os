@@ -1,0 +1,589 @@
+{
+  "$schema": "asset-request.schema.json",
+  "schemaVersion": 1,
+  "policy": "Blocked items intentionally have no src/file. Resolve only assets with status ready from media-manifest.json. Installing a real asset at expectedFile and updating validated ready metadata needs no app architecture change.",
+  "imageCommonPrompt": "Create one original photograph for the camera roll of a fictional adult Egyptian student in April 2025. Natural ordinary phone snapshot, slight imperfect framing, variable everyday light, natural skin/material texture, no commercial stock-ad lighting, no glamour/beauty retouching, no watermarks, logos, real private data, readable license plates or identifiable strangers. Never imitate an actual person. Do not generate a collage. Do not invent legible text; text surfaces must be blank for later original typesetting.",
+  "characters": {
+    "char-maya-v1": {
+      "age": 23,
+      "appearance": "Warm medium-brown skin, oval face, dark almond eyes, natural thick eyebrows, small beauty mark below left eye, shoulder-length dark wavy hair.",
+      "clothingApr15": "Muted teal plain cotton crewneck top; no jewelry.",
+      "voice": "Thoughtful young adult Egyptian woman; distinct from Sara."
+    },
+    "char-sara-v1": {
+      "age": 24,
+      "appearance": "Warm olive skin, round face, dark brown eyes, gently arched eyebrows, dark curly hair in messy low bun with loose curls.",
+      "clothingApr15": "Rust-orange plain long-sleeve cotton top; small plain hoop earrings.",
+      "voice": "Lively young adult Egyptian woman; distinct from Maya."
+    }
+  },
+  "requests": [
+    {
+      "id": "maya-reference-front",
+      "filename": "maya-reference-front.png",
+      "width": 1024,
+      "height": 1024,
+      "identity": "char-maya-v1",
+      "prompt": "Fictional Egyptian woman Maya, 23, warm medium-brown skin, oval face, dark almond eyes, thick natural eyebrows, small beauty mark just below her left eye, shoulder-length dark loosely wavy hair tucked behind right ear. Plain muted teal cotton crewneck top, no logos, no jewelry. Front head-and-shoulders reference, neutral relaxed expression, direct eye level, soft diffuse daylight against plain cream wall. Preserve pores and ordinary asymmetry. Face centered with shoulders and hair fully visible.",
+      "kind": "image",
+      "category": "identity-reference",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/maya-reference-front.png",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "maya-reference-side",
+      "filename": "maya-reference-side.png",
+      "width": 1024,
+      "height": 1024,
+      "identity": "char-maya-v1",
+      "refs": [
+        "maya-reference-front"
+      ],
+      "prompt": "Using the approved maya-reference-front image as the exact identity reference, show the identical fictional adult Maya in a three-quarter left view, same teal top, hair, beauty mark, face proportions and cream wall, same ordinary daylight. Only angle changes. Shoulders and full hair visible. Reject if face drifts.",
+      "kind": "image",
+      "category": "identity-reference",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/maya-reference-side.png",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "sara-reference-front",
+      "filename": "sara-reference-front.png",
+      "width": 1024,
+      "height": 1024,
+      "identity": "char-sara-v1",
+      "prompt": "Fictional Egyptian woman Sara, 24, warm olive skin, round face, dark brown eyes, softly arched eyebrows, broad friendly smile and dark curly hair in a messy low bun with loose forehead curls. Plain rust-orange long-sleeve cotton top, small plain hoop earrings. Front head-and-shoulders reference, relaxed expression, direct eye level, soft diffuse daylight against plain cream wall, natural skin and ordinary asymmetry. Not Maya; clearly distinct face.",
+      "kind": "image",
+      "category": "identity-reference",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/sara-reference-front.png",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "sara-reference-side",
+      "filename": "sara-reference-side.png",
+      "width": 1024,
+      "height": 1024,
+      "identity": "char-sara-v1",
+      "refs": [
+        "sara-reference-front"
+      ],
+      "prompt": "Using approved sara-reference-front as the exact identity reference, show identical fictional adult Sara in a three-quarter right view, same rust-orange top, small hoop earrings, loose curls and low bun, same face proportions and cream wall, same diffuse daylight. Only angle changes. Reject if face drifts.",
+      "kind": "image",
+      "category": "identity-reference",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/sara-reference-side.png",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-01",
+      "filename": "shot-01-cafe-cups.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-cafe-apr15",
+      "prompt": "A small scuffed brown wooden table inside a modest fictional Cairo cafe, cream plaster wall and mismatched wooden chairs. Two half-finished unbranded iced lattes in simple clear glasses, a plain white plate with cinnamon pastry, rumpled beige napkin, canvas tote strap in corner. Vertical slightly tilted overhead phone snapshot, uneven afternoon daylight plus warm cafe bulb, no people or hands. Captured April 15 17:08, same venue as the selfie and receipt.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-01-cafe-cups.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-02",
+      "filename": "shot-02-messy-desk.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-maya-apartment",
+      "prompt": "An untidy student desk in a small Cairo apartment at night: edge of unbranded laptop, open blank graph-paper notebook, two pens, tangled white charging cable, scratched wooden desk, cheap desk lamp and half full water glass. Vertical tilted overhead crop, cool fluorescent room light mixed with small warm desk lamp, natural grain, no hands, no readable writing. April 15 presentation work, ordinary clutter rather than arranged flat-lay.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-02-messy-desk.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-05",
+      "filename": "shot-05-taxi-dusk.jpg",
+      "width": 1200,
+      "height": 900,
+      "identity": "scene-commute-apr15",
+      "prompt": "Looking from a passenger seat through a slightly dusty taxi window at Cairo-like low-rise street blocks at dusk, a small dashboard corner and window reflection at bottom, mild motion blur from actual imagined travel, ordinary beige concrete buildings, no readable plates or signs and no identifiable people. Horizontal phone framing, uneven orange/blue dusk exposure. Do not depict a recognizable real cafe or private address.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-05-taxi-dusk.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-06",
+      "filename": "shot-06-groceries.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-maya-apartment",
+      "prompt": "Ordinary vertical phone snapshot of a translucent grocery bag on a modest kitchen counter, flat round baladi bread in paper, an unbranded milk carton with blank label, loose tomatoes, worn tea towel and tiled backsplash. Mixed warm overhead light, imperfect crop, no people or hands, no readable brand text. Apr 14 20:20 after Mama errands.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-06-groceries.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-10",
+      "filename": "shot-10-maya-avatar.jpg",
+      "width": 768,
+      "height": 768,
+      "identity": "char-maya-v1",
+      "refs": [
+        "maya-reference-front",
+        "maya-reference-side"
+      ],
+      "prompt": "Exact Maya identity from approved references, same teal top, hair and facial details. Candid head-and-shoulder contact photo taken by Sara in the modest cream-wall brown-table cafe on Apr15, slight off-center square framing suitable for round crop, ordinary mixed daylight and fluorescent light, quiet small smile, natural skin. No studio portrait.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-10-maya-avatar.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-11",
+      "filename": "shot-11-sara-avatar.jpg",
+      "width": 768,
+      "height": 768,
+      "identity": "char-sara-v1",
+      "refs": [
+        "sara-reference-front",
+        "sara-reference-side"
+      ],
+      "prompt": "Exact Sara identity from approved references, same rust-orange top, low curly bun, earrings and facial details. Candid head-and-shoulder contact photo taken by Maya in the same modest cafe on Apr15, slight off-center square framing suitable for round crop, ordinary daylight and warm bulbs, friendly half smile. No studio portrait.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-11-sara-avatar.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-12",
+      "filename": "shot-12-maya-sara-selfie.jpg",
+      "width": 1200,
+      "height": 900,
+      "identity": "char-maya-v1+char-sara-v1",
+      "refs": [
+        "maya-reference-front",
+        "maya-reference-side",
+        "sara-reference-front",
+        "sara-reference-side",
+        "shot-01"
+      ],
+      "prompt": "Exact fictional adult Maya and Sara from all approved identity references together in an unposed arm-length cafe selfie on Apr15 at17:12. Maya teal top and shoulder-length wavy hair, Sara rust-orange top and low curly bun with small hoop earrings, identical faces and ordinary skin. Worn brown wooden table with the same two iced lattes and cinnamon pastry, cream wall and mismatched chairs behind them. Horizontal imperfect crop, heads slightly off-center, ordinary uneven afternoon light, one natural hand holding phone may be outside frame; avoid malformed hands. Casual friendly expressions, not model posing. Reject face drift and outfit/venue changes.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-12-maya-sara-selfie.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-13",
+      "filename": "shot-13-cafe-frontage.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-cafe-apr15",
+      "prompt": "Street-level vertical phone photo of a modest fictional neighborhood cafe facade in Cairo atmosphere, cream plaster, narrow wooden doorway and a single plain dark green awning with no text, one small outdoor brown table and mismatched chairs, paving a little uneven. Late afternoon light Apr15 16:58, slight tilt, no identifiable people, real businesses or readable plates. Same ordinary interior direction as cafe cup photo. Reserve blank sign for code-rendered fictional Bean & Brick label.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-13-cafe-frontage.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-14",
+      "filename": "shot-14-neighborhood-cat.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-neighborhood",
+      "prompt": "A slightly blurry grey-and-white neighborhood cat moving beside a worn cream stairwell near a blue plastic bucket, candid low-light vertical phone snapshot, frame a little late and cat not perfectly centered. Warm weak overhead light and natural motion blur, everyday Cairo apartment entrance atmosphere, no human faces, no text. Cat remains intelligible and anatomically plausible.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-14-neighborhood-cat.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-15",
+      "filename": "shot-15-grocery-notebook.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-maya-apartment",
+      "prompt": "A cheap small spiral notebook on the same scuffed apartment kitchen counter as groceries, two pages of blank off-white paper with a blue pen resting diagonally, one slightly curled corner, close vertical phone snapshot with uneven warm indoor light and ordinary shadow. No generated handwriting; leave clean writable area for later original Egyptian Arabic groceries list typesetting (لبن، عيش بلدي، قهوة، فاكهة). Do not claim printed font is an actual handwritten capture.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-15-grocery-notebook.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-16",
+      "filename": "shot-16-family-table.jpg",
+      "width": 1200,
+      "height": 900,
+      "identity": "scene-maya-apartment",
+      "prompt": "Horizontal casual phone snapshot of an ordinary family dinner table, bowls of rice and vegetables, baladi bread, two mismatched glasses, a used serving spoon and modest patterned tablecloth, some plates partly cut off by frame. Warm indoor ceiling bulb, unposed and slightly uneven exposure, no people, no hands, no restaurant ad plating, no text. Apr14 family meal atmosphere.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-16-family-table.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-17",
+      "filename": "shot-17-campus-hallway.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-campus",
+      "prompt": "Vertical off-center phone snapshot down a modest fictional Egyptian university hallway, cream walls, ordinary brown classroom doors, pale tiled floor, fluorescent ceiling lights, noticeboard with blank paper, backpack corner at bottom. Slight perspective tilt, no students or identifiable people, no real campus logos or legible signs. Apr15 between classes, everyday rather than architectural photography.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-17-campus-hallway.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "shot-20",
+      "filename": "shot-20-book-stack.jpg",
+      "width": 900,
+      "height": 1200,
+      "identity": "scene-maya-apartment",
+      "prompt": "Three ordinary paperback books with blank unbranded muted-colored covers stacked at a small untidy student desk, plain bookmark protruding, laptop edge and notebook partly visible, a cup ring on wooden surface. Vertical casual close phone crop, fluorescent evening light, natural soft shadows, not a staged bookstore ad. No generated cover text, no real copyrighted book-cover artwork.",
+      "kind": "image",
+      "category": "camera-roll",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/shot-20-book-stack.jpg",
+      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ],
+      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
+    },
+    {
+      "id": "voice-01",
+      "filename": "voice-01-sara-schedule.wav",
+      "character": "Sara · char-sara-v1",
+      "duration": "12–18 seconds",
+      "delivery": "Young adult Egyptian woman; warm mid register, quick and lively but intelligible, two brief natural pauses. A little amused, speaking to close friend. Slight distant street hum only; no music.",
+      "script": "بصي، أنا تقريبًا هخلص تلاتة ونص السبت. لو اتأخرت خمس دقايق متتحركيش، هعدي عليكي من عند المترو. وابقي خدي جاكيت خفيف معاكي، عشان بنقعد برّه.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voice-01-sara-schedule.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "voice-02",
+      "filename": "voice-02-mama-errands.wav",
+      "character": "Mama · char-mama-v1 · fictional woman, 51",
+      "duration": "9–13 seconds",
+      "delivery": "Distinct mature Egyptian woman, lower warm register, caring and practical, unhurried. Quiet kitchen room tone, no caricature or exaggerated accent; pause after يا حبيبتي.",
+      "script": "مايا يا حبيبتي، متنسيش اللبن وانتي جاية. والعيش لو الفرن لسه فاتح. وكلميني لما تركبي، ماشي؟ خلي بالك من نفسك.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voice-02-mama-errands.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "voice-03",
+      "filename": "voice-03-omar-room.wav",
+      "character": "Omar · char-omar-v1 · fictional man, 24",
+      "duration": "11–16 seconds",
+      "delivery": "Young adult Egyptian man, medium register, concise class logistics, slight hallway ambience. Say B two zero four as بي اتنين صفر أربعة and A one zero two as إيه واحد صفر اتنين; one pause before correction.",
+      "script": "يا جماعة بس تأكيد، القاعة بي اتنين صفر أربعة، مش إيه واحد صفر اتنين. الدكتور لسه باعت الميل. خلو معاكم النسخة الأخيرة من السلايدز، وأنا هراجع الجرافات بعد السكشن.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voice-03-omar-room.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "voice-04",
+      "filename": "voice-04-maya-rehearsal.wav",
+      "character": "Maya · char-maya-v1",
+      "duration": "13–18 seconds",
+      "delivery": "Young adult Egyptian woman with voice clearly distinct from Sara; thoughtful medium-low register, normal private rehearsal pace. Start, hesitate and correct naturally. Quiet desk room tone, no performance polish.",
+      "script": "المقدمة... لا، استنى. أول سلايد هتكلم فيه عن المترو، وبعدها الأرقام بتاعة الاستبيان. وبعدين أسيب لعمر جزء الاقتراحات. أيوه، كده الترتيب أحسن. محتاجة أجربها مرة كمان.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voice-04-maya-rehearsal.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "voice-05",
+      "filename": "voice-05-kareem-work.wav",
+      "character": "Kareem · char-kareem-v1 · fictional man, 29",
+      "duration": "10–15 seconds",
+      "delivery": "Distinct adult Egyptian man, relaxed lower register, professional but human; natural English code switching for footer/version. Low office room tone. No imitation of an actual person.",
+      "script": "هاي مايا، معلش حاجة سريعة. ممكن تبعتي نسخة الفوتر قبل اتنين؟ العميل طلب اللوجو أصغر شوية. لو انتي في المحاضرة عادي، ابعتيه أول ما تفضي وقوليلي.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voice-05-kareem-work.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "call-sara-01",
+      "filename": "call-sara-01.wav",
+      "character": "Sara · same voice as voice-01",
+      "duration": "12–18 seconds",
+      "delivery": "Same approved Sara voice. Short conversational answered-call monologue, slight pause after greeting and apology, light distant transit ambience. Telephone bandpass optional at runtime; supply clean master.",
+      "script": "ألو؟ مايا؟ معلش كنت في المترو ومش سامعة كويس. السبت تمام، تلاتة ونص زي ما اتفقنا. هبعتلك المكان تاني لما أروح. طب أكلمك بعد شوية عشان الدنيا زحمة هنا؟",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/call-sara-01.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "call-mama-01",
+      "filename": "call-mama-01.wav",
+      "character": "Mama · same voice as voice-02",
+      "duration": "10–15 seconds",
+      "delivery": "Same approved mature Mama voice, gentle practical incoming-call line, normal quiet indoor ambience. No call tone embedded; app owns ringing and timing.",
+      "script": "ألو يا حبيبتي، هتروحي امتى؟ أنا بس بطمن عليكي. لو اتأخرتي قوليلي، ومتستنيش لوحدك كتير. خلي بالك من نفسك ومتتأخريش، ماشي يا مايا؟",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/call-mama-01.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "voicemail-omar-01",
+      "filename": "voicemail-omar-01.wav",
+      "character": "Omar · same voice as voice-03",
+      "duration": "7–11 seconds",
+      "delivery": "Same approved Omar voice, brief ordinary voicemail greeting, slightly quieter than class note. No beep embedded; app controls state. Avoid sounding like real carrier voicemail.",
+      "script": "أنا مش هعرف أرد دلوقتي. سيبلي رسالة وهكلمك لما أخلص. ولو الموضوع بتاع المشروع، ابعتلي في الجروب عشان أشوفه بعد السكشن.",
+      "kind": "audio",
+      "category": "voice",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/voicemail-omar-01.wav",
+      "blocker": "No available speech generation/recording tool supplies lawful distinct conversational Egyptian voices; installed SAPI voices are English David/Zira. Existing synthetic English clips do not satisfy this request.",
+      "acceptanceIds": [
+        "AC-056",
+        "AC-062",
+        "AC-079",
+        "AC-080",
+        "AC-103",
+        "AC-104"
+      ],
+      "format": "Master WAV PCM 16-bit mono 48 kHz, no clipping, integrated loudness around -18 LUFS, true peak <= -1 dBTP. Runtime may be encoded after approval; derive waveform/duration from decoded PCM."
+    },
+    {
+      "id": "vid-01",
+      "filename": "vid-01-cafe-walk.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration": "7–10 seconds",
+      "identity": "scene-cafe-apr15",
+      "refs": [
+        "shot-01",
+        "shot-13"
+      ],
+      "prompt": "Original actual moving handheld portrait clip walking slowly past the fictional Bean & Brick cafe facade established in approved shot-13, Apr15 16:58. Same cream plaster, dark green awning, brown chairs and interior seen in shot-01. Natural parallax from walking, small ordinary camera jitter, no static-image pan/zoom, no looping still. No identifiable strangers, faces, brands, real addresses, license plates or unreadable synthetic lettering. Quiet original street ambience only, no copyrighted music. Do not use historical stock as the exact fictional cafe.",
+      "kind": "video",
+      "category": "scene-video",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/vid-01-cafe-walk.mp4",
+      "blocker": "No video generation tool or consented footage of the fictional cafe/commute scene available. Licensed historical reference clips are separate assets and do not complete these exact scenes.",
+      "acceptanceIds": [
+        "AC-067",
+        "AC-101",
+        "AC-104"
+      ],
+      "format": "MP4 H.264 baseline/main yuv420p + AAC-LC mono/stereo, 24–30fps, faststart, target <=1.5MB per 7–10s runtime clip. Supply original master, matching poster JPEG, measured duration and optional VTT captions."
+    },
+    {
+      "id": "vid-02",
+      "filename": "vid-02-commute-window.mp4",
+      "width": 1280,
+      "height": 720,
+      "duration": "8–12 seconds",
+      "identity": "scene-commute-apr15",
+      "refs": [
+        "shot-05"
+      ],
+      "prompt": "Original actual moving handheld landscape clip from passenger seat looking through taxi window in a fictional Cairo-like neighborhood at dusk, matching approved shot-05 lighting and visual geography. Apr15 commute. Buildings move with real perspective/parallax, mild window reflections, gentle camera vibration and changing traffic light, no static-image pan, slideshow or fake generated timestamp. No identifiable people, real plates or private addresses. Original soft vehicle/traffic ambience, no music. No character faces required.",
+      "kind": "video",
+      "category": "scene-video",
+      "status": "blocked",
+      "expectedFile": "assets/phase-1-5/vid-02-commute-window.mp4",
+      "blocker": "No video generation tool or consented footage of the fictional cafe/commute scene available. Licensed historical reference clips are separate assets and do not complete these exact scenes.",
+      "acceptanceIds": [
+        "AC-067",
+        "AC-101",
+        "AC-104"
+      ],
+      "format": "MP4 H.264 baseline/main yuv420p + AAC-LC mono/stereo, 24–30fps, faststart, target <=1.5MB per 7–10s runtime clip. Supply original master, matching poster JPEG, measured duration and optional VTT captions."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "observedAt": "2026-12-10",
+  "imageGeneration": {
+    "tool": "image_gen.imagegen",
+    "attemptedAssets": ["maya-avatar", "sara-avatar", "coffee-table", "messy-desk"],
+    "attempts": 4,
+    "result": "HTTP 403 Forbidden",
+    "errorType": "permission_error",
+    "message": "Image generation is not enabled for this group",
+    "producedImages": 0,
+    "fallback": "Not invoked. Imagegen skill requires explicit user choice for API/CLI fallback; no paid service authorized.",
+    "affectedAcceptance": ["AC-101", "AC-102"]
+  },
+  "egyptianSpeech": {
+    "toolInventory": "No callable speech synthesis or recording tool",
+    "installedSapiVoices": ["Microsoft David Desktop (English)", "Microsoft Zira Desktop (English)"],
+    "result": "BLOCKED",
+    "reason": "Natural distinct conversational Egyptian voices cannot be lawfully produced by the available tools. No consented Egyptian recordings supplied.",
+    "fallback": "Existing synthetic English WAVs retained as functional samples only, never passed as Egyptian voices.",
+    "affectedAcceptance": ["AC-056", "AC-062", "AC-103"]
+  },
+  "exactSceneVideo": {
+    "toolInventory": "No video generation tool",
+    "result": "BLOCKED",
+    "reason": "No original or consented footage of the specified fictional cafe walk/commute scenes. Historical licensed references are separate functional assets and do not complete the original shot list.",
+    "affectedAcceptance": ["AC-101", "AC-102"]
+  },
+  "externalSearch": {
+    "tool": "web.run",
+    "result": "HTTP 400 provider rejection",
+    "fallback": "Direct Wikimedia Commons public metadata API and original file URLs succeeded; exact source metadata preserved in commons-source-evidence.json. No restriction bypass or paid service used."
+  }
+}

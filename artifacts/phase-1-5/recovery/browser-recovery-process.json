@@ -1,0 +1,24 @@
+{
+  "label": "browser-recovery",
+  "startedAt": "2026-12-10T21:04:27.446Z",
+  "limitMs": 660000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "--test-list",
+    "artifacts/phase-1-5/recovery/pending-tests.txt",
+    "--workers=1",
+    "--retries=0",
+    "--global-timeout=600000",
+    "--reporter=line,json",
+    "--output",
+    "artifacts/phase-1-5/recovery/browser-results"
+  ],
+  "workers": 1,
+  "status": "failed",
+  "pid": 25996,
+  "code": 1,
+  "signal": null,
+  "endedAt": "2026-12-10T21:10:09.344Z",
+  "elapsedMs": 341898
+}

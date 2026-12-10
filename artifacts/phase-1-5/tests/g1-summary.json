@@ -1,0 +1,10 @@
+{
+  "gate": "G1",
+  "environment": "Windows; Node v24.16.0; Vitest v5.1.2; TypeScript project references; local source",
+  "observed": "2026-12-10 Africa/Cairo",
+  "unitIntegration": { "files": 10, "passed": 109, "failed": 0, "durationSeconds": 6.46 },
+  "typecheck": "PASS",
+  "lint": "PASS with extraction warnings pending cleanup",
+  "coverage": ["18 kernel regressions", "10 communications integration regressions", "4 pure provider cases", "25 access/media cases", "all 46 baseline unit cases retained", "additional checkpoint and app-visible resource tests"],
+  "limitations": "G1 service evidence only. Final browser, media, responsive and public checks pending. No physical phones tested."
+}
