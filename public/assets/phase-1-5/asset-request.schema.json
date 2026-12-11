@@ -135,6 +135,79 @@
           }
         ]
       }
+    },
+    "deliveredReferences": {
+      "type": "object",
+      "required": [
+        "referenceManifest",
+        "review",
+        "items"
+      ],
+      "properties": {
+        "referenceManifest": {
+          "const": "assets/phase-1-5/identity-references/reference-manifest.json"
+        },
+        "review": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "status",
+              "sha256",
+              "width",
+              "height",
+              "bytes",
+              "runtimeEnabled"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "const": "approved_reference"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "runtimeEnabled": {
+                "const": false
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "src"
+                  ]
+                },
+                {
+                  "required": [
+                    "file"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 # Phase 1.5 identity candidate import
 
-Reviewed 11 December 2026 (Africa/Cairo). The supplied ZIP was located in **Downloads**, not Desktop. Both fictional front-reference candidates are imported under `assets/phase-1-5/identity-review-candidates/`, outside the application's public directory. Masters, exact 1024×1024 PNGs, 256×256 JPEG thumbnails and the supplied README/manifest are preserved byte for byte. No portrait is assigned to a runtime contact or enabled as a completed asset.
+Reviewed 11 December 2026 (Africa/Cairo). **Historical v1 checkpoint: superseded by `phase-1-5-image-handoff-v2-review.md` for current reference delivery and remaining counts.** The supplied ZIP was located in **Downloads**, not Desktop. Both fictional front-reference candidates are imported under `assets/phase-1-5/identity-review-candidates/`, outside the application's public directory. Masters, exact 1024×1024 PNGs, 256×256 JPEG thumbnails and the supplied README/manifest are preserved byte for byte. No portrait is assigned to a runtime contact or enabled as a completed asset.
 
 ## Source and integrity
 

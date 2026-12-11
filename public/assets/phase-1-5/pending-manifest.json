@@ -1,7 +1,7 @@
 {
   "$schema": "asset-request.schema.json",
   "schemaVersion": 1,
-  "policy": "Blocked items intentionally have no src/file. Resolve only assets with status ready from media-manifest.json. Installing a real asset at expectedFile and updating validated ready metadata needs no app architecture change.",
+  "policy": "Only unresolved deliverables appear in requests; they intentionally have no src/file. deliveredReferences records reviewed production identity references stored outside public runtime, not camera-roll photos or avatars. Resolve runtime assets only from ready media-manifest entries. Missing dependents remain unresolved.",
   "imageCommonPrompt": "Create one original photograph for the camera roll of a fictional adult Egyptian student in April 2025. Natural ordinary phone snapshot, slight imperfect framing, variable everyday light, natural skin/material texture, no commercial stock-ad lighting, no glamour/beauty retouching, no watermarks, logos, real private data, readable license plates or identifiable strangers. Never imitate an actual person. Do not generate a collage. Do not invent legible text; text surfaces must be blank for later original typesetting.",
   "characters": {
     "char-maya-v1": {
@@ -19,66 +19,6 @@
   },
   "requests": [
     {
-      "id": "maya-reference-front",
-      "filename": "maya-reference-front.png",
-      "width": 1024,
-      "height": 1024,
-      "identity": "char-maya-v1",
-      "prompt": "Fictional Egyptian woman Maya, 23, warm medium-brown skin, oval face, dark almond eyes, thick natural eyebrows, small beauty mark just below her left eye, shoulder-length dark loosely wavy hair tucked behind right ear. Plain muted teal cotton crewneck top, no logos, no jewelry. Front head-and-shoulders reference, neutral relaxed expression, direct eye level, soft diffuse daylight against plain cream wall. Preserve pores and ordinary asymmetry. Face centered with shoulders and hair fully visible.",
-      "kind": "image",
-      "category": "identity-reference",
-      "status": "blocked",
-      "expectedFile": "assets/phase-1-5/maya-reference-front.png",
-      "blocker": "Imported supplied Maya front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; final identity choice and matching Maya side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.",
-      "acceptanceIds": [
-        "AC-065",
-        "AC-101",
-        "AC-102"
-      ],
-      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
-    },
-    {
-      "id": "maya-reference-side",
-      "filename": "maya-reference-side.png",
-      "width": 1024,
-      "height": 1024,
-      "identity": "char-maya-v1",
-      "refs": [
-        "maya-reference-front"
-      ],
-      "prompt": "Using the approved maya-reference-front image as the exact identity reference, show the identical fictional adult Maya in a three-quarter left view, same teal top, hair, beauty mark, face proportions and cream wall, same ordinary daylight. Only angle changes. Shoulders and full hair visible. Reject if face drifts.",
-      "kind": "image",
-      "category": "identity-reference",
-      "status": "blocked",
-      "expectedFile": "assets/phase-1-5/maya-reference-side.png",
-      "blocker": "No Maya side image was included in the supplied ZIP. A matching three-quarter-left reference from the imported Maya front and continuity review are still required. Original generation failure is recorded separately; no side image substituted.",
-      "acceptanceIds": [
-        "AC-065",
-        "AC-101",
-        "AC-102"
-      ],
-      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
-    },
-    {
-      "id": "sara-reference-front",
-      "filename": "sara-reference-front.png",
-      "width": 1024,
-      "height": 1024,
-      "identity": "char-sara-v1",
-      "prompt": "Fictional Egyptian woman Sara, 24, warm olive skin, round face, dark brown eyes, softly arched eyebrows, broad friendly smile and dark curly hair in a messy low bun with loose forehead curls. Plain rust-orange long-sleeve cotton top, small plain hoop earrings. Front head-and-shoulders reference, relaxed expression, direct eye level, soft diffuse daylight against plain cream wall, natural skin and ordinary asymmetry. Not Maya; clearly distinct face.",
-      "kind": "image",
-      "category": "identity-reference",
-      "status": "blocked",
-      "expectedFile": "assets/phase-1-5/sara-reference-front.png",
-      "blocker": "Imported supplied Sara front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; required Maya pair gate, final Sara identity choice and matching Sara side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.",
-      "acceptanceIds": [
-        "AC-065",
-        "AC-101",
-        "AC-102"
-      ],
-      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
-    },
-    {
       "id": "sara-reference-side",
       "filename": "sara-reference-side.png",
       "width": 1024,
@@ -92,7 +32,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/sara-reference-side.png",
-      "blocker": "No Sara side image was included in the supplied ZIP. A matching three-quarter-right reference from the imported Sara front and continuity review are still required after the Maya pair. Original generation failure is recorded separately; no side image substituted.",
+      "blocker": "Supplied v2 side matches Sara appearance but faces image-left like Maya, while the brief requires three-quarter right. Correct the angle without mirroring identity details. Available candidate and review are preserved outside public runtime; original side source master was not supplied.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -111,7 +51,7 @@
       "category": "camera-roll",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/shot-01-cafe-cups.jpg",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Supplied v2 cafe draft has hot ceramic cups, flowers and no cinnamon pastry rather than two iced lattes in clear glasses. Exact scene must be corrected; no draft substituted.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -149,7 +89,7 @@
       "category": "camera-roll",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/shot-05-taxi-dusk.jpg",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Supplied v2 taxi draft is portrait rather than landscape and includes plate-like text, pedestrians and recognizable-looking mosque geography. Exact anonymous commute scene must be corrected; no draft substituted.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -191,7 +131,7 @@
       "category": "camera-roll",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/shot-10-maya-avatar.jpg",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Approved Maya front and left side generation references are delivered in the nonpublic identity reference manifest. The exact candid cafe avatar in the requested lighting/wardrobe has not been supplied; a cream-wall alternate is not this shot.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -214,7 +154,7 @@
       "category": "camera-roll",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/shot-11-sara-avatar.jpg",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Sara front reference is approved; right-facing side correction remains required. The exact candid cafe avatar has not been supplied; a cream-wall alternate is not this shot.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -240,7 +180,7 @@
       "category": "camera-roll",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/shot-12-maya-sara-selfie.jpg",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Supplied v2 selfie draft fails landscape dimensions and cafe continuity (hot ceramic drinks/patterned light table instead of two iced lattes/pastry/brown table). Sara right-side reference and exact cafe cups scene remain required. No draft substituted.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -585,5 +525,38 @@
       ],
       "format": "MP4 H.264 baseline/main yuv420p + AAC-LC mono/stereo, 24–30fps, faststart, target <=1.5MB per 7–10s runtime clip. Supply original master, matching poster JPEG, measured duration and optional VTT captions."
     }
-  ]
+  ],
+  "deliveredReferences": {
+    "referenceManifest": "assets/phase-1-5/identity-references/reference-manifest.json",
+    "review": "docs/phase-1-5-image-handoff-v2-review.md",
+    "items": [
+      {
+        "id": "maya-reference-front",
+        "status": "approved_reference",
+        "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1488300,
+        "runtimeEnabled": false
+      },
+      {
+        "id": "maya-reference-side",
+        "status": "approved_reference",
+        "sha256": "90d9fdb21aa4f99dd8c2155608f78bf5c6063f2f4d5d14905034cb129f016879",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1573679,
+        "runtimeEnabled": false
+      },
+      {
+        "id": "sara-reference-front",
+        "status": "approved_reference",
+        "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1561608,
+        "runtimeEnabled": false
+      }
+    ]
+  }
 }

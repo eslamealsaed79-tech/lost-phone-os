@@ -65,6 +65,36 @@ async function main() {
     else assert(item.prompt && item.width > 0 && item.height > 0);
     report.blockers.push({ id: item.id, kind: item.kind, acceptanceIds: item.acceptanceIds, reason: item.blocker });
   }
+  if (pending.deliveredReferences) {
+    const delivered = pending.deliveredReferences;
+    assert.equal(delivered.referenceManifest, 'assets/phase-1-5/identity-references/reference-manifest.json');
+    const references = await readJSON(delivered.referenceManifest);
+    const decoded = await readJSON(`${directory}/image-handoff-v2-decode.json`);
+    assert.equal(decoded.status, 'PASS');
+    const referenceIds = new Set();
+    for (const summary of delivered.items) {
+      assert(!ids.has(summary.id) && !pendingIds.has(summary.id) && !referenceIds.has(summary.id), `Reference ID collision: ${summary.id}`);
+      referenceIds.add(summary.id);
+      assert.equal(summary.status, 'approved_reference'); assert.equal(summary.runtimeEnabled, false);
+      assert(!('src' in summary) && !('file' in summary), `${summary.id}: production reference is not a runtime asset`);
+      const item = references.items.find(reference => reference.id === summary.id);
+      assert(item && item.status === 'approved_reference' && item.runtimeEnabled === false, `${summary.id}: no approved reference`);
+      for (const key of ['sha256', 'width', 'height', 'bytes']) assert.equal(summary[key], item[key], `${summary.id}: reference metadata`);
+      for (const key of ['file', 'thumbnail']) {
+        assert(/^[a-z0-9-]+\.(png|jpg)$/.test(item[key]), `${summary.id}: invalid reference file`);
+        const bytes = await readFile(resolve('assets/phase-1-5/identity-references', item[key]));
+        const expectedHash = key === 'file' ? item.sha256 : item.thumbnailSha256;
+        assert.equal(digest(bytes), expectedHash, `${summary.id}: ${key} changed`);
+        if (key === 'file') assert.equal(bytes.length, item.bytes);
+        else assert(bytes.length <= 80_000, `${summary.id}: thumbnail budget`);
+        const source = decoded.files.find(file => file.sha256 === expectedHash);
+        assert(source, `${summary.id}: ${key} missing exact-hash decode source`);
+        for (const engine of ['chromium', 'firefox', 'webkit']) assert(decoded.results.some(result => result.file === source.name && result.engine === engine && result.status === 'PASS'), `${summary.id}: ${engine} reference decode missing`);
+      }
+    }
+    assert.equal(delivered.items.length, references.items.length, 'Delivered/approved reference inventory differs');
+    report.deliveredReferences = { count: referenceIds.size, status: 'PASS', ids: [...referenceIds], scope: 'Nonpublic generation references; exact bytes and three-engine decode. No runtime avatar or camera-roll substitution.' };
+  }
   for (const waveform of waveforms) {
     const bytes = await readFile(localPath(waveform.file));
     assert.equal(digest(bytes), waveform.sha256, `${waveform.id}: waveform evidence belongs to another file`);
