@@ -1,0 +1,160 @@
+{
+  "reviewedAt": "2026-12-11T09:41:52.190Z",
+  "sourceRun": "https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48752498913",
+  "sourceArtifact": "creative-review-browser-results",
+  "sourceArtifactId": 16505226035,
+  "installedCache": {
+    "completed": 97,
+    "total": 97,
+    "ready": true
+  },
+  "player": {
+    "src": "http://127.0.0.1:4174/lost-phone-os/assets/audio/memo-1.wav",
+    "currentTime": 0.405525,
+    "duration": 9.625,
+    "paused": false,
+    "ended": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": {
+      "code": 3,
+      "message": "OnMediaSinkAudioError"
+    },
+    "controller": "http://127.0.0.1:4174/lost-phone-os/sw.js"
+  },
+  "mediaResponse": {
+    "pageref": "page@57df205905ccccc896e24312b8e640c3",
+    "startedDateTime": "2026-12-11T09:20:49.987Z",
+    "time": 0,
+    "request": {
+      "method": "GET",
+      "url": "http://127.0.0.1:4174/lost-phone-os/assets/audio/memo-1.wav",
+      "httpVersion": "HTTP/1.1",
+      "cookies": [],
+      "headers": [
+        {
+          "name": "Host",
+          "value": "127.0.0.1:4174"
+        },
+        {
+          "name": "User-Agent",
+          "value": "Mozilla/5.0 (X11; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0"
+        },
+        {
+          "name": "Accept",
+          "value": "audio/webm,audio/ogg,audio/wav,audio/*;q=0.9,application/ogg;q=0.7,video/*;q=0.6,*/*;q=0.5"
+        },
+        {
+          "name": "Accept-Language",
+          "value": "en-US"
+        },
+        {
+          "name": "Range",
+          "value": "bytes=0-"
+        },
+        {
+          "name": "Connection",
+          "value": "keep-alive"
+        },
+        {
+          "name": "Referer",
+          "value": "http://127.0.0.1:4174/lost-phone-os/"
+        },
+        {
+          "name": "Sec-Fetch-Dest",
+          "value": "audio"
+        },
+        {
+          "name": "Sec-Fetch-Mode",
+          "value": "no-cors"
+        },
+        {
+          "name": "Sec-Fetch-Site",
+          "value": "same-origin"
+        }
+      ],
+      "queryString": [],
+      "headersSize": 448,
+      "bodySize": 0
+    },
+    "response": {
+      "status": 206,
+      "statusText": "Partial Content",
+      "httpVersion": "HTTP/1.1",
+      "cookies": [],
+      "headers": [
+        {
+          "name": "accept-ranges",
+          "value": "bytes"
+        },
+        {
+          "name": "cache-control",
+          "value": "no-cache"
+        },
+        {
+          "name": "connection",
+          "value": "keep-alive"
+        },
+        {
+          "name": "content-length",
+          "value": "308046"
+        },
+        {
+          "name": "content-range",
+          "value": "bytes 0-308045/308046"
+        },
+        {
+          "name": "content-type",
+          "value": "audio/wav"
+        },
+        {
+          "name": "date",
+          "value": "Fri, 11 Dec 2026 09:20:48 GMT"
+        },
+        {
+          "name": "etag",
+          "value": "W/\"308046-1796980599433\""
+        },
+        {
+          "name": "keep-alive",
+          "value": "timeout=5"
+        },
+        {
+          "name": "last-modified",
+          "value": "Fri, 11 Dec 2026 09:16:39 GMT"
+        },
+        {
+          "name": "vary",
+          "value": "Origin"
+        }
+      ],
+      "content": {
+        "size": 308046,
+        "mimeType": "audio/wav",
+        "compression": 308046,
+        "_file": "resources/4cba39ada952043e5214e7770aedb9fdf77eae8c.wav"
+      },
+      "headersSize": 342,
+      "bodySize": 0,
+      "redirectURL": "",
+      "_transferSize": 0
+    },
+    "cache": {},
+    "timings": {
+      "dns": -1,
+      "connect": -1,
+      "ssl": -1,
+      "send": 0,
+      "wait": -1,
+      "receive": -1
+    },
+    "_frameref": "frame@df7343cf2bdab6a25bfb03acfc350de9",
+    "_monotonicTime": 205958.495,
+    "_resourceType": "media",
+    "_securityDetails": {}
+  },
+  "bodySha256": "bb82cf76d4e89ece21cfab0b20bdcf7e90048cdd61f3208b74170509b4937643",
+  "interpretation": "Firefox reports audio output sink startup failure, after receiving complete 206 media body, with readyState 4. This is separate from first-install race investigation.",
+  "mozillaSource": "https://github.com/mozilla/gecko-dev/blob/master/dom/media/MediaDecoderStateMachine.cpp#L3766",
+  "archive": "C:/Users/eslam/.codex/evidence/lost-phone-os/ci-d334092"
+}

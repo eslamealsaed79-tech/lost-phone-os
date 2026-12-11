@@ -1,7 +1,8 @@
 name: Creative branch verification
 on:
   push:
-    branches: [chatgpt/phase-1-5-visual-realism]
+    branches: [chatgpt/phase-1-5-visual-realism, phase-1-5-completion]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -25,8 +26,15 @@ jobs:
           name: creative-review-dist
           path: dist
       - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Provide a real audio output for headless Linux browsers
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pulseaudio
+          bash scripts/start-ci-audio.sh
       - name: Verify media provenance and new decodes
         run: npm run verify:media
+      - name: Verify native playback during first-install worker takeover
+        run: node scripts/verify-first-install-media.mjs
       - name: Verify production browser suite without exceptions
         env:
           PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
@@ -49,4 +57,6 @@ jobs:
             test-results
             /tmp/qamar-preview.log
             artifacts/phase-1-5/assets/pipeline-verification.json
+            artifacts/phase-1-5/tests/first-install-media
+            /tmp/qamar-audio.log
           if-no-files-found: warn

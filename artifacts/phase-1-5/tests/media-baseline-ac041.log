@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+(node:9952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/1] [firefox] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player
+  1 passed (13.4s)
