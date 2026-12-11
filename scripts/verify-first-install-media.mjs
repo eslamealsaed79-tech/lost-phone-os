@@ -15,6 +15,8 @@ await mkdir(directory, { recursive: true });
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.wav': 'audio/wav', '.mp4': 'video/mp4', '.pdf': 'application/pdf', '.woff2': 'font/woff2' };
 let releaseInstall;
 let installGate;
+let releaseStreamTail;
+let streamTailGate;
 let requests;
 const report = { at: new Date().toISOString(), environment: process.platform, productionWorkerSha256: createHash('sha256').update(await readFile(resolve(root, 'sw.js'))).digest('hex'), cases: [] };
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -47,6 +49,14 @@ const server = createServer(async (request, response) => {
     response.writeHead(status, headers);
     if (request.headers.range && file.endsWith('.wav')) {
       for (let offset = 0; offset < body.length && !response.destroyed; offset += 8192) {
+        // A fixed delay alone does not ensure overlap: Chromium on Linux can
+        // finish buffering the short WAV before playback begins. Keep the last
+        // chunk in flight until the actual worker controllerchange is observed.
+        if (offset + 8192 >= body.length) {
+          entry.waitingForClaimAt = Date.now();
+          await streamTailGate;
+          entry.tailReleasedAt = Date.now();
+        }
         response.write(body.subarray(offset, offset + 8192));
         await delay(100);
       }
@@ -61,6 +71,7 @@ try {
   for (const [name, engine] of Object.entries({ chromium, firefox, webkit })) {
     requests = [];
     installGate = new Promise(resolve => { releaseInstall = resolve; });
+    streamTailGate = new Promise(resolve => { releaseStreamTail = resolve; });
     const browser = await engine.launch();
     const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
     await context.addInitScript(() => localStorage.setItem('qamar-intro', '1'));
@@ -78,7 +89,7 @@ try {
       const audio = page.locator('.app-voice-memos audio');
       await audio.evaluate(element => {
         window.__mediaEvidence = [];
-        const record = type => window.__mediaEvidence.push({ type, at: performance.now(), time: element.currentTime, ready: element.readyState, paused: element.paused, error: element.error && { code: element.error.code, message: element.error.message }, controlled: !!navigator.serviceWorker.controller });
+        const record = type => window.__mediaEvidence.push({ type, at: performance.now(), wallTime: Date.now(), time: element.currentTime, ready: element.readyState, paused: element.paused, error: element.error && { code: element.error.code, message: element.error.message }, controlled: !!navigator.serviceWorker.controller });
         for (const type of ['loadedmetadata', 'playing', 'pause', 'waiting', 'error', 'ended']) element.addEventListener(type, () => record(type));
         navigator.serviceWorker.addEventListener('controllerchange', () => record('controllerchange'));
       });
@@ -90,6 +101,8 @@ try {
       outcome.releasedAt = Date.now();
       releaseInstall();
       await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+      outcome.claimedAt = await page.evaluate(() => window.__mediaEvidence.find(event => event.type === 'controllerchange')?.wallTime);
+      releaseStreamTail();
       await page.waitForFunction(time => document.querySelector('.app-voice-memos audio').currentTime > time + 0.25, beforeClaim);
       assert.equal(await audio.evaluate(element => element.error && { code: element.error.code, message: element.error.message }), null);
       await page.getByRole('button', { name: 'Control Center', exact: true }).click();
@@ -103,7 +116,8 @@ try {
       assert.equal(await page.locator('audio,video').evaluateAll(elements => elements.filter(element => !element.paused).length), 1);
       assert.equal(await audio.evaluate(element => element.error && { code: element.error.code, message: element.error.message }), null);
       outcome.events = await page.evaluate(() => window.__mediaEvidence);
-      outcome.duringClaim = requests.filter(request => request.path.endsWith('.wav') && request.range && request.started < outcome.releasedAt && (!request.finished || request.finished > outcome.releasedAt));
+      assert.ok(outcome.claimedAt >= outcome.releasedAt, 'Worker takeover is observed after installation is released');
+      outcome.duringClaim = requests.filter(request => request.path.endsWith('.wav') && request.range && request.started < outcome.claimedAt && (!request.finished || request.finished > outcome.claimedAt));
       assert.ok(outcome.duringClaim.length, 'A streaming native request overlaps worker takeover');
       await page.getByRole('button', { name: 'Pause current media', exact: true }).click();
       await page.keyboard.press('Escape');
@@ -124,6 +138,7 @@ try {
       throw error;
     } finally {
       releaseInstall();
+      releaseStreamTail();
       await browser.close();
       await writeFile(resolve(directory, 'report.json'), JSON.stringify(report, null, 2));
     }

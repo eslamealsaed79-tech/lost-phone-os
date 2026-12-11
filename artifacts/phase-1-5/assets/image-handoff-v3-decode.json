@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "testedAtUtc": "2026-12-11T10:52:04.750Z",
+  "scope": "Exact-hash local candidate images; browser decode only. No runtime readiness or identity approval is asserted.",
+  "sourceManifest": "assets/phase-1-5/image-handoff-v3-partial/candidate-manifest.json",
+  "files": [
+    {
+      "name": "candidates/sara-reference-side.png",
+      "id": "sara-reference-side",
+      "bytes": 1611296,
+      "sha256": "9b4112ac62549ddf6b2a23a969c7997bf5bd1d81737a6f111c359a15f58acfd9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "integrity": "PASS"
+    },
+    {
+      "name": "thumbnails/sara-reference-side.jpg",
+      "id": "sara-reference-side",
+      "bytes": 10559,
+      "sha256": "8e000d595fc960b4579d82c0f7c523b1cab0fd66b2f308bae03e380939e9706f",
+      "dimensions": [
+        256,
+        256
+      ],
+      "integrity": "PASS"
+    },
+    {
+      "name": "candidates/shot-01-cafe-cups.jpg",
+      "id": "shot-01",
+      "bytes": 201283,
+      "sha256": "711b68706b5ef7e6d89ef95db9f8584e9a6e6679d546ac7889c9cba9dddc718d",
+      "dimensions": [
+        900,
+        1200
+      ],
+      "integrity": "PASS"
+    },
+    {
+      "name": "thumbnails/shot-01.jpg",
+      "id": "shot-01",
+      "bytes": 11962,
+      "sha256": "20b1c2d1ced72fafc4c533700c389f3638d588271eb82f06beefe62a0af9009b",
+      "dimensions": [
+        192,
+        256
+      ],
+      "integrity": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "engine": "chromium",
+      "file": "candidates/sara-reference-side.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "thumbnails/sara-reference-side.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "candidates/shot-01-cafe-cups.jpg",
+      "dimensions": [
+        900,
+        1200
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "thumbnails/shot-01.jpg",
+      "dimensions": [
+        192,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "candidates/sara-reference-side.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "thumbnails/sara-reference-side.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "candidates/shot-01-cafe-cups.jpg",
+      "dimensions": [
+        900,
+        1200
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "thumbnails/shot-01.jpg",
+      "dimensions": [
+        192,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "candidates/sara-reference-side.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "thumbnails/sara-reference-side.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "candidates/shot-01-cafe-cups.jpg",
+      "dimensions": [
+        900,
+        1200
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "thumbnails/shot-01.jpg",
+      "dimensions": [
+        192,
+        256
+      ],
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

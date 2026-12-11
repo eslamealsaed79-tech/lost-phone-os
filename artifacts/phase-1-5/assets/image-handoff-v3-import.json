@@ -1,0 +1,123 @@
+{
+  "archive": "C:\\Users\\eslam\\Downloads\\Qamar-OS-Image-Handoff-v3-Partial.zip",
+  "archiveBytes": 1837338,
+  "archiveSha256": "424362f319bfe93431dbdb6111b2aa263449e5172e10c5e64d0329004545bc26",
+  "entries": [
+    {
+      "id": "sara-reference-side",
+      "file": "candidates/sara-reference-side.png",
+      "bytes": 1611296,
+      "sha256": "9b4112ac62549ddf6b2a23a969c7997bf5bd1d81737a6f111c359a15f58acfd9",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGB",
+      "metadataKeys": []
+    },
+    {
+      "id": "sara-reference-side",
+      "file": "thumbnails/sara-reference-side.jpg",
+      "bytes": 10559,
+      "sha256": "8e000d595fc960b4579d82c0f7c523b1cab0fd66b2f308bae03e380939e9706f",
+      "width": 256,
+      "height": 256,
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_version",
+        "jfif_unit",
+        "jfif_density"
+      ]
+    },
+    {
+      "id": "shot-01",
+      "file": "candidates/shot-01-cafe-cups.jpg",
+      "bytes": 201283,
+      "sha256": "711b68706b5ef7e6d89ef95db9f8584e9a6e6679d546ac7889c9cba9dddc718d",
+      "width": 900,
+      "height": 1200,
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_version",
+        "jfif_unit",
+        "jfif_density"
+      ]
+    },
+    {
+      "id": "shot-01",
+      "file": "thumbnails/shot-01.jpg",
+      "bytes": 11962,
+      "sha256": "20b1c2d1ced72fafc4c533700c389f3638d588271eb82f06beefe62a0af9009b",
+      "width": 192,
+      "height": 256,
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_version",
+        "jfif_unit",
+        "jfif_density"
+      ]
+    }
+  ],
+  "review": {
+    "reviewDocument": "docs/phase-1-5-image-handoff-v3-review.md",
+    "saraPixelExactReflectionOfV2": true,
+    "decisions": [
+      {
+        "id": "sara-reference-side",
+        "status": "correction_required",
+        "runtimeEnabled": false,
+        "reason": "Exact horizontal reflection reverses asymmetry; required anatomical right view remains missing."
+      },
+      {
+        "id": "shot-01",
+        "status": "approved",
+        "runtimeEnabled": true,
+        "readyManifest": "public/assets/phase-1-5/media-manifest.json",
+        "reason": "Requested props/environment/size and existing receipt/visit chronology comply."
+      }
+    ]
+  },
+  "unchangedApprovedReferences": [
+    {
+      "id": "maya-reference-front",
+      "file": "maya-reference-front.png",
+      "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+      "status": "PASS"
+    },
+    {
+      "id": "maya-reference-front",
+      "file": "maya-reference-front-thumb.jpg",
+      "sha256": "cb6dc5956987e303b00862993531d66a7f46685d498b4f34f40a5e8998f5a867",
+      "status": "PASS"
+    },
+    {
+      "id": "maya-reference-side",
+      "file": "maya-reference-side.png",
+      "sha256": "90d9fdb21aa4f99dd8c2155608f78bf5c6063f2f4d5d14905034cb129f016879",
+      "status": "PASS"
+    },
+    {
+      "id": "maya-reference-side",
+      "file": "maya-reference-side-thumb.jpg",
+      "sha256": "d4d0f22d1e1ad42b6388888122806007639601e1defdd53036538df35c76b187",
+      "status": "PASS"
+    },
+    {
+      "id": "sara-reference-front",
+      "file": "sara-reference-front.png",
+      "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+      "status": "PASS"
+    },
+    {
+      "id": "sara-reference-front",
+      "file": "sara-reference-front-thumb.jpg",
+      "sha256": "f1f0178d0ab1a486ca2eb590f79fa7236418aa0e9c464b6853b68491913a40c2",
+      "status": "PASS"
+    }
+  ]
+}

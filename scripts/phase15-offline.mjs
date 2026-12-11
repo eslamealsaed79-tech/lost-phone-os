@@ -3,6 +3,7 @@ import { createServer } from 'node:http';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname } from 'node:path';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 
 const directory = process.env.OFFLINE_REPORT_DIRECTORY ?? 'artifacts/phase-1-5/tests/offline'; await mkdir(directory, { recursive: true });
 let root = resolve('dist'), interrupt = false;
@@ -21,6 +22,8 @@ await new Promise(r=>server.listen(4185,'127.0.0.1',r));
 const url='http://127.0.0.1:4185/lost-phone-os/';
 const updateOnly = process.env.OFFLINE_UPDATE_ONLY === '1';
 const report = updateOnly ? JSON.parse(await readFile(directory+'/report.json','utf8')) : { at: new Date().toISOString(), environment:'Windows; optimized local build; isolated fault-injecting HTTP server; no production writes', engines: [], checks: [], errors: [] };
+const currentWorker = await readFile(resolve('dist/sw.js'));
+report.productionWorkerSha256 = createHash('sha256').update(currentWorker).digest('hex');
 delete report.failure;
 async function openApp(page, name) {
   await page.getByRole('button',{name:'Go home',exact:true}).click(); await page.getByRole('button',{name:'Search',exact:true}).click();
@@ -79,6 +82,7 @@ try {
       await other.close();await page.getByRole('button',{name:'Save & apply update',exact:true}).click();await page.waitForLoadState('domcontentloaded');await page.locator('.bubble').filter({hasText:text}).waitFor();await help(page);await ready(page);const updated=await cacheState(page);assert.equal(updated.keys.length,1);assert.notEqual(updated.keys[0],old.keys[0]);report.checks.push('Real prior-to-current preview update waits; multiple tabs deny activation; explicit save/apply preserves message; old scoped cache removed');
     }finally{await browser.close();}
   }
+  assert.ok(currentWorker.equals(await readFile(resolve('dist/sw.js'))), 'Production worker changed during offline verification');
   report.passed=true;
 }catch(error){report.passed=false;report.failure=String(error.stack??error);throw error;}
 finally{await writeFile(directory+'/report.json',JSON.stringify(report,null,2));await new Promise(r=>server.close(r));}

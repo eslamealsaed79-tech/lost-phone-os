@@ -1,5 +1,7 @@
 # Phase 1.5 Completion checkpoint
 
+Current recovery state is maintained in [RESUME.md](../RESUME.md). The chronology below preserves earlier observations; current integrated verification is recorded in [completion review](phase-1-5-completion-review.md) when its gates complete.
+
 ## Active scope — 11 December 2026, Africa/Cairo
 
 User authorized completion on `phase-1-5-completion`, using PR #1 at `572e62a2f618516bb9c5c4e1387351ab80122a53`. Preserve existing work. No Phase 2 or publication to main. Local incremental commits are authorized.
@@ -34,3 +36,11 @@ User authorized completion on `phase-1-5-completion`, using PR #1 at `572e62a2f6
 ## Next checkpoint
 
 Integrate reviewed commits preserving history; run current production gates; complete verified fixes; record exact source/output identity and comprehensive final results. Keep missing media, physical-device, Egyptian editorial and human approval requirements explicit. No previous full suite/performance run is repeated unless changed scope requires it.
+
+## Context-reset recovery — 11 December 2026
+
+- Recovered branch at `37a2d29`, with clean tracked files and preserved untracked historical reports/traces. No restart/reset/discard occurred.
+- Source checkpoint `3c3b4c3`: reviewed v3 archive, imported only compliant cafe image/thumbnail, retained three approved identities unchanged, rejected mirrored Sara side. Pending inventory is 23: 13 images, eight Egyptian recordings, two videos.
+- Final strict TypeScript, lint (one existing warning), 218/218 unit/integration cases and optimized build passed. Artifact `6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c`, worker version `868b3b2112d1d65ea147`; 103/103 HTTP/hash comparisons and all byte budgets passed.
+- Actual 204-image creative report retained; stale prose worker hash corrected. Current supplement added 148 normal-UI captures across all 15 apps and four locale/theme combinations, 60 localized-control checks, no errors/overflow/broken visible images. Separate same-save English→Arabic→English check passed 30 app checks with all 432 authored strings unchanged.
+- Full local 204-case suite is running on frozen files. Linux run `48768362785` passed static/unit/build/audio-sink/media checks, then failed a first-install harness overlap assertion before the hosted full suite. Actual native playback/controls passed in its diagnostic; fixed streaming delays did not ensure an in-flight request at claim on Linux. Original artifacts/logs preserved; a deterministic stream gate is being verified without removing native/overlap assertions. No hosted pass claimed at this milestone.

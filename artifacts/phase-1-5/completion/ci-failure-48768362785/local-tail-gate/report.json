@@ -1,0 +1,2281 @@
+{
+  "at": "2026-12-11T11:06:12.354Z",
+  "environment": "win32",
+  "productionWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+  "cases": [
+    {
+      "engine": "chromium",
+      "requests": [
+        {
+          "path": "/lost-phone-os/",
+          "started": 1796987174743,
+          "status": 200,
+          "finished": 1796987174764
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987174810,
+          "status": 200,
+          "finished": 1796987174814
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987174812,
+          "status": 200,
+          "finished": 1796987174827
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987175207,
+          "status": 200,
+          "finished": 1796987175230
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987175231,
+          "status": 200,
+          "finished": 1796987175237
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-D-PX2TkF.js",
+          "started": 1796987175330,
+          "status": 200,
+          "finished": 1796987175333
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-nMLTZFwv.css",
+          "started": 1796987175379,
+          "status": 200,
+          "finished": 1796987175381
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-BXgg6I_O.js",
+          "started": 1796987175389,
+          "status": 200,
+          "finished": 1796987175395
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-Cep-nri5.css",
+          "started": 1796987175403,
+          "status": 200,
+          "finished": 1796987175407
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-4nB_kJG6.js",
+          "started": 1796987175414,
+          "status": 200,
+          "finished": 1796987175419
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-D7nRmS8i.css",
+          "started": 1796987175428,
+          "status": 200,
+          "finished": 1796987175431
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-CV-tqUel.js",
+          "started": 1796987175437,
+          "status": 200,
+          "finished": 1796987175440
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-D5ENDucZ.css",
+          "started": 1796987175447,
+          "status": 200,
+          "finished": 1796987175459
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-DkKUV2sf.js",
+          "started": 1796987175463,
+          "status": 200,
+          "finished": 1796987175466
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-pCRMzNqh.css",
+          "started": 1796987175475,
+          "status": 200,
+          "finished": 1796987175477
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-B2913gv4.js",
+          "started": 1796987175486,
+          "status": 200,
+          "finished": 1796987175491
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-Cde1FHOT.css",
+          "started": 1796987175500,
+          "status": 200,
+          "finished": 1796987175511
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-C6RH_h5N.css",
+          "started": 1796987175534,
+          "status": 200,
+          "finished": 1796987175552
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-D3ha6KeG.js",
+          "started": 1796987175562,
+          "status": 200,
+          "finished": 1796987175570
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-Ce8RNPUy.js",
+          "started": 1796987175582,
+          "status": 200,
+          "finished": 1796987175584
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-DUDiwyZu.css",
+          "started": 1796987175593,
+          "status": 200,
+          "finished": 1796987175594
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-CcoNKPB6.css",
+          "started": 1796987175602,
+          "status": 200,
+          "finished": 1796987175603
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-Dz4ruT87.js",
+          "started": 1796987175613,
+          "status": 200,
+          "finished": 1796987175623
+        },
+        {
+          "path": "/lost-phone-os/assets/ResourceControls-Bt6TN9On.js",
+          "started": 1796987175640,
+          "status": 200,
+          "finished": 1796987175646
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-BcQZz2Hk.css",
+          "started": 1796987175658,
+          "status": 200,
+          "finished": 1796987175669
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-Bwc0GLQH.js",
+          "started": 1796987175676,
+          "status": 200,
+          "finished": 1796987175678
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-BLL1wqAB.css",
+          "started": 1796987175692,
+          "status": 200,
+          "finished": 1796987175697
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-Dpe6U5_P.js",
+          "started": 1796987175706,
+          "status": 200,
+          "finished": 1796987175709
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987175724,
+          "status": 200,
+          "finished": 1796987175727
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987175738,
+          "status": 200,
+          "finished": 1796987175742
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987175756,
+          "status": 200,
+          "finished": 1796987175759
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/clock-tone.wav",
+          "started": 1796987175770,
+          "status": 200,
+          "finished": 1796987175785
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "started": 1796987175804,
+          "status": 200,
+          "finished": 1796987199991
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987175845,
+          "status": 200,
+          "finished": 1796987175846
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987175848,
+          "status": 200,
+          "finished": 1796987175849
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987175849,
+          "status": 200,
+          "finished": 1796987175852
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987196394,
+          "status": 206,
+          "waitingForClaimAt": 1796987200417,
+          "tailReleasedAt": 1796987200770,
+          "finished": 1796987200875
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-2.wav",
+          "started": 1796987200090,
+          "status": 200,
+          "finished": 1796987200095
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-3.wav",
+          "started": 1796987200101,
+          "status": 200,
+          "finished": 1796987200104
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-4.wav",
+          "started": 1796987200138,
+          "status": 200,
+          "finished": 1796987200141
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-5.wav",
+          "started": 1796987200149,
+          "status": 200,
+          "finished": 1796987200153
+        },
+        {
+          "path": "/lost-phone-os/assets/bookmark-BL4qFinQ.js",
+          "started": 1796987200157,
+          "status": 200,
+          "finished": 1796987200158
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/cafe-receipt.pdf",
+          "started": 1796987200168,
+          "status": 200,
+          "finished": 1796987200170
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/maya-cv.pdf",
+          "started": 1796987200174,
+          "status": 200,
+          "finished": 1796987200175
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/cafe-receipt.png",
+          "started": 1796987200180,
+          "status": 200,
+          "finished": 1796987200181
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/maya-cv.png",
+          "started": 1796987200186,
+          "status": 200,
+          "finished": 1796987200188
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/seminar-notes.png",
+          "started": 1796987200192,
+          "status": 200,
+          "finished": 1796987200194
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/seminar-notes.pdf",
+          "started": 1796987200199,
+          "status": 200,
+          "finished": 1796987200200
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/weekend-plan.txt",
+          "started": 1796987200203,
+          "status": 200,
+          "finished": 1796987200204
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987200209,
+          "status": 200,
+          "finished": 1796987200211
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987200248,
+          "status": 200,
+          "finished": 1796987200250
+        },
+        {
+          "path": "/lost-phone-os/assets/map-pin-BzxqZho4.js",
+          "started": 1796987200254,
+          "status": 200,
+          "finished": 1796987200255
+        },
+        {
+          "path": "/lost-phone-os/assets/model-CR4dE6UP.js",
+          "started": 1796987200261,
+          "status": 200,
+          "finished": 1796987200262
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/baseline-waveforms.json",
+          "started": 1796987200268,
+          "status": 200,
+          "finished": 1796987200269
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced-page.png",
+          "started": 1796987200273,
+          "status": 200,
+          "finished": 1796987200275
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced.pdf",
+          "started": 1796987200281,
+          "status": 200,
+          "finished": 1796987200282
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+          "started": 1796987200286,
+          "status": 200,
+          "finished": 1796987200287
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference.mp4",
+          "started": 1796987200293,
+          "status": 200,
+          "finished": 1796987200297
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-night.jpg",
+          "started": 1796987200305,
+          "status": 200,
+          "finished": 1796987200308
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-street.jpg",
+          "started": 1796987200313,
+          "status": 200,
+          "finished": 1796987200315
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-traffic.jpg",
+          "started": 1796987200322,
+          "status": 200,
+          "finished": 1796987200324
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/dayra-timetable-render.png",
+          "started": 1796987200329,
+          "status": 200,
+          "finished": 1796987200333
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference-poster.jpg",
+          "started": 1796987200339,
+          "status": 200,
+          "finished": 1796987200341
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference.mp4",
+          "started": 1796987200345,
+          "status": 200,
+          "finished": 1796987200348
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/media-manifest.json",
+          "started": 1796987200359,
+          "status": 200,
+          "finished": 1796987200362
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/metro-interior.jpg",
+          "started": 1796987200369,
+          "status": 200,
+          "finished": 1796987200371
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/pending-manifest.json",
+          "started": 1796987200378,
+          "status": 200,
+          "finished": 1796987200380
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/receipt-render.png",
+          "started": 1796987200387,
+          "status": 200,
+          "finished": 1796987200388
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced-page.png",
+          "started": 1796987200393,
+          "status": 200,
+          "finished": 1796987200395
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced.pdf",
+          "started": 1796987200401,
+          "status": 200,
+          "finished": 1796987200404
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-room-render.png",
+          "started": 1796987200409,
+          "status": 200,
+          "finished": 1796987200411
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups-thumb.jpg",
+          "started": 1796987200417,
+          "status": 200,
+          "finished": 1796987200420
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups.jpg",
+          "started": 1796987200427,
+          "status": 200,
+          "finished": 1796987200429
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-08-project-chat.png",
+          "started": 1796987200437,
+          "status": 200,
+          "finished": 1796987200439
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-09-calendar-reminder.png",
+          "started": 1796987200444,
+          "status": 200,
+          "finished": 1796987200447
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-01.jpg",
+          "started": 1796987200453,
+          "status": 200,
+          "finished": 1796987200454
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-02.jpg",
+          "started": 1796987200459,
+          "status": 200,
+          "finished": 1796987200461
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987200468,
+          "status": 200,
+          "finished": 1796987200470
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-04.jpg",
+          "started": 1796987200475,
+          "status": 200,
+          "finished": 1796987200478
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-05.jpg",
+          "started": 1796987200486,
+          "status": 200,
+          "finished": 1796987200491
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-06.jpg",
+          "started": 1796987200502,
+          "status": 200,
+          "finished": 1796987200504
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-07.jpg",
+          "started": 1796987200509,
+          "status": 200,
+          "finished": 1796987200511
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-08.jpg",
+          "started": 1796987200516,
+          "status": 200,
+          "finished": 1796987200518
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-09.jpg",
+          "started": 1796987200525,
+          "status": 200,
+          "finished": 1796987200527
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-10.jpg",
+          "started": 1796987200532,
+          "status": 200,
+          "finished": 1796987200534
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-11.jpg",
+          "started": 1796987200540,
+          "status": 200,
+          "finished": 1796987200541
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-12.jpg",
+          "started": 1796987200549,
+          "status": 200,
+          "finished": 1796987200551
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-13.jpg",
+          "started": 1796987200558,
+          "status": 200,
+          "finished": 1796987200560
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-14.jpg",
+          "started": 1796987200567,
+          "status": 200,
+          "finished": 1796987200570
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-15.jpg",
+          "started": 1796987200580,
+          "status": 200,
+          "finished": 1796987200582
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-16.jpg",
+          "started": 1796987200589,
+          "status": 200,
+          "finished": 1796987200591
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-17.jpg",
+          "started": 1796987200596,
+          "status": 200,
+          "finished": 1796987200597
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-18.jpg",
+          "started": 1796987200601,
+          "status": 200,
+          "finished": 1796987200603
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-19.jpg",
+          "started": 1796987200609,
+          "status": 200,
+          "finished": 1796987200611
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-20.jpg",
+          "started": 1796987200617,
+          "status": 200,
+          "finished": 1796987200621
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-21.jpg",
+          "started": 1796987200629,
+          "status": 200,
+          "finished": 1796987200632
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-22.jpg",
+          "started": 1796987200639,
+          "status": 200,
+          "finished": 1796987200640
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-23.jpg",
+          "started": 1796987200644,
+          "status": 200,
+          "finished": 1796987200646
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-24.jpg",
+          "started": 1796987200653,
+          "status": 200,
+          "finished": 1796987200656
+        },
+        {
+          "path": "/lost-phone-os/assets/plus-CqRN3Kxy.js",
+          "started": 1796987200661,
+          "status": 200,
+          "finished": 1796987200662
+        },
+        {
+          "path": "/lost-phone-os/assets/rotate-ccw-clock-BDAwtnL6.js",
+          "started": 1796987200668,
+          "status": 200,
+          "finished": 1796987200669
+        },
+        {
+          "path": "/lost-phone-os/assets/source-manifest.json",
+          "started": 1796987200675,
+          "status": 200,
+          "finished": 1796987200678
+        },
+        {
+          "path": "/lost-phone-os/assets/star-BwBervV7.js",
+          "started": 1796987200682,
+          "status": 200,
+          "finished": 1796987200683
+        },
+        {
+          "path": "/lost-phone-os/assets/trash-BYha5RRT.js",
+          "started": 1796987200688,
+          "status": 200,
+          "finished": 1796987200689
+        },
+        {
+          "path": "/lost-phone-os/assets/useVisibleResource-JRxfERqI.js",
+          "started": 1796987200692,
+          "status": 200,
+          "finished": 1796987200693
+        },
+        {
+          "path": "/lost-phone-os/assets/users-DpoxYnZf.js",
+          "started": 1796987200698,
+          "status": 200,
+          "finished": 1796987200699
+        },
+        {
+          "path": "/lost-phone-os/favicon.svg",
+          "started": 1796987200702,
+          "status": 200,
+          "finished": 1796987200703
+        },
+        {
+          "path": "/lost-phone-os/index.html",
+          "started": 1796987200707,
+          "status": 200,
+          "finished": 1796987200708
+        },
+        {
+          "path": "/lost-phone-os/manifest.webmanifest",
+          "started": 1796987200712,
+          "status": 200,
+          "finished": 1796987200714
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987200752,
+          "status": 200,
+          "finished": 1796987200754
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987202752,
+          "status": 200,
+          "finished": 1796987202755
+        }
+      ],
+      "events": [
+        {
+          "type": "waiting",
+          "at": 1845.1999998092651,
+          "wallTime": 1796987176524,
+          "time": 0,
+          "ready": 0,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "loadedmetadata",
+          "at": 24762.299999952316,
+          "wallTime": 1796987199441,
+          "time": 0,
+          "ready": 1,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "playing",
+          "at": 24996.599999904633,
+          "wallTime": 1796987199676,
+          "time": 0,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "controllerchange",
+          "at": 26075.199999809265,
+          "wallTime": 1796987200754,
+          "time": 0.985528,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "pause",
+          "at": 26666.599999904633,
+          "wallTime": 1796987201346,
+          "time": 1.533835,
+          "ready": 4,
+          "paused": true,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "playing",
+          "at": 27159.5,
+          "wallTime": 1796987201839,
+          "time": 1.617355,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        }
+      ],
+      "errors": [],
+      "passed": true,
+      "releasedAt": 1796987199988,
+      "claimedAt": 1796987200754,
+      "duringClaim": [
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987196394,
+          "status": 206,
+          "waitingForClaimAt": 1796987200417,
+          "tailReleasedAt": 1796987200770,
+          "finished": 1796987200875
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "requests": [
+        {
+          "path": "/lost-phone-os/",
+          "started": 1796987209634,
+          "status": 200,
+          "finished": 1796987209636
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987210230,
+          "status": 200,
+          "finished": 1796987210237
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987210233,
+          "status": 200,
+          "finished": 1796987210236
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987210801,
+          "status": 200,
+          "finished": 1796987210803
+        },
+        {
+          "path": "/lost-phone-os/favicon.svg",
+          "started": 1796987210870,
+          "status": 200,
+          "finished": 1796987210872
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987210892,
+          "status": 200,
+          "finished": 1796987210897
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-D-PX2TkF.js",
+          "started": 1796987211018,
+          "status": 200,
+          "finished": 1796987211020
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-nMLTZFwv.css",
+          "started": 1796987211050,
+          "status": 200,
+          "finished": 1796987211053
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-BXgg6I_O.js",
+          "started": 1796987211072,
+          "status": 200,
+          "finished": 1796987211073
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-Cep-nri5.css",
+          "started": 1796987211106,
+          "status": 200,
+          "finished": 1796987211108
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-4nB_kJG6.js",
+          "started": 1796987211160,
+          "status": 200,
+          "finished": 1796987211164
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-D7nRmS8i.css",
+          "started": 1796987211282,
+          "status": 200,
+          "finished": 1796987211284
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-CV-tqUel.js",
+          "started": 1796987211312,
+          "status": 200,
+          "finished": 1796987211314
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-D5ENDucZ.css",
+          "started": 1796987211918,
+          "status": 200,
+          "finished": 1796987211930
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-DkKUV2sf.js",
+          "started": 1796987211978,
+          "status": 200,
+          "finished": 1796987211980
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-pCRMzNqh.css",
+          "started": 1796987212008,
+          "status": 200,
+          "finished": 1796987212010
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-B2913gv4.js",
+          "started": 1796987212140,
+          "status": 200,
+          "finished": 1796987212143
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-Cde1FHOT.css",
+          "started": 1796987212179,
+          "status": 200,
+          "finished": 1796987212181
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987212280,
+          "status": 200,
+          "finished": 1796987212290
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987212295,
+          "status": 200,
+          "finished": 1796987212322
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987212310,
+          "status": 200,
+          "finished": 1796987212327
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-C6RH_h5N.css",
+          "started": 1796987212324,
+          "status": 200,
+          "finished": 1796987212343
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-D3ha6KeG.js",
+          "started": 1796987212421,
+          "status": 200,
+          "finished": 1796987212459
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-Ce8RNPUy.js",
+          "started": 1796987212477,
+          "status": 200,
+          "finished": 1796987212479
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-DUDiwyZu.css",
+          "started": 1796987212502,
+          "status": 200,
+          "finished": 1796987212504
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-CcoNKPB6.css",
+          "started": 1796987212520,
+          "status": 200,
+          "finished": 1796987212523
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-Dz4ruT87.js",
+          "started": 1796987212549,
+          "status": 200,
+          "finished": 1796987212552
+        },
+        {
+          "path": "/lost-phone-os/assets/ResourceControls-Bt6TN9On.js",
+          "started": 1796987212588,
+          "status": 200,
+          "finished": 1796987212591
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-BcQZz2Hk.css",
+          "started": 1796987212615,
+          "status": 200,
+          "finished": 1796987212616
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-Bwc0GLQH.js",
+          "started": 1796987212637,
+          "status": 200,
+          "finished": 1796987212640
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-BLL1wqAB.css",
+          "started": 1796987212667,
+          "status": 200,
+          "finished": 1796987212677
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-Dpe6U5_P.js",
+          "started": 1796987212717,
+          "status": 200,
+          "finished": 1796987212724
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987212953,
+          "status": 206,
+          "waitingForClaimAt": 1796987216984,
+          "tailReleasedAt": 1796987216984,
+          "finished": 1796987217101
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987212966,
+          "status": 200,
+          "finished": 1796987212969
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987213037,
+          "status": 200,
+          "finished": 1796987213038
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987213080,
+          "status": 200,
+          "finished": 1796987213152
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/clock-tone.wav",
+          "started": 1796987213185,
+          "status": 200,
+          "finished": 1796987213196
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "started": 1796987213214,
+          "status": 200,
+          "finished": 1796987213955
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-2.wav",
+          "started": 1796987213975,
+          "status": 200,
+          "finished": 1796987213977
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-3.wav",
+          "started": 1796987214000,
+          "status": 200,
+          "finished": 1796987214004
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-4.wav",
+          "started": 1796987214055,
+          "status": 200,
+          "finished": 1796987214065
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-5.wav",
+          "started": 1796987214136,
+          "status": 200,
+          "finished": 1796987214141
+        },
+        {
+          "path": "/lost-phone-os/assets/bookmark-BL4qFinQ.js",
+          "started": 1796987214181,
+          "status": 200,
+          "finished": 1796987214182
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/cafe-receipt.pdf",
+          "started": 1796987214199,
+          "status": 200,
+          "finished": 1796987214201
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/maya-cv.pdf",
+          "started": 1796987214224,
+          "status": 200,
+          "finished": 1796987214228
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/cafe-receipt.png",
+          "started": 1796987214244,
+          "status": 200,
+          "finished": 1796987214246
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/maya-cv.png",
+          "started": 1796987214262,
+          "status": 200,
+          "finished": 1796987214263
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/seminar-notes.png",
+          "started": 1796987214279,
+          "status": 200,
+          "finished": 1796987214282
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/seminar-notes.pdf",
+          "started": 1796987214300,
+          "status": 200,
+          "finished": 1796987214302
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/weekend-plan.txt",
+          "started": 1796987214485,
+          "status": 200,
+          "finished": 1796987214487
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987214513,
+          "status": 200,
+          "finished": 1796987214515
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987214548,
+          "status": 200,
+          "finished": 1796987214550
+        },
+        {
+          "path": "/lost-phone-os/assets/map-pin-BzxqZho4.js",
+          "started": 1796987214568,
+          "status": 200,
+          "finished": 1796987214570
+        },
+        {
+          "path": "/lost-phone-os/assets/model-CR4dE6UP.js",
+          "started": 1796987214584,
+          "status": 200,
+          "finished": 1796987214585
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/baseline-waveforms.json",
+          "started": 1796987214599,
+          "status": 200,
+          "finished": 1796987214600
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced-page.png",
+          "started": 1796987214625,
+          "status": 200,
+          "finished": 1796987214630
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced.pdf",
+          "started": 1796987214654,
+          "status": 200,
+          "finished": 1796987214656
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+          "started": 1796987214671,
+          "status": 200,
+          "finished": 1796987214673
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference.mp4",
+          "started": 1796987214688,
+          "status": 200,
+          "finished": 1796987214690
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-night.jpg",
+          "started": 1796987214720,
+          "status": 200,
+          "finished": 1796987214722
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-street.jpg",
+          "started": 1796987214740,
+          "status": 200,
+          "finished": 1796987214743
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-traffic.jpg",
+          "started": 1796987214762,
+          "status": 200,
+          "finished": 1796987214764
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/dayra-timetable-render.png",
+          "started": 1796987214781,
+          "status": 200,
+          "finished": 1796987214783
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference-poster.jpg",
+          "started": 1796987214797,
+          "status": 200,
+          "finished": 1796987214802
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference.mp4",
+          "started": 1796987214821,
+          "status": 200,
+          "finished": 1796987214825
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/media-manifest.json",
+          "started": 1796987214865,
+          "status": 200,
+          "finished": 1796987214869
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/metro-interior.jpg",
+          "started": 1796987214900,
+          "status": 200,
+          "finished": 1796987214904
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/pending-manifest.json",
+          "started": 1796987214924,
+          "status": 200,
+          "finished": 1796987214926
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/receipt-render.png",
+          "started": 1796987214947,
+          "status": 200,
+          "finished": 1796987214950
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced-page.png",
+          "started": 1796987214974,
+          "status": 200,
+          "finished": 1796987214975
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced.pdf",
+          "started": 1796987214992,
+          "status": 200,
+          "finished": 1796987214994
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-room-render.png",
+          "started": 1796987215010,
+          "status": 200,
+          "finished": 1796987215012
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups-thumb.jpg",
+          "started": 1796987215039,
+          "status": 200,
+          "finished": 1796987215043
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups.jpg",
+          "started": 1796987215066,
+          "status": 200,
+          "finished": 1796987215075
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-08-project-chat.png",
+          "started": 1796987215091,
+          "status": 200,
+          "finished": 1796987215093
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-09-calendar-reminder.png",
+          "started": 1796987215120,
+          "status": 200,
+          "finished": 1796987215121
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-01.jpg",
+          "started": 1796987215185,
+          "status": 200,
+          "finished": 1796987215187
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-02.jpg",
+          "started": 1796987215213,
+          "status": 200,
+          "finished": 1796987215217
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987215244,
+          "status": 200,
+          "finished": 1796987215246
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-04.jpg",
+          "started": 1796987215266,
+          "status": 200,
+          "finished": 1796987215271
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-05.jpg",
+          "started": 1796987215294,
+          "status": 200,
+          "finished": 1796987215300
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-06.jpg",
+          "started": 1796987215330,
+          "status": 200,
+          "finished": 1796987215333
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-07.jpg",
+          "started": 1796987215354,
+          "status": 200,
+          "finished": 1796987215361
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-08.jpg",
+          "started": 1796987215398,
+          "status": 200,
+          "finished": 1796987215402
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-09.jpg",
+          "started": 1796987215452,
+          "status": 200,
+          "finished": 1796987215455
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-10.jpg",
+          "started": 1796987215498,
+          "status": 200,
+          "finished": 1796987215500
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-11.jpg",
+          "started": 1796987215519,
+          "status": 200,
+          "finished": 1796987215521
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-12.jpg",
+          "started": 1796987215543,
+          "status": 200,
+          "finished": 1796987215545
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-13.jpg",
+          "started": 1796987215569,
+          "status": 200,
+          "finished": 1796987215572
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-14.jpg",
+          "started": 1796987215605,
+          "status": 200,
+          "finished": 1796987215607
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-15.jpg",
+          "started": 1796987215635,
+          "status": 200,
+          "finished": 1796987215637
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-16.jpg",
+          "started": 1796987215690,
+          "status": 200,
+          "finished": 1796987215693
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-17.jpg",
+          "started": 1796987215736,
+          "status": 200,
+          "finished": 1796987215737
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-18.jpg",
+          "started": 1796987215759,
+          "status": 200,
+          "finished": 1796987215761
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-19.jpg",
+          "started": 1796987215776,
+          "status": 200,
+          "finished": 1796987215778
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-20.jpg",
+          "started": 1796987215801,
+          "status": 200,
+          "finished": 1796987215802
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-21.jpg",
+          "started": 1796987215817,
+          "status": 200,
+          "finished": 1796987215822
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-22.jpg",
+          "started": 1796987215850,
+          "status": 200,
+          "finished": 1796987215852
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-23.jpg",
+          "started": 1796987215868,
+          "status": 200,
+          "finished": 1796987215872
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-24.jpg",
+          "started": 1796987215897,
+          "status": 200,
+          "finished": 1796987215900
+        },
+        {
+          "path": "/lost-phone-os/assets/plus-CqRN3Kxy.js",
+          "started": 1796987215916,
+          "status": 200,
+          "finished": 1796987215917
+        },
+        {
+          "path": "/lost-phone-os/assets/rotate-ccw-clock-BDAwtnL6.js",
+          "started": 1796987215929,
+          "status": 200,
+          "finished": 1796987215930
+        },
+        {
+          "path": "/lost-phone-os/assets/source-manifest.json",
+          "started": 1796987215940,
+          "status": 200,
+          "finished": 1796987215941
+        },
+        {
+          "path": "/lost-phone-os/assets/star-BwBervV7.js",
+          "started": 1796987215953,
+          "status": 200,
+          "finished": 1796987215954
+        },
+        {
+          "path": "/lost-phone-os/assets/trash-BYha5RRT.js",
+          "started": 1796987215981,
+          "status": 200,
+          "finished": 1796987215982
+        },
+        {
+          "path": "/lost-phone-os/assets/useVisibleResource-JRxfERqI.js",
+          "started": 1796987215996,
+          "status": 200,
+          "finished": 1796987215997
+        },
+        {
+          "path": "/lost-phone-os/assets/users-DpoxYnZf.js",
+          "started": 1796987216016,
+          "status": 200,
+          "finished": 1796987216018
+        },
+        {
+          "path": "/lost-phone-os/favicon.svg",
+          "started": 1796987216034,
+          "status": 200,
+          "finished": 1796987216035
+        },
+        {
+          "path": "/lost-phone-os/index.html",
+          "started": 1796987216054,
+          "status": 200,
+          "finished": 1796987216055
+        },
+        {
+          "path": "/lost-phone-os/manifest.webmanifest",
+          "started": 1796987216066,
+          "status": 200,
+          "finished": 1796987216067
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987216087,
+          "status": 200,
+          "finished": 1796987216089
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987218762,
+          "status": 200,
+          "finished": 1796987218764
+        }
+      ],
+      "events": [
+        {
+          "type": "waiting",
+          "at": 3800,
+          "wallTime": 1796987213346,
+          "time": 0,
+          "ready": 0,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "loadedmetadata",
+          "at": 3839,
+          "wallTime": 1796987213387,
+          "time": 0,
+          "ready": 1,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "playing",
+          "at": 4128,
+          "wallTime": 1796987213676,
+          "time": 0,
+          "ready": 3,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "controllerchange",
+          "at": 6533,
+          "wallTime": 1796987216080,
+          "time": 2.272766,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "pause",
+          "at": 7291,
+          "wallTime": 1796987216837,
+          "time": 2.961269,
+          "ready": 4,
+          "paused": true,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "playing",
+          "at": 7830,
+          "wallTime": 1796987217378,
+          "time": 2.961269,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        }
+      ],
+      "errors": [],
+      "passed": true,
+      "releasedAt": 1796987213953,
+      "claimedAt": 1796987216080,
+      "duringClaim": [
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987212953,
+          "status": 206,
+          "waitingForClaimAt": 1796987216984,
+          "tailReleasedAt": 1796987216984,
+          "finished": 1796987217101
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "requests": [
+        {
+          "path": "/lost-phone-os/",
+          "started": 1796987220991,
+          "status": 200,
+          "finished": 1796987220992
+        },
+        {
+          "path": "/lost-phone-os/manifest.webmanifest",
+          "started": 1796987221014,
+          "status": 200,
+          "finished": 1796987221019
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987221016,
+          "status": 200,
+          "finished": 1796987221026
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987221018,
+          "status": 200,
+          "finished": 1796987221023
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987221601,
+          "status": 200,
+          "finished": 1796987221602
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987221841,
+          "status": 200,
+          "finished": 1796987221842
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-D-PX2TkF.js",
+          "started": 1796987222147,
+          "status": 200,
+          "finished": 1796987222150
+        },
+        {
+          "path": "/lost-phone-os/assets/Browser-nMLTZFwv.css",
+          "started": 1796987222215,
+          "status": 200,
+          "finished": 1796987222219
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-BXgg6I_O.js",
+          "started": 1796987222300,
+          "status": 200,
+          "finished": 1796987222302
+        },
+        {
+          "path": "/lost-phone-os/assets/Calendar-Cep-nri5.css",
+          "started": 1796987222612,
+          "status": 200,
+          "finished": 1796987222613
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-4nB_kJG6.js",
+          "started": 1796987222801,
+          "status": 200,
+          "finished": 1796987222803
+        },
+        {
+          "path": "/lost-phone-os/assets/Clock-D7nRmS8i.css",
+          "started": 1796987222893,
+          "status": 200,
+          "finished": 1796987222898
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-CV-tqUel.js",
+          "started": 1796987222911,
+          "status": 200,
+          "finished": 1796987222914
+        },
+        {
+          "path": "/lost-phone-os/assets/DocumentPreview-D5ENDucZ.css",
+          "started": 1796987222935,
+          "status": 200,
+          "finished": 1796987222938
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987223021,
+          "status": 200,
+          "finished": 1796987223024
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987223022,
+          "status": 200,
+          "finished": 1796987223027
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987223025,
+          "status": 200,
+          "finished": 1796987223032
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-DkKUV2sf.js",
+          "started": 1796987223069,
+          "status": 200,
+          "finished": 1796987223074
+        },
+        {
+          "path": "/lost-phone-os/assets/Mail-pCRMzNqh.css",
+          "started": 1796987223116,
+          "status": 200,
+          "finished": 1796987223120
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-B2913gv4.js",
+          "started": 1796987223146,
+          "status": 200,
+          "finished": 1796987223160
+        },
+        {
+          "path": "/lost-phone-os/assets/Maps-Cde1FHOT.css",
+          "started": 1796987223178,
+          "status": 200,
+          "finished": 1796987223180
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-C6RH_h5N.css",
+          "started": 1796987223193,
+          "status": 200,
+          "finished": 1796987223196
+        },
+        {
+          "path": "/lost-phone-os/assets/Messages-D3ha6KeG.js",
+          "started": 1796987223210,
+          "status": 200,
+          "finished": 1796987223212
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-Ce8RNPUy.js",
+          "started": 1796987223226,
+          "status": 200,
+          "finished": 1796987223229
+        },
+        {
+          "path": "/lost-phone-os/assets/Phone-DUDiwyZu.css",
+          "started": 1796987223240,
+          "status": 200,
+          "finished": 1796987223242
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-CcoNKPB6.css",
+          "started": 1796987223252,
+          "status": 200,
+          "finished": 1796987223254
+        },
+        {
+          "path": "/lost-phone-os/assets/PrimaryApps-Dz4ruT87.js",
+          "started": 1796987223259,
+          "status": 200,
+          "finished": 1796987223261
+        },
+        {
+          "path": "/lost-phone-os/assets/ResourceControls-Bt6TN9On.js",
+          "started": 1796987223269,
+          "status": 200,
+          "finished": 1796987223270
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-BcQZz2Hk.css",
+          "started": 1796987223274,
+          "status": 200,
+          "finished": 1796987223276
+        },
+        {
+          "path": "/lost-phone-os/assets/SecondaryApps-Bwc0GLQH.js",
+          "started": 1796987223281,
+          "status": 200,
+          "finished": 1796987223282
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-BLL1wqAB.css",
+          "started": 1796987223290,
+          "status": 200,
+          "finished": 1796987223291
+        },
+        {
+          "path": "/lost-phone-os/assets/Social-Dpe6U5_P.js",
+          "started": 1796987223298,
+          "status": 200,
+          "finished": 1796987223300
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-2rneQaoG.css",
+          "started": 1796987223307,
+          "status": 200,
+          "finished": 1796987223308
+        },
+        {
+          "path": "/lost-phone-os/assets/Voice-yA5C04cD.js",
+          "started": 1796987223312,
+          "status": 200,
+          "finished": 1796987223313
+        },
+        {
+          "path": "/lost-phone-os/assets/arrow-left-DAZx5HaO.js",
+          "started": 1796987223319,
+          "status": 200,
+          "finished": 1796987223320
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/clock-tone.wav",
+          "started": 1796987223324,
+          "status": 200,
+          "finished": 1796987223326
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "started": 1796987223329,
+          "status": 200,
+          "finished": 1796987226333
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987224140,
+          "status": 206,
+          "waitingForClaimAt": 1796987228184,
+          "tailReleasedAt": 1796987229137,
+          "finished": 1796987229247
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-2.wav",
+          "started": 1796987226393,
+          "status": 200,
+          "finished": 1796987226400
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-3.wav",
+          "started": 1796987226514,
+          "status": 200,
+          "finished": 1796987226518
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-4.wav",
+          "started": 1796987226564,
+          "status": 200,
+          "finished": 1796987226568
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-5.wav",
+          "started": 1796987226616,
+          "status": 200,
+          "finished": 1796987226620
+        },
+        {
+          "path": "/lost-phone-os/assets/bookmark-BL4qFinQ.js",
+          "started": 1796987226719,
+          "status": 200,
+          "finished": 1796987226720
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/cafe-receipt.pdf",
+          "started": 1796987226749,
+          "status": 200,
+          "finished": 1796987226751
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/maya-cv.pdf",
+          "started": 1796987226780,
+          "status": 200,
+          "finished": 1796987226783
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/cafe-receipt.png",
+          "started": 1796987226813,
+          "status": 200,
+          "finished": 1796987226815
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/maya-cv.png",
+          "started": 1796987226851,
+          "status": 200,
+          "finished": 1796987226855
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/pages/seminar-notes.png",
+          "started": 1796987226926,
+          "status": 200,
+          "finished": 1796987226930
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/seminar-notes.pdf",
+          "started": 1796987226995,
+          "status": 200,
+          "finished": 1796987226998
+        },
+        {
+          "path": "/lost-phone-os/assets/documents/weekend-plan.txt",
+          "started": 1796987227064,
+          "status": 200,
+          "finished": 1796987227066
+        },
+        {
+          "path": "/lost-phone-os/assets/index-VV3l6zzd.js",
+          "started": 1796987227094,
+          "status": 200,
+          "finished": 1796987227097
+        },
+        {
+          "path": "/lost-phone-os/assets/index-rlp6xE73.css",
+          "started": 1796987227152,
+          "status": 200,
+          "finished": 1796987227154
+        },
+        {
+          "path": "/lost-phone-os/assets/map-pin-BzxqZho4.js",
+          "started": 1796987227183,
+          "status": 200,
+          "finished": 1796987227184
+        },
+        {
+          "path": "/lost-phone-os/assets/model-CR4dE6UP.js",
+          "started": 1796987227290,
+          "status": 200,
+          "finished": 1796987227292
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/baseline-waveforms.json",
+          "started": 1796987227344,
+          "status": 200,
+          "finished": 1796987227347
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced-page.png",
+          "started": 1796987227443,
+          "status": 200,
+          "finished": 1796987227444
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cafe-receipt-enhanced.pdf",
+          "started": 1796987227522,
+          "status": 200,
+          "finished": 1796987227528
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+          "started": 1796987227569,
+          "status": 200,
+          "finished": 1796987227572
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-dawn-reference.mp4",
+          "started": 1796987227596,
+          "status": 200,
+          "finished": 1796987227599
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-night.jpg",
+          "started": 1796987227639,
+          "status": 200,
+          "finished": 1796987227648
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-street.jpg",
+          "started": 1796987227681,
+          "status": 200,
+          "finished": 1796987227693
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/cairo-traffic.jpg",
+          "started": 1796987227780,
+          "status": 200,
+          "finished": 1796987227783
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/dayra-timetable-render.png",
+          "started": 1796987227859,
+          "status": 200,
+          "finished": 1796987227873
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference-poster.jpg",
+          "started": 1796987227905,
+          "status": 200,
+          "finished": 1796987227908
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/desert-road-reference.mp4",
+          "started": 1796987227979,
+          "status": 200,
+          "finished": 1796987227982
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/media-manifest.json",
+          "started": 1796987228043,
+          "status": 200,
+          "finished": 1796987228046
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/metro-interior.jpg",
+          "started": 1796987228079,
+          "status": 200,
+          "finished": 1796987228083
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/pending-manifest.json",
+          "started": 1796987228110,
+          "status": 200,
+          "finished": 1796987228112
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/receipt-render.png",
+          "started": 1796987228141,
+          "status": 200,
+          "finished": 1796987228143
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced-page.png",
+          "started": 1796987228162,
+          "status": 200,
+          "finished": 1796987228164
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-notice-enhanced.pdf",
+          "started": 1796987228196,
+          "status": 200,
+          "finished": 1796987228198
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/seminar-room-render.png",
+          "started": 1796987228266,
+          "status": 200,
+          "finished": 1796987228267
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups-thumb.jpg",
+          "started": 1796987228355,
+          "status": 200,
+          "finished": 1796987228358
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-01-cafe-cups.jpg",
+          "started": 1796987228418,
+          "status": 200,
+          "finished": 1796987228425
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-08-project-chat.png",
+          "started": 1796987228473,
+          "status": 200,
+          "finished": 1796987228475
+        },
+        {
+          "path": "/lost-phone-os/assets/phase-1-5/shot-09-calendar-reminder.png",
+          "started": 1796987228541,
+          "status": 200,
+          "finished": 1796987228543
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-01.jpg",
+          "started": 1796987228575,
+          "status": 200,
+          "finished": 1796987228577
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-02.jpg",
+          "started": 1796987228599,
+          "status": 200,
+          "finished": 1796987228602
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-03.jpg",
+          "started": 1796987228622,
+          "status": 200,
+          "finished": 1796987228624
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-04.jpg",
+          "started": 1796987228643,
+          "status": 200,
+          "finished": 1796987228646
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-05.jpg",
+          "started": 1796987228696,
+          "status": 200,
+          "finished": 1796987228699
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-06.jpg",
+          "started": 1796987228729,
+          "status": 200,
+          "finished": 1796987228732
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-07.jpg",
+          "started": 1796987228779,
+          "status": 200,
+          "finished": 1796987228781
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-08.jpg",
+          "started": 1796987228816,
+          "status": 200,
+          "finished": 1796987228817
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-09.jpg",
+          "started": 1796987228824,
+          "status": 200,
+          "finished": 1796987228828
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-10.jpg",
+          "started": 1796987228836,
+          "status": 200,
+          "finished": 1796987228837
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-11.jpg",
+          "started": 1796987228844,
+          "status": 200,
+          "finished": 1796987228846
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-12.jpg",
+          "started": 1796987228860,
+          "status": 200,
+          "finished": 1796987228862
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-13.jpg",
+          "started": 1796987228868,
+          "status": 200,
+          "finished": 1796987228869
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-14.jpg",
+          "started": 1796987228879,
+          "status": 200,
+          "finished": 1796987228881
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-15.jpg",
+          "started": 1796987228889,
+          "status": 200,
+          "finished": 1796987228895
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-16.jpg",
+          "started": 1796987228912,
+          "status": 200,
+          "finished": 1796987228913
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-17.jpg",
+          "started": 1796987228921,
+          "status": 200,
+          "finished": 1796987228924
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-18.jpg",
+          "started": 1796987228930,
+          "status": 200,
+          "finished": 1796987228932
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-19.jpg",
+          "started": 1796987228939,
+          "status": 200,
+          "finished": 1796987228941
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-20.jpg",
+          "started": 1796987228945,
+          "status": 200,
+          "finished": 1796987228947
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-21.jpg",
+          "started": 1796987228962,
+          "status": 200,
+          "finished": 1796987228966
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-22.jpg",
+          "started": 1796987228973,
+          "status": 200,
+          "finished": 1796987228975
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-23.jpg",
+          "started": 1796987228987,
+          "status": 200,
+          "finished": 1796987228989
+        },
+        {
+          "path": "/lost-phone-os/assets/photos/photo-24.jpg",
+          "started": 1796987229013,
+          "status": 200,
+          "finished": 1796987229016
+        },
+        {
+          "path": "/lost-phone-os/assets/plus-CqRN3Kxy.js",
+          "started": 1796987229029,
+          "status": 200,
+          "finished": 1796987229031
+        },
+        {
+          "path": "/lost-phone-os/assets/rotate-ccw-clock-BDAwtnL6.js",
+          "started": 1796987229038,
+          "status": 200,
+          "finished": 1796987229040
+        },
+        {
+          "path": "/lost-phone-os/assets/source-manifest.json",
+          "started": 1796987229048,
+          "status": 200,
+          "finished": 1796987229049
+        },
+        {
+          "path": "/lost-phone-os/assets/star-BwBervV7.js",
+          "started": 1796987229057,
+          "status": 200,
+          "finished": 1796987229059
+        },
+        {
+          "path": "/lost-phone-os/assets/trash-BYha5RRT.js",
+          "started": 1796987229066,
+          "status": 200,
+          "finished": 1796987229067
+        },
+        {
+          "path": "/lost-phone-os/assets/useVisibleResource-JRxfERqI.js",
+          "started": 1796987229074,
+          "status": 200,
+          "finished": 1796987229076
+        },
+        {
+          "path": "/lost-phone-os/assets/users-DpoxYnZf.js",
+          "started": 1796987229082,
+          "status": 200,
+          "finished": 1796987229083
+        },
+        {
+          "path": "/lost-phone-os/favicon.svg",
+          "started": 1796987229089,
+          "status": 200,
+          "finished": 1796987229090
+        },
+        {
+          "path": "/lost-phone-os/index.html",
+          "started": 1796987229102,
+          "status": 200,
+          "finished": 1796987229103
+        },
+        {
+          "path": "/lost-phone-os/manifest.webmanifest",
+          "started": 1796987229109,
+          "status": 200,
+          "finished": 1796987229110
+        },
+        {
+          "path": "/lost-phone-os/sw.js",
+          "started": 1796987229118,
+          "status": 200,
+          "finished": 1796987229119
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987230857,
+          "status": 206,
+          "finished": 1796987231625
+        },
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987230869,
+          "status": 206,
+          "finished": 1796987231625
+        }
+      ],
+      "events": [
+        {
+          "type": "waiting",
+          "at": 3939,
+          "wallTime": 1796987224922,
+          "time": 0,
+          "ready": 3,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "loadedmetadata",
+          "at": 3952,
+          "wallTime": 1796987224935,
+          "time": 0,
+          "ready": 3,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "playing",
+          "at": 4103,
+          "wallTime": 1796987225086,
+          "time": 0,
+          "ready": 3,
+          "paused": false,
+          "error": null,
+          "controlled": false
+        },
+        {
+          "type": "controllerchange",
+          "at": 8142,
+          "wallTime": 1796987229125,
+          "time": 3.2141723,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "pause",
+          "at": 8642,
+          "wallTime": 1796987229625,
+          "time": 3.5591156,
+          "ready": 4,
+          "paused": true,
+          "error": null,
+          "controlled": true
+        },
+        {
+          "type": "playing",
+          "at": 9149,
+          "wallTime": 1796987230132,
+          "time": 3.68,
+          "ready": 4,
+          "paused": false,
+          "error": null,
+          "controlled": true
+        }
+      ],
+      "errors": [],
+      "passed": true,
+      "releasedAt": 1796987226329,
+      "claimedAt": 1796987229125,
+      "duringClaim": [
+        {
+          "path": "/lost-phone-os/assets/audio/memo-1.wav",
+          "range": "bytes=0-",
+          "started": 1796987224140,
+          "status": 206,
+          "waitingForClaimAt": 1796987228184,
+          "tailReleasedAt": 1796987229137,
+          "finished": 1796987229247
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

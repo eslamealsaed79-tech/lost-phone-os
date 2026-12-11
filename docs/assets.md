@@ -49,4 +49,6 @@ Application and system symbols use [Lucide icons under the ISC license](https://
 
 ## Adding assets
 
+The Phase 1.5 v3 handoff adds `public/assets/phase-1-5/shot-01-cafe-cups.jpg` and its thumbnail as supplied AI-generated fictional project content. Exact source bytes, supplier-reported crop/encoding, source archive/hash, visual receipt continuity, three-engine decodes and the authored story timestamp are documented in [the v3 review](phase-1-5-image-handoff-v3-review.md) and the ready media manifest. This is a generated scene, not an actual camera capture or third-party photograph. Sara's mirrored side remains excluded; the three earlier approved nonpublic identity references are unchanged.
+
 Add media under `public/assets`, use relative paths such as `assets/photos/photo-25.jpg`, and resolve them through the app asset helper so GitHub Pages subpaths work. Document the exact source and redistribution license here before publication. Do not include real personal photos, recordings, credentials or documents.
