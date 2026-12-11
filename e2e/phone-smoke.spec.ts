@@ -19,7 +19,7 @@ async function enter(page: Page, developer = false) {
 async function openApp(page: Page, name: string) {
   await page.getByRole('button', { name: 'Go home', exact: true }).click();
   await page.getByRole('button', { name: 'Search', exact: true }).click();
-  await page.locator('.search-overlay input').fill(name);
+  await page.getByRole('textbox', { name: 'Search phone', exact: true }).fill(name);
   await page.locator('.search-results').getByRole('button', { name, exact: true }).click();
 }
 
@@ -167,13 +167,13 @@ test('pointer gestures page Home, return Home, open multitasking and pull notifi
   await swipe(screen.width * .8, 420, screen.width * .2, 420);
   await expect(page.getByRole('button', { name: 'Home page 2', exact: true })).toHaveAttribute('aria-current', 'page');
   await openApp(page, 'Messages');
-  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 85);
+  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 210);
   await expect(page.locator('.home-screen')).toBeVisible();
   await openApp(page, 'Messages');
-  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 100, true);
+  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 210, true);
   await expect(page.locator('.switcher-overlay')).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
-  await swipe(45, 20, 45, 110);
+  await swipe(45, 20, 45, screen.height * .45);
   await expect(page.locator('.notifications-overlay')).toBeVisible();
 });
 
@@ -222,7 +222,7 @@ test('language changes preserve natural Arabic and mixed content directions', as
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   await page.getByRole('button', { name: 'الشاشة الرئيسية', exact: true }).click();
   await page.getByRole('button', { name: 'بحث', exact: true }).click();
-  await page.locator('.search-overlay input').fill('الرسائل');
+  await page.getByRole('textbox', { name: 'بحث في الهاتف', exact: true }).fill('الرسائل');
   await page.locator('.search-results').getByRole('button', { name: 'الرسائل', exact: true }).click();
   await page.locator('.conversation-row').first().click();
   await expect(page.locator('.bubble').first()).toHaveAttribute('dir', 'auto');

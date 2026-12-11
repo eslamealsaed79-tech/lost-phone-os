@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-11T14:04:28.464Z",
+  "branch": "codex/native-motion-polish",
+  "base": "28e38e47085ffd198107861d4a642b6980f080d4",
+  "checks": [
+    {
+      "command": "rtk npm run lint",
+      "exit": 0,
+      "note": "No errors. Archived minified evidence causes thousands of inherited warnings; new hook exhaustive-deps warning remains."
+    },
+    {
+      "command": "rtk npm run typecheck",
+      "exit": 0
+    },
+    {
+      "command": "rtk npm test",
+      "exit": 0,
+      "files": 22,
+      "tests": 233,
+      "durationSeconds": 20.93
+    },
+    {
+      "command": "rtk npm run build",
+      "exit": 0,
+      "entryGzipKB": 142.45,
+      "worker": "3e8b01a4538a4377105a"
+    }
+  ],
+  "sourceHashes": {
+    "src/App.tsx": "727f2d2a37f143b9ac3f0d4c8fe4bb1ddf57623ce70c7e7bcfdf0e7da7e3672a",
+    "src/shell/FocusScope.tsx": "61b85489764a22d114f738876cf4319c850557c3382d80f754f6ab6fe8fa17ca",
+    "src/styles.css": "ad62aa97a53c77c0e4710c923b40bcb246f68d660133f7dcf86bc5eb049fb627",
+    "src/shell/shell.css": "da980c953efff8386bb52dbc84fb49dfdcfa27ab0c1650d960cfb5749e8ea118",
+    "src/polish.css": "c3bbde3364be5783b0cb89611be18c7acdf5fb05e73f2a52c503cc3df482a7b0",
+    "src/shell/motion.ts": "e11d334466e3f596538350e95a620b721275d66d4967e9b9bb61617bc977bb9c",
+    "src/shell/useNativeMotion.ts": "958ac03eedc66bab6e60dc7862c60013e15ff7e163ff46a51b6e4304da4ba4da",
+    "src/shell/input-modality.ts": "42fcff0bb68f5f0bcd9a2ac03b6e67dade0270e9909d727529be514a02d15667"
+  }
+}

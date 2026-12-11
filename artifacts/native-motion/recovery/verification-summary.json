@@ -1,0 +1,964 @@
+{
+  "at": "2026-12-11T14:20:51.874Z",
+  "status": "RECOVERED_FOCUSED_COVERAGE",
+  "baseCheckpoint": "28e38e4",
+  "productionBuildSha256": "f19f419de25129ea12cae1cb9ae6022bf0c514539893885252997b264201fa17",
+  "productionHttpIntegrity": {
+    "at": "2026-12-11T14:14:41.737Z",
+    "verified": 103,
+    "failures": []
+  },
+  "sourceVerification": "source-verification.json",
+  "uniqueCases": {
+    "all": {
+      "configured": 42,
+      "passed": 39,
+      "capabilitySkipped": 3,
+      "unresolved": 0
+    },
+    "production": {
+      "configured": 39,
+      "passed": 36,
+      "capabilitySkipped": 3,
+      "unresolved": 0
+    },
+    "development": {
+      "configured": 3,
+      "passed": 3,
+      "capabilitySkipped": 0,
+      "unresolved": 0
+    }
+  },
+  "capabilitySkips": [
+    {
+      "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+      "project": "firefox",
+      "reason": "CDP browser-owned touch injection is Chromium-only. Deterministic synthetic gesture handlers were tested in this engine."
+    },
+    {
+      "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+      "project": "webkit",
+      "reason": "CDP browser-owned touch injection is Chromium-only. Deterministic synthetic gesture handlers were tested in this engine."
+    },
+    {
+      "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+      "project": "webkit",
+      "reason": "Playwright mobile WebKit does not implement mouse.wheel. Native touch scrolling was exercised only in Chromium."
+    }
+  ],
+  "attempts": [
+    {
+      "file": "production-native.json",
+      "environment": "production",
+      "stats": {
+        "startTime": "2026-12-11T14:01:36.080Z",
+        "duration": 511716.074,
+        "expected": 28,
+        "skipped": 2,
+        "unexpected": 3,
+        "flaky": 0
+      }
+    },
+    {
+      "file": "production-harness-corrected.json",
+      "environment": "production",
+      "stats": {
+        "startTime": "2026-12-11T14:10:41.622Z",
+        "duration": 253178.015,
+        "expected": 10,
+        "skipped": 1,
+        "unexpected": 1,
+        "flaky": 0
+      }
+    },
+    {
+      "file": "production-webkit-all-apps.json",
+      "environment": "production",
+      "stats": {
+        "startTime": "2026-12-11T14:15:38.651Z",
+        "duration": 92618.326,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "file": "dev-interruption.json",
+      "environment": "development",
+      "stats": {
+        "startTime": "2026-12-11T14:17:35.627Z",
+        "duration": 31361.558,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  ],
+  "historicalBroadSuite": {
+    "file": "../regression-results.json",
+    "stats": {
+      "startTime": "2026-12-11T13:11:32.946Z",
+      "duration": 1841987.9710000001,
+      "expected": 149,
+      "skipped": 2,
+      "unexpected": 8,
+      "flaky": 0
+    },
+    "status": "NOT_REPEATED_NOT_CLEARED",
+    "note": "The old 149-pass/8-unexpected/2-skip broad run remains historical. Focused recovery does not certify every failed or unexecuted broad-suite case."
+  },
+  "corrections": [
+    "The short-fling synthetic test supplies 16ms event samples so host rAF delays do not redefine requested velocity. Real browser touch timestamps remain exercised separately in Chromium.",
+    "The all-app aggregate budget is 180 seconds for 30 launches and their real spring settling; initial Firefox/WebKit attempts exceeded 90 seconds.",
+    "Smoke pointer swipes use distances beyond the explicit held-distance thresholds. Search inputs use accessible live controls rather than inert visual exit copies.",
+    "The lock assertion distinguishes the live lock screen from its intentional exit copy and separately requires all exit copies to be removed."
+  ],
+  "retainedFailures": [
+    "production-native.json preserves three unsuccessful attempts: WebKit fling and two 90-second aggregate timeouts.",
+    "production-harness-corrected.json preserves an unexpected WebKit browser/context closure during Files. An unchanged isolated WebKit rerun passed. The cause of closure was not established.",
+    "The transient trace for that browser/context closure was cleared before archival. Its JSON error, stack and duration remain; do not claim that trace is retained."
+  ],
+  "limits": [
+    "Cumulative focused coverage across four reports; this is not one clean comprehensive run. No broad-suite rerun or zero-failure-attempt claim.",
+    "Old recordings and performance probes came from development servers. The old after hook digest a0e79e6232806390e173b1c8ca613d018e92fb40b80666d217650add85370247 differs from current 958ac03eedc66bab6e60dc7862c60013e15ff7e163ff46a51b6e4304da4ba4da. Old evidence does not identify the current production artifact.",
+    "No fresh frame pacing, input latency or long-task measurement was performed during this recovery. Automated navigation duration is not interaction latency.",
+    "The 15-app suspension test is English/default light mobile emulation. A separate RTL test exercises Arabic pagination/Back. This focused run does not replace the Phase 1.6 two-language/two-theme/desktop/mobile audit.",
+    "Lock/call interruption uses development-only commands and is not included in the production count. Production runs contain no debug global.",
+    "Actual Android Chrome, iPhone Safari, OS Arabic IME, physical touch, screen readers and subjective visual/native authenticity remain unverified by these tests.",
+    "No deployment, main merge, Phase 2 work, new asset completion or change to the pending-media ledger."
+  ],
+  "cases": [
+    {
+      "title": "pointer panel focus has no ring or tap highlight; keyboard focus remains visible and trapped",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4847
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "pointer panel focus has no ring or tap highlight; keyboard focus remains visible and trapped",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 5290
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "pointer panel focus has no ring or tap highlight; keyboard focus remains visible and trapped",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4954
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "Home follows the finger, cancels without navigation, and suppresses a swipe-generated icon click",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 3996
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "Home follows the finger, cancels without navigation, and suppresses a swipe-generated icon click",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4098
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "Home follows the finger, cancels without navigation, and suppresses a swipe-generated icon click",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 7917
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "a short fling commits while the same short drag held still settles back",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 2365
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 3620
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "a short fling commits while the same short drag held still settles back",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 1387
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 9432
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "a short fling commits while the same short drag held still settles back",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "unexpected",
+          "results": [
+            {
+              "status": "failed",
+              "durationMs": 9157,
+              "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.page-dots button').nth(1)\nExpected: \u001b[32m\"page\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('.page-dots button').nth(1) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.page-dots button').nth(1)\u001b[22m\n\u001b[2m    17 × locator resolved to <button class=\"\" aria-label=\"Home page 2\"></button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4610
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 3744
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "skipped",
+          "results": [
+            {
+              "status": "skipped",
+              "durationMs": 537
+            }
+          ]
+        }
+      ],
+      "latestStatus": "skipped"
+    },
+    {
+      "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "skipped",
+          "results": [
+            {
+              "status": "skipped",
+              "durationMs": 525
+            }
+          ]
+        }
+      ],
+      "latestStatus": "skipped"
+    },
+    {
+      "title": "cancelled shade, Control Center, and lock gestures preserve navigation and settings",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6406
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "cancelled shade, Control Center, and lock gestures preserve navigation and settings",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 7807
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "cancelled shade, Control Center, and lock gestures preserve navigation and settings",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 22749
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "interrupted launches, reversals, and panel replacement settle to the latest route",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 5282
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "interrupted launches, reversals, and panel replacement settle to the latest route",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6076
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "interrupted launches, reversals, and panel replacement settle to the latest route",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 17647
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "App Switcher card cancellation preserves recents and an upward fling dismisses only its app",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6013
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "App Switcher card cancellation preserves recents and an upward fling dismisses only its app",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 5626
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "App Switcher card cancellation preserves recents and an upward fling dismisses only its app",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 21389
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "nested Back cancellation preserves a draft and committed Back dismisses only one local layer",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4712
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "nested Back cancellation preserves a draft and committed Back dismisses only one local layer",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4547
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "nested Back cancellation preserves a draft and committed Back dismisses only one local layer",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 41114
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "RTL pagination and nested Back follow the leading edge and preserve Arabic content",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 5258
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "RTL pagination and nested Back follow the leading edge and preserve Arabic content",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6309
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "RTL pagination and nested Back follow the leading edge and preserve Arabic content",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 27786
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "reduced motion has immediate usable navigation and no running shell transitions",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 1837
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "reduced motion has immediate usable navigation and no running shell transitions",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4777
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "reduced motion has immediate usable navigation and no running shell transitions",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 18131
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "all 15 apps retain working local interactions, Home return, and suspended navigation",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 33847
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 50463
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "all 15 apps retain working local interactions, Home return, and suspended navigation",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "unexpected",
+          "results": [
+            {
+              "status": "timedOut",
+              "durationMs": 103707,
+              "error": "\u001b[31mTest timeout of 90000ms exceeded.\u001b[39m"
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 56162
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "all 15 apps retain working local interactions, Home return, and suspended navigation",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-native.json",
+          "status": "unexpected",
+          "results": [
+            {
+              "status": "timedOut",
+              "durationMs": 96571,
+              "error": "\u001b[31mTest timeout of 90000ms exceeded.\u001b[39m"
+            }
+          ]
+        },
+        {
+          "report": "production-harness-corrected.json",
+          "status": "unexpected",
+          "results": [
+            {
+              "status": "failed",
+              "durationMs": 78320,
+              "error": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('.app-files').getByRole('button', { name: 'Browse', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <button aria-pressed=\"true\">Browse</button>\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "report": "production-webkit-all-apps.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 90353
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 2777
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 4249
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "skipped",
+          "results": [
+            {
+              "status": "skipped",
+              "durationMs": 651
+            }
+          ]
+        }
+      ],
+      "latestStatus": "skipped"
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "chromium",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 5993
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "firefox",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6966
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "project": "webkit",
+      "environment": "production",
+      "observations": [
+        {
+          "report": "production-harness-corrected.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 12318
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "locking or an incoming call during a held gesture cancels it before release can navigate",
+      "project": "chromium",
+      "environment": "development",
+      "observations": [
+        {
+          "report": "dev-interruption.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 6080
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "locking or an incoming call during a held gesture cancels it before release can navigate",
+      "project": "firefox",
+      "environment": "development",
+      "observations": [
+        {
+          "report": "dev-interruption.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 10454
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    },
+    {
+      "title": "locking or an incoming call during a held gesture cancels it before release can navigate",
+      "project": "webkit",
+      "environment": "development",
+      "observations": [
+        {
+          "report": "dev-interruption.json",
+          "status": "expected",
+          "results": [
+            {
+              "status": "passed",
+              "durationMs": 8061
+            }
+          ]
+        }
+      ],
+      "latestStatus": "expected"
+    }
+  ]
+}

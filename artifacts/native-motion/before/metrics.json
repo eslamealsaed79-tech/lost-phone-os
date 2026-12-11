@@ -1,0 +1,184 @@
+{
+  "label": "before",
+  "baseURL": "http://127.0.0.1:4184",
+  "capturedAt": "2026-12-11T13:08:00.759Z",
+  "browser": "159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1
+  },
+  "sourceCheckpoint": "28e38e4",
+  "sourceHashes": {
+    "src/App.tsx": "9e122b521aeeddcc323eb84feed5b978c0de92e4aaaf75a383e71f6447a6d46b",
+    "src/shell/FocusScope.tsx": "34d1c8c2be189bc9e3801a17e52ee4f54f2e1bfcf70f3546f006b4f7ebae782d",
+    "src/styles.css": "b4980f5d8647a5b75cc872ce862202eb49cd8af7c02f40354158ff134620aa5e",
+    "src/shell/shell.css": "32f84ba3cfa241c29bbba02579325f1e9592827139145948c8ad733f4e7260d3",
+    "src/polish.css": "57be45aaa9b67925f30c5dac8088c08c69e00f678923d7cc7f4c8a0b3f085c28",
+    "src/shell/motion.ts": null,
+    "src/shell/useNativeMotion.ts": null,
+    "src/shell/input-modality.ts": null
+  },
+  "methodology": "Chromium headless mobile emulation, real CDP touch input and Playwright pointer/keyboard actions. Video encoding and screenshots are included in host load; rAF pacing is observational, not physical-device certification. 650ms observation windows are test harness waits, not application delays.",
+  "pointerFocus": {
+    "tag": "BUTTON",
+    "label": "Close",
+    "focusVisible": true,
+    "outline": "3px solid rgb(121, 173, 255)"
+  },
+  "keyboardFocus": {
+    "tag": "BUTTON",
+    "label": "Close",
+    "focusVisible": true,
+    "outline": "3px solid rgb(121, 173, 255)"
+  },
+  "events": [
+    {
+      "name": "Pointer opens Control Center",
+      "at": 2156,
+      "current": null
+    },
+    {
+      "name": "App launch from dock, nested route and edge Back",
+      "at": 3969.5999999046326,
+      "current": null
+    },
+    {
+      "name": "Home page swipe, folder launch and Home reverse",
+      "at": 8273,
+      "current": null
+    },
+    {
+      "name": "Interactive shade reveal and cancellation",
+      "at": 12400.199999809265,
+      "current": null
+    },
+    {
+      "name": "Control Center drag and reversal",
+      "at": 17245.5,
+      "current": null
+    },
+    {
+      "name": "Lock screen finger-following unlock",
+      "at": 20696.39999985695,
+      "current": null
+    },
+    {
+      "name": "Keyboard focus retained",
+      "at": 25459.099999904633,
+      "current": null
+    },
+    {
+      "name": "App Switcher horizontal cards and vertical dismiss",
+      "at": 26990.5,
+      "current": null
+    }
+  ],
+  "errors": [],
+  "framePacing": {
+    "samples": 1587,
+    "medianMs": 16.699999999999818,
+    "p95Ms": 33.29999999999927,
+    "p99Ms": 66.69999999999982,
+    "over25Ms": 92,
+    "maxMs": 233.39999999999964
+  },
+  "longTasks": [
+    {
+      "start": 2251.199999809265,
+      "duration": 84
+    },
+    {
+      "start": 2470.2999999523163,
+      "duration": 66
+    },
+    {
+      "start": 3207.0999999046326,
+      "duration": 88
+    },
+    {
+      "start": 4365.5,
+      "duration": 114
+    },
+    {
+      "start": 4481.299999952316,
+      "duration": 63
+    },
+    {
+      "start": 4771,
+      "duration": 242
+    },
+    {
+      "start": 5064,
+      "duration": 69
+    },
+    {
+      "start": 5161.399999856949,
+      "duration": 133
+    },
+    {
+      "start": 5296.599999904633,
+      "duration": 55
+    },
+    {
+      "start": 5374.799999952316,
+      "duration": 154
+    },
+    {
+      "start": 5529.599999904633,
+      "duration": 55
+    },
+    {
+      "start": 5585.799999952316,
+      "duration": 61
+    },
+    {
+      "start": 7538,
+      "duration": 57
+    },
+    {
+      "start": 8281.799999952316,
+      "duration": 50
+    },
+    {
+      "start": 8514.899999856949,
+      "duration": 188
+    },
+    {
+      "start": 10154.299999952316,
+      "duration": 51
+    },
+    {
+      "start": 10901.099999904633,
+      "duration": 88
+    },
+    {
+      "start": 21462.599999904633,
+      "duration": 58
+    },
+    {
+      "start": 27037,
+      "duration": 103
+    },
+    {
+      "start": 27468.5,
+      "duration": 58
+    },
+    {
+      "start": 28468.89999985695,
+      "duration": 67
+    },
+    {
+      "start": 29463.799999952316,
+      "duration": 52
+    }
+  ],
+  "cdpDelta": {
+    "LayoutCount": 25,
+    "RecalcStyleCount": 165,
+    "LayoutDuration": 0.249164,
+    "RecalcStyleDuration": 0.058388,
+    "ScriptDuration": 2.6588279999999997,
+    "TaskDuration": 4.340985
+  }
+}

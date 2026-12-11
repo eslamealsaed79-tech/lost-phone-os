@@ -1,0 +1,42 @@
+{
+  "before": {
+    "page": {
+      "active": 0,
+      "cancellations": 0,
+      "layouts": "0",
+      "writes": "0",
+      "median": "16.7",
+      "p95": "16.7–16.8",
+      "longTasks": 3
+    },
+    "shade": {
+      "active": 0,
+      "cancellations": 5,
+      "layouts": "0",
+      "writes": "0",
+      "median": "16.7",
+      "p95": "33.3–33.4",
+      "longTasks": 2
+    }
+  },
+  "after": {
+    "page": {
+      "active": 5,
+      "cancellations": 0,
+      "layouts": "1",
+      "writes": "0",
+      "median": "16.7",
+      "p95": "16.7–16.8",
+      "longTasks": 1
+    },
+    "shade": {
+      "active": 5,
+      "cancellations": 0,
+      "layouts": "0",
+      "writes": "0",
+      "median": "16.7",
+      "p95": "16.7–16.8",
+      "longTasks": 6
+    }
+  }
+}

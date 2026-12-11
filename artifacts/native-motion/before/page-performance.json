@@ -1,0 +1,159 @@
+{
+  "label": "before",
+  "baseURL": "http://127.0.0.1:4184",
+  "scenario": "page",
+  "capturedAt": "2026-12-11T12:52:34.150Z",
+  "browser": "159.0.8154.6",
+  "methodology": "Five warm Home-page touch drags with direction reversal, 40 requested continuous moves each. Chromium headless mobile emulation without video/screenshot capture. CDP metrics exclude gesture recognition/mount and release/settle. The runtime clock runs normally; writes caused by clock ticks are reported separately. Headless rAF pacing does not certify physical-device FPS.",
+  "rounds": [
+    {
+      "round": 1,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": false,
+      "gesture": null,
+      "heldTransform": null,
+      "heldStyle": null,
+      "storeWritesDuringContinuousInput": 2,
+      "runtimeClockWritesDuringContinuousInput": 2,
+      "framePacing": {
+        "samples": 117,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.800000000000182,
+        "over25Ms": 2
+      },
+      "longTasks": [
+        {
+          "start": 4737.5,
+          "duration": 54
+        },
+        {
+          "start": 5738.699999809265,
+          "duration": 58
+        }
+      ],
+      "cdpDelta": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "ScriptDuration": 0.13150399999999984,
+        "TaskDuration": 0.2214870000000002
+      }
+    },
+    {
+      "round": 2,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": false,
+      "gesture": null,
+      "heldTransform": null,
+      "heldStyle": null,
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 105,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.700000000000728,
+        "over25Ms": 1
+      },
+      "longTasks": [
+        {
+          "start": 8733.299999952316,
+          "duration": 50
+        }
+      ],
+      "cdpDelta": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "ScriptDuration": 0.063334,
+        "TaskDuration": 0.12882499999999997
+      }
+    },
+    {
+      "round": 3,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": false,
+      "gesture": null,
+      "heldTransform": null,
+      "heldStyle": null,
+      "storeWritesDuringContinuousInput": 2,
+      "runtimeClockWritesDuringContinuousInput": 2,
+      "framePacing": {
+        "samples": 100,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.80000000000109,
+        "over25Ms": 2
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "ScriptDuration": 0.08426400000000012,
+        "TaskDuration": 0.1343040000000002
+      }
+    },
+    {
+      "round": 4,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": false,
+      "gesture": null,
+      "heldTransform": null,
+      "heldStyle": null,
+      "storeWritesDuringContinuousInput": 2,
+      "runtimeClockWritesDuringContinuousInput": 2,
+      "framePacing": {
+        "samples": 99,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.799999999999272,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "ScriptDuration": 0.06084199999999984,
+        "TaskDuration": 0.09741299999999997
+      }
+    },
+    {
+      "round": 5,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": false,
+      "gesture": null,
+      "heldTransform": null,
+      "heldStyle": null,
+      "storeWritesDuringContinuousInput": 2,
+      "runtimeClockWritesDuringContinuousInput": 2,
+      "framePacing": {
+        "samples": 135,
+        "medianMs": 16.69999999999709,
+        "p95Ms": 16.700000000000728,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "ScriptDuration": 0.061716000000000104,
+        "TaskDuration": 0.10793600000000003
+      }
+    }
+  ]
+}

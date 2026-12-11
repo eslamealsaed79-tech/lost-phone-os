@@ -49,7 +49,31 @@
 @media(max-height:500px){.qamar-shell{padding:0;min-height:var(--visual-height,100dvh)}.qamar-shell .device{width:100%;max-width:none;height:var(--visual-height,100dvh);padding:0;border-radius:0;box-shadow:none}.qamar-shell .device-bezel{padding:0;border-radius:0;box-shadow:none}.qamar-shell .screen{border-radius:0}.qamar-shell .sensor{display:none}.qamar-shell .home-screen{overflow-y:auto;overscroll-behavior:contain}.qamar-shell .home-screen>.calendar-widget,.qamar-shell .home-screen>.app-grid,.qamar-shell .home-screen>.home-search,.qamar-shell .home-screen>.page-dots,.qamar-shell .home-screen>.dock{flex-shrink:0}}
 
 /* Local interface rotation; never changes native device orientation. */
+/* Native motion surfaces: layout stays fixed while presentation follows input. */
+.qamar-shell .screen{touch-action:manipulation}
+.qamar-shell .app-view{position:absolute;inset:0;transform-origin:0 0;animation:none}
+.qamar-shell .app-view{touch-action:pan-y}
+.qamar-shell .home-screen{position:absolute;inset:0;touch-action:none}
+.qamar-shell .home-pages{position:relative;flex:1;min-height:185px;overflow:hidden}
+.qamar-shell .home-page-track{height:100%;display:flex;direction:ltr}
+.qamar-shell .home-page-grid{flex:0 0 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:23px 10px;align-content:start;padding:0;direction:inherit}
+.qamar-shell [dir="rtl"] .home-page-grid{direction:rtl}
+.qamar-shell .status-bar,.qamar-shell .home-indicator,.qamar-shell .cc-head,.qamar-shell .folder-sheet h2,.qamar-shell .lock-screen{touch-action:none}
+.qamar-shell .overlay,.qamar-shell .lock-screen{animation:none}
+.qamar-shell .overlay{overscroll-behavior:contain}
+.qamar-shell .switcher-cards{scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:pan-x}
+.qamar-shell .switcher-card{scroll-snap-align:center;transform-origin:center bottom}
+.qamar-shell .folder-sheet{transform-origin:0 0}
+.qamar-shell [data-motion-ghost]{position:absolute!important;inset:0!important;z-index:54!important;pointer-events:none!important;animation:none!important;margin:0}
+.qamar-shell [data-motion-ghost].app-view{display:flex!important;z-index:39!important}
+.qamar-shell [data-motion-ghost].switcher-card{inset:auto!important;z-index:56!important}
+.qamar-shell [data-motion-ghost] *{pointer-events:none!important}
+.qamar-shell [data-gesture]{cursor:grabbing;user-select:none;-webkit-user-select:none}
+@media(max-width:600px){.qamar-shell .home-page-grid{gap:25px 10px}}
+@media(max-height:650px){.qamar-shell .home-page-grid{gap:15px 7px}.qamar-shell .home-pages{min-height:160px}}
+@media(max-height:500px){.qamar-shell .home-screen{touch-action:pan-y}.qamar-shell .home-pages{flex:none;height:190px}}
 .qamar-shell .device[data-interface-orientation="landscape"]{width:min(880px,calc(100vw - 44px));max-width:880px;height:min(430px,calc(var(--visual-height,100dvh) - 44px))}
 .qamar-shell .device[data-interface-orientation="landscape"] .home-screen{overflow-y:auto;overscroll-behavior:contain}
+.qamar-shell .device[data-interface-orientation="landscape"] .home-screen{touch-action:pan-y}
 .qamar-shell .device[data-interface-orientation="landscape"] .home-screen>*{flex-shrink:0}
 @media(max-width:600px),(max-height:500px){.qamar-shell .device[data-interface-orientation="landscape"]{width:100%;max-width:none;height:var(--visual-height,100dvh)}.qamar-shell .device[data-interface-orientation="landscape"] .home-screen .app-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}

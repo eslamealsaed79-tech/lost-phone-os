@@ -1,0 +1,161 @@
+{
+  "label": "after",
+  "baseURL": "http://127.0.0.1:4175",
+  "scenario": "page",
+  "validatesActiveScrub": true,
+  "sourceHashes": {
+    "src/App.tsx": "727f2d2a37f143b9ac3f0d4c8fe4bb1ddf57623ce70c7e7bcfdf0e7da7e3672a",
+    "src/shell/FocusScope.tsx": "61b85489764a22d114f738876cf4319c850557c3382d80f754f6ab6fe8fa17ca",
+    "src/styles.css": "ad62aa97a53c77c0e4710c923b40bcb246f68d660133f7dcf86bc5eb049fb627",
+    "src/shell/shell.css": "317cf85e796fb4d1d83f51a09493dc52dd09ec45678abfc5afffffff2a9e0b69",
+    "src/polish.css": "c3bbde3364be5783b0cb89611be18c7acdf5fb05e73f2a52c503cc3df482a7b0",
+    "src/shell/motion.ts": "e11d334466e3f596538350e95a620b721275d66d4967e9b9bb61617bc977bb9c",
+    "src/shell/useNativeMotion.ts": "a0e79e6232806390e173b1c8ca613d018e92fb40b80666d217650add85370247",
+    "src/shell/input-modality.ts": "42fcff0bb68f5f0bcd9a2ac03b6e67dade0270e9909d727529be514a02d15667"
+  },
+  "capturedAt": "2026-12-11T13:10:05.075Z",
+  "browser": "159.0.8154.6",
+  "methodology": "Five warm Home-page touch drags with direction reversal, 40 requested continuous moves each. Chromium headless mobile emulation without video/screenshot capture. CDP metrics exclude gesture recognition/mount and release/settle. The runtime clock runs normally; writes caused by clock ticks are reported separately. Headless rAF pacing does not certify physical-device FPS.",
+  "rounds": [
+    {
+      "round": 1,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": true,
+      "gesture": "page",
+      "heldTransform": "matrix(1, 0, 0, 1, -122, 0)",
+      "heldStyle": "translate: 0%; flex-direction: row; will-change: transform, opacity; transform: translate3d(-122px, 0px, 0px) scale(1, 1); opacity: 1;",
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 98,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.800000000000182,
+        "over25Ms": 2
+      },
+      "longTasks": [
+        {
+          "start": 4537.600000143051,
+          "duration": 68
+        }
+      ],
+      "cdpDelta": {
+        "LayoutCount": 1,
+        "RecalcStyleCount": 43,
+        "LayoutDuration": 0.0005080000000000084,
+        "RecalcStyleDuration": 0.012788000000000008,
+        "ScriptDuration": 0.09502200000000005,
+        "TaskDuration": 0.21670999999999996
+      }
+    },
+    {
+      "round": 2,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": true,
+      "gesture": "page",
+      "heldTransform": "matrix(1, 0, 0, 1, -122, 0)",
+      "heldStyle": "translate: 0%; flex-direction: row; will-change: transform, opacity; transform: translate3d(-122px, 0px, 0px) scale(1, 1); opacity: 1;",
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 95,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.700000000000728,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 1,
+        "RecalcStyleCount": 40,
+        "LayoutDuration": 0.00020499999999998297,
+        "RecalcStyleDuration": 0.004486000000000004,
+        "ScriptDuration": 0.043606000000000034,
+        "TaskDuration": 0.09490300000000018
+      }
+    },
+    {
+      "round": 3,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": true,
+      "gesture": "page",
+      "heldTransform": "matrix(1, 0, 0, 1, -122, 0)",
+      "heldStyle": "translate: 0%; flex-direction: row; will-change: transform, opacity; transform: translate3d(-122px, 0px, 0px) scale(1, 1); opacity: 1;",
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 93,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.80000000000109,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 1,
+        "RecalcStyleCount": 40,
+        "LayoutDuration": 0.00019999999999997797,
+        "RecalcStyleDuration": 0.0034489999999999937,
+        "ScriptDuration": 0.03660400000000008,
+        "TaskDuration": 0.07264900000000019
+      }
+    },
+    {
+      "round": 4,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": true,
+      "gesture": "page",
+      "heldTransform": "matrix(1, 0, 0, 1, -122, 0)",
+      "heldStyle": "translate: 0%; flex-direction: row; will-change: transform, opacity; transform: translate3d(-122px, 0px, 0px) scale(1, 1); opacity: 1;",
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 91,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.700000000000728,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 1,
+        "RecalcStyleCount": 40,
+        "LayoutDuration": 0.00016499999999999848,
+        "RecalcStyleDuration": 0.003364999999999979,
+        "ScriptDuration": 0.03383000000000003,
+        "TaskDuration": 0.07279100000000005
+      }
+    },
+    {
+      "round": 5,
+      "requestedMoves": 40,
+      "receivedPointerMoves": 40,
+      "pointerCancels": 0,
+      "surfaceMountedWhileHeld": true,
+      "gesture": "page",
+      "heldTransform": "matrix(1, 0, 0, 1, -122, 0)",
+      "heldStyle": "translate: 0%; flex-direction: row; will-change: transform, opacity; transform: translate3d(-122px, 0px, 0px) scale(1, 1); opacity: 1;",
+      "storeWritesDuringContinuousInput": 1,
+      "runtimeClockWritesDuringContinuousInput": 1,
+      "framePacing": {
+        "samples": 93,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 16.799999999999272,
+        "over25Ms": 0
+      },
+      "longTasks": [],
+      "cdpDelta": {
+        "LayoutCount": 1,
+        "RecalcStyleCount": 40,
+        "LayoutDuration": 0.00017900000000001248,
+        "RecalcStyleDuration": 0.004092000000000012,
+        "ScriptDuration": 0.03381600000000007,
+        "TaskDuration": 0.07608900000000007
+      }
+    }
+  ]
+}

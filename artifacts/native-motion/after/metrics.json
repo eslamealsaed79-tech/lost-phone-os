@@ -1,0 +1,212 @@
+{
+  "label": "after",
+  "baseURL": "http://127.0.0.1:4175",
+  "capturedAt": "2026-12-11T13:09:27.774Z",
+  "browser": "159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1
+  },
+  "sourceCheckpoint": "28e38e47085ffd198107861d4a642b6980f080d4",
+  "sourceHashes": {
+    "src/App.tsx": "727f2d2a37f143b9ac3f0d4c8fe4bb1ddf57623ce70c7e7bcfdf0e7da7e3672a",
+    "src/shell/FocusScope.tsx": "61b85489764a22d114f738876cf4319c850557c3382d80f754f6ab6fe8fa17ca",
+    "src/styles.css": "ad62aa97a53c77c0e4710c923b40bcb246f68d660133f7dcf86bc5eb049fb627",
+    "src/shell/shell.css": "317cf85e796fb4d1d83f51a09493dc52dd09ec45678abfc5afffffff2a9e0b69",
+    "src/polish.css": "c3bbde3364be5783b0cb89611be18c7acdf5fb05e73f2a52c503cc3df482a7b0",
+    "src/shell/motion.ts": "e11d334466e3f596538350e95a620b721275d66d4967e9b9bb61617bc977bb9c",
+    "src/shell/useNativeMotion.ts": "a0e79e6232806390e173b1c8ca613d018e92fb40b80666d217650add85370247",
+    "src/shell/input-modality.ts": "42fcff0bb68f5f0bcd9a2ac03b6e67dade0270e9909d727529be514a02d15667"
+  },
+  "methodology": "Chromium headless mobile emulation, real CDP touch input and Playwright pointer/keyboard actions. Video encoding and screenshots are included in host load; rAF pacing is observational, not physical-device certification. 650ms observation windows are test harness waits, not application delays.",
+  "pointerFocus": {
+    "tag": "BUTTON",
+    "label": "Close",
+    "focusVisible": false,
+    "outline": "0px solid rgba(0, 0, 0, 0)"
+  },
+  "keyboardFocus": {
+    "tag": "BUTTON",
+    "label": "Close",
+    "focusVisible": false,
+    "outline": "3px solid rgb(121, 173, 255)"
+  },
+  "events": [
+    {
+      "name": "Pointer opens Control Center",
+      "at": 1733.5999999046326,
+      "current": null
+    },
+    {
+      "name": "App launch from dock, nested route and edge Back",
+      "at": 3361.7000000476837,
+      "current": null
+    },
+    {
+      "name": "Home page swipe, folder launch and Home reverse",
+      "at": 7566.700000047684,
+      "current": null
+    },
+    {
+      "name": "Interactive shade reveal and cancellation",
+      "at": 11492.400000095367,
+      "current": null
+    },
+    {
+      "name": "Control Center drag and reversal",
+      "at": 16651,
+      "current": null
+    },
+    {
+      "name": "Lock screen finger-following unlock",
+      "at": 20225.200000047684,
+      "current": null
+    },
+    {
+      "name": "Keyboard focus retained",
+      "at": 25701.299999952316,
+      "current": null
+    },
+    {
+      "name": "App Switcher horizontal cards and vertical dismiss",
+      "at": 27260.400000095367,
+      "current": null
+    }
+  ],
+  "errors": [],
+  "framePacing": {
+    "samples": 1587,
+    "medianMs": 16.699999999999818,
+    "p95Ms": 33.30000000000291,
+    "p99Ms": 50.100000000000364,
+    "over25Ms": 152,
+    "maxMs": 200.10000000000036
+  },
+  "longTasks": [
+    {
+      "start": 1802.2999999523163,
+      "duration": 51
+    },
+    {
+      "start": 3763,
+      "duration": 107
+    },
+    {
+      "start": 4151.299999952316,
+      "duration": 205
+    },
+    {
+      "start": 4397,
+      "duration": 95
+    },
+    {
+      "start": 5059.900000095367,
+      "duration": 61
+    },
+    {
+      "start": 6800.5,
+      "duration": 81
+    },
+    {
+      "start": 7053.900000095367,
+      "duration": 61
+    },
+    {
+      "start": 8347.900000095367,
+      "duration": 52
+    },
+    {
+      "start": 9047.400000095367,
+      "duration": 55
+    },
+    {
+      "start": 9110.700000047684,
+      "duration": 72
+    },
+    {
+      "start": 9899.299999952316,
+      "duration": 136
+    },
+    {
+      "start": 10047.799999952316,
+      "duration": 61
+    },
+    {
+      "start": 10732.900000095367,
+      "duration": 77
+    },
+    {
+      "start": 11055.599999904633,
+      "duration": 58
+    },
+    {
+      "start": 11549.299999952316,
+      "duration": 92
+    },
+    {
+      "start": 13062.700000047684,
+      "duration": 54
+    },
+    {
+      "start": 16050.799999952316,
+      "duration": 56
+    },
+    {
+      "start": 18047.099999904633,
+      "duration": 57
+    },
+    {
+      "start": 20266.099999904633,
+      "duration": 60
+    },
+    {
+      "start": 21064.5,
+      "duration": 64
+    },
+    {
+      "start": 21746,
+      "duration": 61
+    },
+    {
+      "start": 25732.5,
+      "duration": 75
+    },
+    {
+      "start": 26058,
+      "duration": 70
+    },
+    {
+      "start": 26540.700000047684,
+      "duration": 50
+    },
+    {
+      "start": 27048,
+      "duration": 78
+    },
+    {
+      "start": 27319.900000095367,
+      "duration": 74
+    },
+    {
+      "start": 28061.099999904633,
+      "duration": 51
+    },
+    {
+      "start": 29047.200000047684,
+      "duration": 64
+    },
+    {
+      "start": 31078.400000095367,
+      "duration": 54
+    }
+  ],
+  "cdpDelta": {
+    "LayoutCount": 87,
+    "RecalcStyleCount": 720,
+    "LayoutDuration": 0.26675,
+    "RecalcStyleDuration": 0.269281,
+    "ScriptDuration": 3.1570020000000003,
+    "TaskDuration": 5.1692089999999995
+  }
+}

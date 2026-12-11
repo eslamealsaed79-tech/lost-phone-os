@@ -1,0 +1,23 @@
+{
+  "algorithm": "SHA256",
+  "before": {
+    "src/App.tsx": "9e122b521aeeddcc323eb84feed5b978c0de92e4aaaf75a383e71f6447a6d46b",
+    "src/shell/FocusScope.tsx": "34d1c8c2be189bc9e3801a17e52ee4f54f2e1bfcf70f3546f006b4f7ebae782d",
+    "src/styles.css": "b4980f5d8647a5b75cc872ce862202eb49cd8af7c02f40354158ff134620aa5e",
+    "src/shell/shell.css": "32f84ba3cfa241c29bbba02579325f1e9592827139145948c8ad733f4e7260d3",
+    "src/polish.css": "57be45aaa9b67925f30c5dac8088c08c69e00f678923d7cc7f4c8a0b3f085c28",
+    "src/shell/motion.ts": null,
+    "src/shell/useNativeMotion.ts": null,
+    "src/shell/input-modality.ts": null
+  },
+  "after": {
+    "src/App.tsx": "727f2d2a37f143b9ac3f0d4c8fe4bb1ddf57623ce70c7e7bcfdf0e7da7e3672a",
+    "src/shell/FocusScope.tsx": "61b85489764a22d114f738876cf4319c850557c3382d80f754f6ab6fe8fa17ca",
+    "src/styles.css": "ad62aa97a53c77c0e4710c923b40bcb246f68d660133f7dcf86bc5eb049fb627",
+    "src/shell/shell.css": "317cf85e796fb4d1d83f51a09493dc52dd09ec45678abfc5afffffff2a9e0b69",
+    "src/polish.css": "c3bbde3364be5783b0cb89611be18c7acdf5fb05e73f2a52c503cc3df482a7b0",
+    "src/shell/motion.ts": "e11d334466e3f596538350e95a620b721275d66d4967e9b9bb61617bc977bb9c",
+    "src/shell/useNativeMotion.ts": "a0e79e6232806390e173b1c8ca613d018e92fb40b80666d217650add85370247",
+    "src/shell/input-modality.ts": "42fcff0bb68f5f0bcd9a2ac03b6e67dade0270e9909d727529be514a02d15667"
+  }
+}
