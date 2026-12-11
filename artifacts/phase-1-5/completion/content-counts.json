@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-11T10:20:35.879Z",
+  "source": "enhanceDemoContent(demoContent)",
+  "counts": {
+    "apps": 15,
+    "contacts": 14,
+    "conversations": 13,
+    "messages": 107,
+    "photos": 35,
+    "albums": 7,
+    "notes": 9,
+    "noteFolders": 2,
+    "files": 11,
+    "emails": 14,
+    "browserPages": 7,
+    "browserBookmarks": 2,
+    "browserHistory": 2,
+    "socialPosts": 10,
+    "mapPlaces": 7,
+    "voiceMemos": 5,
+    "calendarEvents": 9,
+    "callHistory": 10,
+    "notifications": 2,
+    "socialProfiles": 6,
+    "socialStories": 3,
+    "mapRoutes": 2,
+    "mapVisits": 3
+  }
+}

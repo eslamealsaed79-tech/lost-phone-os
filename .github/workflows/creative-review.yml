@@ -38,6 +38,7 @@ jobs:
       - name: Verify production browser suite without exceptions
         env:
           PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
+          PLAYWRIGHT_JSON_OUTPUT_NAME: artifacts/phase-1-5/completion/ci-browser.json
         run: |
           npm run preview -- --host 127.0.0.1 --port 4174 --strictPort > /tmp/qamar-preview.log 2>&1 &
           preview_pid=$!
@@ -47,7 +48,7 @@ jobs:
             sleep 1
           done
           curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null
-          npm run test:e2e -- --workers=1 --reporter=list
+          npm run test:e2e -- --workers=1 --reporter=list,json
       - name: Preserve browser evidence
         if: always()
         uses: actions/upload-artifact@v7.0.2
@@ -59,4 +60,5 @@ jobs:
             artifacts/phase-1-5/assets/pipeline-verification.json
             artifacts/phase-1-5/tests/first-install-media
             /tmp/qamar-audio.log
+            artifacts/phase-1-5/completion/ci-browser.json
           if-no-files-found: warn
