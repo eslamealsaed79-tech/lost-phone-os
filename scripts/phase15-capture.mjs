@@ -20,6 +20,8 @@ const apps = [
 ];
 const variants = [
   { name: 'mobile-en-light', language: 'en', theme: 'light', viewport: { width: 390, height: 844 } },
+  { name: 'mobile-en-dark', language: 'en', theme: 'dark', viewport: { width: 390, height: 844 } },
+  { name: 'mobile-ar-light', language: 'ar', theme: 'light', viewport: { width: 390, height: 844 } },
   { name: 'mobile-ar-dark', language: 'ar', theme: 'dark', viewport: { width: 390, height: 844 } },
   { name: 'desktop-en-light', language: 'en', theme: 'light', viewport: { width: 1366, height: 768 }, only: ['messages', 'photos', 'files', 'social', 'browser', 'maps', 'settings'] },
   { name: 'small-ar-dark', language: 'ar', theme: 'dark', viewport: { width: 320, height: 568 }, only: ['messages', 'social', 'calendar', 'clock', 'calculator', 'settings'] },
