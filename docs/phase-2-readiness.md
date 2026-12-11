@@ -29,9 +29,9 @@ Subscribe with `deviceEvents.subscribe(listener)` and call the returned unsubscr
 | Event | Implemented trigger |
 | --- | --- |
 | `APP_OPENED`, `APP_CLOSED` | Store-driven foreground app changes and Home navigation. `APP_CLOSED` means the app leaves the foreground; it may remain suspended. |
-| `CONVERSATION_OPENED`, `MESSAGE_READ` | Opening a thread, or a live delivered message reaching its currently visible thread. |
+| `CONVERSATION_OPENED`, `MESSAGE_READ` | Opening a thread and actual visible message/read handling; do not assume opening a thread reveals all messages. |
 | `MESSAGE_SENT` | Sending a local message from the composer. |
-| `PHOTO_VIEWED` | Opening a photo or moving through viewer images. |
+| `PHOTO_VIEWED` | Successful media load in the unlocked foreground; failed image loads are not evidence. |
 | `FILE_OPENED` | Opening an unlocked non-folder file through Files. |
 | `FILE_UNLOCKED` | The live unlock command, including the Files passcode flow. |
 | `NOTE_OPENED` | Opening a note. |
@@ -42,11 +42,11 @@ Subscribe with `deviceEvents.subscribe(listener)` and call the returned unsubscr
 | `SETTING_CHANGED` | Accepted setting changes through the store. |
 | `DEVICE_UNLOCKED` | A correct simulated device passcode. |
 
-This event vocabulary is an action seam, not an exhaustive audit log. Not every content edit emits a dedicated event; package loading, note edits, likes, and dismissals do not have bespoke event types. The bus is synchronous and in memory, so events are not replayed after reload.
+This event vocabulary is an action seam, not an exhaustive audit log. Not every content edit emits a dedicated event; package loading, note edits, likes, and dismissals do not have bespoke event types. Compatibility subscribers are live and synchronous; accepted runtime transactions also persist a bounded minimal journal. Reload does not replay subscriber callbacks or reconstruct an entire story.
 
 ## Development example
 
-Open the local or deployed app with `?dev=1`. The developer panel can trigger a message, incoming call, or time advance. The console exposes `__qamar.commands`, `__qamar.events`, and `__qamar.store` only in that mode:
+Open the Vite development server with `?dev=1`. Production builds do not expose this developer interface. The developer panel can trigger a message, incoming call, or time advance. The console exposes `__qamar.commands`, `__qamar.events`, and `__qamar.store` only in that mode:
 
 ```js
 const unsubscribe = __qamar.events.subscribe(event => console.log(event));
@@ -64,10 +64,10 @@ __qamar.commands.createNotification({
 
 ## State and engine work still required
 
-Persistence version 2 stores the device snapshot, meaningful app values, local edits, settings, notifications, routes, and recent apps. Imported/restored content is validated; malformed per-app interaction shapes fall back safely. Legacy version-1 state is ignored. Mounted hidden apps preserve temporary state and scroll position while switching; reload reconstructs persisted data but does not replay events or restore live calls.
+The `qamar-runtime-v2` key now contains schemaVersion 3 snapshots with session identity, revision, sequence, journal, scheduled jobs and idempotency metadata, in addition to the device snapshot, meaningful app values, local edits, settings, notifications, routes and recent apps. The v2 snapshot migration preserves its baseline backup. Imported/restored content is validated; malformed per-app interaction shapes fall back safely. Legacy version-1 state is ignored. Mounted hidden apps preserve temporary state and scroll position while switching; reload reconstructs persisted data but does not replay events or restore live calls.
 
-Before introducing story rules, define transactional commands for multi-step changes, event ordering, idempotency, cancellation of delayed actions, and how engine state migrates with a content package. Current mutation callbacks are trusted code and are not a sandbox. The runtime has no durable command journal, narrative save format, deterministic replay, event scheduler, or authoring validation for story conditions.
+The Phase 1.5 runtime already implements transaction boundaries, a bounded durable journal, session-scoped scheduled jobs and idempotency metadata. Before introducing story rules, specify nested transaction results, job overflow and interrupted-job recovery, engine state migration, durable evidence semantics, and journal retention. Trusted mutation callbacks are not a sandbox. Narrative save format, deterministic full replay and story-condition authoring validation remain unimplemented.
 
-Time currently advances from an active-page interval; closed-site time pauses and browser background throttling can delay timers. Clock alarms/timers execute once Clock has been opened and remains mounted. A future narrative engine should explicitly own virtual-time policy rather than relying on actual wall-clock dates. Browser autoplay may require a user gesture before fictional audio starts.
+Time currently advances from an active-page interval; closed-site time pauses and browser background throttling can delay timers. The central runtime clock and time services handle scheduled timers and alarms without requiring the Clock app to remain mounted. A future narrative engine should explicitly own virtual-time policy rather than relying on actual wall-clock dates. Browser autoplay may require a user gesture before fictional audio starts.
 
-Simulation limits remain deliberate: maps are schematic with viewed-place history, social Stories are post previews, browser pages come from a closed local registry, and voicemail is a bundled sample. No real phone hardware, accounts, calls, messages, or location are involved. Full office-file rendering, video-gallery content, and system-level background services are not implemented.
+Simulation limits remain deliberate: maps use authored fictional geometry and separate recorded visits from viewed places and planned routes; Midan includes independent stories and DMs; browser pages come from a closed local registry; missing character voicemail remains explicitly unavailable. No real phone hardware, accounts, calls, messages, or location are involved. Full office-file rendering and system-level background services are not implemented. Local playable reference video is supported; the two requested fictional moving scenes remain missing.

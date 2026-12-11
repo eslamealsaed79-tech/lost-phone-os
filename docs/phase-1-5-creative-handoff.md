@@ -24,3 +24,7 @@ ASSET_REQUESTS.md is the source of truth for exact file paths, scripts, identiti
 - Egyptian voices: use distinct consented performers or lawful synthetic voices. Record the existing eight exact scripts, including B204/A102 pronunciation. Keep call and voicemail voice identity consistent. Record clean masters, not baked-in ringing or carrier effects.
 - Run media pipeline verification and collect checksums, licenses, dimensions, duration, thumbnails/posters and waveform data. The same sound must decode on first install, offline, and under Firefox CI.
 - No external paid/API fallback authorized by this branch.
+
+## Second implementation pass
+
+Voice Memos now adds a bounded seek slider, ten-second rewind/forward and play/pause over the same registered HTMLAudioElement. Native controls remain visible as an accessibility/browser fallback and the original AC-041 test is unchanged. No claim is made that the Firefox decoder defect is resolved. Architecture and readiness documentation now describe the actual v3 runtime snapshot, journal, scheduler and production-only developer gating. Physical-device and independent visual review remain outstanding.
