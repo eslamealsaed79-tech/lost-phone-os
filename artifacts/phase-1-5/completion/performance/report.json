@@ -1,0 +1,150 @@
+{
+  "at": "2026-12-11T11:20:05.663Z",
+  "environment": "Windows headless desktop Chromium; 390x844 viewport; startup 4x CPU, 1.6Mbps down/750Kbps up/150ms latency; interaction unthrottled; no physical-device claim",
+  "serviceWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+  "startup": [
+    {
+      "run": 1,
+      "kind": "cold",
+      "fcpMs": 2988,
+      "lcpMs": 2988,
+      "transferBytes": 184495
+    },
+    {
+      "run": 1,
+      "kind": "warm",
+      "fcpMs": 700,
+      "lcpMs": 700,
+      "transferBytes": 0
+    },
+    {
+      "run": 2,
+      "kind": "cold",
+      "fcpMs": 2252,
+      "lcpMs": 2252,
+      "transferBytes": 184495
+    },
+    {
+      "run": 2,
+      "kind": "warm",
+      "fcpMs": 464,
+      "lcpMs": 464,
+      "transferBytes": 0
+    },
+    {
+      "run": 3,
+      "kind": "cold",
+      "fcpMs": 2004,
+      "lcpMs": 2004,
+      "transferBytes": 184495
+    },
+    {
+      "run": 3,
+      "kind": "warm",
+      "fcpMs": 272,
+      "lcpMs": 272,
+      "transferBytes": 0
+    }
+  ],
+  "interactions": [
+    {
+      "app": "Messages",
+      "elapsedMs": 861.9179999999997,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Photos",
+      "elapsedMs": 490.7435999999998,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Notes",
+      "elapsedMs": 374.78460000000086,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Files",
+      "elapsedMs": 439.6702000000005,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Phone",
+      "elapsedMs": 679.0946000000004,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Contacts",
+      "elapsedMs": 387.27419999999984,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Mail",
+      "elapsedMs": 736.2939999999999,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Browser",
+      "elapsedMs": 694.9716000000008,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Midan",
+      "elapsedMs": 785.112299999997,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Maps",
+      "elapsedMs": 631.9074,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Voice Memos",
+      "elapsedMs": 686.5981999999967,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Calendar",
+      "elapsedMs": 752.0313000000024,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Clock",
+      "elapsedMs": 586.5087999999996,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Calculator",
+      "elapsedMs": 624.7426000000014,
+      "overflow": false,
+      "players": 0
+    },
+    {
+      "app": "Settings",
+      "elapsedMs": 546.3498999999974,
+      "overflow": false,
+      "players": 0
+    }
+  ],
+  "errors": [],
+  "historicalSoak": "artifacts/phase-1-5/performance/session.json (earlier build, completed 30m6.820s; not repeated or relabeled)",
+  "afterGc": {
+    "Documents": 1,
+    "JSEventListeners": 580,
+    "Nodes": 2419,
+    "JSHeapUsedSize": 8975508
+  },
+  "status": "PASS"
+}

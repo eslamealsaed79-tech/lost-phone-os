@@ -1,0 +1,23 @@
+{
+  "label": "completion-resumed-webkit-ac097",
+  "startedAt": "2026-12-11T11:41:01.501Z",
+  "limitMs": 120000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phase15-shell-completion.spec.ts",
+    "--grep",
+    "AC-097",
+    "--project=webkit",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/resumed-webkit-ac097-traces"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 28520,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:41:22.088Z",
+  "elapsedMs": 20587
+}

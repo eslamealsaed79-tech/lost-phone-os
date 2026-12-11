@@ -1,0 +1,21 @@
+{
+  "label": "completion-attachment-rotation",
+  "startedAt": "2026-12-11T10:28:53.198Z",
+  "limitMs": 240000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phase15-attachments-completion.spec.ts",
+    "e2e/phase15-rotation.spec.ts",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/attachment-rotation-traces"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 2984,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:29:51.591Z",
+  "elapsedMs": 58393
+}

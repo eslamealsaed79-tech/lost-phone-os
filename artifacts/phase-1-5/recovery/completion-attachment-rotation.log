@@ -1,0 +1,14 @@
+
+Running 9 tests using 1 worker
+
+  ok 1 [chromium] › e2e\phase15-attachments-completion.spec.ts:10:1 › AC-055 known internal message URLs route locally and unknown URLs remain inert (5.3s)
+  ok 2 [chromium] › e2e\phase15-attachments-completion.spec.ts:35:1 › AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests (5.3s)
+  ok 3 [chromium] › e2e\phase15-rotation.spec.ts:3:1 › AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile (4.0s)
+  ok 4 [firefox] › e2e\phase15-attachments-completion.spec.ts:10:1 › AC-055 known internal message URLs route locally and unknown URLs remain inert (6.1s)
+  ok 5 [firefox] › e2e\phase15-attachments-completion.spec.ts:35:1 › AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests (5.1s)
+  ok 6 [firefox] › e2e\phase15-rotation.spec.ts:3:1 › AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile (4.9s)
+  ok 7 [webkit] › e2e\phase15-attachments-completion.spec.ts:10:1 › AC-055 known internal message URLs route locally and unknown URLs remain inert (5.1s)
+  ok 8 [webkit] › e2e\phase15-attachments-completion.spec.ts:35:1 › AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests (5.2s)
+  ok 9 [webkit] › e2e\phase15-rotation.spec.ts:3:1 › AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile (9.5s)
+
+  9 passed (57.6s)

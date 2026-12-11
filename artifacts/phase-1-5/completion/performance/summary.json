@@ -1,0 +1,105 @@
+{
+  "verifiedAt": "2026-12-11T11:41:16.236Z",
+  "status": "PASS",
+  "method": "Recovered completed measurements; read-only hash verification and statistics only; no rerun or rebuild",
+  "measurementStartedAt": "2026-12-11T11:20:05.057Z",
+  "measurementEndedAt": "2026-12-11T11:20:28.044Z",
+  "measurementElapsedMs": 22988,
+  "processExitCode": 0,
+  "originalReport": "artifacts/phase-1-5/completion/performance/report.json",
+  "originalReportSha256": "c87dbecc1db59733a1369a97ccb685ce7538bee767c4d55f4e1ed66a2a3fd73f",
+  "environment": "Windows headless desktop Chromium; 390x844 viewport; startup 4x CPU, 1.6Mbps down/750Kbps up/150ms latency; interaction unthrottled; no physical-device claim",
+  "build": {
+    "artifactSha256": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+    "applicationSourceSha256": "bf314359cad410b8a55f09faba0f2f4702a45977af7a8057eb1b41265efc549d",
+    "originalApplicationCheckpoint": "3c3b4c3bbb68b2ccd4345a68aa210f681fa3eca7",
+    "evidenceCheckpoint": "c9a2e0a8d9291c645c09862ddd211afee0595804",
+    "serviceWorkerVersion": "868b3b2112d1d65ea147",
+    "serviceWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+    "sourceFilesChecked": 168,
+    "sourceMismatches": [],
+    "outputFilesChecked": 103,
+    "outputMismatches": []
+  },
+  "startup": {
+    "coldFcpMs": {
+      "count": 3,
+      "minMs": 2004,
+      "medianMs": 2252,
+      "maxMs": 2988
+    },
+    "coldLcpMs": {
+      "count": 3,
+      "minMs": 2004,
+      "medianMs": 2252,
+      "maxMs": 2988
+    },
+    "warmFcpMs": {
+      "count": 3,
+      "minMs": 272,
+      "medianMs": 464,
+      "maxMs": 700
+    },
+    "warmLcpMs": {
+      "count": 3,
+      "minMs": 272,
+      "medianMs": 464,
+      "maxMs": 700
+    },
+    "readyTimeRecorded": false,
+    "threshold": "No FCP/LCP ceiling specified; actual observations only"
+  },
+  "interactions": {
+    "scope": "Entire Playwright search/open/Home sequence for all15 installed apps; automation time included; not single input latency",
+    "elapsedMs": {
+      "count": 15,
+      "minMs": 374.78460000000086,
+      "medianMs": 631.9074,
+      "maxMs": 861.9179999999997
+    },
+    "pageErrors": [],
+    "overflowSamples": 0,
+    "playingMediaSamples": 0,
+    "afterGc": {
+      "Documents": 1,
+      "JSEventListeners": 580,
+      "Nodes": 2419,
+      "JSHeapUsedSize": 8975508
+    },
+    "limits": "Short sequence with no baseline; no universal leak conclusion; startup contexts had no page-error listener"
+  },
+  "budgets": [
+    {
+      "metric": "entryJavaScriptGzip",
+      "bytes": 135887,
+      "limitBytes": 150000,
+      "status": "PASS"
+    },
+    {
+      "metric": "largestAppJavaScriptGzip",
+      "bytes": 10896,
+      "limitBytes": 80000,
+      "status": "PASS"
+    },
+    {
+      "metric": "totalCssGzip",
+      "bytes": 39321,
+      "limitBytes": 45000,
+      "status": "PASS"
+    },
+    {
+      "metric": "essentialOfflineCache",
+      "bytes": 7509279,
+      "limitBytes": 8000000,
+      "status": "PASS"
+    }
+  ],
+  "historicalSoak": {
+    "report": "artifacts/phase-1-5/performance/session.json",
+    "artifactSha256": "e78fb478417c1f72f953eb90c0004d1daab9a2eb2e539a848f61be5dc98ce4e8",
+    "completedMs": 1806820,
+    "samples": 174,
+    "scope": "Previously completed earlier artifact; preserved separately and not relabeled as completion-artifact soak"
+  },
+  "physicalDeviceMeasurement": false
+}

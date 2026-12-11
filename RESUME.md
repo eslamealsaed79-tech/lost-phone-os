@@ -1,55 +1,37 @@
-# Qamar OS Phase 1.5 Completion — recovery checkpoint
+# Phase 1.5 Completion — final verified checkpoint
 
-Updated: 11 December 2026 (Africa/Cairo).
+Updated: 11 December 2026 (Africa/Cairo). Read the [completion report](docs/phase-1-5-completion-review.md) first. All remaining software completion gates passed. Media, manual and device limits remain explicit. No Phase 2, main merge or deployment is authorized.
 
-## Active resumed completion checkpoint
+## Branch and source
 
-- Recovered exact HEAD/origin `c9a2e0a8d9291c645c09862ddd211afee0595804` on `phase-1-5-completion`. Six tracked modifications and all historical untracked evidence preserved; no application/media bytes changed.
-- Both hosted runs `48768362785` and `48770394310` failed; no hosted success claimed. Recovered repair recognizes Linux WebKit native ordinary GET independently of worker precache; retained three-engine confirmation is `completion/ci-failure-48770394310/local-native-get/report.json`.
-- Original local comprehensive process hit its external 20-minute cap after case191; Chromium74 and Firefox65 passed, WebKit had AC097 aggregate timeout and AC041 wrong native-control coordinate. Original log/traces preserved. Recovered fixes keep every assertion: AC097 gets60s for69 slider presses/two reloads; AC041 uses actual app Play recording button rather than WebKit Rewind coordinate.
-- Performance report/process already completed PASS: six cold/warm starts,15 apps,zero errors. Verify binding and report results without rerunning measurements.
-- Next: commit/push recovered harness corrections to completion branch for full hosted verification, restore frozen preview4174, confirm repaired cases and finish missing WebKit coverage. Final acceptance/report only after successful comprehensive hosted suite and byte identity checks. No main/deployment/Phase2.
+- Workspace: C:\Users\eslam\Desktop\Game.
+- Branch: phase-1-5-completion. Verified source commit: 2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e, pushed to origin.
+- The final evidence/documentation checkpoint descends from that source. Use rtk git rev-parse HEAD and rtk git status --short --branch for exact tip/clean state; final chat supplies its hash. Application/media bytes did not change in this resumed session.
+- Main was verified unchanged at cb5ba1e1ab5b92055ba8e1ba0ab6c404974407fc. Existing worktrees/history retained. No force push, reset or deployment.
 
-## Current state
+## Completed gates
 
-- Workspace: `C:\Users\eslam\Desktop\Game`.
-- Branch: `phase-1-5-completion`; verified source checkpoint `3c3b4c3bbb68b2ccd4345a68aa210f681fa3eca7`, pushed to origin for read-only verification. Recovered HEAD was `37a2d29` (19 commits ahead of origin); tracked working tree was clean at recovery. Later evidence-only checkpoints may advance HEAD; use `rtk git rev-parse HEAD` for exact tip.
-- User authorizes implementation, compliant v3 asset import, comprehensive production verification, acceptance updates and local preview. No Phase 2, merge to main or deployment.
-- Preserve all historical failures, traces and reports. Untracked recovered traces/logs and `scripts/phase15-completion-acceptance.mjs` belong to the previous session and must not be discarded.
+- Hosted Linux CI: https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48775356020 — SUCCESS at 2b7062ef. Lint/typecheck/build, 218 unit/integration tests, media/PulseAudio, three-engine first-install takeover and the complete 204-case production suite pass. Chromium 74 / Firefox 65 / WebKit 65; zero failures, skips, flakes or retries; no waivers.
+- completion/ci-result.json and ci-evidence/48775356020 preserve hosted results, logs and downloaded reports. ci-evidence/ci-browser.json is the authoritative complete suite.
+- Linux WebKit's native ordinary GET was previously misclassified as precache. Correct request classification and a final-chunk controllerchange gate now prove actual native request overlap and working playback across takeover in all three hosted engines.
+- WebKit AC-041 formerly clicked Rewind at a guessed native coordinate. The existing accessible Play recording button starts the same audio element, retaining actual time advancement, errors, track, pause, stable position, resume and single-player assertions.
+- AC-097 retains 69 slider keypresses and two reloads within a 60-second aggregate budget. New local 1/1 and unfinished WebKit tail 13/13 passed. local-browser-audit.json records 204/204 cumulative local coverage while retaining the original two harness failures and 20-minute interruption. It is explicitly not a single comprehensive local run.
+- Artifact SHA-256: 6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c. Worker version: 868b3b2112d1d65ea147. Worker SHA-256: 2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f.
+- All 168 source files, 103 dist files, 103 downloaded hosted files and 103 fresh HTTP comparisons match. build.json, evidence-binding.json and final-http-build.json preserve exact provenance.
+- Offline playback/seek, ranges, PDF/photos, save and cache repair passed all three engines. Interrupted-install and actual prior-to-current update/multiple-tab fault scenarios passed in Chromium only; the report does not establish those two scenarios in Firefox/WebKit. Original offline report retained.
+- Reused 148 final captures and 60 locale checks across 15 apps/four locale-theme combinations, without errors, overflow or broken images. Separate English → Arabic → English roundtrip passed 30 checks and preserved all 432 authored strings. Earlier 204 creative captures retain their older binding. No captures regenerated.
+- Recovered performance: three cold and three warm starts, median FCP/LCP 2252/464 ms; 15 app sequences; zero errors, overflow or playing media at Home; 8,975,508 bytes after GC. The historical 30m6.820s/174-sample soak remains bound to its earlier build and was not repeated. All four size budgets pass. See performance/summary.json and docs/phase-1-5-performance.md.
 
-## Completed before this recovery
+## Acceptance and unavailable work
 
-- Integrated ChatGPT changes; first-install media overlap harness; Linux Firefox PulseAudio sink configuration (hosted confirmation still pending).
-- Files failed-decode Retry repair; shell, notification, Notes, contacts/settings acceptance scenarios; incoming ordering assertions.
-- Accessible creative fixes and 204-image / 12-variant creative capture set at `artifacts/phase-1-5/completion/visual/` (original worker binding retained).
-- Topmost Back/draft-preservation fixes (`8fda078`), internal message URL routing and simulated rotation lock (`3bd57c0`). Navigation 12/12 and attachments/rotation completed with exit 0 in retained reports.
-- Three compliant identity references imported in v2; current remaining media inventory documented at `37a2d29`.
+- All 122 original requirements preserved: 103 PASS, 3 PARTIAL, 13 BLOCKED, 3 PENDING_APPROVAL. Machine audit: completion/acceptance-audit.json. Automated software verification does not certify unavailable media/manual/device requirements.
+- Cafe imported; 23 media requests remain pending: 13 images, eight Egyptian recordings, two exact-scene videos. Three approved identity references are nonpublic generation references; mirrored Sara side rejected. No generation scope added.
+- AC-033 actual OS Arabic IME, AC-034 physical touch and AC-099 Egyptian editorial remain PARTIAL. Affected production media, physical Android/iPhone and manual screen-reader requirements remain BLOCKED. AC-119–121 main/publication await approval.
+- Preserve historical failed/interrupted reports and traces. completion/resume-recovered-before-final.md retains the incoming checkpoint. Do not repeat tests, captures or measurements unless changed application bytes or new evidence warrants it.
 
-## Verification status
+## Preview and continuation
 
-- Historical results are scoped to their recorded builds. The superseded comprehensive browser attempt `completion-final-browser` ended early before latest navigation/routing fixes: it is NOT a full pass.
-- Recovered `completion-attachment-rotation-process.json`: complete, exit 0, 58.393s.
-- Existing acceptance matrix/notes are historical and require reconciliation with completion evidence.
-- Recovered-source unit/integration suite: PASS (218/218), `completion/unit.json`; lint PASS with one existing Fast Refresh warning, `recovery/completion-resumed-lint*`. The earlier verbal count of 224 was incorrect; the structured report is authoritative.
-- Strict typecheck PASS. Full production browser inventory is 204 cases in 14 files. Final optimized build/full-browser/offline/first-install/artifact/performance gates remain pending final asset integration.
-- Final source: strict TypeScript/lint/build PASS; final unit suite 218/218 PASS. Artifact `6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c`, worker `868b3b2112d1d65ea147`, HTTP/hash 103/103 PASS. Cache 7,509,279/8,000,000 bytes; entry JS gzip 135,887/150,000; max app 10,896/80,000; CSS 39,321/45,000.
-- Full 204-case suite running: owned exec session 15269; durable `recovery/completion-verified-browser*`; exact output under `completion/verified-browser-traces/`. Do not rebuild while it runs.
-- Linux read-only CI https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48768362785 on source `3c3b4c3` FAILED during first-install media takeover, after PulseAudio setup/media verification passed; hosted full browser step was skipped. Delegated exact diagnostic/evidence preservation underway. No CI pass claimed.
-- Diagnosis confirmed a harness timing gap: Linux Chromium buffered the short WAV before install release. `verify-first-install-media.mjs` now gates the final native response chunk until the actual controllerchange event and asserts overlap at that exact event, retaining all native/control/offline assertions. Three-engine local verification of the repaired harness passed on downloaded CI bytes; all 103 CI files are hash-identical to frozen local dist. Evidence: `completion/ci-failure-48768362785/artifact-equivalence.json` and `local-tail-gate/report.json`. Application/media source and dist were not changed.
-- Current whole-app supplement PASS: 148 captures, 60 localized app checks, zero errors/overflow/broken images, unchanged final artifact. Same-save English→Arabic→English: 30/30 localized checks, 432 authored strings unchanged. `docs/phase-1-5-completion-visual.md` records scope.
-
-## Remaining work
-
-1. V3 review complete: compliant cafe `shot-01` imported; Sara pixel-mirrored side rejected. 23 pending requests remain (13 images, 8 Egyptian audio, 2 videos); three approved identity references unchanged.
-2. Audit remaining independent software gaps; fix actual defects without reducing assertions.
-3. Bind a final optimized artifact to source and run comprehensive production verification in Chromium, Firefox and WebKit; preserve failures and repair/reverify as needed.
-4. Reconcile 122 acceptance rows and write final completion review with exact test/build identity, genuine media/manual/device blockers and preview.
-5. Keep local preview running at `http://127.0.0.1:4174/lost-phone-os/` and show it in Codex.
-
-## Exact next action
-
-Current verification checkpoint is `c9a2e0a8d9291c645c09862ddd211afee0595804`, pushed; new Linux run https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48770394310 is active. `completion/evidence-binding.json` proves unchanged application source inventory and all 103 output files from original source checkpoint `3c3b4c3`; current `build.json` metadata records c9a2e0a without rebuilding. The repaired three-engine first-install report is copied to `completion/first-install/report.json` with original provenance retained. Follow the existing 204-case local suite without rebuild (Chromium74/74 and Firefox65/65 passed; WebKit underway). Then run final offline with prior preview `C:\Users\eslam\.codex\worktrees\phase15-preview\Game\dist`, startup/interaction metrics and end-of-run artifact identity. Preview remains active on4174 (Vite PID17152). Reconcile acceptance only after actual required results.
-
-### Latest verification findings
-
-Linux run48770394310 failed first-install again; agent `v3_assets` is preserving the report and diagnosing exact native events. It is NOT a CI success. The current local full run has one WebKit failure so far: AC097 combined settings scenario reaches the aggregate30-second limit at wallpaper-style assertion after reload; saved settings equality/theme/notification-preview assertions already passed and screenshot shows chosen wallpaper. Agent `acceptance_audit` is confirming trace timing before any harness repair. All current assertions remain intact. Finish the current full run, retain its report, then repair/reverify affected checks and obtain comprehensive passing evidence. Do not promote the acceptance matrix yet.
+- Frozen preview: http://127.0.0.1:4174/lost-phone-os/ (owned exec session 75179 during completion), opened in Codex.
+- Restart if needed: rtk npm run preview -- --host 127.0.0.1 --port 4174 --strictPort. Do not rebuild merely to restart preview.
+- Final action is an evidence-only commit/push after checks. Its [skip ci] subject avoids repeating the passed full CI for documentation/evidence changes. Verify origin equals tip and working tree is clean; final chat records the checkpoint and preview.
+- Main merge, deployment and Phase 2 require explicit user approval. For rollback, review/revert relevant commits through normal Git history, preserving saves and evidence; avoid destructive shared-tree reset.

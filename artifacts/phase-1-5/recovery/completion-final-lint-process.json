@@ -1,0 +1,15 @@
+{
+  "label": "completion-final-lint",
+  "startedAt": "2026-12-11T10:53:32.403Z",
+  "limitMs": 180000,
+  "args": [
+    "node_modules/oxlint/bin/oxlint"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 21432,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:53:33.279Z",
+  "elapsedMs": 876
+}

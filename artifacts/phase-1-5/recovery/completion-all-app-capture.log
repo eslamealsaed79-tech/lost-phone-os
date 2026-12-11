@@ -1,0 +1,166 @@
+Captured mobile-en-light-home
+Captured mobile-en-light-messages-root
+Captured mobile-en-light-messages-detail
+Captured mobile-en-light-messages-group
+Captured mobile-en-light-photos-root
+Captured mobile-en-light-photos-detail
+Captured mobile-en-light-notes-root
+Captured mobile-en-light-notes-detail
+Captured mobile-en-light-files-root
+Captured mobile-en-light-files-pdf-detail
+Captured mobile-en-light-phone-root
+Captured mobile-en-light-phone-detail
+Captured mobile-en-light-contacts-root
+Captured mobile-en-light-contacts-detail
+Captured mobile-en-light-mail-root
+Captured mobile-en-light-mail-detail
+Captured mobile-en-light-mail-attachment
+Captured mobile-en-light-browser-root
+Captured mobile-en-light-browser-page
+Captured mobile-en-light-browser-unavailable
+Captured mobile-en-light-social-root
+Captured mobile-en-light-social-story
+Captured mobile-en-light-social-profile
+Captured mobile-en-light-social-inbox
+Captured mobile-en-light-social-dm
+Captured mobile-en-light-maps-root
+Captured mobile-en-light-maps-place
+Captured mobile-en-light-voice-memos-root
+Captured mobile-en-light-voice-memos-detail
+Captured mobile-en-light-calendar-root
+Captured mobile-en-light-calendar-detail
+Captured mobile-en-light-clock-root
+Captured mobile-en-light-clock-timer
+Captured mobile-en-light-calculator-root
+Captured mobile-en-light-calculator-history
+Captured mobile-en-light-settings-root
+Captured mobile-en-light-settings-about
+Captured mobile-en-dark-home
+Captured mobile-en-dark-messages-root
+Captured mobile-en-dark-messages-detail
+Captured mobile-en-dark-messages-group
+Captured mobile-en-dark-photos-root
+Captured mobile-en-dark-photos-detail
+Captured mobile-en-dark-notes-root
+Captured mobile-en-dark-notes-detail
+Captured mobile-en-dark-files-root
+Captured mobile-en-dark-files-pdf-detail
+Captured mobile-en-dark-phone-root
+Captured mobile-en-dark-phone-detail
+Captured mobile-en-dark-contacts-root
+Captured mobile-en-dark-contacts-detail
+Captured mobile-en-dark-mail-root
+Captured mobile-en-dark-mail-detail
+Captured mobile-en-dark-mail-attachment
+Captured mobile-en-dark-browser-root
+Captured mobile-en-dark-browser-page
+Captured mobile-en-dark-browser-unavailable
+Captured mobile-en-dark-social-root
+Captured mobile-en-dark-social-story
+Captured mobile-en-dark-social-profile
+Captured mobile-en-dark-social-inbox
+Captured mobile-en-dark-social-dm
+Captured mobile-en-dark-maps-root
+Captured mobile-en-dark-maps-place
+Captured mobile-en-dark-voice-memos-root
+Captured mobile-en-dark-voice-memos-detail
+Captured mobile-en-dark-calendar-root
+Captured mobile-en-dark-calendar-detail
+Captured mobile-en-dark-clock-root
+Captured mobile-en-dark-clock-timer
+Captured mobile-en-dark-calculator-root
+Captured mobile-en-dark-calculator-history
+Captured mobile-en-dark-settings-root
+Captured mobile-en-dark-settings-about
+Captured mobile-ar-light-home
+Captured mobile-ar-light-messages-root
+Captured mobile-ar-light-messages-detail
+Captured mobile-ar-light-messages-group
+Captured mobile-ar-light-photos-root
+Captured mobile-ar-light-photos-detail
+Captured mobile-ar-light-notes-root
+Captured mobile-ar-light-notes-detail
+Captured mobile-ar-light-files-root
+Captured mobile-ar-light-files-pdf-detail
+Captured mobile-ar-light-phone-root
+Captured mobile-ar-light-phone-detail
+Captured mobile-ar-light-contacts-root
+Captured mobile-ar-light-contacts-detail
+Captured mobile-ar-light-mail-root
+Captured mobile-ar-light-mail-detail
+Captured mobile-ar-light-mail-attachment
+Captured mobile-ar-light-browser-root
+Captured mobile-ar-light-browser-page
+Captured mobile-ar-light-browser-unavailable
+Captured mobile-ar-light-social-root
+Captured mobile-ar-light-social-story
+Captured mobile-ar-light-social-profile
+Captured mobile-ar-light-social-inbox
+Captured mobile-ar-light-social-dm
+Captured mobile-ar-light-maps-root
+Captured mobile-ar-light-maps-place
+Captured mobile-ar-light-voice-memos-root
+Captured mobile-ar-light-voice-memos-detail
+Captured mobile-ar-light-calendar-root
+Captured mobile-ar-light-calendar-detail
+Captured mobile-ar-light-clock-root
+Captured mobile-ar-light-clock-timer
+Captured mobile-ar-light-calculator-root
+Captured mobile-ar-light-calculator-history
+Captured mobile-ar-light-settings-root
+Captured mobile-ar-light-settings-about
+Captured mobile-ar-dark-home
+Captured mobile-ar-dark-messages-root
+Captured mobile-ar-dark-messages-detail
+Captured mobile-ar-dark-messages-group
+Captured mobile-ar-dark-photos-root
+Captured mobile-ar-dark-photos-detail
+Captured mobile-ar-dark-notes-root
+Captured mobile-ar-dark-notes-detail
+Captured mobile-ar-dark-files-root
+Captured mobile-ar-dark-files-pdf-detail
+Captured mobile-ar-dark-phone-root
+Captured mobile-ar-dark-phone-detail
+Captured mobile-ar-dark-contacts-root
+Captured mobile-ar-dark-contacts-detail
+Captured mobile-ar-dark-mail-root
+Captured mobile-ar-dark-mail-detail
+Captured mobile-ar-dark-mail-attachment
+Captured mobile-ar-dark-browser-root
+Captured mobile-ar-dark-browser-page
+Captured mobile-ar-dark-browser-unavailable
+Captured mobile-ar-dark-social-root
+Captured mobile-ar-dark-social-story
+Captured mobile-ar-dark-social-profile
+Captured mobile-ar-dark-social-inbox
+Captured mobile-ar-dark-social-dm
+Captured mobile-ar-dark-maps-root
+Captured mobile-ar-dark-maps-place
+Captured mobile-ar-dark-voice-memos-root
+Captured mobile-ar-dark-voice-memos-detail
+Captured mobile-ar-dark-calendar-root
+Captured mobile-ar-dark-calendar-detail
+Captured mobile-ar-dark-clock-root
+Captured mobile-ar-dark-clock-timer
+Captured mobile-ar-dark-calculator-root
+Captured mobile-ar-dark-calculator-history
+Captured mobile-ar-dark-settings-root
+Captured mobile-ar-dark-settings-about
+{
+  "captures": 148,
+  "errors": [],
+  "failures": [],
+  "build": {
+    "before": {
+      "sha256": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+      "files": 103
+    },
+    "serviceWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+    "after": {
+      "sha256": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+      "files": 103
+    },
+    "changedDuringCapture": false
+  },
+  "output": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\completion\\all-apps"
+}

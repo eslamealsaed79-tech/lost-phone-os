@@ -1,0 +1,267 @@
+{
+  "at": "2026-12-11T11:01:19.096Z",
+  "environment": "Windows optimized localhost Chromium; one unchanged save; ordinary Settings and launch controls; no state injection or physical-device claim",
+  "artifact": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+  "sourceCommit": "3c3b4c3bbb68b2ccd4345a68aa210f681fa3eca7",
+  "serviceWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+  "checks": [
+    {
+      "language": "ar",
+      "app": "messages",
+      "shellTitle": "الرسائل",
+      "direction": "rtl",
+      "localizedControl": "بحث في الرسائل",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "photos",
+      "shellTitle": "الصور",
+      "direction": "rtl",
+      "localizedControl": "بحث في الصور",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "notes",
+      "shellTitle": "الملاحظات",
+      "direction": "rtl",
+      "localizedControl": "بحث في الملاحظات",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "files",
+      "shellTitle": "الملفات",
+      "direction": "rtl",
+      "localizedControl": "بحث في الملفات",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "phone",
+      "shellTitle": "الهاتف",
+      "direction": "rtl",
+      "localizedControl": "بحث في جهات الاتصال",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "contacts",
+      "shellTitle": "جهات الاتصال",
+      "direction": "rtl",
+      "localizedControl": "بحث في جهات الاتصال",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "mail",
+      "shellTitle": "البريد",
+      "direction": "rtl",
+      "localizedControl": "بحث في البريد",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "browser",
+      "shellTitle": "المتصفح",
+      "direction": "rtl",
+      "localizedControl": "عنوان أو بحث خيالي",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "social",
+      "shellTitle": "ميدان",
+      "direction": "rtl",
+      "localizedControl": "بحث عن أشخاص ومنشورات",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "maps",
+      "shellTitle": "الخرائط",
+      "direction": "rtl",
+      "localizedControl": "بحث عن أماكن",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "voice-memos",
+      "shellTitle": "المذكرات الصوتية",
+      "direction": "rtl",
+      "localizedControl": "بحث في التسجيلات",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "calendar",
+      "shellTitle": "التقويم",
+      "direction": "rtl",
+      "localizedControl": "إضافة حدث",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "clock",
+      "shellTitle": "الساعة",
+      "direction": "rtl",
+      "localizedControl": "المؤقت",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "calculator",
+      "shellTitle": "الحاسبة",
+      "direction": "rtl",
+      "localizedControl": "مسح",
+      "status": "PASS"
+    },
+    {
+      "language": "ar",
+      "app": "settings",
+      "shellTitle": "الإعدادات",
+      "direction": "rtl",
+      "localizedControl": "عن قمر",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "messages",
+      "shellTitle": "Messages",
+      "direction": "ltr",
+      "localizedControl": "Search messages",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "photos",
+      "shellTitle": "Photos",
+      "direction": "ltr",
+      "localizedControl": "Search photos",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "notes",
+      "shellTitle": "Notes",
+      "direction": "ltr",
+      "localizedControl": "Search notes",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "files",
+      "shellTitle": "Files",
+      "direction": "ltr",
+      "localizedControl": "Search files",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "phone",
+      "shellTitle": "Phone",
+      "direction": "ltr",
+      "localizedControl": "Search contacts",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "contacts",
+      "shellTitle": "Contacts",
+      "direction": "ltr",
+      "localizedControl": "Search contacts",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "mail",
+      "shellTitle": "Mail",
+      "direction": "ltr",
+      "localizedControl": "Search mail",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "browser",
+      "shellTitle": "Browser",
+      "direction": "ltr",
+      "localizedControl": "Address or fictional search",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "social",
+      "shellTitle": "Midan",
+      "direction": "ltr",
+      "localizedControl": "Search people and posts",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "maps",
+      "shellTitle": "Maps",
+      "direction": "ltr",
+      "localizedControl": "Search places",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "voice-memos",
+      "shellTitle": "Voice Memos",
+      "direction": "ltr",
+      "localizedControl": "Search recordings",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "calendar",
+      "shellTitle": "Calendar",
+      "direction": "ltr",
+      "localizedControl": "Add event",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "clock",
+      "shellTitle": "Clock",
+      "direction": "ltr",
+      "localizedControl": "Timer",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "calculator",
+      "shellTitle": "Calculator",
+      "direction": "ltr",
+      "localizedControl": "Clear",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "app": "settings",
+      "shellTitle": "Settings",
+      "direction": "ltr",
+      "localizedControl": "About Qamar",
+      "status": "PASS"
+    }
+  ],
+  "authoredTextChecks": [
+    {
+      "language": "ar",
+      "comparedStrings": 432,
+      "originalSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "afterSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "comparedStrings": 432,
+      "originalSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "afterSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

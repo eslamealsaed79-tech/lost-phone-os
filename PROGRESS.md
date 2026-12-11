@@ -1,3 +1,17 @@
+# Phase 1.5 completion checkpoint — 11 December 2026 (Africa/Cairo)
+
+This section supersedes continuation status below. [Completion report](docs/phase-1-5-completion-review.md), [RESUME](RESUME.md), [122-row matrix](artifacts/phase-1-5/acceptance_matrix.csv).
+
+- Verified/pushed source: phase-1-5-completion at2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e. Final report/evidence checkpoint is its descendant; application bytes unchanged. Main remains cb5ba1e1ab5b92055ba8e1ba0ab6c404974407fc. No deployment or Phase2.
+- Hosted Linux CI48775356020 passed:218 unit/integration tests; lint/typecheck/build/media; native first-install takeover3/3; complete production browser204/204 (74/65/65),0 failures/skips/flakes/retries/waivers.
+- Local cumulative final-byte coverage204/204 separately audited. Original20-minute interruption/two harness failures preserved. Native WebKit wrong-control coordinate and Linux native-GET classification fixed without changing app or assertions; compound settings timeout matches its actual action budget.
+- Frozen artifact6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c; worker868b3b2112d1d65ea147.168 source/103dist hashes unchanged,103 hosted hashes identical,103 fresh HTTP checks pass. Offline playback/ranges/cache repair pass all engines; separate interrupted-install/update-persistence fault scenarios pass in Chromium.
+- Reused148 final captures and432-string roundtrip; no regeneration. Recovered performance passes:2252/464ms cold/warm median FCP/LCP,15 app sequences,8,975,508B afterGC; all size budgets pass. Historical30-minute soak retains earlier-build scope.
+- Acceptance103PASS/3PARTIAL/13BLOCKED/3PENDING_APPROVAL. Cafe imported;23 pending media requests (13images/8audio/2video). Actual devices, IME/touch, Egyptian human editorial and manual screen-reader requirements remain explicit.
+- Local frozen preview: http://127.0.0.1:4174/lost-phone-os/ . Final evidence checkpoint/push next; further main/publication or Phase2 requires user approval.
+
+---
+
 # Phase 1.5 progress
 
 ## Active Completion — 11 December 2026 (Africa/Cairo)

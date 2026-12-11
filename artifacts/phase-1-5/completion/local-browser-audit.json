@@ -1,0 +1,4887 @@
+{
+  "at": "2026-12-11T12:10:54.694Z",
+  "status": "PASS_CUMULATIVE_COVERAGE",
+  "scope": "204 canonical production browser cases each have retained local passing evidence on unchanged application/output bytes; observations span an interrupted suite and targeted continuations.",
+  "singleComprehensiveLocalSuite": false,
+  "limitation": "The original 204-case local run hit its 20-minute process deadline after 191 completed cases (189 passed, 2 failed); its failure status is preserved. This audit is a deduplicated evidence index, not a new Playwright run or replacement suite report. Independent comprehensive hosted CI is a separate gate.",
+  "inventory": {
+    "path": "artifacts/phase-1-5/completion/local-browser-inventory.json",
+    "method": "Playwright test --list --reporter=json; enumeration only, no tests executed; listing statuses are not test outcomes",
+    "identity": "project + relative file + complete exact title hierarchy",
+    "cases": 204,
+    "projects": {
+      "chromium": 74,
+      "firefox": 65,
+      "webkit": 65
+    }
+  },
+  "binding": {
+    "build": "artifacts/phase-1-5/completion/build.json",
+    "sourceCommitRecordedByBuild": "2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e",
+    "originalRunApplicationCheckpoint": "3c3b4c3bbb68b2ccd4345a68aa210f681fa3eca7",
+    "earlierEquivalence": "artifacts/phase-1-5/completion/evidence-binding.json",
+    "sourceSha256": "bf314359cad410b8a55f09faba0f2f4702a45977af7a8057eb1b41265efc549d",
+    "applicationSourceFilesChecked": 168,
+    "applicationSourceAllMatch": true,
+    "artifact": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+    "outputFilesChecked": 103,
+    "outputFilesAllMatch": true,
+    "serviceWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f"
+  },
+  "sources": [
+    {
+      "path": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+      "kind": "interrupted production suite console log",
+      "process": "artifacts/phase-1-5/recovery/completion-verified-browser-process.json",
+      "passed": 189,
+      "failed": 2,
+      "projects": {
+        "chromium": {
+          "passed": 74,
+          "failed": 0
+        },
+        "firefox": {
+          "passed": 65,
+          "failed": 0
+        },
+        "webkit": {
+          "passed": 50,
+          "failed": 2
+        }
+      },
+      "completed": 191,
+      "scheduled": 204,
+      "interruption": {
+        "status": "timed-out",
+        "limitMs": 1200000,
+        "elapsedMs": 1200516,
+        "code": 1
+      }
+    },
+    {
+      "path": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+      "kind": "targeted production Playwright report",
+      "process": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected-process.json",
+      "cases": 3,
+      "stats": {
+        "startTime": "2026-12-11T11:25:32.795Z",
+        "duration": 39956.91499999999,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "path": "artifacts/phase-1-5/recovery/completion-resumed-webkit-ac097.json",
+      "kind": "targeted production Playwright report",
+      "process": "artifacts/phase-1-5/recovery/completion-resumed-webkit-ac097-process.json",
+      "cases": 1,
+      "stats": {
+        "startTime": "2026-12-11T11:41:02.742Z",
+        "duration": 19319.218,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "path": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+      "kind": "targeted production Playwright report",
+      "process": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail-process.json",
+      "cases": 13,
+      "stats": {
+        "startTime": "2026-12-11T11:41:36.901Z",
+        "duration": 76441.191,
+        "expected": 13,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  ],
+  "historicalFailures": [
+    {
+      "project": "webkit",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-097 all supported simulated setting values and observable controls persist"
+      ],
+      "original": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 173,
+        "status": "failed",
+        "durationSeconds": 32
+      },
+      "subsequentPassingEvidence": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-ac097.json",
+        "status": "passed",
+        "durationMs": 17816,
+        "retry": 0
+      },
+      "diagnosis": "Original 30-second compound test budget expired after real slider presses and reload; 60-second compound budget retains every action/assertion. Targeted WebKit case passed in 17.816 seconds."
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-041 Control Center pauses and resumes the actual Voice Memos player"
+      ],
+      "original": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 182,
+        "status": "failed",
+        "durationSeconds": 12
+      },
+      "subsequentPassingEvidence": {
+        "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+        "status": "passed",
+        "durationMs": 13405,
+        "retry": 0
+      },
+      "diagnosis": "Original coordinate selected WebKit Rewind; corrected ordinary accessible Play recording control retains actual native playback assertions. See docs/phase-1-5-ac041-native-control-review.md."
+    }
+  ],
+  "summary": {
+    "canonicalCases": 204,
+    "casesWithPassingEvidence": 204,
+    "projects": {
+      "chromium": 74,
+      "firefox": 65,
+      "webkit": 65
+    },
+    "totalObservations": 208,
+    "historicalFailedObservations": 2,
+    "missingCases": [],
+    "unknownCases": [],
+    "waivers": []
+  },
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "modal keyboard scope wraps, returns focus and excludes suspended apps"
+      ],
+      "line": 36,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 1,
+        "status": "passed",
+        "durationSeconds": 6.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 1,
+          "status": "passed",
+          "durationSeconds": 6.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "modal keyboard scope wraps, returns focus and excludes suspended apps"
+      ],
+      "line": 36,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 75,
+        "status": "passed",
+        "durationSeconds": 7.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 75,
+          "status": "passed",
+          "durationSeconds": 7.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "modal keyboard scope wraps, returns focus and excludes suspended apps"
+      ],
+      "line": 36,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 140,
+        "status": "passed",
+        "durationSeconds": 6.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 140,
+          "status": "passed",
+          "durationSeconds": 6.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "dark incoming messages, recording titles and mail body meet normal text contrast"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 2,
+        "status": "passed",
+        "durationSeconds": 5.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 2,
+          "status": "passed",
+          "durationSeconds": 5.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "dark incoming messages, recording titles and mail body meet normal text contrast"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 76,
+        "status": "passed",
+        "durationSeconds": 6.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 76,
+          "status": "passed",
+          "durationSeconds": 6.7
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "dark incoming messages, recording titles and mail body meet normal text contrast"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 141,
+        "status": "passed",
+        "durationSeconds": 8.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 141,
+          "status": "passed",
+          "durationSeconds": 8.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "reduced motion and responsive 200 percent zoom equivalent retain working controls"
+      ],
+      "line": 74,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 3,
+        "status": "passed",
+        "durationSeconds": 2.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 3,
+          "status": "passed",
+          "durationSeconds": 2.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "reduced motion and responsive 200 percent zoom equivalent retain working controls"
+      ],
+      "line": 74,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 77,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 77,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-accessibility.spec.ts",
+      "titlePath": [
+        "reduced motion and responsive 200 percent zoom equivalent retain working controls"
+      ],
+      "line": 74,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 142,
+        "status": "passed",
+        "durationSeconds": 6.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 142,
+          "status": "passed",
+          "durationSeconds": 6.4
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 known internal message URLs route locally and unknown URLs remain inert"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 4,
+        "status": "passed",
+        "durationSeconds": 5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 4,
+          "status": "passed",
+          "durationSeconds": 5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 known internal message URLs route locally and unknown URLs remain inert"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 78,
+        "status": "passed",
+        "durationSeconds": 4.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 78,
+          "status": "passed",
+          "durationSeconds": 4.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 known internal message URLs route locally and unknown URLs remain inert"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 143,
+        "status": "passed",
+        "durationSeconds": 9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 143,
+          "status": "passed",
+          "durationSeconds": 9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests"
+      ],
+      "line": 35,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 5,
+        "status": "passed",
+        "durationSeconds": 5.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 5,
+          "status": "passed",
+          "durationSeconds": 5.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests"
+      ],
+      "line": 35,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 79,
+        "status": "passed",
+        "durationSeconds": 4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 79,
+          "status": "passed",
+          "durationSeconds": 4
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-attachments-completion.spec.ts",
+      "titlePath": [
+        "AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests"
+      ],
+      "line": 35,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 144,
+        "status": "passed",
+        "durationSeconds": 6.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 144,
+          "status": "passed",
+          "durationSeconds": 6.7
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-022/098 production ignores dev query and keeps privileged controls outside Settings"
+      ],
+      "line": 14,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 6,
+        "status": "passed",
+        "durationSeconds": 2.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 6,
+          "status": "passed",
+          "durationSeconds": 2.1
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-022/098 production ignores dev query and keeps privileged controls outside Settings"
+      ],
+      "line": 14,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 80,
+        "status": "passed",
+        "durationSeconds": 2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 80,
+          "status": "passed",
+          "durationSeconds": 2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-022/098 production ignores dev query and keeps privileged controls outside Settings"
+      ],
+      "line": 14,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 145,
+        "status": "passed",
+        "durationSeconds": 4.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 145,
+          "status": "passed",
+          "durationSeconds": 4.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-072 note title checklist pin folder ordering and restore survive reload"
+      ],
+      "line": 30,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 7,
+        "status": "passed",
+        "durationSeconds": 5.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 7,
+          "status": "passed",
+          "durationSeconds": 5.1
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-072 note title checklist pin folder ordering and restore survive reload"
+      ],
+      "line": 30,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 81,
+        "status": "passed",
+        "durationSeconds": 3.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 81,
+          "status": "passed",
+          "durationSeconds": 3.8
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-072 note title checklist pin folder ordering and restore survive reload"
+      ],
+      "line": 30,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 146,
+        "status": "passed",
+        "durationSeconds": 8.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 146,
+          "status": "passed",
+          "durationSeconds": 8.4
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-063 normalized contact search and SMS routing stay inside the phone"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 8,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 8,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-063 normalized contact search and SMS routing stay inside the phone"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 82,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 82,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-063 normalized contact search and SMS routing stay inside the phone"
+      ],
+      "line": 59,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 147,
+        "status": "passed",
+        "durationSeconds": 4.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 147,
+          "status": "passed",
+          "durationSeconds": 4.6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-089 local map search and keyboard pan require no external tiles or permissions"
+      ],
+      "line": 76,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 9,
+        "status": "passed",
+        "durationSeconds": 3.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 9,
+          "status": "passed",
+          "durationSeconds": 3.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-089 local map search and keyboard pan require no external tiles or permissions"
+      ],
+      "line": 76,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 83,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 83,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-089 local map search and keyboard pan require no external tiles or permissions"
+      ],
+      "line": 76,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 148,
+        "status": "passed",
+        "durationSeconds": 7.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 148,
+          "status": "passed",
+          "durationSeconds": 7.1
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp"
+      ],
+      "line": 96,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 10,
+        "status": "passed",
+        "durationSeconds": 11.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 10,
+          "status": "passed",
+          "durationSeconds": 11.3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp"
+      ],
+      "line": 96,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 84,
+        "status": "passed",
+        "durationSeconds": 10.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 84,
+          "status": "passed",
+          "durationSeconds": 10.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-completion.spec.ts",
+      "titlePath": [
+        "AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp"
+      ],
+      "line": 96,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 149,
+        "status": "passed",
+        "durationSeconds": 11.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 149,
+          "status": "passed",
+          "durationSeconds": 11.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Midan preserves complete images and usable actions in feed, comments and profile"
+      ],
+      "line": 13,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 11,
+        "status": "passed",
+        "durationSeconds": 2.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 11,
+          "status": "passed",
+          "durationSeconds": 2.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Midan preserves complete images and usable actions in feed, comments and profile"
+      ],
+      "line": 13,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 85,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 85,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Midan preserves complete images and usable actions in feed, comments and profile"
+      ],
+      "line": 13,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 150,
+        "status": "passed",
+        "durationSeconds": 4.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 150,
+          "status": "passed",
+          "durationSeconds": 4.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Photos layout survives reload and keeps selection, albums and restoration available at 320px"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 12,
+        "status": "passed",
+        "durationSeconds": 4.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 12,
+          "status": "passed",
+          "durationSeconds": 4.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Photos layout survives reload and keeps selection, albums and restoration available at 320px"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 86,
+        "status": "passed",
+        "durationSeconds": 4.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 86,
+          "status": "passed",
+          "durationSeconds": 4.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Photos layout survives reload and keeps selection, albums and restoration available at 320px"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 151,
+        "status": "passed",
+        "durationSeconds": 7.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 151,
+          "status": "passed",
+          "durationSeconds": 7.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Maps search, keyboard pan and zoom persist without remote tiles or location requests"
+      ],
+      "line": 67,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 13,
+        "status": "passed",
+        "durationSeconds": 3.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 13,
+          "status": "passed",
+          "durationSeconds": 3.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Maps search, keyboard pan and zoom persist without remote tiles or location requests"
+      ],
+      "line": 67,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 87,
+        "status": "passed",
+        "durationSeconds": 3.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 87,
+          "status": "passed",
+          "durationSeconds": 3.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Maps search, keyboard pan and zoom persist without remote tiles or location requests"
+      ],
+      "line": 67,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 152,
+        "status": "passed",
+        "durationSeconds": 6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 152,
+          "status": "passed",
+          "durationSeconds": 6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Browser has touch-sized controls and distinct local templates with working history"
+      ],
+      "line": 100,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 14,
+        "status": "passed",
+        "durationSeconds": 3.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 14,
+          "status": "passed",
+          "durationSeconds": 3.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Browser has touch-sized controls and distinct local templates with working history"
+      ],
+      "line": 100,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 88,
+        "status": "passed",
+        "durationSeconds": 5.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 88,
+          "status": "passed",
+          "durationSeconds": 5.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Browser has touch-sized controls and distinct local templates with working history"
+      ],
+      "line": 100,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 153,
+        "status": "passed",
+        "durationSeconds": 4.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 153,
+          "status": "passed",
+          "durationSeconds": 4.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Voice detail date, elapsed time and back link stay legible in both themes"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 15,
+        "status": "passed",
+        "durationSeconds": 6.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 15,
+          "status": "passed",
+          "durationSeconds": 6.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Voice detail date, elapsed time and back link stay legible in both themes"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 89,
+        "status": "passed",
+        "durationSeconds": 5.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 89,
+          "status": "passed",
+          "durationSeconds": 5.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-creative.spec.ts",
+      "titlePath": [
+        "Voice detail date, elapsed time and back link stay legible in both themes"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 154,
+        "status": "passed",
+        "durationSeconds": 7.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 154,
+          "status": "passed",
+          "durationSeconds": 7.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files grid, list, sort and nested Back preserve their hierarchy"
+      ],
+      "line": 17,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 16,
+        "status": "passed",
+        "durationSeconds": 3.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 16,
+          "status": "passed",
+          "durationSeconds": 3.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files grid, list, sort and nested Back preserve their hierarchy"
+      ],
+      "line": 17,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 90,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 90,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files grid, list, sort and nested Back preserve their hierarchy"
+      ],
+      "line": 17,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 155,
+        "status": "passed",
+        "durationSeconds": 4.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 155,
+          "status": "passed",
+          "durationSeconds": 4.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files Recents record a decoded document and survive reload with sort and layout"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 17,
+        "status": "passed",
+        "durationSeconds": 4.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 17,
+          "status": "passed",
+          "durationSeconds": 4.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files Recents record a decoded document and survive reload with sort and layout"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 91,
+        "status": "passed",
+        "durationSeconds": 3.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 91,
+          "status": "passed",
+          "durationSeconds": 3.6
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-076 Files Recents record a decoded document and survive reload with sort and layout"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 156,
+        "status": "passed",
+        "durationSeconds": 8.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 156,
+          "status": "passed",
+          "durationSeconds": 8.4
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "corrupt PNG offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 18,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 18,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "corrupt PNG offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 92,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 92,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "corrupt PNG offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 157,
+        "status": "passed",
+        "durationSeconds": 6.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 157,
+          "status": "passed",
+          "durationSeconds": 6.1
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "unsupported HTML payload offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 19,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 19,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "unsupported HTML payload offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 93,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 93,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-files-completion.spec.ts",
+      "titlePath": [
+        "AC-078 actual file-response faults",
+        "unsupported HTML payload offers Retry and Back without a false FILE_OPENED"
+      ],
+      "line": 75,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 158,
+        "status": "passed",
+        "durationSeconds": 6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 158,
+          "status": "passed",
+          "durationSeconds": 6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "text, reply and attachment drafts remain independent across threads and reload"
+      ],
+      "line": 21,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 20,
+        "status": "passed",
+        "durationSeconds": 5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 20,
+          "status": "passed",
+          "durationSeconds": 5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "text, reply and attachment drafts remain independent across threads and reload"
+      ],
+      "line": 21,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 94,
+        "status": "passed",
+        "durationSeconds": 4.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 94,
+          "status": "passed",
+          "durationSeconds": 4.8
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "text, reply and attachment drafts remain independent across threads and reload"
+      ],
+      "line": 21,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 159,
+        "status": "passed",
+        "durationSeconds": 10.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 159,
+          "status": "passed",
+          "durationSeconds": 10.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "Arabic normalization finds the matching older message and jumps to its snippet"
+      ],
+      "line": 42,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 21,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 21,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "Arabic normalization finds the matching older message and jumps to its snippet"
+      ],
+      "line": 42,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 95,
+        "status": "passed",
+        "durationSeconds": 2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 95,
+          "status": "passed",
+          "durationSeconds": 2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "Arabic normalization finds the matching older message and jumps to its snippet"
+      ],
+      "line": 42,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 160,
+        "status": "passed",
+        "durationSeconds": 4.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 160,
+          "status": "passed",
+          "durationSeconds": 4.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "reply, reaction, forwarding and local deletion persist with the correct message"
+      ],
+      "line": 55,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 22,
+        "status": "passed",
+        "durationSeconds": 5.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 22,
+          "status": "passed",
+          "durationSeconds": 5.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "reply, reaction, forwarding and local deletion persist with the correct message"
+      ],
+      "line": 55,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 96,
+        "status": "passed",
+        "durationSeconds": 3.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 96,
+          "status": "passed",
+          "durationSeconds": 3.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "reply, reaction, forwarding and local deletion persist with the correct message"
+      ],
+      "line": 55,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 161,
+        "status": "passed",
+        "durationSeconds": 9.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 161,
+          "status": "passed",
+          "durationSeconds": 9.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "virtual airplane queue reconnects once and incoming messages preserve older reading position"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 23,
+        "status": "passed",
+        "durationSeconds": 14.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 23,
+          "status": "passed",
+          "durationSeconds": 14.2
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "virtual airplane queue reconnects once and incoming messages preserve older reading position"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 97,
+        "status": "passed",
+        "durationSeconds": 14.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 97,
+          "status": "passed",
+          "durationSeconds": 14.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "virtual airplane queue reconnects once and incoming messages preserve older reading position"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 162,
+        "status": "passed",
+        "durationSeconds": 19.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 162,
+          "status": "passed",
+          "durationSeconds": 19.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "composition Enter, Home and Escape preserve the Arabic draft and do not send"
+      ],
+      "line": 110,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 24,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 24,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "composition Enter, Home and Escape preserve the Arabic draft and do not send"
+      ],
+      "line": 110,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 98,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 98,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "composition Enter, Home and Escape preserve the Arabic draft and do not send"
+      ],
+      "line": 110,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 163,
+        "status": "passed",
+        "durationSeconds": 5.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 163,
+          "status": "passed",
+          "durationSeconds": 5.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "group participants, gated attachment picker and local document route are consistent"
+      ],
+      "line": 127,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 25,
+        "status": "passed",
+        "durationSeconds": 3.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 25,
+          "status": "passed",
+          "durationSeconds": 3.3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "group participants, gated attachment picker and local document route are consistent"
+      ],
+      "line": 127,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 99,
+        "status": "passed",
+        "durationSeconds": 3.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 99,
+          "status": "passed",
+          "durationSeconds": 3.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-messages.spec.ts",
+      "titlePath": [
+        "group participants, gated attachment picker and local document route are consistent"
+      ],
+      "line": 127,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 164,
+        "status": "passed",
+        "durationSeconds": 5.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 164,
+          "status": "passed",
+          "durationSeconds": 5.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Calendar Escape cancels only the active editor and preserves the original event"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 26,
+        "status": "passed",
+        "durationSeconds": 3.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 26,
+          "status": "passed",
+          "durationSeconds": 3.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Calendar Escape cancels only the active editor and preserves the original event"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 100,
+        "status": "passed",
+        "durationSeconds": 3.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 100,
+          "status": "passed",
+          "durationSeconds": 3.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Calendar Escape cancels only the active editor and preserves the original event"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 165,
+        "status": "passed",
+        "durationSeconds": 6.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 165,
+          "status": "passed",
+          "durationSeconds": 6.6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Messages Escape closes one local layer before leaving a thread and preserves the draft"
+      ],
+      "line": 37,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 27,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 27,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Messages Escape closes one local layer before leaving a thread and preserves the draft"
+      ],
+      "line": 37,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 101,
+        "status": "passed",
+        "durationSeconds": 2.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 101,
+          "status": "passed",
+          "durationSeconds": 2.6
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Messages Escape closes one local layer before leaving a thread and preserves the draft"
+      ],
+      "line": 37,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 166,
+        "status": "passed",
+        "durationSeconds": 9.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 166,
+          "status": "passed",
+          "durationSeconds": 9.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Mail Escape closes the picker before saving the same unsent draft"
+      ],
+      "line": 63,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 28,
+        "status": "passed",
+        "durationSeconds": 2.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 28,
+          "status": "passed",
+          "durationSeconds": 2.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Mail Escape closes the picker before saving the same unsent draft"
+      ],
+      "line": 63,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 102,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 102,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Mail Escape closes the picker before saving the same unsent draft"
+      ],
+      "line": 63,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 167,
+        "status": "passed",
+        "durationSeconds": 7.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 167,
+          "status": "passed",
+          "durationSeconds": 7.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Midan DM Escape closes nested details and picker before returning to its inbox"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 29,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 29,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Midan DM Escape closes nested details and picker before returning to its inbox"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 103,
+        "status": "passed",
+        "durationSeconds": 3.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 103,
+          "status": "passed",
+          "durationSeconds": 3.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-navigation.spec.ts",
+      "titlePath": [
+        "Midan DM Escape closes nested details and picker before returning to its inbox"
+      ],
+      "line": 81,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 168,
+        "status": "passed",
+        "durationSeconds": 8.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 168,
+          "status": "passed",
+          "durationSeconds": 8.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-rotation.spec.ts",
+      "titlePath": [
+        "AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile"
+      ],
+      "line": 3,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 30,
+        "status": "passed",
+        "durationSeconds": 4.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 30,
+          "status": "passed",
+          "durationSeconds": 4.1
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-rotation.spec.ts",
+      "titlePath": [
+        "AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile"
+      ],
+      "line": 3,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 104,
+        "status": "passed",
+        "durationSeconds": 5.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 104,
+          "status": "passed",
+          "durationSeconds": 5.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-rotation.spec.ts",
+      "titlePath": [
+        "AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile"
+      ],
+      "line": 3,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 169,
+        "status": "passed",
+        "durationSeconds": 18
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 169,
+          "status": "passed",
+          "durationSeconds": 18
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-026 every installed app launches from search and every Utilities item launches"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 31,
+        "status": "passed",
+        "durationSeconds": 17
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 31,
+          "status": "passed",
+          "durationSeconds": 17
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-026 every installed app launches from search and every Utilities item launches"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 105,
+        "status": "passed",
+        "durationSeconds": 16.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 105,
+          "status": "passed",
+          "durationSeconds": 16.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-026 every installed app launches from search and every Utilities item launches"
+      ],
+      "line": 15,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 170,
+        "status": "passed",
+        "durationSeconds": 33.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 170,
+          "status": "passed",
+          "durationSeconds": 33.4
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-031 relocking a protected note removes its body from background and switcher"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 32,
+        "status": "passed",
+        "durationSeconds": 5.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 32,
+          "status": "passed",
+          "durationSeconds": 5.1
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-031 relocking a protected note removes its body from background and switcher"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 106,
+        "status": "passed",
+        "durationSeconds": 3.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 106,
+          "status": "passed",
+          "durationSeconds": 3.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-031 relocking a protected note removes its body from background and switcher"
+      ],
+      "line": 40,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 171,
+        "status": "passed",
+        "durationSeconds": 11
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 171,
+          "status": "passed",
+          "durationSeconds": 11
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-039 grouped individual dismissal and clear preserve unread message badges"
+      ],
+      "line": 69,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 33,
+        "status": "passed",
+        "durationSeconds": 19.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 33,
+          "status": "passed",
+          "durationSeconds": 19.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-039 grouped individual dismissal and clear preserve unread message badges"
+      ],
+      "line": 69,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 107,
+        "status": "passed",
+        "durationSeconds": 20.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 107,
+          "status": "passed",
+          "durationSeconds": 20.6
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-039 grouped individual dismissal and clear preserve unread message badges"
+      ],
+      "line": 69,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 172,
+        "status": "passed",
+        "durationSeconds": 26.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 172,
+          "status": "passed",
+          "durationSeconds": 26.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-097 all supported simulated setting values and observable controls persist"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 34,
+        "status": "passed",
+        "durationSeconds": 6.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 34,
+          "status": "passed",
+          "durationSeconds": 6.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-097 all supported simulated setting values and observable controls persist"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 108,
+        "status": "passed",
+        "durationSeconds": 8.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 108,
+          "status": "passed",
+          "durationSeconds": 8.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell-completion.spec.ts",
+      "titlePath": [
+        "AC-097 all supported simulated setting values and observable controls persist"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-ac097.json",
+        "status": "passed",
+        "durationMs": 17816,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 173,
+          "status": "failed",
+          "durationSeconds": 32
+        },
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-ac097.json",
+          "status": "passed",
+          "durationMs": 17816,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "home hierarchy, independent lock keypad, wrong PIN and preserved route"
+      ],
+      "line": 12,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 35,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 35,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "home hierarchy, independent lock keypad, wrong PIN and preserved route"
+      ],
+      "line": 12,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 109,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 109,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "home hierarchy, independent lock keypad, wrong PIN and preserved route"
+      ],
+      "line": 12,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 174,
+        "status": "passed",
+        "durationSeconds": 9.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 174,
+          "status": "passed",
+          "durationSeconds": 9.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "localized settings, Arabic direction, separate Help reset and accessible cancellation"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 36,
+        "status": "passed",
+        "durationSeconds": 2.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 36,
+          "status": "passed",
+          "durationSeconds": 2.3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "localized settings, Arabic direction, separate Help reset and accessible cancellation"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 110,
+        "status": "passed",
+        "durationSeconds": 2.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 110,
+          "status": "passed",
+          "durationSeconds": 2.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "localized settings, Arabic direction, separate Help reset and accessible cancellation"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 175,
+        "status": "passed",
+        "durationSeconds": 6.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 175,
+          "status": "passed",
+          "durationSeconds": 6.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "switcher previews preserve selected chat and photo without extra media players"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 37,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 37,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "switcher previews preserve selected chat and photo without extra media players"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 111,
+        "status": "passed",
+        "durationSeconds": 3.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 111,
+          "status": "passed",
+          "durationSeconds": 3.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-shell.spec.ts",
+      "titlePath": [
+        "switcher previews preserve selected chat and photo without extra media players"
+      ],
+      "line": 46,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 176,
+        "status": "passed",
+        "durationSeconds": 10.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 176,
+          "status": "passed",
+          "durationSeconds": 10.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-social.spec.ts",
+      "titlePath": [
+        "Midan displays independent real story media and keeps its DMs separate from Messages"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 38,
+        "status": "passed",
+        "durationSeconds": 3.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 38,
+          "status": "passed",
+          "durationSeconds": 3.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-social.spec.ts",
+      "titlePath": [
+        "Midan displays independent real story media and keeps its DMs separate from Messages"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 112,
+        "status": "passed",
+        "durationSeconds": 4.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 112,
+          "status": "passed",
+          "durationSeconds": 4.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-social.spec.ts",
+      "titlePath": [
+        "Midan displays independent real story media and keeps its DMs separate from Messages"
+      ],
+      "line": 10,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 177,
+        "status": "passed",
+        "durationSeconds": 13.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 177,
+          "status": "passed",
+          "durationSeconds": 13.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-027 selected wallpaper and theme persist with legible Home controls"
+      ],
+      "line": 25,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 39,
+        "status": "passed",
+        "durationSeconds": 4.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 39,
+          "status": "passed",
+          "durationSeconds": 4.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-027 selected wallpaper and theme persist with legible Home controls"
+      ],
+      "line": 25,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 113,
+        "status": "passed",
+        "durationSeconds": 6.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 113,
+          "status": "passed",
+          "durationSeconds": 6.7
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-027 selected wallpaper and theme persist with legible Home controls"
+      ],
+      "line": 25,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 178,
+        "status": "passed",
+        "durationSeconds": 14.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 178,
+          "status": "passed",
+          "durationSeconds": 14.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-036 dismiss clears app route and reset clears stale cards and pending timer"
+      ],
+      "line": 78,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 41,
+        "status": "passed",
+        "durationSeconds": 17.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 41,
+          "status": "passed",
+          "durationSeconds": 17.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-036 dismiss clears app route and reset clears stale cards and pending timer"
+      ],
+      "line": 78,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 115,
+        "status": "passed",
+        "durationSeconds": 18.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 115,
+          "status": "passed",
+          "durationSeconds": 18.7
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-036 dismiss clears app route and reset clears stale cards and pending timer"
+      ],
+      "line": 78,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 180,
+        "status": "passed",
+        "durationSeconds": 28.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 180,
+          "status": "passed",
+          "durationSeconds": 28.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-037 locked notification defers its exact deep link until unlock and emits once"
+      ],
+      "line": 111,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 42,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 42,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-037 locked notification defers its exact deep link until unlock and emits once"
+      ],
+      "line": 111,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 116,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 116,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-037 locked notification defers its exact deep link until unlock and emits once"
+      ],
+      "line": 111,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 181,
+        "status": "passed",
+        "durationSeconds": 6.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 181,
+          "status": "passed",
+          "durationSeconds": 6.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-041 Control Center pauses and resumes the actual Voice Memos player"
+      ],
+      "line": 136,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+        "status": "passed",
+        "durationMs": 8038,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 43,
+          "status": "passed",
+          "durationSeconds": 4.3
+        },
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+          "status": "passed",
+          "durationMs": 8038,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-041 Control Center pauses and resumes the actual Voice Memos player"
+      ],
+      "line": 136,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+        "status": "passed",
+        "durationMs": 10823,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 117,
+          "status": "passed",
+          "durationSeconds": 6.7
+        },
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+          "status": "passed",
+          "durationMs": 10823,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "AC-041 Control Center pauses and resumes the actual Voice Memos player"
+      ],
+      "line": 136,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+        "status": "passed",
+        "durationMs": 13405,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 182,
+          "status": "failed",
+          "durationSeconds": 12
+        },
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json",
+          "status": "passed",
+          "durationMs": 13405,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "desktop pointer scrolling",
+        "AC-034 ordinary edge scrolling preserves the current app and detail route"
+      ],
+      "line": 53,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 40,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 40,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "desktop pointer scrolling",
+        "AC-034 ordinary edge scrolling preserves the current app and detail route"
+      ],
+      "line": 53,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 114,
+        "status": "passed",
+        "durationSeconds": 4.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 114,
+          "status": "passed",
+          "durationSeconds": 4.7
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phase15-supplemental.spec.ts",
+      "titlePath": [
+        "desktop pointer scrolling",
+        "AC-034 ordinary edge scrolling preserves the current app and detail route"
+      ],
+      "line": 53,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 179,
+        "status": "passed",
+        "durationSeconds": 6.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 179,
+          "status": "passed",
+          "durationSeconds": 6.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "entry notice explains the fictional boundary"
+      ],
+      "line": 26,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 44,
+        "status": "passed",
+        "durationSeconds": 1.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 44,
+          "status": "passed",
+          "durationSeconds": 1.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "entry notice explains the fictional boundary"
+      ],
+      "line": 26,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 118,
+        "status": "passed",
+        "durationSeconds": 0.833
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 118,
+          "status": "passed",
+          "durationSeconds": 0.833
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "entry notice explains the fictional boundary"
+      ],
+      "line": 26,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 183,
+        "status": "passed",
+        "durationSeconds": 1.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 183,
+          "status": "passed",
+          "durationSeconds": 1.7
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "sends Arabic and English messages and preserves the thread across Home and reload"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 45,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 45,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "sends Arabic and English messages and preserves the thread across Home and reload"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 119,
+        "status": "passed",
+        "durationSeconds": 3.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 119,
+          "status": "passed",
+          "durationSeconds": 3.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "sends Arabic and English messages and preserves the thread across Home and reload"
+      ],
+      "line": 32,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 184,
+        "status": "passed",
+        "durationSeconds": 11.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 184,
+          "status": "passed",
+          "durationSeconds": 11.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "switches suspended apps and restores the selected conversation"
+      ],
+      "line": 50,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 46,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 46,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "switches suspended apps and restores the selected conversation"
+      ],
+      "line": 50,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 120,
+        "status": "passed",
+        "durationSeconds": 4.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 120,
+          "status": "passed",
+          "durationSeconds": 4.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "switches suspended apps and restores the selected conversation"
+      ],
+      "line": 50,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 185,
+        "status": "passed",
+        "durationSeconds": 10.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 185,
+          "status": "passed",
+          "durationSeconds": 10.1
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "rejects an incorrect fictional passcode and unlocks without losing app state"
+      ],
+      "line": 61,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 47,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 47,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "rejects an incorrect fictional passcode and unlocks without losing app state"
+      ],
+      "line": 61,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 121,
+        "status": "passed",
+        "durationSeconds": 4.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 121,
+          "status": "passed",
+          "durationSeconds": 4.6
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "rejects an incorrect fictional passcode and unlocks without losing app state"
+      ],
+      "line": 61,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 186,
+        "status": "passed",
+        "durationSeconds": 5.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 186,
+          "status": "passed",
+          "durationSeconds": 5.6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Control Center settings have observable effects and persist after reload"
+      ],
+      "line": 79,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 48,
+        "status": "passed",
+        "durationSeconds": 2.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 48,
+          "status": "passed",
+          "durationSeconds": 2.1
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Control Center settings have observable effects and persist after reload"
+      ],
+      "line": 79,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 122,
+        "status": "passed",
+        "durationSeconds": 3.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 122,
+          "status": "passed",
+          "durationSeconds": 3.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Control Center settings have observable effects and persist after reload"
+      ],
+      "line": 79,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 187,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 187,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "notification deep links to a conversation and dismissal survives reload"
+      ],
+      "line": 94,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 49,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 49,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "notification deep links to a conversation and dismissal survives reload"
+      ],
+      "line": 94,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 123,
+        "status": "passed",
+        "durationSeconds": 3.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 123,
+          "status": "passed",
+          "durationSeconds": 3.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "notification deep links to a conversation and dismissal survives reload"
+      ],
+      "line": 94,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 188,
+        "status": "passed",
+        "durationSeconds": 4.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 188,
+          "status": "passed",
+          "durationSeconds": 4.5
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Do Not Disturb suppresses banners while retaining fictional message notifications"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 50,
+        "status": "passed",
+        "durationSeconds": 7.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 50,
+          "status": "passed",
+          "durationSeconds": 7.2
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Do Not Disturb suppresses banners while retaining fictional message notifications"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 124,
+        "status": "passed",
+        "durationSeconds": 8.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 124,
+          "status": "passed",
+          "durationSeconds": 8.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "Do Not Disturb suppresses banners while retaining fictional message notifications"
+      ],
+      "line": 108,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 189,
+        "status": "passed",
+        "durationSeconds": 11.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 189,
+          "status": "passed",
+          "durationSeconds": 11.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional call controls preserve contact and speaker state"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 51,
+        "status": "passed",
+        "durationSeconds": 8.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 51,
+          "status": "passed",
+          "durationSeconds": 8.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional call controls preserve contact and speaker state"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 125,
+        "status": "passed",
+        "durationSeconds": 10.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 125,
+          "status": "passed",
+          "durationSeconds": 10.2
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional call controls preserve contact and speaker state"
+      ],
+      "line": 122,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 190,
+        "status": "passed",
+        "durationSeconds": 17.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 190,
+          "status": "passed",
+          "durationSeconds": 17.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "pointer gestures page Home, return Home, open multitasking and pull notifications"
+      ],
+      "line": 157,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 52,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 52,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "pointer gestures page Home, return Home, open multitasking and pull notifications"
+      ],
+      "line": 157,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 126,
+        "status": "passed",
+        "durationSeconds": 4.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 126,
+          "status": "passed",
+          "durationSeconds": 4.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "pointer gestures page Home, return Home, open multitasking and pull notifications"
+      ],
+      "line": 157,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 191,
+        "status": "passed",
+        "durationSeconds": 5.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 191,
+          "status": "passed",
+          "durationSeconds": 5.6
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calculator handles subtraction, repeated multiplication, decimals and invalid division"
+      ],
+      "line": 180,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 53,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 53,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calculator handles subtraction, repeated multiplication, decimals and invalid division"
+      ],
+      "line": 180,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 127,
+        "status": "passed",
+        "durationSeconds": 5.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 127,
+          "status": "passed",
+          "durationSeconds": 5.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calculator handles subtraction, repeated multiplication, decimals and invalid division"
+      ],
+      "line": 180,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 10000,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 10000,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "edits a note and preserves its text after reload"
+      ],
+      "line": 197,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 54,
+        "status": "passed",
+        "durationSeconds": 1.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 54,
+          "status": "passed",
+          "durationSeconds": 1.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "edits a note and preserves its text after reload"
+      ],
+      "line": 197,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 128,
+        "status": "passed",
+        "durationSeconds": 4.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 128,
+          "status": "passed",
+          "durationSeconds": 4.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "edits a note and preserves its text after reload"
+      ],
+      "line": 197,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 3074,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 3074,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "reset requires confirmation and restores the initial device"
+      ],
+      "line": 206,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 55,
+        "status": "passed",
+        "durationSeconds": 2.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 55,
+          "status": "passed",
+          "durationSeconds": 2.2
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "reset requires confirmation and restores the initial device"
+      ],
+      "line": 206,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 129,
+        "status": "passed",
+        "durationSeconds": 4.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 129,
+          "status": "passed",
+          "durationSeconds": 4.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "reset requires confirmation and restores the initial device"
+      ],
+      "line": 206,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 4091,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 4091,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "language changes preserve natural Arabic and mixed content directions"
+      ],
+      "line": 218,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 56,
+        "status": "passed",
+        "durationSeconds": 2.4
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 56,
+          "status": "passed",
+          "durationSeconds": 2.4
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "language changes preserve natural Arabic and mixed content directions"
+      ],
+      "line": 218,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 130,
+        "status": "passed",
+        "durationSeconds": 6.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 130,
+          "status": "passed",
+          "durationSeconds": 6.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "language changes preserve natural Arabic and mixed content directions"
+      ],
+      "line": 218,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 4382,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 4382,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "photo viewer zoom, metadata, favorites, deletion and restore persist"
+      ],
+      "line": 232,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 57,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 57,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "photo viewer zoom, metadata, favorites, deletion and restore persist"
+      ],
+      "line": 232,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 131,
+        "status": "passed",
+        "durationSeconds": 5.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 131,
+          "status": "passed",
+          "durationSeconds": 5.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "photo viewer zoom, metadata, favorites, deletion and restore persist"
+      ],
+      "line": 232,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 7306,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 7306,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "locked files reject a wrong passcode and recheck session access after reload"
+      ],
+      "line": 258,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 58,
+        "status": "passed",
+        "durationSeconds": 2.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 58,
+          "status": "passed",
+          "durationSeconds": 2.3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "locked files reject a wrong passcode and recheck session access after reload"
+      ],
+      "line": 258,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 132,
+        "status": "passed",
+        "durationSeconds": 4.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 132,
+          "status": "passed",
+          "durationSeconds": 4.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "locked files reject a wrong passcode and recheck session access after reload"
+      ],
+      "line": 258,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 4018,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 4018,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "mail compose sends locally, stores the thread, archives and restores it"
+      ],
+      "line": 276,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 59,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 59,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "mail compose sends locally, stores the thread, archives and restores it"
+      ],
+      "line": 276,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 133,
+        "status": "passed",
+        "durationSeconds": 5.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 133,
+          "status": "passed",
+          "durationSeconds": 5.8
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "mail compose sends locally, stores the thread, archives and restores it"
+      ],
+      "line": 276,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 7035,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 7035,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional browser supports back, forward, bookmarks and independent tabs"
+      ],
+      "line": 302,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 60,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 60,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional browser supports back, forward, bookmarks and independent tabs"
+      ],
+      "line": 302,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 134,
+        "status": "passed",
+        "durationSeconds": 5.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 134,
+          "status": "passed",
+          "durationSeconds": 5.5
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "fictional browser supports back, forward, bookmarks and independent tabs"
+      ],
+      "line": 302,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 7431,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 7431,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "social likes, comments and saved posts persist"
+      ],
+      "line": 330,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 61,
+        "status": "passed",
+        "durationSeconds": 3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 61,
+          "status": "passed",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "social likes, comments and saved posts persist"
+      ],
+      "line": 330,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 135,
+        "status": "passed",
+        "durationSeconds": 5.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 135,
+          "status": "passed",
+          "durationSeconds": 5.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "social likes, comments and saved posts persist"
+      ],
+      "line": 330,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 5313,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 5313,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "voice memos decode local audio, play, pause, seek and retain a renamed title"
+      ],
+      "line": 351,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 62,
+        "status": "passed",
+        "durationSeconds": 2.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 62,
+          "status": "passed",
+          "durationSeconds": 2.9
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "voice memos decode local audio, play, pause, seek and retain a renamed title"
+      ],
+      "line": 351,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 136,
+        "status": "passed",
+        "durationSeconds": 4.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 136,
+          "status": "passed",
+          "durationSeconds": 4.9
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "voice memos decode local audio, play, pause, seek and retain a renamed title"
+      ],
+      "line": 351,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 5858,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 5858,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calendar creates an event using virtual time, edits it and deletes it"
+      ],
+      "line": 371,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 63,
+        "status": "passed",
+        "durationSeconds": 2.5
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 63,
+          "status": "passed",
+          "durationSeconds": 2.5
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calendar creates an event using virtual time, edits it and deletes it"
+      ],
+      "line": 371,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 137,
+        "status": "passed",
+        "durationSeconds": 7.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 137,
+          "status": "passed",
+          "durationSeconds": 7.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "calendar creates an event using virtual time, edits it and deletes it"
+      ],
+      "line": 371,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 5962,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 5962,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "clock stopwatch pauses and timer completes inside the fictional phone"
+      ],
+      "line": 390,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 64,
+        "status": "passed",
+        "durationSeconds": 2.6
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 64,
+          "status": "passed",
+          "durationSeconds": 2.6
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "clock stopwatch pauses and timer completes inside the fictional phone"
+      ],
+      "line": 390,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 138,
+        "status": "passed",
+        "durationSeconds": 5.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 138,
+          "status": "passed",
+          "durationSeconds": 5.1
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "clock stopwatch pauses and timer completes inside the fictional phone"
+      ],
+      "line": 390,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 4180,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 4180,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "maps zoom and saved place details persist without requesting location"
+      ],
+      "line": 406,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 65,
+        "status": "passed",
+        "durationSeconds": 2.7
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 65,
+          "status": "passed",
+          "durationSeconds": 2.7
+        }
+      ]
+    },
+    {
+      "project": "firefox",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "maps zoom and saved place details persist without requesting location"
+      ],
+      "line": 406,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 139,
+        "status": "passed",
+        "durationSeconds": 6.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 139,
+          "status": "passed",
+          "durationSeconds": 6.3
+        }
+      ]
+    },
+    {
+      "project": "webkit",
+      "file": "phone-smoke.spec.ts",
+      "titlePath": [
+        "maps zoom and saved place details persist without requesting location"
+      ],
+      "line": 406,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+        "status": "passed",
+        "durationMs": 5745,
+        "retry": 0
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-resumed-webkit-tail.json",
+          "status": "passed",
+          "durationMs": 5745,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 320x568 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 66,
+        "status": "passed",
+        "durationSeconds": 1.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 66,
+          "status": "passed",
+          "durationSeconds": 1.8
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 360x800 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 67,
+        "status": "passed",
+        "durationSeconds": 2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 67,
+          "status": "passed",
+          "durationSeconds": 2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 375x667 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 68,
+        "status": "passed",
+        "durationSeconds": 2.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 68,
+          "status": "passed",
+          "durationSeconds": 2.1
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 390x844 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 69,
+        "status": "passed",
+        "durationSeconds": 2.2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 69,
+          "status": "passed",
+          "durationSeconds": 2.2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 393x852 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 70,
+        "status": "passed",
+        "durationSeconds": 1.9
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 70,
+          "status": "passed",
+          "durationSeconds": 1.9
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 430x932 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 71,
+        "status": "passed",
+        "durationSeconds": 2.1
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 71,
+          "status": "passed",
+          "durationSeconds": 2.1
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 768x1024 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 72,
+        "status": "passed",
+        "durationSeconds": 2.3
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 72,
+          "status": "passed",
+          "durationSeconds": 2.3
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 1366x768 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 73,
+        "status": "passed",
+        "durationSeconds": 2
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 73,
+          "status": "passed",
+          "durationSeconds": 2
+        }
+      ]
+    },
+    {
+      "project": "chromium",
+      "file": "responsive.spec.ts",
+      "titlePath": [
+        "viewport 1920x1080 keeps the device and main controls inside the viewport"
+      ],
+      "line": 6,
+      "status": "covered-by-local-pass",
+      "selectedPass": {
+        "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+        "ordinal": 74,
+        "status": "passed",
+        "durationSeconds": 2.8
+      },
+      "observations": [
+        {
+          "source": "artifacts/phase-1-5/recovery/completion-verified-browser.log",
+          "ordinal": 74,
+          "status": "passed",
+          "durationSeconds": 2.8
+        }
+      ]
+    }
+  ]
+}

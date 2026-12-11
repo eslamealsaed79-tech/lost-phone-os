@@ -1,0 +1,16 @@
+Server String: /run/user/1001/pulse/native
+Library Protocol Version: 35
+Server Protocol Version: 35
+Is Local: yes
+Client Index: 3
+Tile Size: 65472
+User Name: runner
+Host Name: runnervm5g69j
+Server Name: pulseaudio
+Server Version: 17.0
+Default Sample Specification: s16le 2ch 44100Hz
+Default Channel Map: front-left,front-right
+Default Sink: qamar_ci
+Default Source: qamar_ci.monitor
+Cookie: e7b5:b485
+1	qamar_ci	module-null-sink.c	s16le 2ch 44100Hz	IDLE

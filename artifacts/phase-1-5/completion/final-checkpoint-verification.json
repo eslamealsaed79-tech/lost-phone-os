@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-11T12:13:46.401Z",
+  "verifiedSource": "2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e",
+  "applicationUnchangedSinceVerifiedSource": true,
+  "sourceHashesMatched": 168,
+  "productionHashesMatched": 103,
+  "original122RequirementColumnsPreserved": true,
+  "acceptanceCounts": {
+    "PASS": 103,
+    "PARTIAL": 3,
+    "BLOCKED": 13,
+    "PENDING_APPROVAL": 3
+  },
+  "hostedRun": "https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48775356020",
+  "hostedPass": true,
+  "main": "cb5ba1e1ab5b92055ba8e1ba0ab6c404974407fc",
+  "preview": "http://127.0.0.1:4174/lost-phone-os/"
+}

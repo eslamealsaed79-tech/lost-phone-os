@@ -1,0 +1,15 @@
+{
+  "label": "completion-language-roundtrip",
+  "startedAt": "2026-12-11T11:01:18.452Z",
+  "limitMs": 180000,
+  "args": [
+    "scripts/phase15-language-roundtrip.mjs"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 16180,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:01:40.355Z",
+  "elapsedMs": 21903
+}

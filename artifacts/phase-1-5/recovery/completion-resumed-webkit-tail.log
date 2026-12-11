@@ -1,0 +1,18 @@
+
+Running 13 tests using 1 worker
+
+  ok  1 [webkit] › e2e\phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division (10.0s)
+  ok  2 [webkit] › e2e\phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload (3.1s)
+  ok  3 [webkit] › e2e\phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device (4.1s)
+  ok  4 [webkit] › e2e\phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions (4.4s)
+  ok  5 [webkit] › e2e\phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist (7.3s)
+  ok  6 [webkit] › e2e\phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload (4.0s)
+  ok  7 [webkit] › e2e\phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it (7.0s)
+  ok  8 [webkit] › e2e\phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs (7.4s)
+  ok  9 [webkit] › e2e\phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist (5.3s)
+  ok 10 [webkit] › e2e\phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title (5.9s)
+  ok 11 [webkit] › e2e\phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it (6.0s)
+  ok 12 [webkit] › e2e\phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone (4.2s)
+  ok 13 [webkit] › e2e\phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location (5.7s)
+
+  13 passed (1.3m)

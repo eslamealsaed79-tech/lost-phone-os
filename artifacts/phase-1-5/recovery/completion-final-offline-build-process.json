@@ -1,0 +1,15 @@
+{
+  "label": "completion-final-offline-build",
+  "startedAt": "2026-12-11T10:54:14.598Z",
+  "limitMs": 180000,
+  "args": [
+    "scripts/build-offline.mjs"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 18092,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:54:14.760Z",
+  "elapsedMs": 162
+}

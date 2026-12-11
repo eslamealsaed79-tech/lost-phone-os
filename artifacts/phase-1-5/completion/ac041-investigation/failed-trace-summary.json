@@ -1,0 +1,209 @@
+{
+  "trace": "artifacts/phase-1-5/completion/verified-browser-traces/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-webkit/trace.zip",
+  "entries": [
+    "src/8489ab2055c7014fee483d39bf536123822f5260.ts",
+    "attachments/d3af4373c382eb94062bdefd1a315251404b3fae",
+    "attachments/6dfc74fd7b4c5fb652dba073ce288c787a0a6342",
+    "attachments/8a8a86a921e0e58d239661cc57166bb0d10137a4",
+    "attachments/2cf137f46b69b6bc890ba0c1f2e6169cc8ccdf4f",
+    "test.trace",
+    "1-trace.trace",
+    "1-trace.network",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987672953.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987673018.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987673220.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987673529.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987673969.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987674177.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675386.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675510.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675640.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675706.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675834.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987675963.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676415.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676485.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676556.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676621.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676695.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676764.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676835.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676906.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987676973.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987677036.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987677102.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987677291.jpeg",
+    "screencast/page@4ae071e696918a6e7710c929f009260c-1796987677356.jpeg",
+    "1-trace.stacks",
+    "0-trace.trace",
+    "0-trace.network",
+    "0-trace.stacks"
+  ],
+  "attachments": [
+    {
+      "name": "installed-cache",
+      "contentType": "application/json",
+      "file": "attachments/d3af4373c382eb94062bdefd1a315251404b3fae",
+      "bytes": "{\"completed\":100,\"total\":100,\"ready\":true}"
+    },
+    {
+      "name": "actual-player-state",
+      "contentType": "application/json",
+      "file": "attachments/6dfc74fd7b4c5fb652dba073ce288c787a0a6342",
+      "bytes": "{\"src\":\"http://127.0.0.1:4174/lost-phone-os/assets/audio/memo-1.wav\",\"currentTime\":0.01,\"duration\":9.625,\"paused\":true,\"ended\":false,\"readyState\":4,\"networkState\":2,\"error\":null,\"controller\":\"http://127.0.0.1:4174/lost-phone-os/sw.js\"}"
+    },
+    {
+      "name": "error-context",
+      "contentType": "text/markdown",
+      "file": "attachments/8a8a86a921e0e58d239661cc57166bb0d10137a4"
+    },
+    {
+      "name": "screenshot",
+      "contentType": "image/png",
+      "file": "attachments/2cf137f46b69b6bc890ba0c1f2e6169cc8ccdf4f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "resources/b197c3144b6c6cceda764b3b80b97edc92d69350.webmanifest",
+      "body": "{\n  \"name\": \"Qamar OS\",\n  \"short_name\": \"Qamar\",\n  \"id\": \"./\",\n  \"start_url\": \"./\",\n  \"scope\": \"./\",\n  \"display\": \"standalone\",\n  \"background_color\": \"#f7f8fc\",\n  \"theme_color\": \"#f7f8fc\",\n  \"icons\": [\n    { \"src\": \"favicon.svg\", \"sizes\": \"any\", \"type\": \"image/svg+xml\", \"purpose\": \"any maskable\" }\n  ]\n}\n"
+    }
+  ],
+  "calls": [
+    {
+      "callId": "leem@1139",
+      "method": "test.attach",
+      "params": {},
+      "time": 1113517.279
+    },
+    {
+      "callId": "leem@1222",
+      "method": "test.attach",
+      "params": {},
+      "time": 1122812.386
+    },
+    {
+      "callId": "leem@1242",
+      "method": "test.attach",
+      "params": {},
+      "time": 1123237.447
+    },
+    {
+      "callId": "leem@1131",
+      "method": "click",
+      "params": {
+        "selector": "internal:role=button[name=\"Enter phone\"s]",
+        "strict": true
+      },
+      "time": 1111783.062
+    },
+    {
+      "callId": "leem@1140",
+      "method": "click",
+      "params": {
+        "selector": "internal:role=button[name=\"Go home\"s]",
+        "strict": true
+      },
+      "time": 1113529.099
+    },
+    {
+      "callId": "leem@1142",
+      "method": "click",
+      "params": {
+        "selector": "internal:role=button[name=\"Search\"s]",
+        "strict": true
+      },
+      "time": 1113811.534
+    },
+    {
+      "callId": "leem@1146",
+      "method": "click",
+      "params": {
+        "selector": ".search-results >> internal:role=button[name=\"Voice Memos\"s]",
+        "strict": true
+      },
+      "time": 1114124.381
+    },
+    {
+      "callId": "leem@1148",
+      "method": "click",
+      "params": {
+        "selector": ".memo-row >> nth=0",
+        "strict": true
+      },
+      "time": 1114417.314
+    },
+    {
+      "callId": "leem@1170",
+      "method": "mouseClick",
+      "params": {
+        "x": 36,
+        "y": 540.9375
+      },
+      "time": 1115952.065
+    }
+  ],
+  "afters": [
+    {
+      "callId": "leem@1131",
+      "endTime": 1112594.207
+    },
+    {
+      "callId": "leem@1139",
+      "endTime": 1113527.042
+    },
+    {
+      "callId": "leem@1140",
+      "endTime": 1113807.075
+    },
+    {
+      "callId": "leem@1142",
+      "endTime": 1113979.633
+    },
+    {
+      "callId": "leem@1146",
+      "endTime": 1114415.769
+    },
+    {
+      "callId": "leem@1148",
+      "endTime": 1115052.209
+    },
+    {
+      "callId": "leem@1170",
+      "endTime": 1116021.076
+    },
+    {
+      "callId": "leem@1222",
+      "endTime": 1122813.354
+    },
+    {
+      "callId": "leem@1242",
+      "endTime": 1123237.463
+    },
+    {
+      "callId": "leem@1131",
+      "endTime": 1112540.354
+    },
+    {
+      "callId": "leem@1140",
+      "endTime": 1113795.94
+    },
+    {
+      "callId": "leem@1142",
+      "endTime": 1113968.502
+    },
+    {
+      "callId": "leem@1146",
+      "endTime": 1114406.545
+    },
+    {
+      "callId": "leem@1148",
+      "endTime": 1115012.233
+    },
+    {
+      "callId": "leem@1170",
+      "endTime": 1116005.854
+    }
+  ],
+  "network": []
+}

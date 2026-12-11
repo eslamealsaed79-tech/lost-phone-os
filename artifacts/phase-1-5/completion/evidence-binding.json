@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-11T11:10:14.038Z",
+  "browserRunSource": "3c3b4c3bbb68b2ccd4345a68aa210f681fa3eca7",
+  "verificationSource": "2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e",
+  "artifact": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+  "sourceSha256": "bf314359cad410b8a55f09faba0f2f4702a45977af7a8057eb1b41265efc549d",
+  "applicationSourceFilesIdentical": true,
+  "all103OutputFilesIdentical": true,
+  "firstInstallEvidence": "ci-failure-48768362785/local-tail-gate/report.json; downloaded CI files matched local dist by all hashes",
+  "laterChanges": "Verification harness/docs/reports only; frozen production files unchanged since original3c3b4c3 build. Original reports preserve their source/time scope.",
+  "resumedAt": "2026-12-11T11:42:59.592Z",
+  "resumedSourceFilesChecked": 168,
+  "resumedOutputFilesChecked": 103,
+  "hostedArtifactEquivalence": "ci-evidence/48775356020/artifact-equivalence.json"
+}

@@ -1,0 +1,756 @@
+{
+  "at": "2026-12-11T12:15:24.395Z",
+  "rows": 122,
+  "originalRequirementColumnsPreserved": true,
+  "sourceCommit": "2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e",
+  "artifact": "6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c",
+  "counts": {
+    "PASS": 103,
+    "PARTIAL": 3,
+    "BLOCKED": 13,
+    "PENDING_APPROVAL": 3
+  },
+  "ci": "https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48775356020",
+  "browser": {
+    "startTime": "2026-12-11T11:44:30.541Z",
+    "duration": 914030.3740000001,
+    "expected": 204,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "rowsReviewed": [
+    {
+      "id": "AC-001",
+      "status": "PASS",
+      "evidence": "docs/phase-1-5-implementation.md; artifacts/phase-1-5/before/measurements.json; PROGRESS.md",
+      "actual": "Clean baseline recorded; safe branch; fresh optimized Chromium captures; 46 baseline unit tests pass"
+    },
+    {
+      "id": "AC-002",
+      "status": "PASS",
+      "evidence": "docs/phase-1-5-implementation.md; artifacts/phase-1-5/before/measurements.json; PROGRESS.md",
+      "actual": "Clean baseline recorded; safe branch; fresh optimized Chromium captures; 46 baseline unit tests pass"
+    },
+    {
+      "id": "AC-003",
+      "status": "PASS",
+      "evidence": "docs/phase-1-5-implementation.md; artifacts/phase-1-5/before/measurements.json; PROGRESS.md",
+      "actual": "Clean baseline recorded; safe branch; fresh optimized Chromium captures; 46 baseline unit tests pass"
+    },
+    {
+      "id": "AC-004",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Duplicate command ID commits one mutation and durable event before subscribers. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-005",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Reentrant subscriber commands queue after the complete first transaction. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-006",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/content/content.test.ts",
+      "actual": "Malformed sender and inconsistent membership are rejected atomically. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-007",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/core/access.test.ts",
+      "actual": "Invalid parents/cycles and unsafe tree mutations are rejected. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-008",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Reset invalidates pending replies, typing producers and scheduled jobs. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-009",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Overlapping package IDs cannot receive prior-generation jobs/replies. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-010",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Equal-time jobs execute in stable order; restore does not duplicate completion. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-011",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Backward/forward virtual clock movement does not repeat completed jobs. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-012",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Pending/interrupted jobs recover once under saved virtual clock. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-013",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Journal IDs/sequence persist across reload; sensitive/free text fields excluded. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-014",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Repeated foreground app opening emits one real transition. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-015",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Baseline v2 save migrates preserving settings, route and edits. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-016",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Corrupt JSON and unsupported version are quarantined; recovery preserves unrelated origin key. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-017",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/runtime.test.ts; src/core/review.test.ts",
+      "actual": "Malformed enum/route/nested state is rejected; valid nullable routes/drafts remain supported. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-018",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Quota-denied write reports session-only state and keeps session usable; retry restores saved status. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-019",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Second-writer storage event produces conflict and refuses silent overwrite. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-020",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Validated save round-trip succeeds; malformed/executable imports rejected. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-021",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; e2e/phone-smoke.spec.ts",
+      "actual": "Recovery reset retains unrelated-origin-data; browser reset confirmation/cancellation verified on retained candidate. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-022",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/build.json; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Production ?dev=1 exposes no debug globals/panel or privileged Settings controls in all three engines."
+    },
+    {
+      "id": "AC-023",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/build.json; docs/phase-1-5-implementation.md",
+      "actual": "Current optimized 100-file inventory/HTTP hashes: zero findings, no production maps/debug payload findings. Static-client spoiler limits documented; this is not a security certification."
+    },
+    {
+      "id": "AC-024",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/content/phase15-validation.test.ts; src/core/media.test.ts; src/apps/browser/browser-mail.test.tsx",
+      "actual": "Unsafe URL schemes, external media, traversal, executable imports and unregistered pages rejected; browser unavailable view has no iframe/script/external anchor. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-025",
+      "status": "PASS",
+      "evidence": "e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json",
+      "actual": "Home has eight first-page items, distinct dock, no owner title; actual UI captures retain original shell geometry. Earlier candidate three-engine evidence retained; current shell screenshots separately identified."
+    },
+    {
+      "id": "AC-026",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json",
+      "actual": "All 15 installed search launches, Home folders/items and navigation fallback controls execute through production UI."
+    },
+    {
+      "id": "AC-027",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Wallpaper/theme persistence and measured Home-control contrast pass recovered Chromium current-focus evidence plus final Firefox/WebKit recovery. Cumulative scoped three-engine evidence; no physical-device claim. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-028",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Documented responsive200-percent zoom equivalent and reduced-motion working controls pass Chromium recovered current-focus plus Firefox/WebKit recovery. All nine normal viewport sizes recovered separately; not browser zoom/physical-device certification. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-029",
+      "status": "PASS",
+      "evidence": "e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json",
+      "actual": "Resting lock and separate keypad exercised, wrong PIN denied, no printed PIN text; exact route restored after correct code."
+    },
+    {
+      "id": "AC-030",
+      "status": "PASS",
+      "evidence": "e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json",
+      "actual": "Wrong PIN alert followed by correct unlock restores the original Messages thread."
+    },
+    {
+      "id": "AC-031",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/core/access.test.ts; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Actual protected note unlock followed by device lock redacts switcher/background; normal unlock restores its route."
+    },
+    {
+      "id": "AC-032",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx; src/apps/browser/browser-mail.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Calendar editor, Messages details/picker/preview, Mail attachment/draft and nested Midan DM Back now close exactly the top layer, with drafts retained; nested Files hierarchy/grid/list/sort/recents also verified."
+    },
+    {
+      "id": "AC-033",
+      "status": "PARTIAL",
+      "evidence": "e2e/phase15-messages.spec.ts; artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Synthetic composition Enter/Home/Escape preserves Arabic draft and does not send; editable Home/Shift+Enter behavior exercised. Actual OS Arabic IME requires a physical device/keyboard check."
+    },
+    {
+      "id": "AC-034",
+      "status": "PARTIAL",
+      "evidence": "artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Desktop emulated edge-scroll route preservation passes all three engines on final c9839dfa candidate after narrow WebKit harness correction. Original failure retained. Actual physical touch-edge/scroll gesture fallback checks remain unperformed and pending."
+    },
+    {
+      "id": "AC-035",
+      "status": "PASS",
+      "evidence": "e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json",
+      "actual": "Chat/photo switcher previews reflect selected resource; resume preserves chat and previews contain no audio/video/input clones."
+    },
+    {
+      "id": "AC-036",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Recovered current-focus Chromium and final Firefox/WebKit recovery verify app dismiss clears route, reset clears stale cards and pending timer. Unit generation tests independently cancel prior jobs. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-037",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Recovered current-focus Chromium and final Firefox/WebKit recovery verify locked notification defers exact Messages deep link until authorized unlock and emits once. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-038",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/runtime.test.ts; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Focus/DND suppresses banners, retains history and incoming notification; foreground read policy separately tested. Prior-candidate browser evidence retained."
+    },
+    {
+      "id": "AC-039",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/tests/final-unit.json",
+      "actual": "Natural reply grouping, individual dismiss, clear-all persistence and actual viewport read/unread badges pass production UI assertions."
+    },
+    {
+      "id": "AC-040",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/tests/final-unit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Control Center connectivity/brightness/theme persistence passes cumulative three-engine evidence; recovery Firefox/WebKit pass supersedes earlier Firefox timeout. Unit source-scoped volume effects retained. Hardware remains simulated; no native permission claim. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-041",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json; artifacts/phase-1-5/recovery/media-confirmation.json",
+      "actual": "Unchanged native Control Center playback/error/pause/stable-position/resume/single-player assertions pass all engines locally and on Linux CI. Controlled no-controller first install, concurrent precache/ranges, worker takeover and offline continuation also pass. Original failures retained; older Chromium cause remains unproven beyond covered stress scenarios."
+    },
+    {
+      "id": "AC-042",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/visual-final-ar/report.json; artifacts/phase-1-5/after/visual-continuation/report.json",
+      "actual": "All 15 apps have localized shell titles, representative translated controls and correct app/document direction in four locale/theme combinations. Same-save normal Settings English to Arabic to English roundtrip passes 30 app checks and preserves all 432 authored strings exactly; mixed-language messages retain automatic text direction. Scope is rendered software controls, with actual IME and Egyptian human editorial review retained separately."
+    },
+    {
+      "id": "AC-043",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json; src/App.tsx",
+      "actual": "Minimal modal-opener focus repair passes keyboard scope/wrap/Escape return and suspended-app exclusion in Chromium,Firefox,WebKit on final c9839dfa/SWa480b098368fa505d5dc. Earlier WebKit failures remain in cumulative history; manual screen reader remains AC-111 BLOCKED."
+    },
+    {
+      "id": "AC-044",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Reduced-motion and responsive200-percent equivalent working controls pass cumulative three-engine scope; dark incoming-message/memo/mail text samples meet contrast threshold. Sample measurement is not full accessibility/contrast certification; physical/manual checks remain blocked. Final scoped candidate c9839dfa verification retained in cumulative report."
+    },
+    {
+      "id": "AC-045",
+      "status": "PASS",
+      "evidence": "e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json; e2e/phone-smoke.spec.ts",
+      "actual": "Localized separate Help, reset confirmation/cancel and fictional boundary verified. Browser fullscreen fallback remains platform-limited; no real hardware claim."
+    },
+    {
+      "id": "AC-046",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/content/phase-1-5-fixture.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Actual delayed Kareem reply moves the older thread below pinned threads, updates timestamp/unread, and viewport reading clears unread; all three engines pass."
+    },
+    {
+      "id": "AC-047",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications-integration.test.ts; artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Airplane queues outgoing; explicit Wi-Fi reconnect progresses queued/sent/delivered/read once and produces two authored Sara reply bursts. Corrected harness run passes; initial harness failures retained."
+    },
+    {
+      "id": "AC-048",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications.test.ts; src/core/communications-integration.test.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Mixed Arabic/English messages persist through Home/reload; contact-specific intent policy avoids duplicate replies and unknown free text has no fabricated reply."
+    },
+    {
+      "id": "AC-049",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Corrected draft case passes: independent text/attachment/reply drafts across Sara/Omar and reload. Initial rendered-whitespace harness failure is superseded, not hidden."
+    },
+    {
+      "id": "AC-050",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications-integration.test.ts; src/core/kernel.test.ts",
+      "actual": "Only incoming selected foreground unlocked visible thread is marked read; locked/hidden/background paths do not. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-051",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json; src/core/access.test.ts",
+      "actual": "Arabic alef/diacritic normalization finds older matching snippet, scroll target and highlight; access tests deny locked metadata matches."
+    },
+    {
+      "id": "AC-052",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Corrected reconnect scenario delivers incoming reply while reading older content, preserves scroll and exposes new-message affordance."
+    },
+    {
+      "id": "AC-053",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Source-specific reply, reaction, forward marker and persistent local delete passed through actual optimized UI."
+    },
+    {
+      "id": "AC-054",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json",
+      "actual": "Group participants/author labels and actual attachment send passed; picker excludes centrally gated journal file."
+    },
+    {
+      "id": "AC-055",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/messages-acceptance.json; artifacts/phase-1-5/tests/messages-corrections.json; artifacts/phase-1-5/tests/messages-reconnect-correction.json; artifacts/phase-1-5/tests/final-unit.json; src/core/media.test.ts",
+      "actual": "Known local registry URLs route to a real persisted Browser tab, unknown URLs remain inert; actual existing inline audio plays/pauses/resumes without external requests. Companion image/document route assertions retained; unavailable Egyptian production audio stays a separate blocker."
+    },
+    {
+      "id": "AC-056",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/tests/final-unit.json; artifacts/phase-1-5/tests/maps-calls-handoff.md",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Sara contact-specific ring/answer/duration controls pass component/browser evidence. Required Egyptian Sara call recording is missing; fallback disclosure is not actual requested audio."
+    },
+    {
+      "id": "AC-057",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Provider-specific Mama/no-answer, Omar/busy and unavailable outcomes remain distinct. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-058",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications-integration.test.ts; src/apps/maps/maps-phone.test.tsx",
+      "actual": "Outgoing cancel/incoming decline cannot later create answered events; incoming answer records shared-clock duration. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-059",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/communications-integration.test.ts",
+      "actual": "An existing call is protected from a second provider call. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-060",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/media.test.ts; src/apps/maps/maps-phone.test.tsx",
+      "actual": "Call speaker gain is source-scoped and leaves global volume unchanged; ending/suspension stops owned playback. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-061",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts; src/core/communications-integration.test.ts",
+      "actual": "Reload interrupts call once with shared-clock duration; reset generation cancels stale call/reply jobs. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-062",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/tests/final-unit.json; src/apps/maps/maps-phone.test.tsx",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Actual failed-audio retry and no-false-start policy tested. Required contact-specific Egyptian voicemail is unavailable, so actual requested playback/listening cannot pass."
+    },
+    {
+      "id": "AC-063",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/maps/maps-phone.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Normalized Arabic contact search, favorite/keypad/call companion coverage and explicit internal SMS routing pass; no native tel/sms/mailto action."
+    },
+    {
+      "id": "AC-064",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/maps/maps-phone.test.tsx",
+      "actual": "Favorite/recents/missed filter and exact timestamp/duration/outcome detail assertions pass. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-065",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/tests/final-unit.json; src/apps/photos/photos-calculator.test.tsx",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: 35-entry library, date/album/favorite/screenshot grouping and full-image functions pass for ready reference/document assets. Required personal photography/fictional identities remain missing."
+    },
+    {
+      "id": "AC-066",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/photos/photos-calculator.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Actual gallery zoom, metadata, favorite, delete/recover and persistence pass retained browser and component evidence."
+    },
+    {
+      "id": "AC-067",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/assets/decode-verification.json; artifacts/phase-1-5/tests/final-unit.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Two distinct licensed reference clips decode/advance/seek across engines; suspension media ownership tested. Exact fictional cafe and commute videos remain unavailable."
+    },
+    {
+      "id": "AC-068",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/photos/photos-calculator.test.tsx",
+      "actual": "Failed image load never records a view and exposes retry; actual state remains deliberate rather than blank success. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-069",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/access.test.ts",
+      "actual": "Locked note title/body/checklist and result-count leakage are denied by central search policy. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-070",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx",
+      "actual": "Wrong note passcode reveals no protected body and emits no NOTE_OPENED. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-071",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx; src/core/access.test.ts",
+      "actual": "Configured note code required; actual foreground authorized view emits event and relock rechecks access. Device/demo fallback code not accepted. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-072",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Full title/body/checklist/pin/folder/order/reload/delete/restore scenario passes all engines."
+    },
+    {
+      "id": "AC-073",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/access.test.ts; src/core/review.test.ts",
+      "actual": "Locked ancestor hides descendants from search/list/recents/attachment metadata. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-074",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/access.test.ts; src/apps/notes/notes-files.test.tsx",
+      "actual": "Outer unlock is required before independent child gate; actual file load controls recents and view event. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-075",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/access.test.ts; src/core/review.test.ts; src/apps/notes/notes-files.test.tsx; src/apps/browser/browser-mail.test.tsx",
+      "actual": "Restored deep link, recents, parent/child policy and aliased Mail attachment all share central access gate; no unauthorized preview. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-076",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Grid/list/name/date/type sorts, nested protected hierarchy, Back, decoded successful Recents and reload persistence pass all engines."
+    },
+    {
+      "id": "AC-077",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx; artifacts/phase-1-5/after/visual-continuation/report.json; artifacts/phase-1-5/tests/offline/report.json",
+      "actual": "Actual local PDF pages render inside device at mobile/desktop browser viewport; file view emits after page load and offline PDF responds. Physical phone review remains AC-109/110."
+    },
+    {
+      "id": "AC-078",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/notes/notes-files.test.tsx",
+      "actual": "Actual corrupt image and unsupported HTML responses show useful errors and no false FILE_OPENED; explicit recovery succeeds, including repaired Firefox cached-decode retry."
+    },
+    {
+      "id": "AC-079",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/assets/baseline-waveforms.json; artifacts/phase-1-5/tests/final-unit.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Five English baseline clips have actual PCM sample/duration/RMS metadata and tested waveform algorithm. Requested Egyptian recordings and their decoded waveform/duration verification remain blocked."
+    },
+    {
+      "id": "AC-080",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/tests/final-unit.json; src/core/media.test.ts; src/apps/voice/voice.test.tsx",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Single-source ownership, actual play/fail, pending promise cancellation and suspension cleanup pass functional tests. Required call/voice recordings are absent, so requested real memo/call/attachment sequence cannot fully execute."
+    },
+    {
+      "id": "AC-081",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/offline/report.json; e2e/phone-smoke.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "All three engines play/pause/seek cached actual baseline audio/video with valid/suffix ranges and reject malformed ranges. Functional sample playback only; no Egyptian voice-quality claim."
+    },
+    {
+      "id": "AC-082",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/social/social.test.tsx",
+      "actual": "Independent decoded story display, progress/expiry/highlights and foreground-only viewed state pass; ready reference media used. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-083",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/social/social.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Follow graph, like/save/comment/archive/restore/profile policy persist and authorized counts derive from relationships; actual browser smoke retained."
+    },
+    {
+      "id": "AC-084",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/social/social.test.tsx; e2e/phase15-social.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Independent Midan DM sends actual message and persists without redirecting to the 11 SMS threads."
+    },
+    {
+      "id": "AC-085",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/social/social.test.tsx",
+      "actual": "Private/archive/search isolation, expired live stories and authorized highlight policy pass. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-086",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/browser/browser-mail.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Cafe/transit templates linked through meaningful rendered content; separate university template actual foreground/bookmark test supplies third layout. File/place links hand off locally."
+    },
+    {
+      "id": "AC-087",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/browser/browser-mail.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Independent tab histories, back/forward branch truncation, normalized content search, bookmarks and actual page-view/history policy pass."
+    },
+    {
+      "id": "AC-088",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/browser/browser-mail.test.tsx; src/content/phase15-validation.test.ts",
+      "actual": "Unknown/unsafe URL renders honest unavailable state with no iframe/script/network content; actual external domains rejected. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-089",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/apps/maps/maps-phone.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Local search, selected place, keyboard pan/zoom/history persist with zero external tile requests; companion routes/visits retain original evidence."
+    },
+    {
+      "id": "AC-090",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/maps/maps-phone.test.tsx; src/content/phase-1-5-fixture.test.ts",
+      "actual": "Selected deep-linked place records only when visible, past visits exclude plans, and authored timestamp/crosslink chronology is validated. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-091",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/browser/browser-mail.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Thread search/sort, foreground read/event policy, protected attachments, actual in-device PDF, reply and local reserved-recipient policy pass."
+    },
+    {
+      "id": "AC-092",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/browser/browser-mail.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Draft ID survives reopen/reload, send replaces once in same thread, archive/trash/restore preserve mailbox and attachment gate."
+    },
+    {
+      "id": "AC-093",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/apps/clock/clock-calendar.test.tsx; src/core/time-services.test.ts; src/content/phase-1-5-fixture.test.ts",
+      "actual": "Cairo time/DST validation, creation/edit/cancel/delete and reminder reschedule/cancel work; linked event/place chronology validated. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-094",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/time-services.test.ts; src/apps/clock/clock-calendar.test.tsx",
+      "actual": "Central scheduler fires countdown once with Clock unmounted/after return from another app; no component timer dependency. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-095",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/time-services.test.ts; src/core/kernel.test.ts",
+      "actual": "Shared clock pause/resume/background jump, saved pending deadline, reload recovery and alarm occurrence deduplication pass. Full unit report: 208/208 passed; retained pre-focus-fix evidence."
+    },
+    {
+      "id": "AC-096",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/tests/final-unit.json; src/core/runtime.test.ts; src/apps/photos/photos-calculator.test.tsx; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Arithmetic precedence/percent/negative/decimal/parentheses and malformed/divide-by-zero semantics pass; keyboard operation/history preserved without eval."
+    },
+    {
+      "id": "AC-097",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/tests/final-unit.json; src/core/runtime.test.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json",
+      "actual": "Exposed simulated settings persist and affect UI/player state. Local Help rotation visibly changes interface layout, persists, obeys Rotation lock and remains within 320px width; no native orientation/hardware API invoked."
+    },
+    {
+      "id": "AC-098",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; e2e/phase15-shell.spec.ts; artifacts/phase-1-5/tests/chromium-integration.json; artifacts/phase-1-5/tests/remaining-engines.json; artifacts/phase-1-5/after/shell-final/report.json; artifacts/phase-1-5/after/visual-final-en/report.json; artifacts/phase-1-5/after/visual-final-ar/report.json",
+      "actual": "Production About/date views expose no fictional PIN, reset control or unrestricted clock editor; ?dev=1 cannot enable them."
+    },
+    {
+      "id": "AC-099",
+      "status": "PARTIAL",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-content.md; artifacts/phase-1-5/assets/character-sheet.json; artifacts/phase-1-5/tests/final-unit.json; src/content/phase-1-5-fixture.test.ts",
+      "actual": "107 authored messages across 13 conversations have uneven gaps, explicit senders and distinct documented voices; model/editorial review retained. Consenting Egyptian human immersion review remains unavailable."
+    },
+    {
+      "id": "AC-100",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; src/content/phase-1-5-fixture.test.ts; artifacts/phase-1-5/assets/chronology.json; artifacts/phase-1-5/assets/content-asset-links.json",
+      "actual": "Room change B204, cafe visit/receipt/future plan, map geography and cross-app chronology validated; 49 local referenced files present. No human editorial approval implied."
+    },
+    {
+      "id": "AC-101",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: 27 missing requests remain blocked: 17 images, 8 audio, 2 exact-scene videos. Ready inventory is 17 distinct hash/provenance-verified files; licensed references do not satisfy required originals."
+    },
+    {
+      "id": "AC-102",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Maya/Sara identity references, matching avatars/shared cafe selfie and casual originals are missing. No stock person assigned a fictional identity; rights/continuity approval remains blocked."
+    },
+    {
+      "id": "AC-103",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Eight natural distinct Egyptian recording requests are absent; five English synthetic functional samples do not satisfy intelligibility/character/listening requirements. Human Egyptian editorial/listening review unavailable."
+    },
+    {
+      "id": "AC-104",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-image-handoff-v3-review.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/assets/pipeline-verification.json; artifacts/phase-1-5/assets/decode-verification.json; artifacts/phase-1-5/tests/offline/report.json; ASSET_REQUESTS.md; public/assets/phase-1-5/pending-manifest.json; artifacts/phase-1-5/assets/pipeline-verification.json",
+      "actual": "Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; 23 production requests remain pending (13 images, 8 Egyptian audio, 2 exact-scene videos). Noncompliant drafts stay separate. Approved nonpublic generation references and English synthetic samples do not fulfill missing productions. Prior scope: Ready-file hash/provenance pipeline passes; 42 retained hash-matched decode/play/seek observations plus 6 new screenshot decodes pass in three engines. Missing requested media cannot be decoded; not all required assets exist."
+    },
+    {
+      "id": "AC-105",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/build.json; artifacts/phase-1-5/completion/final-http-build.json; artifacts/phase-1-5/completion/ci-result.json; artifacts/phase-1-5/recovery/completion-resumed-lint.log; artifacts/phase-1-5/recovery/completion-resumed-typecheck.log; artifacts/phase-1-5/recovery/completion-final-build.log; artifacts/phase-1-5/completion/unit.json; artifacts/phase-1-5/tests/final-unit.json; artifacts/phase-1-5/recovery/final-lint.log; artifacts/phase-1-5/recovery/final-typecheck.log; artifacts/phase-1-5/recovery/final-build.log; artifacts/phase-1-5/build.json; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json",
+      "actual": "Final source lint, strict TypeScript, 218/218 unit/integration tests, optimized build and all final HTTP/hash/budget comparisons pass; no baseline tests removed. One existing Fast Refresh warning retained."
+    },
+    {
+      "id": "AC-106",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/completion/unit.json; docs/phase-1-5-completion-review.md; artifacts/phase-1-5/recovery/cumulative-browser.json; artifacts/phase-1-5/recovery/focus-repair-browser.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/recovery/browser-recovery.json; artifacts/phase-1-5/recovery/media-confirmation.json",
+      "actual": "One complete hosted Linux 204-case production suite passed in Chromium/Firefox/WebKit with zero unexpected/skipped/flaky cases; all103 hosted output files match the frozen local artifact. Local segmented evidence and interrupted failures remain separately preserved. No media waiver."
+    },
+    {
+      "id": "AC-107",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/ci-evidence/ci-browser.json; artifacts/phase-1-5/recovery/browser-audit.json; artifacts/phase-1-5/tests/final-browser-suite.log; e2e/responsive.spec.ts",
+      "actual": "All nine specified Chromium viewport cases pass on the final production artifact; no clipping/overflow/dock-control assertion failures. No physical-device claim."
+    },
+    {
+      "id": "AC-108",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/visual/report.json; artifacts/phase-1-5/completion/all-apps/report.json; docs/phase-1-5-completion-visual.md; artifacts/phase-1-5/before/measurements.json; artifacts/phase-1-5/after/shell-final/report.json; artifacts/phase-1-5/after/visual-final-en/report.json; artifacts/phase-1-5/after/visual-final-ar/report.json; artifacts/phase-1-5/after/visual-continuation/report.json",
+      "actual": "Retained before/after history and 204 changed-app captures in 12 variants plus 148 current captures across all 15 apps in both languages/themes were visually inspected. Measured captures have zero page errors, document/app horizontal overflow or broken visible images, with unchanged recorded artifacts. Horizontal tab strips remain scrollable. Coverage is the documented captured states; physical-device and manual assistive review remain separate blocked rows."
+    },
+    {
+      "id": "AC-109",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-qa.md; docs/phase-1-5-acceptance-notes.md",
+      "actual": "No physical Android phone/browser/OS evidence supplied. Actual on-screen Arabic keyboard, physical gestures, playback, offline and screenshots remain unperformed; emulation is not a pass."
+    },
+    {
+      "id": "AC-110",
+      "status": "BLOCKED",
+      "evidence": "docs/phase-1-5-qa.md; docs/phase-1-5-acceptance-notes.md",
+      "actual": "No physical iPhone/Safari/iOS evidence supplied. Physical keyboard, touch edges, media/autoplay, offline/PDF and screenshots remain unperformed; desktop WebKit is not an iPhone result."
+    },
+    {
+      "id": "AC-111",
+      "status": "BLOCKED",
+      "evidence": "artifacts/phase-1-5/tests/accessibility-final.json; artifacts/phase-1-5/tests/accessibility-webkit-final.json; docs/phase-1-5-acceptance-notes.md",
+      "actual": "Manual screen-reader reviewer/device unavailable. Automated keyboard/contrast/zoom evidence has scoped coverage and historical WebKit failures; no manual assistive-technology certification."
+    },
+    {
+      "id": "AC-112",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/offline/report.json; artifacts/phase-1-5/completion/first-install/report.json; artifacts/phase-1-5/tests/offline/report.json",
+      "actual": "Chromium fault-injected interrupted initial install deletes the partial cache, remains not-ready and reaches complete readiness after explicit retry. Separate native first-install takeover passes all three engines locally and on hosted Linux. Interrupted-install fault injection is not established in Firefox/WebKit by this report."
+    },
+    {
+      "id": "AC-113",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/offline/report.json; artifacts/phase-1-5/completion/first-install/report.json; artifacts/phase-1-5/tests/offline/report.json",
+      "actual": "Chromium/Firefox/WebKit each prepare 100 cached files (7,509,279 bytes), disable network, reload and preserve a mixed-language message, decoded photo, audio/video and PDF."
+    },
+    {
+      "id": "AC-114",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/offline/report.json; artifacts/phase-1-5/completion/first-install/report.json; artifacts/phase-1-5/tests/offline/report.json",
+      "actual": "All three engines play and seek cached audio/video; valid/suffix ranges return206, unsatisfiable/reversed/malformed ranges return416, and offline PDF returns a real PDF header."
+    },
+    {
+      "id": "AC-115",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/offline/report.json; artifacts/phase-1-5/completion/first-install/report.json; artifacts/phase-1-5/tests/offline/report.json; artifacts/phase-1-5/tests/final-unit.json; src/core/kernel.test.ts",
+      "actual": "Evicted cache is not falsely ready; explicit retry repairs missing entries in all three engines. Storage quota-denied save status remains covered by retained unit tests."
+    },
+    {
+      "id": "AC-116",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/offline/report.json; artifacts/phase-1-5/completion/first-install/report.json; artifacts/phase-1-5/tests/offline/report.json",
+      "actual": "Chromium actual prior-to-current preview update waits safely; multiple tabs deny activation; explicit save/apply preserves the message and removes the old scoped cache. This update/multiple-tab fault scenario is not established in Firefox/WebKit by the report. No production writes."
+    },
+    {
+      "id": "AC-117",
+      "status": "PASS",
+      "evidence": "artifacts/phase-1-5/completion/performance/report.json; artifacts/phase-1-5/completion/performance/summary.json; docs/phase-1-5-performance.md; artifacts/phase-1-5/completion/build.json; artifacts/phase-1-5/recovery/performance-summary.json; artifacts/phase-1-5/performance/session.json; docs/phase-1-5-performance.md; artifacts/phase-1-5/build.json",
+      "actual": "Completed historical30m6.820s/174samples retained with original build scope, not repeated. Current final-build cold/warm startup and 15-app interaction/after-GC metrics measured separately; final byte budgets compared. No physical-device or final-build30min claim."
+    },
+    {
+      "id": "AC-118",
+      "status": "PASS",
+      "evidence": "docs/phase-1-5-completion-review.md; docs/phase-1-5-completion-log.md; artifacts/phase-1-5/completion/build.json",
+      "actual": "Incremental recoverable checkpoints, exact final evidence and local preview http://127.0.0.1:4174/lost-phone-os/ supplied. Source 2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e; no main merge/publication or Phase2. Branch rollback and genuine blockers documented."
+    },
+    {
+      "id": "AC-119",
+      "status": "PENDING_APPROVAL",
+      "evidence": "PROGRESS.md; docs/phase-1-5-acceptance-notes.md",
+      "actual": "User explicitly prohibits main merge and production deployment. Phase 1.5 publication/deployed integrity/public acceptance intentionally unperformed; no Phase 2 started."
+    },
+    {
+      "id": "AC-120",
+      "status": "PENDING_APPROVAL",
+      "evidence": "PROGRESS.md; docs/phase-1-5-acceptance-notes.md",
+      "actual": "User explicitly prohibits main merge and production deployment. Phase 1.5 publication/deployed integrity/public acceptance intentionally unperformed; no Phase 2 started."
+    },
+    {
+      "id": "AC-121",
+      "status": "PENDING_APPROVAL",
+      "evidence": "PROGRESS.md; docs/phase-1-5-acceptance-notes.md",
+      "actual": "User explicitly prohibits main merge and production deployment. Phase 1.5 publication/deployed integrity/public acceptance intentionally unperformed; no Phase 2 started."
+    },
+    {
+      "id": "AC-122",
+      "status": "PASS",
+      "evidence": "docs/phase-1-5-completion-review.md; docs/phase-1-5-completion-log.md; artifacts/phase-1-5/completion/build.json",
+      "actual": "Incremental recoverable checkpoints, exact final evidence and local preview http://127.0.0.1:4174/lost-phone-os/ supplied. Source 2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e; no main merge/publication or Phase2. Branch rollback and genuine blockers documented."
+    }
+  ]
+}

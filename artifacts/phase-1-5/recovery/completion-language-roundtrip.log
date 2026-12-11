@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": 30,
+  "authoredTextChecks": [
+    {
+      "language": "ar",
+      "comparedStrings": 432,
+      "originalSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "afterSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "status": "PASS"
+    },
+    {
+      "language": "en",
+      "comparedStrings": 432,
+      "originalSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "afterSha256": "283de7a64fbdf5164c65b77e4f6c58314cf8b086f49f2c0469f4714999b4f13a",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

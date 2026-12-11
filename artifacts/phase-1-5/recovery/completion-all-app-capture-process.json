@@ -1,0 +1,15 @@
+{
+  "label": "completion-all-app-capture",
+  "startedAt": "2026-12-11T10:56:03.331Z",
+  "limitMs": 420000,
+  "args": [
+    "scripts/phase15-capture.mjs"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 39224,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:57:43.867Z",
+  "elapsedMs": 100536
+}

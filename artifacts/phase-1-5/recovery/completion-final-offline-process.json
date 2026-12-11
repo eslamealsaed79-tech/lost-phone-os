@@ -1,0 +1,15 @@
+{
+  "label": "completion-final-offline",
+  "startedAt": "2026-12-11T11:18:12.783Z",
+  "limitMs": 300000,
+  "args": [
+    "scripts/phase15-offline.mjs"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 43704,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:19:23.456Z",
+  "elapsedMs": 70673
+}

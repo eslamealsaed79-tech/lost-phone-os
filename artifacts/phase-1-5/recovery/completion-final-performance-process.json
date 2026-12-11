@@ -1,0 +1,15 @@
+{
+  "label": "completion-final-performance",
+  "startedAt": "2026-12-11T11:20:05.057Z",
+  "limitMs": 300000,
+  "args": [
+    "scripts/phase15-completion-performance.mjs"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 19912,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:20:28.044Z",
+  "elapsedMs": 22988
+}

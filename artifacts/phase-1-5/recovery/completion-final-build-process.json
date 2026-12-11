@@ -1,0 +1,18 @@
+{
+  "label": "completion-final-build",
+  "startedAt": "2026-12-11T10:53:32.390Z",
+  "limitMs": 180000,
+  "args": [
+    "node_modules/typescript/bin/tsc",
+    "-b",
+    "--pretty",
+    "false"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 28692,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:53:34.589Z",
+  "elapsedMs": 2199
+}

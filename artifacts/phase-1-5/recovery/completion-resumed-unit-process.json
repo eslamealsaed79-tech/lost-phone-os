@@ -1,0 +1,18 @@
+{
+  "label": "completion-resumed-unit",
+  "startedAt": "2026-12-11T10:49:18.259Z",
+  "limitMs": 240000,
+  "args": [
+    "node_modules/vitest/vitest.mjs",
+    "run",
+    "--reporter=json",
+    "--outputFile=artifacts/phase-1-5/completion/unit.json"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 38976,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T10:49:35.996Z",
+  "elapsedMs": 17737
+}

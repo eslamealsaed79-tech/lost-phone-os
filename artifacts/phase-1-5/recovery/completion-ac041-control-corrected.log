@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ok 1 [chromium] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (8.0s)
+  ok 2 [firefox] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (10.8s)
+  ok 3 [webkit] › e2e\phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (13.4s)
+
+  3 passed (40.0s)

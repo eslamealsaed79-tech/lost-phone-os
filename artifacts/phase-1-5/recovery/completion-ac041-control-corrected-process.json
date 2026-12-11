@@ -1,0 +1,22 @@
+{
+  "label": "completion-ac041-control-corrected",
+  "startedAt": "2026-12-11T11:25:31.925Z",
+  "limitMs": 180000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phase15-supplemental.spec.ts",
+    "--grep",
+    "AC-041",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/ac041-control-corrected-traces"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 42396,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:26:12.805Z",
+  "elapsedMs": 40880
+}

@@ -1,0 +1,344 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\Desktop\\Game\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "e2e/phase15-supplemental.spec.ts",
+      "--grep",
+      "AC-041",
+      "--workers=1",
+      "--reporter=list,json",
+      "--output=artifacts/phase-1-5/completion/ac041-control-corrected-traces"
+    ],
+    "configFile": "C:\\Users\\eslam\\Desktop\\Game\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/Desktop/Game/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/completion/ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/completion/ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/Desktop/Game/artifacts/phase-1-5/completion/ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/Desktop/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\completion\\ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\completion\\ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "testIgnore": "**/responsive.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\Desktop\\Game\\artifacts\\phase-1-5\\completion\\ac041-control-corrected-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\Desktop\\Game\\e2e",
+        "testIgnore": "**/responsive.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "phase15-supplemental.spec.ts",
+      "file": "phase15-supplemental.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AC-041 Control Center pauses and resumes the actual Voice Memos player",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8038,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T11:25:33.525Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "installed-cache",
+                      "contentType": "application/json",
+                      "body": "eyJjb21wbGV0ZWQiOjEwMCwidG90YWwiOjEwMCwicmVhZHkiOnRydWV9"
+                    },
+                    {
+                      "name": "actual-player-state",
+                      "contentType": "application/json",
+                      "body": "eyJzcmMiOiJodHRwOi8vMTI3LjAuMC4xOjQxNzQvbG9zdC1waG9uZS1vcy9hc3NldHMvYXVkaW8vbWVtby0xLndhdiIsImN1cnJlbnRUaW1lIjoxLjM3OTM5OCwiZHVyYXRpb24iOjkuNjI1LCJwYXVzZWQiOnRydWUsImVuZGVkIjpmYWxzZSwicmVhZHlTdGF0ZSI6NCwibmV0d29ya1N0YXRlIjoxLCJlcnJvciI6bnVsbCwiY29udHJvbGxlciI6Imh0dHA6Ly8xMjcuMC4wLjE6NDE3NC9sb3N0LXBob25lLW9zL3N3LmpzIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10823,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T11:25:44.238Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "installed-cache",
+                      "contentType": "application/json",
+                      "body": "eyJjb21wbGV0ZWQiOjEwMCwidG90YWwiOjEwMCwicmVhZHkiOnRydWV9"
+                    },
+                    {
+                      "name": "actual-player-state",
+                      "contentType": "application/json",
+                      "body": "eyJzcmMiOiJodHRwOi8vMTI3LjAuMC4xOjQxNzQvbG9zdC1waG9uZS1vcy9hc3NldHMvYXVkaW8vbWVtby0xLndhdiIsImN1cnJlbnRUaW1lIjoxLjYyNDI0LCJkdXJhdGlvbiI6OS42MjUsInBhdXNlZCI6dHJ1ZSwiZW5kZWQiOmZhbHNlLCJyZWFkeVN0YXRlIjo0LCJuZXR3b3JrU3RhdGUiOjEsImVycm9yIjpudWxsLCJjb250cm9sbGVyIjoiaHR0cDovLzEyNy4wLjAuMTo0MTc0L2xvc3QtcGhvbmUtb3Mvc3cuanMifQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13405,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T11:25:58.666Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "installed-cache",
+                      "contentType": "application/json",
+                      "body": "eyJjb21wbGV0ZWQiOjEwMCwidG90YWwiOjEwMCwicmVhZHkiOnRydWV9"
+                    },
+                    {
+                      "name": "actual-player-state",
+                      "contentType": "application/json",
+                      "body": "eyJzcmMiOiJodHRwOi8vMTI3LjAuMC4xOjQxNzQvbG9zdC1waG9uZS1vcy9hc3NldHMvYXVkaW8vbWVtby0xLndhdiIsImN1cnJlbnRUaW1lIjoyLjU1NzUyODMsImR1cmF0aW9uIjo5LjYyNSwicGF1c2VkIjp0cnVlLCJlbmRlZCI6ZmFsc2UsInJlYWR5U3RhdGUiOjQsIm5ldHdvcmtTdGF0ZSI6MiwiZXJyb3IiOm51bGwsImNvbnRyb2xsZXIiOiJodHRwOi8vMTI3LjAuMC4xOjQxNzQvbG9zdC1waG9uZS1vcy9zdy5qcyJ9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "cc13fa68c650788b6482-c795a2da8be91b29af09",
+          "file": "phase15-supplemental.spec.ts",
+          "line": 136,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T11:25:32.795Z",
+    "duration": 39956.91499999999,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

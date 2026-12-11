@@ -1,0 +1,23 @@
+{
+  "label": "completion-resumed-webkit-tail",
+  "startedAt": "2026-12-11T11:41:35.913Z",
+  "limitMs": 300000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phone-smoke.spec.ts",
+    "--grep",
+    "calculator handles|edits a note|reset requires|language changes|photo viewer|locked files|mail compose|fictional browser|social likes|voice memos decode|calendar creates|clock stopwatch|maps zoom",
+    "--project=webkit",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/resumed-webkit-tail-traces"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 38412,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T11:42:53.413Z",
+  "elapsedMs": 77501
+}

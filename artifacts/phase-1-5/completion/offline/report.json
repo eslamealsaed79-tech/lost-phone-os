@@ -1,0 +1,223 @@
+{
+  "at": "2026-12-11T11:18:13.386Z",
+  "environment": "Windows; optimized local build; isolated fault-injecting HTTP server; no production writes",
+  "engines": [
+    {
+      "name": "chromium",
+      "status": "PASS",
+      "cache": {
+        "files": 100,
+        "bytes": 7509279,
+        "keys": [
+          "qamar-ce8cea21288f-868b3b2112d1d65ea147"
+        ]
+      },
+      "range": [
+        {
+          "request": "bytes=0-31",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 0-31/236799"
+        },
+        {
+          "request": "bytes=-32",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 236767-236798/236799"
+        },
+        {
+          "request": "bytes=999999999-",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=9-1",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=abc",
+          "status": 416,
+          "bytes": 0,
+          "range": null
+        }
+      ],
+      "playback": [
+        {
+          "type": "audio",
+          "duration": 0.8,
+          "time": 0.400145
+        },
+        {
+          "type": "video",
+          "duration": 7.007,
+          "time": 2.0002
+        }
+      ],
+      "pdf": {
+        "status": 200,
+        "header": "%PDF-"
+      },
+      "checks": [
+        "complete cache readiness",
+        "persisted mixed-language message offline reload",
+        "offline photo decode",
+        "cached video/audio play and seek",
+        "valid/suffix/invalid ranges",
+        "offline PDF",
+        "eviction is not falsely ready",
+        "explicit retry repairs eviction"
+      ],
+      "errors": []
+    },
+    {
+      "name": "firefox",
+      "status": "PASS",
+      "cache": {
+        "files": 100,
+        "bytes": 7509279,
+        "keys": [
+          "qamar-ce8cea21288f-868b3b2112d1d65ea147"
+        ]
+      },
+      "range": [
+        {
+          "request": "bytes=0-31",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 0-31/236799"
+        },
+        {
+          "request": "bytes=-32",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 236767-236798/236799"
+        },
+        {
+          "request": "bytes=999999999-",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=9-1",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=abc",
+          "status": 416,
+          "bytes": 0,
+          "range": null
+        }
+      ],
+      "playback": [
+        {
+          "type": "audio",
+          "duration": 0.8,
+          "time": 0.4
+        },
+        {
+          "type": "video",
+          "duration": 7.007,
+          "time": 2
+        }
+      ],
+      "pdf": {
+        "status": 200,
+        "header": "%PDF-"
+      },
+      "checks": [
+        "complete cache readiness",
+        "persisted mixed-language message offline reload",
+        "offline photo decode",
+        "cached video/audio play and seek",
+        "valid/suffix/invalid ranges",
+        "offline PDF",
+        "eviction is not falsely ready",
+        "explicit retry repairs eviction"
+      ],
+      "errors": []
+    },
+    {
+      "name": "webkit",
+      "status": "PASS",
+      "cache": {
+        "files": 100,
+        "bytes": 7509279,
+        "keys": [
+          "qamar-ce8cea21288f-868b3b2112d1d65ea147"
+        ]
+      },
+      "range": [
+        {
+          "request": "bytes=0-31",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 0-31/236799"
+        },
+        {
+          "request": "bytes=-32",
+          "status": 206,
+          "bytes": 32,
+          "range": "bytes 236767-236798/236799"
+        },
+        {
+          "request": "bytes=999999999-",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=9-1",
+          "status": 416,
+          "bytes": 0,
+          "range": "bytes */236799"
+        },
+        {
+          "request": "bytes=abc",
+          "status": 416,
+          "bytes": 0,
+          "range": null
+        }
+      ],
+      "playback": [
+        {
+          "type": "audio",
+          "duration": 0.8,
+          "time": 0.45
+        },
+        {
+          "type": "video",
+          "duration": 7.007,
+          "time": 2.0910608
+        }
+      ],
+      "pdf": {
+        "status": 200,
+        "header": "%PDF-"
+      },
+      "checks": [
+        "complete cache readiness",
+        "persisted mixed-language message offline reload",
+        "offline photo decode",
+        "cached video/audio play and seek",
+        "valid/suffix/invalid ranges",
+        "offline PDF",
+        "eviction is not falsely ready",
+        "explicit retry repairs eviction"
+      ],
+      "errors": []
+    }
+  ],
+  "checks": [
+    "Interrupted initial install deletes partial cache and explicit retry reaches complete ready",
+    "Real prior-to-current preview update waits; multiple tabs deny activation; explicit save/apply preserves message; old scoped cache removed"
+  ],
+  "errors": [],
+  "productionWorkerSha256": "2ef025a0f8f686baa59263bae1df97a9d62797cc6f0a2966d4d46e1b079f7d3f",
+  "passed": true
+}

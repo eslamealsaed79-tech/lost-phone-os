@@ -1,3 +1,15 @@
+# Current Phase 1.5 completion acceptance — 11 December 2026
+
+This section supersedes the historical dispositions below. [Completion review](phase-1-5-completion-review.md) records verified source 2b7062ef5edcec4d63fc4dab9dd5152e0b85c93e and artifact 6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c. Hosted Linux run48775356020 passed all204 production browser cases (74 Chromium,65 Firefox,65 WebKit), no failures/skips/flakes/retries or waivers. All103 hosted output files match local dist. Local cumulative coverage is separately audited; its original interrupted run is not a complete pass.
+
+The reconciled122 original requirements have **103 PASS,3 PARTIAL,13 BLOCKED,3 PENDING_APPROVAL**. First6 columns remain unchanged. Dedicated executed software scenarios close AC022/026/031/032/039/041/042/046/055/063/072/076/078/089/097/098/106/108. AC105 includes current static/unit/build/HTTP evidence; AC117 includes current startup/15-app metrics while keeping the historical30-minute soak bound to its earlier artifact. See [machine audit](../artifacts/phase-1-5/completion/acceptance-audit.json).
+
+The3 PARTIAL rows remain AC033 (actual Arabic OS IME), AC034 (physical touch edges), AC099 (consenting Egyptian editorial review). The13 BLOCKED rows remain AC056/062/065/067/079/080/101/102/103/104 (production media), AC109/110 (actual Android/iPhone), AC111 (manual screen-reader review). The cafe is imported;23 pending media requests remain:13 images,8 Egyptian audio,2 videos. Approved identity references are nonpublic generation references and do not satisfy missing production media. AC119–121 remain PENDING_APPROVAL for main/publication. No Phase2 or deployment.
+
+All previous failures, traces, screenshot sets, measured scopes and historical dispositions below remain retained. Current evidence changes the matrix only where executed results support it; unavailable media/manual/device work is not waived.
+
+---
+
 # Phase 1.5 acceptance evidence notes
 
 Recovered 10 December 2026 (Africa/Cairo). The CSV preserves all 122 original IDs, gates, priorities, areas, actions and expected results. Every row has a disposition, evidence, observed result, provenance and environment. PASS means sufficient executed evidence for that row; PARTIAL records the exact unverified portion; BLOCKED requires unavailable media/devices/reviewers; PENDING_APPROVAL records explicitly prohibited publication actions. A completed ledger is not whole-phase release approval.
