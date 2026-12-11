@@ -1,4 +1,5 @@
 import { chromium } from '@playwright/test';
+import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -26,7 +27,54 @@ const variants = [
   { name: 'desktop-en-light', language: 'en', theme: 'light', viewport: { width: 1366, height: 768 }, only: ['messages', 'photos', 'files', 'social', 'browser', 'maps', 'settings'] },
   { name: 'small-ar-dark', language: 'ar', theme: 'dark', viewport: { width: 320, height: 568 }, only: ['messages', 'social', 'calendar', 'clock', 'calculator', 'settings'] },
 ].filter(item => !selected || selected.includes(item.name));
-const report = { capturedAt: new Date().toISOString(), baseURL, browser: 'Chromium headless', source: 'optimized localhost preview; actual normal UI; no debug controls or state injection', captures: [], errors: [], failures: [], build: {} };
+const report = { capturedAt: new Date().toISOString(), baseURL, browser: 'Chromium headless', source: 'optimized localhost preview; actual normal UI; no debug controls or state injection; saved authored text read only to compare language changes', captures: [], localeChecks: [], authoredTextChecks: [], errors: [], failures: [], build: {} };
+
+async function authoredText(page) {
+  await page.waitForFunction(() => !!JSON.parse(localStorage.getItem('qamar-runtime-v2') ?? 'null')?.content);
+  return page.evaluate(() => {
+    const content = JSON.parse(localStorage.getItem('qamar-runtime-v2')).content;
+    const fields = new Set(['text', 'textAr', 'title', 'body', 'caption', 'alt', 'description', 'subject', 'name', 'nameAr', 'displayName', 'displayNameAr', 'bio', 'location', 'notes']);
+    const values = [];
+    const visit = (value, path = '') => {
+      if (Array.isArray(value)) value.forEach((item, index) => visit(item, `${path}/${item?.id ?? index}`));
+      else if (value && typeof value === 'object') for (const [key, child] of Object.entries(value)) {
+        if (typeof child === 'string' && fields.has(key)) values.push([`${path}/${key}`, child]);
+        else if (child && typeof child === 'object') visit(child, `${path}/${key}`);
+      }
+    };
+    visit(content); return values;
+  });
+}
+
+async function verifyLocale(page, variant, app) {
+  const ar = variant.language === 'ar';
+  const root = page.locator(`.app-${app[0]}`);
+  assert.equal(await root.locator('.app-header h1').textContent(), app[ar ? 2 : 1]);
+  assert.equal(await root.getAttribute('dir'), ar ? 'rtl' : 'ltr');
+  assert.equal(await page.locator('html').getAttribute('lang'), variant.language);
+  assert.equal(await page.locator('html').getAttribute('dir'), ar ? 'rtl' : 'ltr');
+  const controls = {
+    messages: ['textbox', 'Search messages', 'بحث في الرسائل'],
+    photos: ['textbox', 'Search photos', 'بحث في الصور'],
+    notes: ['textbox', 'Search notes', 'بحث في الملاحظات'],
+    files: ['textbox', 'Search files', 'بحث في الملفات'],
+    phone: ['textbox', 'Search contacts', 'بحث في جهات الاتصال'],
+    contacts: ['textbox', 'Search contacts', 'بحث في جهات الاتصال'],
+    mail: ['textbox', 'Search mail', 'بحث في البريد'],
+    browser: ['textbox', 'Address or fictional search', 'عنوان أو بحث خيالي'],
+    social: ['textbox', 'Search people and posts', 'بحث عن أشخاص ومنشورات'],
+    maps: ['textbox', 'Search places', 'بحث عن أماكن'],
+    'voice-memos': ['textbox', 'Search recordings', 'بحث في التسجيلات'],
+    calendar: ['button', 'Add event', 'إضافة حدث'],
+    clock: ['button', 'Timer', 'المؤقت'],
+    calculator: ['button', 'Clear', 'مسح'],
+  };
+  const control = controls[app[0]];
+  const label = control ? control[ar ? 2 : 1] : ar ? 'عن قمر' : 'About Qamar';
+  const locator = control ? root.getByRole(control[0], { name: label, exact: true }) : root.getByRole('button', { name: new RegExp(label) });
+  await locator.waitFor({ state: 'visible' });
+  report.localeChecks.push({ variant: variant.name, app: app[0], language: variant.language, direction: ar ? 'rtl' : 'ltr', shellTitle: app[ar ? 2 : 1], localizedControl: label, status: 'PASS' });
+}
 
 async function digestDirectory(directory) {
   const files = [];
@@ -90,6 +138,9 @@ async function capture(page, variant, screen) {
   report.captures.push({ name, path: `${name}.png`, viewport: variant.viewport, screen, ...measurements });
   await writeFile(join(output, 'report.json'), JSON.stringify(report, null, 2));
   console.log(`Captured ${name}${measurements.documentOverflow || measurements.contentOverflow ? ' [OVERFLOW]' : ''}`);
+  if (measurements.documentOverflow || measurements.contentOverflow || measurements.brokenVisibleImages.length) {
+    throw new Error(`${name}: visible layout/image finding; see recorded capture metrics`);
+  }
 }
 
 async function details(page, variant, app) {
@@ -150,17 +201,19 @@ async function details(page, variant, app) {
 
 await mkdir(output, { recursive: true });
 report.build.before = await digestDirectory(resolve('dist'));
+report.build.serviceWorkerSha256 = createHash('sha256').update(await readFile('dist/sw.js')).digest('hex');
 const browser = await chromium.launch({ headless: true });
 try {
   for (const variant of variants) {
     const context = await browser.newContext({ viewport: variant.viewport, reducedMotion: 'reduce', locale: 'en-GB' });
     const page = await context.newPage();
-    page.setDefaultTimeout(8000);
+    page.setDefaultTimeout(15000);
     page.on('pageerror', error => report.errors.push({ variant: variant.name, type: 'pageerror', message: error.message }));
     page.on('response', response => { if (response.status() >= 400) report.errors.push({ variant: variant.name, type: 'http', status: response.status(), url: response.url() }); });
     try {
       await page.goto(baseURL, { waitUntil: 'networkidle' });
       await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+      const originalText = await authoredText(page);
       if (variant.theme === 'dark' || variant.language === 'ar') {
         await openApp(page, apps.find(app => app[0] === 'settings'), 'en');
         if (variant.theme === 'dark') {
@@ -175,11 +228,15 @@ try {
         }
         await page.getByRole('button', { name: variant.language === 'ar' ? 'الشاشة الرئيسية' : 'Go home', exact: true }).click();
       }
+      const localizedText = await authoredText(page);
+      assert.deepEqual(localizedText, originalText, `${variant.name}: language/theme setup changed saved authored text`);
+      report.authoredTextChecks.push({ variant: variant.name, comparedStrings: originalText.length, beforeSha256: createHash('sha256').update(JSON.stringify(originalText)).digest('hex'), afterSha256: createHash('sha256').update(JSON.stringify(localizedText)).digest('hex'), status: 'PASS', operation: variant.language === 'ar' ? 'normal Settings switch from English to Arabic' : 'English baseline / normal appearance controls' });
       await capture(page, variant, 'home');
       for (const app of apps.filter(app => (!variant.only || variant.only.includes(app[0])) && (!selectedApps || selectedApps.includes(app[0])))) {
         try {
           await openApp(page, app, variant.language);
           if (app[0] === 'settings' && await page.locator('.app-settings .inline-back').count()) await page.locator('.app-settings .inline-back').click();
+          await verifyLocale(page, variant, app);
           await capture(page, variant, `${app[0]}-root`);
           await details(page, variant, app);
         } catch (error) {

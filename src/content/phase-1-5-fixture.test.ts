@@ -110,8 +110,9 @@ describe('authored Phase1.5 representative phone', () => {
   });
 
   it('keeps actual media local and distinguishes blocked personal photography and voices', () => {
-    expect(content.photos).toHaveLength(35);
-    expect(new Set(content.photos.map(p=>p.src)).size).toBe(35);
+    expect(content.photos).toHaveLength(36);
+    expect(new Set(content.photos.map(p=>p.src)).size).toBe(36);
+    expect(content.photos.find(p=>p.assetId==='shot-01')).toMatchObject({ id: 'photo-cafe-cups', src: 'assets/phase-1-5/shot-01-cafe-cups.jpg', capturedAt: '2025-04-15T17:08:00+02:00', width: 900, height: 1200, placeId: 'place-1' });
     expect(content.photos.filter(p=>p.kind==='video')).toHaveLength(2);
     expect(content.photos.filter(p=>p.kind==='video').every(p=>p.caption?.includes('reference')&&p.posterSrc&&p.durationSeconds!>5)).toBe(true);
     expect(content.photos.filter(p=>/^photo-\d+$/.test(p.id)).every(p=>p.caption?.startsWith('Saved inspiration'))).toBe(true);

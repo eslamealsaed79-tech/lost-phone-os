@@ -1,0 +1,92 @@
+import assert from 'node:assert/strict';
+import { readFile, writeFile } from 'node:fs/promises';
+
+const root = 'artifacts/phase-1-5';
+const read = async path => JSON.parse(await readFile(path, 'utf8'));
+const build = await read(root + '/completion/build.json');
+const browser = await read(root + '/recovery/completion-verified-browser.json');
+const unit = await read(root + '/completion/unit.json');
+const install = await read(root + '/completion/first-install/report.json');
+const offline = await read(root + '/completion/offline/report.json');
+const pipeline = await read(root + '/assets/pipeline-verification.json');
+const ci = await read(root + '/completion/ci-result.json');
+const pending = await read('public/assets/phase-1-5/pending-manifest.json');
+const visual = await read(root + '/completion/all-apps/report.json');
+const performance = await read(root + '/completion/performance/report.json');
+assert.equal(unit.success, true);
+assert.equal(browser.stats.unexpected, 0); assert.equal(browser.stats.expected > 180, true);
+assert.equal(browser.stats.skipped, 0); assert.equal(browser.stats.flaky, 0);
+assert.equal(offline.passed, true);
+assert.equal(install.cases.length, 3); assert.ok(install.cases.every(item => item.status === 'PASS'));
+assert.equal(ci.conclusion, 'success');
+assert.equal(pipeline.status, 'PASS');
+assert.equal(performance.status, 'PASS');
+assert.equal(visual.errors.length, 0); assert.equal(visual.failures.length, 0);
+assert.ok(visual.captures.length >= 60);
+assert.equal(new Set(browser.suites.flatMap(function cases(suite) { return [...suite.specs.flatMap(spec => spec.tests.map(test => test.projectName)), ...suite.suites.flatMap(cases)]; })).size, 3);
+const pendingCounts = Object.fromEntries(['image', 'audio', 'video'].map(kind => [kind, pending.requests.filter(item => item.kind === kind).length]));
+assert.equal(Object.values(pendingCounts).reduce((a, b) => a + b, 0), pending.requests.length);
+const mediaSummary = `${pending.requests.length} production requests remain pending (${pendingCounts.image} images, ${pendingCounts.audio} Egyptian audio, ${pendingCounts.video} exact-scene videos)`;
+const path = root + '/acceptance_matrix.csv';
+const original = await readFile(path, 'utf8');
+function csv(text) {
+  const rows = []; let row = [], value = '', quoted = false;
+  for (let at = 0; at < text.length; at++) {
+    const c = text[at];
+    if (c === '"') { if (quoted && text[at + 1] === '"') { value += '"'; at++; } else quoted = !quoted; }
+    else if (!quoted && (c === ',' || c === '\n')) { row.push(value.replace(/\r$/, '')); value = ''; if (c === '\n') { rows.push(row); row = []; } }
+    else value += c;
+  }
+  if (row.length || value) { row.push(value.replace(/\r$/, '')); rows.push(row); }
+  return rows;
+}
+const rows = csv(original.replace(/^\uFEFF/, '')).filter(row => row.length > 1);
+const header = rows.shift(); assert.equal(rows.length, 122); assert.equal(header.length, 11);
+const protectedColumns = rows.map(row => row.slice(0, 6));
+const full = root + '/recovery/completion-verified-browser.json';
+const units = root + '/completion/unit.json';
+const identity = 'docs/phase-1-5-image-handoff-v3-review.md';
+const fixes = {
+  'AC-022': 'Production ?dev=1 exposes no debug globals/panel or privileged Settings controls in all three engines.',
+  'AC-026': 'All 15 installed search launches, Home folders/items and navigation fallback controls execute through production UI.',
+  'AC-031': 'Actual protected note unlock followed by device lock redacts switcher/background; normal unlock restores its route.',
+  'AC-032': 'Calendar editor, Messages details/picker/preview, Mail attachment/draft and nested Midan DM Back now close exactly the top layer, with drafts retained; nested Files hierarchy/grid/list/sort/recents also verified.',
+  'AC-039': 'Natural reply grouping, individual dismiss, clear-all persistence and actual viewport read/unread badges pass production UI assertions.',
+  'AC-041': 'Unchanged native Control Center playback/error/pause/stable-position/resume/single-player assertions pass all engines locally and on Linux CI. Controlled no-controller first install, concurrent precache/ranges, worker takeover and offline continuation also pass. Original failures retained; older Chromium cause remains unproven beyond covered stress scenarios.',
+  'AC-046': 'Actual delayed Kareem reply moves the older thread below pinned threads, updates timestamp/unread, and viewport reading clears unread; all three engines pass.',
+  'AC-055': 'Known local registry URLs route to a real persisted Browser tab, unknown URLs remain inert; actual existing inline audio plays/pauses/resumes without external requests. Companion image/document route assertions retained; unavailable Egyptian production audio stays a separate blocker.',
+  'AC-063': 'Normalized Arabic contact search, favorite/keypad/call companion coverage and explicit internal SMS routing pass; no native tel/sms/mailto action.',
+  'AC-072': 'Full title/body/checklist/pin/folder/order/reload/delete/restore scenario passes all engines.',
+  'AC-076': 'Grid/list/name/date/type sorts, nested protected hierarchy, Back, decoded successful Recents and reload persistence pass all engines.',
+  'AC-078': 'Actual corrupt image and unsupported HTML responses show useful errors and no false FILE_OPENED; explicit recovery succeeds, including repaired Firefox cached-decode retry.',
+  'AC-089': 'Local search, selected place, keyboard pan/zoom/history persist with zero external tile requests; companion routes/visits retain original evidence.',
+  'AC-097': 'Exposed simulated settings persist and affect UI/player state. Local Help rotation visibly changes interface layout, persists, obeys Rotation lock and remains within 320px width; no native orientation/hardware API invoked.',
+  'AC-098': 'Production About/date views expose no fictional PIN, reset control or unrestricted clock editor; ?dev=1 cannot enable them.',
+  'AC-106': `One complete ${browser.stats.expected}-case production suite passed in Chromium/Firefox/WebKit with zero unexpected/skipped/flaky cases; source and artifact are bound in completion/build.json. Independent Linux workflow also succeeds without media waiver.`,
+};
+const counts = {};
+for (const row of rows) {
+  const id = row[0];
+  const retained = row[7];
+  row[9] = `Completion source ${build.sourceCommit}; artifact ${build.sha256}; original evidence retains its recorded candidate scope`;
+  row[10] = 'Windows optimized localhost Chromium/Firefox/WebKit or Vitest/jsdom; independent Ubuntu CI; physical/manual scope explicitly excluded';
+  if (fixes[id]) { row[6] = 'PASS'; row[8] = fixes[id]; row[7] = `${full}; ${units}; docs/phase-1-5-completion-review.md; ${retained}`; }
+  else if (row[1] === 'G1' || ['AC-099', 'AC-100', 'AC-105'].includes(id)) row[7] = `${units}; ${retained}`;
+  if (['AC-056','AC-062','AC-065','AC-067','AC-079','AC-080','AC-101','AC-102','AC-103','AC-104'].includes(id)) {
+    row[7] = `${identity}; public/assets/phase-1-5/pending-manifest.json; ${root}/assets/pipeline-verification.json; ${retained}`;
+    row[8] = `Three compliant identity references delivered (Maya front/left side, Sara front); v3 shot-01 cafe photograph imported. Mirrored Sara side still requires a genuine matching right-angle view; ${mediaSummary}. Noncompliant drafts stay separate. Runtime-ready references and English synthetic samples do not fulfill missing productions. Prior scope: ${row[8]}`;
+  }
+  if (['AC-112','AC-113','AC-114','AC-115','AC-116'].includes(id)) { row[7] = `${root}/completion/offline/report.json; ${root}/completion/first-install/report.json; ${retained}`; row[8] = `Final integrated worker passed complete-cache/offline/save/media/range/PDF/eviction/interrupted-install checks and actual prior-to-current update/multi-tab guard. ${row[8]}`; }
+  if (id === 'AC-105') row[8] = `Final source lint, strict TypeScript, ${unit.numPassedTests}/${unit.numTotalTests} unit/integration tests, optimized build and all final HTTP/hash/budget comparisons pass; no baseline tests removed. One existing Fast Refresh warning retained.`;
+  if (id === 'AC-107') { row[7] = `${full}; ${retained}`; row[8] = 'All nine specified Chromium viewport cases pass on the final production artifact; no clipping/overflow/dock-control assertion failures. No physical-device claim.'; }
+  if (id === 'AC-108') { row[7] = `${root}/completion/visual/report.json; ${root}/completion/all-apps/report.json; ${retained}`; row[8] = '204 changed-app captures in 12 locale/theme/viewport variants plus current whole-app locale/theme captures are bound to their measured workers; visual/layout findings documented. Exhaustive every-state and physical-device visual signoff remain unavailable, so PARTIAL retained.'; }
+  if (id === 'AC-117') { row[7] = `${root}/completion/performance/report.json; ${root}/completion/build.json; ${retained}`; row[8] = 'Completed historical30m6.820s/174samples retained with original build scope, not repeated. Current final-build cold/warm startup and 15-app interaction/after-GC metrics measured separately; final byte budgets compared. No physical-device or final-build30min claim.'; }
+  if (id === 'AC-118' || id === 'AC-122') { row[7] = `docs/phase-1-5-completion-review.md; docs/phase-1-5-completion-log.md; ${root}/completion/build.json`; row[8] = `Incremental recoverable checkpoints, exact final evidence and local preview http://127.0.0.1:4174/lost-phone-os/ supplied. Source ${build.sourceCommit}; no main merge/publication or Phase2. Branch rollback and genuine blockers documented.`; }
+  if (['AC-119','AC-120','AC-121'].includes(id)) { row[9] = 'phase-1-5-completion only; main unchanged by this task'; row[10] = 'Publication awaits explicit user approval'; }
+  counts[row[6]] = (counts[row[6]] ?? 0) + 1;
+}
+assert.deepEqual(rows.map(row => row.slice(0,6)), protectedColumns);
+const quote = value => '"' + value.replaceAll('"', '""') + '"';
+await writeFile(path, '\uFEFF' + [header, ...rows].map(row => row.map(quote).join(',')).join('\r\n') + '\r\n');
+await writeFile(root + '/completion/acceptance-audit.json', JSON.stringify({ at: new Date().toISOString(), rows: rows.length, originalRequirementColumnsPreserved: true, sourceCommit: build.sourceCommit, artifact: build.sha256, counts, ci: ci.url, browser: browser.stats, rowsReviewed: rows.map(row => ({ id: row[0], status: row[6], evidence: row[7], actual: row[8] })) }, null, 2));
+console.log(JSON.stringify(counts));

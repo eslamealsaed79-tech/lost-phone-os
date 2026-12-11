@@ -32,26 +32,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/sara-reference-side.png",
-      "blocker": "Supplied v2 side matches Sara appearance but faces image-left like Maya, while the brief requires three-quarter right. Correct the angle without mirroring identity details. Available candidate and review are preserved outside public runtime; original side source master was not supplied.",
-      "acceptanceIds": [
-        "AC-065",
-        "AC-101",
-        "AC-102"
-      ],
-      "format": "PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail."
-    },
-    {
-      "id": "shot-01",
-      "filename": "shot-01-cafe-cups.jpg",
-      "width": 900,
-      "height": 1200,
-      "identity": "scene-cafe-apr15",
-      "prompt": "A small scuffed brown wooden table inside a modest fictional Cairo cafe, cream plaster wall and mismatched wooden chairs. Two half-finished unbranded iced lattes in simple clear glasses, a plain white plate with cinnamon pastry, rumpled beige napkin, canvas tote strap in corner. Vertical slightly tilted overhead phone snapshot, uneven afternoon daylight plus warm cafe bulb, no people or hands. Captured April 15 17:08, same venue as the selfie and receipt.",
-      "kind": "image",
-      "category": "camera-roll",
-      "status": "blocked",
-      "expectedFile": "assets/phase-1-5/shot-01-cafe-cups.jpg",
-      "blocker": "Supplied v2 cafe draft has hot ceramic cups, flowers and no cinnamon pastry rather than two iced lattes in clear glasses. Exact scene must be corrected; no draft substituted.",
+      "blocker": "V2 candidate faces image-left. V3 is a pixel-exact horizontal reflection of v2, not a genuine right anatomical view; reflection reverses facial asymmetry and bun/ear placement against the approved front. Required identical-identity right-angle view and original side source master remain unavailable. Candidates retained only outside public runtime.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",

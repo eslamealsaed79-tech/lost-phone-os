@@ -33,6 +33,12 @@ async function main() {
     const bytes = await readFile(localPath(item.file));
     assert.equal(bytes.length, item.bytes, `${item.id}: byte count changed`);
     assert.equal(digest(bytes), item.sha256, `${item.id}: hash changed`);
+    if (item.thumbnail) {
+      const thumbnail = await readFile(localPath(item.thumbnail));
+      assert.equal(thumbnail.length, item.thumbnailBytes, `${item.id}: thumbnail byte count changed`);
+      assert(thumbnail.length <= 80_000, `${item.id}: thumbnail budget`);
+      assert.equal(digest(thumbnail), item.thumbnailSha256, `${item.id}: thumbnail hash changed`);
+    }
     if (item.kind !== 'audio') assert(item.width > 0 && item.height > 0, `${item.id}: invalid dimensions`);
     if (item.kind === 'audio') assert(Number.isFinite(item.durationSeconds) && item.durationSeconds > 0, `${item.id}: invalid audio duration`);
     if (item.mime === 'image/png') {

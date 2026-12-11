@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "purpose": "review only; not a ready media manifest",
+  "previouslyImportedPerCodexReport": [
+    "maya-reference-front",
+    "maya-reference-side",
+    "sara-reference-front"
+  ],
+  "candidates": [
+    {
+      "id": "sara-reference-side",
+      "candidateFile": "candidates/sara-reference-side.png",
+      "expectedFile": "assets/phase-1-5/sara-reference-side.png",
+      "status": "candidate-review-required",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1611296,
+      "sha256": "9b4112ac62549ddf6b2a23a969c7997bf5bd1d81737a6f111c359a15f58acfd9",
+      "thumbnail": "thumbnails/sara-reference-side.jpg",
+      "thumbnailBytes": 10559,
+      "thumbnailSha256": "8e000d595fc960b4579d82c0f7c523b1cab0fd66b2f308bae03e380939e9706f",
+      "source": "Previous AI-generated v2 candidate, horizontally mirrored",
+      "changes": "Horizontal reflection; RGB re-encoding; metadata removed.",
+      "reviewNotes": "Now faces image-right. Mirroring reverses natural facial asymmetry; this is not a genuine opposite-side view. Compare against the approved front image and reject if anatomical identity continuity is required. Do not automatically promote.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ]
+    },
+    {
+      "id": "shot-01",
+      "candidateFile": "candidates/shot-01-cafe-cups.jpg",
+      "expectedFile": "assets/phase-1-5/shot-01-cafe-cups.jpg",
+      "status": "candidate-review-required",
+      "width": 900,
+      "height": 1200,
+      "bytes": 201283,
+      "sha256": "711b68706b5ef7e6d89ef95db9f8584e9a6e6679d546ac7889c9cba9dddc718d",
+      "thumbnail": "thumbnails/shot-01.jpg",
+      "thumbnailBytes": 11962,
+      "thumbnailSha256": "20b1c2d1ced72fafc4c533700c389f3638d588271eb82f06beefe62a0af9009b",
+      "source": "Original AI-generated fictional scene, a_photograph_of_a_cozy_café_style_table_scene_view.png",
+      "changes": "Resized/cropped to requested 900x1200; JPEG encoded; private metadata omitted.",
+      "reviewNotes": "Two unfinished iced lattes in clear glasses, cinnamon pastry, worn wood, napkin, tote, cream wall and mismatched chairs. Review against story receipt and future selfie/frontage continuity. Do not claim it is a real photograph or approve it automatically.",
+      "acceptanceIds": [
+        "AC-065",
+        "AC-101",
+        "AC-102"
+      ]
+    }
+  ],
+  "stillMissing": [
+    {
+      "id": "shot-02",
+      "expectedFile": "assets/phase-1-5/shot-02-messy-desk.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-05",
+      "expectedFile": "assets/phase-1-5/shot-05-taxi-dusk.jpg",
+      "width": 1200,
+      "height": 900,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-06",
+      "expectedFile": "assets/phase-1-5/shot-06-groceries.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-10",
+      "expectedFile": "assets/phase-1-5/shot-10-maya-avatar.jpg",
+      "width": 768,
+      "height": 768,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-11",
+      "expectedFile": "assets/phase-1-5/shot-11-sara-avatar.jpg",
+      "width": 768,
+      "height": 768,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-12",
+      "expectedFile": "assets/phase-1-5/shot-12-maya-sara-selfie.jpg",
+      "width": 1200,
+      "height": 900,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-13",
+      "expectedFile": "assets/phase-1-5/shot-13-cafe-frontage.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-14",
+      "expectedFile": "assets/phase-1-5/shot-14-neighborhood-cat.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-15",
+      "expectedFile": "assets/phase-1-5/shot-15-grocery-notebook.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-16",
+      "expectedFile": "assets/phase-1-5/shot-16-family-table.jpg",
+      "width": 1200,
+      "height": 900,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-17",
+      "expectedFile": "assets/phase-1-5/shot-17-campus-hallway.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    },
+    {
+      "id": "shot-20",
+      "expectedFile": "assets/phase-1-5/shot-20-book-stack.jpg",
+      "width": 900,
+      "height": 1200,
+      "status": "still_missing"
+    }
+  ]
+}

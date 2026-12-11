@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-10T20:11:07.351Z",
   "pendingManifest": "pending-manifest.json",
-  "policy": "Only status=ready items contain file paths. References remain clearly historical/licensed; character identity, voices and exact fictional scene requests are blocked separately. Never use a pending expectedFile as an image/audio/video src.",
+  "policy": "Only status=ready items contain file paths. Licensed historical references and generated fictional scenes retain explicit provenance. Missing identity, voice and exact scene requests are blocked separately. Never use a pending expectedFile as an image/audio/video src.",
   "items": [
     {
       "id": "cairo-street",
@@ -382,6 +382,35 @@
       "changes": "8-second excerpt from start; resized to 640×360, H.264 yuv420p/AAC, faststart. All source location and device metadata removed. Historical source remains accurately labeled. Poster extracted at runtime clip second1.",
       "usage": "Licensed historical saved transport reference. Not Maya footage, not requested fictional cafe/commute scene. No photographed person is assigned a fictional character.",
       "metadata": "Runtime file has no source GPS, location, capture device, real identity or creation date metadata."
+    },
+    {
+      "id": "shot-01",
+      "status": "ready",
+      "kind": "image",
+      "role": "original-fictional-scene",
+      "file": "assets/phase-1-5/shot-01-cafe-cups.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 1200,
+      "bytes": 201283,
+      "sha256": "711b68706b5ef7e6d89ef95db9f8584e9a6e6679d546ac7889c9cba9dddc718d",
+      "thumbnail": "assets/phase-1-5/shot-01-cafe-cups-thumb.jpg",
+      "thumbnailWidth": 192,
+      "thumbnailHeight": 256,
+      "thumbnailBytes": 11962,
+      "thumbnailSha256": "20b1c2d1ced72fafc4c533700c389f3638d588271eb82f06beefe62a0af9009b",
+      "title": "Coffee after class",
+      "capturedAt": "2025-04-15T17:08:00+02:00",
+      "fictionalTimestampMeaning": "Authored story chronology only; not actual camera capture metadata or generation date.",
+      "source": "User-supplied Qamar-OS-Image-Handoff-v3-Partial.zip; candidates/shot-01-cafe-cups.jpg",
+      "sourceArchiveSha256": "424362f319bfe93431dbdb6111b2aa263449e5172e10c5e64d0329004545bc26",
+      "sourceManifest": "assets/phase-1-5/image-handoff-v3-partial/candidate-manifest.json",
+      "author": "User-supplied AI-generated fictional scene; no real camera photographer claimed",
+      "license": "User-supplied generated project content; no third-party photograph or independent license grant claimed",
+      "changes": "Supplier reports resize/crop to 900x1200 and JPEG encoding with private metadata omitted. Exact delivered bytes imported without further edits. Earlier uncropped generation master was not supplied.",
+      "usage": "Original generated fictional cafe scene; player camera roll. Two iced lattes and cinnamon pastry match receipt and authored cafe visit; future selfie/frontage must preserve this venue.",
+      "review": "Codex visually reviewed under user import authorization; props, ordinary light, cream wall, worn table/chairs, no people/logos/readable private data; approved. docs/phase-1-5-image-handoff-v3-review.md",
+      "metadata": "No EXIF/GPS/comments/device IDs; JFIF only"
     }
   ]
 }

@@ -2,6 +2,10 @@
 
 These are missing production deliverables, not completed assets. No paid service or API fallback is authorized. Main remains unchanged.
 
+## Image handoff v3 partial reviewed — 11 December 2026
+
+Qamar-OS-Image-Handoff-v3-Partial.zip supplies two candidates only. The corrected cafe shot-01 is approved and imported as generated fictional media after exact byte/dimension/metadata, visual receipt continuity and three-engine decode checks. Its authored Apr15 17:08 date is story chronology, not actual camera metadata. Sara side is a pixel-exact horizontal reflection of the v2 left view; reversed facial asymmetry does not establish the required identical-identity right anatomical view, so it remains blocked. The three previously approved references are unchanged. See docs/phase-1-5-image-handoff-v3-review.md. The pending manifest now contains **23 unresolved requests: 13 images (12 photographs plus Sara side), eight Egyptian recordings and two exact-scene videos**. Missing future selfie/frontage must match approved shot-01. Earlier generation failure and v1/v2 decisions below are historical checkpoints.
+
 ## Image handoff v2 reviewed — 11 December 2026
 
 Latest reference delivery: `assets/phase-1-5/identity-references/reference-manifest.json`. Codex visually approved and imported Maya front, Maya left three-quarter side and Sara front under the user's review/import authorization. Sara side retains matching appearance but faces left; the required right-facing angle needs correction, and original side masters were not supplied. V2 scenes and alternate portraits remain separate review drafts because they fail exact scene/format requirements. See `docs/phase-1-5-image-handoff-v2-review.md` and exact-hash/three-engine evidence. This supersedes the earlier claim that no sides were supplied and that front selection was unrecorded. No extra human approval gate is imposed; runtime avatars/selfie and the other missing media remain separate unresolved requests. The public pending manifest now has 24 actual unresolved requests and a separate deliveredReferences summary for the three fulfilled references; production source files remain outside public runtime.
@@ -63,7 +67,7 @@ Exact specific image prompt:
 
 ## sara-reference-side — sara-reference-side.png
 
-- Status: CORRECTION REQUIRED. Supplied v2 side is technically valid and visually matches Sara but faces image-left like Maya; the brief requires three-quarter right. No mirroring or relabeling substituted. Original side source master was not supplied. Preserved as review material under assets/phase-1-5/image-handoff-v2/.
+- Status: CORRECTION REQUIRED. V2 faces image-left. V3 is a pixel-exact horizontal reflection of v2, reversing facial asymmetry and bun/ear placement against the approved front; it is not an actual right anatomical view. Required matching right view and original side source master remain unavailable. Both candidates are review material only outside public runtime.
 - Delivery path: `assets/phase-1-5/sara-reference-side.png`. 1024×1024px. 
 - Identity/scene: char-sara-v1. Required approved references: sara-reference-front.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -75,7 +79,7 @@ Exact specific image prompt:
 
 ## shot-01 — shot-01-cafe-cups.jpg
 
-- Status: BLOCKED. Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.
+- Status: APPROVED and imported from v3. Exact supplied 900×1200 JPEG plus 192×256 thumbnail, clean metadata, hashes and three-engine decodes verified. Two unfinished iced lattes, cinnamon pastry, worn brown table, beige napkin/tote, cream wall and mismatched chairs match the brief and receipt. Generated fictional imagery; no actual photo capture claimed. Original uncropped generation master was not supplied; delivered source preserved byte for byte. Runtime ready ID shot-01, photo-cafe-cups.
 - Delivery path: `assets/phase-1-5/shot-01-cafe-cups.jpg`. 900×1200px. 
 - Identity/scene: scene-cafe-apr15.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
