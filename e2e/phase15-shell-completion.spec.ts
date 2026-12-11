@@ -106,6 +106,9 @@ test('AC-039 grouped individual dismissal and clear preserve unread message badg
 });
 
 test('AC-097 all supported simulated setting values and observable controls persist', async ({ page }) => {
+  // This compound scenario includes 69 real slider key presses, multiple panels
+  // and two reloads; retain every action/assertion within the all-app 60s budget.
+  test.setTimeout(60_000);
   await enter(page); await open(page, 'Settings');
   for (const name of ['Wi-Fi', 'Bluetooth', 'Airplane mode', 'Do Not Disturb', 'Rotation lock']) {
     const control = page.getByRole('switch', { name, exact: true });

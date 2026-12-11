@@ -2,6 +2,14 @@
 
 Updated: 11 December 2026 (Africa/Cairo).
 
+## Active resumed completion checkpoint
+
+- Recovered exact HEAD/origin `c9a2e0a8d9291c645c09862ddd211afee0595804` on `phase-1-5-completion`. Six tracked modifications and all historical untracked evidence preserved; no application/media bytes changed.
+- Both hosted runs `48768362785` and `48770394310` failed; no hosted success claimed. Recovered repair recognizes Linux WebKit native ordinary GET independently of worker precache; retained three-engine confirmation is `completion/ci-failure-48770394310/local-native-get/report.json`.
+- Original local comprehensive process hit its external 20-minute cap after case191; Chromium74 and Firefox65 passed, WebKit had AC097 aggregate timeout and AC041 wrong native-control coordinate. Original log/traces preserved. Recovered fixes keep every assertion: AC097 gets60s for69 slider presses/two reloads; AC041 uses actual app Play recording button rather than WebKit Rewind coordinate.
+- Performance report/process already completed PASS: six cold/warm starts,15 apps,zero errors. Verify binding and report results without rerunning measurements.
+- Next: commit/push recovered harness corrections to completion branch for full hosted verification, restore frozen preview4174, confirm repaired cases and finish missing WebKit coverage. Final acceptance/report only after successful comprehensive hosted suite and byte identity checks. No main/deployment/Phase2.
+
 ## Current state
 
 - Workspace: `C:\Users\eslam\Desktop\Game`.
@@ -40,4 +48,8 @@ Updated: 11 December 2026 (Africa/Cairo).
 
 ## Exact next action
 
-Checkpoint/push the verified harness correction for a fresh read-only Linux run; follow the existing 204-case local suite without rebuild. The three-engine repaired-harness report can be reused for final first-install coverage because exact CI/local artifact equality is proven. Run final offline (including actual prior preview update from `C:\Users\eslam\.codex\worktrees\phase15-preview\Game\dist`), startup/interaction metrics and end-of-run artifact identity. Preview remains active on 4174 (Vite PID 17152). Reconcile acceptance only after actual required results.
+Current verification checkpoint is `c9a2e0a8d9291c645c09862ddd211afee0595804`, pushed; new Linux run https://github.com/eslamealsaed79-tech/lost-phone-os/actions/runs/48770394310 is active. `completion/evidence-binding.json` proves unchanged application source inventory and all 103 output files from original source checkpoint `3c3b4c3`; current `build.json` metadata records c9a2e0a without rebuilding. The repaired three-engine first-install report is copied to `completion/first-install/report.json` with original provenance retained. Follow the existing 204-case local suite without rebuild (Chromium74/74 and Firefox65/65 passed; WebKit underway). Then run final offline with prior preview `C:\Users\eslam\.codex\worktrees\phase15-preview\Game\dist`, startup/interaction metrics and end-of-run artifact identity. Preview remains active on4174 (Vite PID17152). Reconcile acceptance only after actual required results.
+
+### Latest verification findings
+
+Linux run48770394310 failed first-install again; agent `v3_assets` is preserving the report and diagnosing exact native events. It is NOT a CI success. The current local full run has one WebKit failure so far: AC097 combined settings scenario reaches the aggregate30-second limit at wallpaper-style assertion after reload; saved settings equality/theme/notification-preview assertions already passed and screenshot shows chosen wallpaper. Agent `acceptance_audit` is confirming trace timing before any harness repair. All current assertions remain intact. Finish the current full run, retain its report, then repair/reverify affected checks and obtain comprehensive passing evidence. Do not promote the acceptance matrix yet.

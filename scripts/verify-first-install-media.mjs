@@ -22,7 +22,7 @@ const report = { at: new Date().toISOString(), environment: process.platform, pr
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 const server = createServer(async (request, response) => {
   const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
-  const entry = { path: pathname, range: request.headers.range, started: Date.now() };
+  const entry = { path: pathname, range: request.headers.range, destination: request.headers['sec-fetch-dest'], referer: request.headers.referer, started: Date.now() };
   requests.push(entry);
   try {
     assert.ok(pathname.startsWith('/lost-phone-os/'));
@@ -30,7 +30,12 @@ const server = createServer(async (request, response) => {
     const file = resolve(root, relative);
     assert.ok(file.startsWith(root + sep));
     const bytes = await readFile(file);
-    if (pathname.endsWith('/index.html') || (pathname.endsWith('/audio/memo-1.wav') && !request.headers.range)) await installGate;
+    // Cache.add() requests originate from sw.js. Native media is allowed to use
+    // either a Range GET or an ordinary GET (Linux WebKit uses the latter).
+    // Missing Range/destination headers cannot identify a precache request.
+    const fromWorker = entry.referer && new URL(entry.referer).pathname === '/lost-phone-os/sw.js';
+    entry.nativeMedia = file.endsWith('.wav') && !fromWorker;
+    if (pathname.endsWith('/index.html') || (pathname.endsWith('/audio/memo-1.wav') && fromWorker)) await installGate;
     let body = bytes;
     const headers = { 'Content-Type': mime[extname(file)] ?? 'application/octet-stream', 'Cache-Control': 'no-store', 'Accept-Ranges': 'bytes' };
     let status = 200;
@@ -47,7 +52,7 @@ const server = createServer(async (request, response) => {
     headers['Content-Length'] = String(body.length);
     entry.status = status;
     response.writeHead(status, headers);
-    if (request.headers.range && file.endsWith('.wav')) {
+    if (entry.nativeMedia) {
       for (let offset = 0; offset < body.length && !response.destroyed; offset += 8192) {
         // A fixed delay alone does not ensure overlap: Chromium on Linux can
         // finish buffering the short WAV before playback begins. Keep the last
@@ -117,7 +122,7 @@ try {
       assert.equal(await audio.evaluate(element => element.error && { code: element.error.code, message: element.error.message }), null);
       outcome.events = await page.evaluate(() => window.__mediaEvidence);
       assert.ok(outcome.claimedAt >= outcome.releasedAt, 'Worker takeover is observed after installation is released');
-      outcome.duringClaim = requests.filter(request => request.path.endsWith('.wav') && request.range && request.started < outcome.claimedAt && (!request.finished || request.finished > outcome.claimedAt));
+      outcome.duringClaim = requests.filter(request => request.nativeMedia && request.started < outcome.claimedAt && (!request.finished || request.finished > outcome.claimedAt));
       assert.ok(outcome.duringClaim.length, 'A streaming native request overlaps worker takeover');
       await page.getByRole('button', { name: 'Pause current media', exact: true }).click();
       await page.keyboard.press('Escape');

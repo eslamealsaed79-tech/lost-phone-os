@@ -1,0 +1,11 @@
+# AC-041 native-control coordinate investigation
+
+11 December 2026 (Africa/Cairo). The interrupted final production browser attempt retained a WebKit AC-041 failure at the first `paused === false` assertion. Its trace and failure screenshot remain unchanged under `artifacts/phase-1-5/completion/verified-browser-traces/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-webkit/`.
+
+The trace's installed-cache attachment records **100/100 ready**. Its actual-player attachment records source `assets/audio/memo-1.wav`, duration **9.625**, `readyState: 4`, `currentTime: 0.01`, `paused: true`, `ended: false`, `networkState: 2`, **`error: null`**, with the production service-worker controller. This was not a native decode error. The source came through the worker; the trace contains no direct WAV network record. Extracted JSON and call timing are preserved in `completion/ac041-investigation/failed-trace-summary.json` beside its read-only extraction script.
+
+The test clicked at `audio.left + 20` (`x: 36`, `y: 540.9375`) assuming every engine's first native control was Play. The retained WebKit screenshot shows **Rewind 15 seconds** in that location, with Play farther right. It therefore clicked Rewind on an initially paused player. The native element correctly remained paused.
+
+The test now starts playback through the existing accessible **Play recording** app button, which operates that same native audio element. Every original installed-cache, native readiness/error, actual time advancement, Control Center track, pause, stable paused position, resumed advancement and single-player assertion remains intact. No application, media, build, timeout or assertion change was needed.
+
+The targeted unchanged-artifact confirmation passed **3/3**, Chromium 8.0s, Firefox 10.8s and WebKit 13.4s, no retries/skips, in 40.0s. Evidence: `artifacts/phase-1-5/recovery/completion-ac041-control-corrected.json` and its process/log files. The optimized artifact remains `6a63041b4c0485687030277f04b5af5bf7c1a791148a75f2d047e403e5d5e68c`. The comprehensive final suite owns whole-suite acceptance; this targeted result does not relabel the interrupted run as passing or close physical-device/media-delivery gates.

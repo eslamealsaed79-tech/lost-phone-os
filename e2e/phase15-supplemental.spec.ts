@@ -152,9 +152,9 @@ test('AC-041 Control Center pauses and resumes the actual Voice Memos player', a
   const audio = page.locator('.app-voice-memos audio');
   try {
   await expect.poll(() => audio.evaluate(element => Number.isFinite((element as HTMLAudioElement).duration) && (element as HTMLAudioElement).readyState >= 2 && !(element as HTMLAudioElement).error)).toBe(true);
-  // Use the native player control to establish the actual chosen source.
-  const box = (await audio.boundingBox())!;
-  await page.mouse.click(box.x + 20, box.y + box.height / 2);
+  // The app's accessible control plays this actual native element. Native audio
+  // control positions differ by engine: WebKit starts with Rewind, then Play.
+  await page.getByRole('button', { name: 'Play recording', exact: true }).click();
   await expect.poll(() => audio.evaluate(element => !(element as HTMLAudioElement).paused)).toBe(true);
   await expect.poll(() => audio.evaluate(element => (element as HTMLAudioElement).currentTime)).toBeGreaterThan(0.15);
   expect(await audio.evaluate(element => (element as HTMLAudioElement).error)).toBeNull();
