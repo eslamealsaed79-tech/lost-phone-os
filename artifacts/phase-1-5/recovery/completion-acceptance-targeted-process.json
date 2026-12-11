@@ -1,0 +1,20 @@
+{
+  "label": "completion-acceptance-targeted",
+  "startedAt": "2026-12-11T09:39:47.126Z",
+  "limitMs": 300000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phase15-completion.spec.ts",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/acceptance-traces"
+  ],
+  "workers": 1,
+  "status": "complete",
+  "pid": 29160,
+  "code": 0,
+  "signal": null,
+  "endedAt": "2026-12-11T09:40:39.014Z",
+  "elapsedMs": 51888
+}

@@ -1,0 +1,215 @@
+verify	Verify production browser suite without exceptions	﻿2026-12-11T09:27:20.5719502Z ##[group]Run npm run preview -- --host 127.0.0.1 --port 4174 --strictPort > /tmp/qamar-preview.log 2>&1 &
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5720086Z ^[[36;1mnpm run preview -- --host 127.0.0.1 --port 4174 --strictPort > /tmp/qamar-preview.log 2>&1 &^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5720462Z ^[[36;1mpreview_pid=$!^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5720736Z ^[[36;1mtrap 'kill "$preview_pid" 2>/dev/null || true' EXIT^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5721018Z ^[[36;1mfor attempt in $(seq 1 30); do^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5721351Z ^[[36;1m  if curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null; then break; fi^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5721683Z ^[[36;1m  sleep 1^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5721891Z ^[[36;1mdone^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5722146Z ^[[36;1mcurl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5722476Z ^[[36;1mnpm run test:e2e -- --workers=1 --reporter=list^[[0m
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5751189Z shell: /usr/bin/bash -e {0}
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5751422Z env:
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5751673Z   PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:20.5752000Z ##[endgroup]
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:21.6859607Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:21.6860268Z > lost-phone-os@0.1.0 test:e2e
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:21.6860698Z > playwright test --workers=1 --reporter=list
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:21.6860899Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:22.4114792Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:22.4115486Z Running 129 tests using 1 worker
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:22.4115837Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:24.5001720Z   ✓    1 [chromium] › e2e/phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps (1.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:29.2997080Z   ✓    2 [chromium] › e2e/phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast (4.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:30.4448413Z   ✓    3 [chromium] › e2e/phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls (1.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:32.6122201Z   ✓    4 [chromium] › e2e/phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload (2.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:33.8397221Z   ✓    5 [chromium] › e2e/phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:36.2221852Z   ✓    6 [chromium] › e2e/phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:48.6439417Z   ✓    7 [chromium] › e2e/phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position (12.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:49.8594175Z   ✓    8 [chromium] › e2e/phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:51.4730675Z   ✓    9 [chromium] › e2e/phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent (1.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:53.9436833Z   ✓   10 [chromium] › e2e/phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route (2.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:55.5183550Z   ✓   11 [chromium] › e2e/phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation (1.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:27:57.7372746Z   ✓   12 [chromium] › e2e/phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:00.7461232Z   ✓   13 [chromium] › e2e/phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages (3.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:04.6507601Z   ✓   14 [chromium] › e2e/phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls (3.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:06.4071159Z   ✓   15 [chromium] › e2e/phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route (1.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:22.6118995Z   ✓   16 [chromium] › e2e/phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer (16.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:25.1231450Z   ✓   17 [chromium] › e2e/phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once (2.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:29.0304910Z   ✓   18 [chromium] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (3.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:29.9598379Z   ✓   19 [chromium] › e2e/phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary (899ms)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:32.1363949Z   ✓   20 [chromium] › e2e/phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:34.1098540Z   ✓   21 [chromium] › e2e/phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation (2.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:36.2545833Z   ✓   22 [chromium] › e2e/phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state (2.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:37.8598082Z   ✓   23 [chromium] › e2e/phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload (1.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:39.7096777Z   ✓   24 [chromium] › e2e/phone-smoke.spec.ts:94:1 › notification deep links to a conversation and dismissal survives reload (1.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:46.4138968Z   ✓   25 [chromium] › e2e/phone-smoke.spec.ts:108:1 › Do Not Disturb suppresses banners while retaining fictional message notifications (6.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:55.1083771Z   ✓   26 [chromium] › e2e/phone-smoke.spec.ts:122:1 › fictional call controls preserve contact and speaker state (8.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:57.4484175Z   ✓   27 [chromium] › e2e/phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (2.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:28:59.5714337Z   ✓   28 [chromium] › e2e/phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division (2.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:01.1048577Z   ✓   29 [chromium] › e2e/phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload (1.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:02.8249141Z   ✓   30 [chromium] › e2e/phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device (1.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:05.2231006Z   ✓   31 [chromium] › e2e/phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:07.2646558Z   ✓   32 [chromium] › e2e/phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist (2.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:09.0828033Z   ✓   33 [chromium] › e2e/phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload (1.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:11.3933728Z   ✓   34 [chromium] › e2e/phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it (2.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:13.8063009Z   ✓   35 [chromium] › e2e/phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:15.7149760Z   ✓   36 [chromium] › e2e/phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist (1.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:17.5421265Z   ✓   37 [chromium] › e2e/phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title (1.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:19.4701508Z   ✓   38 [chromium] › e2e/phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it (1.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:22.3161749Z   ✓   39 [chromium] › e2e/phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone (2.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:24.7160753Z   ✓   40 [chromium] › e2e/phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:25.8620402Z   ✓   41 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 320x568 keeps the device and main controls inside the viewport (1.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:27.0668165Z   ✓   42 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 360x800 keeps the device and main controls inside the viewport (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:28.2575273Z   ✓   43 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 375x667 keeps the device and main controls inside the viewport (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:29.5058453Z   ✓   44 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 390x844 keeps the device and main controls inside the viewport (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:30.7855213Z   ✓   45 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 393x852 keeps the device and main controls inside the viewport (1.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:31.9728521Z   ✓   46 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 430x932 keeps the device and main controls inside the viewport (1.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:33.9085775Z   ✓   47 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 768x1024 keeps the device and main controls inside the viewport (1.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:35.2856861Z   ✓   48 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 1366x768 keeps the device and main controls inside the viewport (1.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:36.8235655Z   ✓   49 [chromium] › e2e/responsive.spec.ts:6:3 › viewport 1920x1080 keeps the device and main controls inside the viewport (1.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:40.5190686Z   ✓   50 [firefox] › e2e/phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps (2.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:45.4394153Z   ✓   51 [firefox] › e2e/phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast (4.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:46.9244982Z   ✓   52 [firefox] › e2e/phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls (1.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:49.7374801Z   ✓   53 [firefox] › e2e/phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload (2.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:51.2178377Z   ✓   54 [firefox] › e2e/phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet (1.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:29:54.3828622Z   ✓   55 [firefox] › e2e/phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message (3.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:08.0038769Z   ✓   56 [firefox] › e2e/phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position (13.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:09.5112480Z   ✓   57 [firefox] › e2e/phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send (1.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:11.5297307Z   ✓   58 [firefox] › e2e/phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent (2.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:14.6356464Z   ✓   59 [firefox] › e2e/phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route (3.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:16.3493302Z   ✓   60 [firefox] › e2e/phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation (1.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:19.0589115Z   ✓   61 [firefox] › e2e/phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players (2.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:22.1185782Z   ✓   62 [firefox] › e2e/phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages (3.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:25.0682142Z   ✓   63 [firefox] › e2e/phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls (2.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:27.0514524Z   ✓   64 [firefox] › e2e/phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route (2.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:44.9663821Z   ✓   65 [firefox] › e2e/phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer (17.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:47.4271442Z   ✓   66 [firefox] › e2e/phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:50.3000322Z   ✘   67 [firefox] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:54.5229564Z   ✘   68 [firefox] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (retry #1) (3.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:56.6710776Z   ✓   69 [firefox] › e2e/phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary (1.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:30:59.3334575Z   ✓   70 [firefox] › e2e/phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload (2.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:01.8368345Z   ✓   71 [firefox] › e2e/phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation (2.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:04.5748803Z   ✓   72 [firefox] › e2e/phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state (2.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:05.9273866Z   ✓   73 [firefox] › e2e/phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload (1.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:08.0898049Z   ✓   74 [firefox] › e2e/phone-smoke.spec.ts:94:1 › notification deep links to a conversation and dismissal survives reload (2.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:14.6553145Z   ✓   75 [firefox] › e2e/phone-smoke.spec.ts:108:1 › Do Not Disturb suppresses banners while retaining fictional message notifications (6.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:22.7185938Z   ✓   76 [firefox] › e2e/phone-smoke.spec.ts:122:1 › fictional call controls preserve contact and speaker state (8.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:25.4265953Z   ✓   77 [firefox] › e2e/phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (2.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:28.8030010Z   ✓   78 [firefox] › e2e/phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division (3.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:30.7083417Z   ✓   79 [firefox] › e2e/phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload (1.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:32.6736790Z   ✓   80 [firefox] › e2e/phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device (2.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:34.9167283Z   ✓   81 [firefox] › e2e/phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:37.6872340Z   ✓   82 [firefox] › e2e/phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist (2.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:39.8785044Z   ✓   83 [firefox] › e2e/phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:43.0420331Z   ✓   84 [firefox] › e2e/phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it (3.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:45.5096699Z   ✓   85 [firefox] › e2e/phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs (2.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:47.9175560Z   ✓   86 [firefox] › e2e/phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist (2.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:50.1551409Z   ✓   87 [firefox] › e2e/phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:53.3073054Z   ✓   88 [firefox] › e2e/phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it (3.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:55.9889260Z   ✓   89 [firefox] › e2e/phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone (2.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:31:58.2331452Z   ✓   90 [firefox] › e2e/phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location (2.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:10.1902583Z   ✓   91 [webkit] › e2e/phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps (11.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:19.3549277Z   ✓   92 [webkit] › e2e/phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast (9.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:23.3625389Z   ✓   93 [webkit] › e2e/phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls (4.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:32.0124373Z   ✓   94 [webkit] › e2e/phase15-messages.spec.ts:21:1 › text, reply and attachment drafts remain independent across threads and reload (8.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:35.5598248Z   ✓   95 [webkit] › e2e/phase15-messages.spec.ts:42:1 › Arabic normalization finds the matching older message and jumps to its snippet (3.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:32:46.0851003Z   ✓   96 [webkit] › e2e/phase15-messages.spec.ts:55:1 › reply, reaction, forwarding and local deletion persist with the correct message (10.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:03.4955625Z   ✓   97 [webkit] › e2e/phase15-messages.spec.ts:81:1 › virtual airplane queue reconnects once and incoming messages preserve older reading position (17.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:06.9659410Z   ✓   98 [webkit] › e2e/phase15-messages.spec.ts:110:1 › composition Enter, Home and Escape preserve the Arabic draft and do not send (3.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:13.4885828Z   ✓   99 [webkit] › e2e/phase15-messages.spec.ts:127:1 › group participants, gated attachment picker and local document route are consistent (6.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:18.8287624Z   ✓  100 [webkit] › e2e/phase15-shell.spec.ts:12:1 › home hierarchy, independent lock keypad, wrong PIN and preserved route (5.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:23.6078078Z   ✓  101 [webkit] › e2e/phase15-shell.spec.ts:32:1 › localized settings, Arabic direction, separate Help reset and accessible cancellation (4.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:29.8233384Z   ✓  102 [webkit] › e2e/phase15-shell.spec.ts:46:1 › switcher previews preserve selected chat and photo without extra media players (6.2s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:37.6963736Z   ✓  103 [webkit] › e2e/phase15-social.spec.ts:10:1 › Midan displays independent real story media and keeps its DMs separate from Messages (7.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:46.1568929Z   ✓  104 [webkit] › e2e/phase15-supplemental.spec.ts:25:1 › AC-027 selected wallpaper and theme persist with legible Home controls (8.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:33:51.6239143Z   ✓  105 [webkit] › e2e/phase15-supplemental.spec.ts:53:1 › desktop pointer scrolling › AC-034 ordinary edge scrolling preserves the current app and detail route (5.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:12.3866542Z   ✓  106 [webkit] › e2e/phase15-supplemental.spec.ts:78:1 › AC-036 dismiss clears app route and reset clears stale cards and pending timer (20.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:18.1978267Z   ✓  107 [webkit] › e2e/phase15-supplemental.spec.ts:111:1 › AC-037 locked notification defers its exact deep link until unlock and emits once (5.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:23.5728355Z   ✓  108 [webkit] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player (5.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:25.0230309Z   ✓  109 [webkit] › e2e/phone-smoke.spec.ts:26:1 › entry notice explains the fictional boundary (1.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:31.6962577Z   ✓  110 [webkit] › e2e/phone-smoke.spec.ts:32:1 › sends Arabic and English messages and preserves the thread across Home and reload (6.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:37.3056780Z   ✓  111 [webkit] › e2e/phone-smoke.spec.ts:50:1 › switches suspended apps and restores the selected conversation (5.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:43.0460163Z   ✓  112 [webkit] › e2e/phone-smoke.spec.ts:61:1 › rejects an incorrect fictional passcode and unlocks without losing app state (5.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:45.9918868Z   ✓  113 [webkit] › e2e/phone-smoke.spec.ts:79:1 › Control Center settings have observable effects and persist after reload (2.9s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:50.3628005Z   ✓  114 [webkit] › e2e/phone-smoke.spec.ts:94:1 › notification deep links to a conversation and dismissal survives reload (4.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:34:59.6767022Z   ✓  115 [webkit] › e2e/phone-smoke.spec.ts:108:1 › Do Not Disturb suppresses banners while retaining fictional message notifications (9.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:11.0842503Z   ✓  116 [webkit] › e2e/phone-smoke.spec.ts:122:1 › fictional call controls preserve contact and speaker state (11.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:15.7643861Z   ✓  117 [webkit] › e2e/phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (4.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:19.8859176Z   ✓  118 [webkit] › e2e/phone-smoke.spec.ts:180:1 › calculator handles subtraction, repeated multiplication, decimals and invalid division (4.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:23.4914014Z   ✓  119 [webkit] › e2e/phone-smoke.spec.ts:197:1 › edits a note and preserves its text after reload (3.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:26.9900517Z   ✓  120 [webkit] › e2e/phone-smoke.spec.ts:206:1 › reset requires confirmation and restores the initial device (3.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:32.4017530Z   ✓  121 [webkit] › e2e/phone-smoke.spec.ts:218:1 › language changes preserve natural Arabic and mixed content directions (5.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:38.9397862Z   ✓  122 [webkit] › e2e/phone-smoke.spec.ts:232:1 › photo viewer zoom, metadata, favorites, deletion and restore persist (6.5s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:42.5942151Z   ✓  123 [webkit] › e2e/phone-smoke.spec.ts:258:1 › locked files reject a wrong passcode and recheck session access after reload (3.6s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:47.9940596Z   ✓  124 [webkit] › e2e/phone-smoke.spec.ts:276:1 › mail compose sends locally, stores the thread, archives and restores it (5.4s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:52.3318065Z   ✓  125 [webkit] › e2e/phone-smoke.spec.ts:302:1 › fictional browser supports back, forward, bookmarks and independent tabs (4.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:35:58.0491119Z   ✓  126 [webkit] › e2e/phone-smoke.spec.ts:330:1 › social likes, comments and saved posts persist (5.7s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:02.1793389Z   ✓  127 [webkit] › e2e/phone-smoke.spec.ts:351:1 › voice memos decode local audio, play, pause, seek and retain a renamed title (4.1s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:08.5090098Z   ✓  128 [webkit] › e2e/phone-smoke.spec.ts:371:1 › calendar creates an event using virtual time, edits it and deletes it (6.3s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:12.5608966Z   ✓  129 [webkit] › e2e/phone-smoke.spec.ts:390:1 › clock stopwatch pauses and timer completes inside the fictional phone (4.0s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.3980453Z   ✓  130 [webkit] › e2e/phone-smoke.spec.ts:406:1 › maps zoom and saved place details persist without requesting location (9.8s)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6380315Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6384137Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6394347Z   1) [firefox] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6395503Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6395731Z     Error: expect(received).toBeNull()
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6396175Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6396312Z     Received: {}
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6396481Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6396991Z       158 |   await expect.poll(() => audio.evaluate(element => !(element as HTMLAudioElement).paused)).toBe(true);
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6398044Z       159 |   await expect.poll(() => audio.evaluate(element => (element as HTMLAudioElement).currentTime)).toBeGreaterThan(0.15);
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6399042Z     > 160 |   expect(await audio.evaluate(element => (element as HTMLAudioElement).error)).toBeNull();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6399758Z           |                                                                                ^
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6400402Z       161 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6401223Z       162 |   await expect(page.locator('.cc-track')).toContainText('English synthetic sample');
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6402071Z       163 |   await page.getByRole('button', { name: 'Pause current media', exact: true }).click();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6402989Z         at /home/runner/work/lost-phone-os/lost-phone-os/e2e/phase15-supplemental.spec.ts:160:80
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6403476Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6404072Z     attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6405374Z     test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/test-failed-1.png
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6407420Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6407820Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6408214Z     Error Context: test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/error-context.md
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6408778Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6409318Z     attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6410257Z     test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/trace.zip
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6410963Z     Usage:
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6411084Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6411489Z         npx playwright show-trace test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/trace.zip
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6411899Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6412211Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6412453Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6412745Z     Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6412982Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6413105Z     Error: expect(received).toBeNull()
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6413280Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6413365Z     Received: {}
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6413484Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6413790Z       158 |   await expect.poll(() => audio.evaluate(element => !(element as HTMLAudioElement).paused)).toBe(true);
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6414421Z       159 |   await expect.poll(() => audio.evaluate(element => (element as HTMLAudioElement).currentTime)).toBeGreaterThan(0.15);
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6415038Z     > 160 |   expect(await audio.evaluate(element => (element as HTMLAudioElement).error)).toBeNull();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6415476Z           |                                                                                ^
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6415920Z       161 |   await page.getByRole('button', { name: 'Control Center', exact: true }).click();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6416955Z       162 |   await expect(page.locator('.cc-track')).toContainText('English synthetic sample');
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6417682Z       163 |   await page.getByRole('button', { name: 'Pause current media', exact: true }).click();
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6418326Z         at /home/runner/work/lost-phone-os/lost-phone-os/e2e/phase15-supplemental.spec.ts:160:80
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6418647Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6419000Z     attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6419819Z     test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox-retry1/test-failed-1.png
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6420497Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6420725Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6421117Z     Error Context: test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox-retry1/error-context.md
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6421646Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6421967Z     attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6422548Z     test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox-retry1/trace.zip
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6422963Z     Usage:
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6423070Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6423480Z         npx playwright show-trace test-results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox-retry1/trace.zip
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6423896Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6424188Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6424417Z 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6424503Z   1 failed
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6425029Z     [firefox] › e2e/phase15-supplemental.spec.ts:136:1 › AC-041 Control Center pauses and resumes the actual Voice Memos player 
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6425484Z   128 passed (9.0m)
+verify	Verify production browser suite without exceptions	2026-12-11T09:36:22.6613547Z ##[error]Process completed with exit code 1.

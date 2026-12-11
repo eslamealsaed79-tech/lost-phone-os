@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
-const directory='artifacts/phase-1-5';await mkdir(directory,{recursive:true});
+const directory=process.env.ARTIFACT_DIRECTORY ?? 'artifacts/phase-1-5';await mkdir(directory,{recursive:true});
 const files=[];
 async function collect(path,prefix=''){
   for(const e of(await readdir(path,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){

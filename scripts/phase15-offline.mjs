@@ -4,7 +4,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname } from 'node:path';
 import assert from 'node:assert/strict';
 
-const directory = 'artifacts/phase-1-5/tests/offline'; await mkdir(directory, { recursive: true });
+const directory = process.env.OFFLINE_REPORT_DIRECTORY ?? 'artifacts/phase-1-5/tests/offline'; await mkdir(directory, { recursive: true });
 let root = resolve('dist'), interrupt = false;
 const types = { '.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json','.wav':'audio/wav','.mp4':'video/mp4','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.pdf':'application/pdf' };
 const server = createServer(async (request,response) => {

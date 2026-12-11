@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-11T09:37:49.765Z",
+  "tool": "built-in image_gen",
+  "id": "shot-02",
+  "prompt": "Use case: photorealistic-natural. Asset type: shot-02 camera roll still for fictional Qamar OS, portrait 900x1200. Create one original photograph for the camera roll of a fictional adult Egyptian student in April 2025. Natural ordinary phone snapshot, slight imperfect framing, variable everyday light, natural skin/material texture, no commercial stock-ad lighting, no glamour/beauty retouching, no watermarks, logos, real private data, readable license plates or identifiable strangers. Never imitate an actual person. Do not generate a collage. Do not invent legible text; text surfaces must be blank for later original typesetting. An untidy student desk in a small Cairo apartment at night: edge of unbranded laptop, open blank graph-paper notebook, two pens, tangled white charging cable, scratched wooden desk, cheap desk lamp and half full water glass. Vertical tilted overhead crop, cool fluorescent room light mixed with small warm desk lamp, natural grain, no hands, no readable writing. April 15 presentation work, ordinary clutter rather than arranged flat-lay.",
+  "outcome": "BLOCKED",
+  "error": "image generation failed: http 403 Forbidden: Some(\"{\\\"error\\\":{\\\"message\\\":\\\"Image generation is not enabled for this group\\\",\\\"type\\\":\\\"permission_error\\\"}}\")",
+  "producedFiles": [],
+  "fallbackUsed": false
+}

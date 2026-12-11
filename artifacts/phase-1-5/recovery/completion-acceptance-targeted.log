@@ -1,0 +1,17 @@
+
+Running 12 tests using 1 worker
+
+  ok  1 [chromium] › e2e\phase15-completion.spec.ts:14:1 › AC-022/098 production ignores dev query and keeps privileged controls outside Settings (2.8s)
+  ok  2 [chromium] › e2e\phase15-completion.spec.ts:30:1 › AC-072 note title checklist pin folder ordering and restore survive reload (3.6s)
+  ok  3 [chromium] › e2e\phase15-completion.spec.ts:59:1 › AC-063 normalized contact search and SMS routing stay inside the phone (2.2s)
+  ok  4 [chromium] › e2e\phase15-completion.spec.ts:76:1 › AC-089 local map search and keyboard pan require no external tiles or permissions (3.0s)
+  ok  5 [firefox] › e2e\phase15-completion.spec.ts:14:1 › AC-022/098 production ignores dev query and keeps privileged controls outside Settings (3.6s)
+  ok  6 [firefox] › e2e\phase15-completion.spec.ts:30:1 › AC-072 note title checklist pin folder ordering and restore survive reload (4.4s)
+  ok  7 [firefox] › e2e\phase15-completion.spec.ts:59:1 › AC-063 normalized contact search and SMS routing stay inside the phone (2.8s)
+  ok  8 [firefox] › e2e\phase15-completion.spec.ts:76:1 › AC-089 local map search and keyboard pan require no external tiles or permissions (3.2s)
+  ok  9 [webkit] › e2e\phase15-completion.spec.ts:14:1 › AC-022/098 production ignores dev query and keeps privileged controls outside Settings (3.5s)
+  ok 10 [webkit] › e2e\phase15-completion.spec.ts:30:1 › AC-072 note title checklist pin folder ordering and restore survive reload (6.2s)
+  ok 11 [webkit] › e2e\phase15-completion.spec.ts:59:1 › AC-063 normalized contact search and SMS routing stay inside the phone (3.6s)
+  ok 12 [webkit] › e2e\phase15-completion.spec.ts:76:1 › AC-089 local map search and keyboard pan require no external tiles or permissions (5.0s)
+
+  12 passed (50.6s)

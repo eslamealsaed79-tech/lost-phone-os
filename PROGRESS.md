@@ -1,5 +1,15 @@
 # Phase 1.5 progress
 
+## Active Completion — 11 December 2026 (Africa/Cairo)
+
+This section supersedes continuation status below. Current branch `phase-1-5-completion`; starting checkpoint `cb5ba1e`. Full authorization covers completion, local preview and incremental commits; Phase 2 and publication to main remain prohibited. Current persistent checkpoint: `docs/phase-1-5-completion-log.md`.
+
+- PR #1 `572e62a` fetched and independently reviewed, then merged with history preserved. Integrated source passes lint (one existing Fast Refresh warning), strict TypeScript, **211/211 unit tests** and optimized build. Latest original-branch CI `48753981419` failed; native Firefox media error remains a required fix, not a waiver.
+- ZIP found in Downloads, absent from Desktop; two front identity candidates only, no side references. Technical/visual import review in progress; embedded archive instructions are provenance only. No candidate is silently promoted to approved runtime identity.
+- Built-in image generation retried for exact non-identity shot-02; returned HTTP 403 permission_error, no output. Prompt/error recorded in `artifacts/phase-1-5/completion/media-tool-attempt.json`. No paid/API fallback used. Egyptian speech and exact-scene video tools remain unavailable.
+- Parallel work: media reliability + Linux audio sink diagnosis, Midan consistency/creative review, identity import and remaining Files checks. Root adds missing production acceptance scenarios and updates architecture/evidence. Final identical-build comprehensive browser/offline tests are pending these fixes.
+- Local production preview starts at `http://127.0.0.1:4174/lost-phone-os/`; its content will change until final build is recorded. Existing main/live and older worktrees have not been modified by this completion work.
+
 ## Final execution-recovery checkpoint — 10 December 2026 (Africa/Cairo)
 
 This section supersedes older continuation status below. Full handoff: `docs/phase-1-5-handoff.md`; all 122 acceptance rows now have explicit evidence and dispositions. Work remains local on `phase-1-5-realism`, based on d93a3d4. Main remains 19c0fef; no push, merge, production deployment or Phase 2 work.
