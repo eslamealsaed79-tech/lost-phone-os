@@ -20,6 +20,7 @@ import { canView } from '../../core/access';
 import { DocumentPreview } from '../files/DocumentPreview';
 import { InternalMessageText } from './InternalMessageText';
 import { openInternalBrowserPage } from './internal-links';
+import { useMessageLongPress } from './useMessageLongPress';
 import './messages.css';
 
 const id = () => crypto.randomUUID();
@@ -75,6 +76,7 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
   const reply = content.messages.find(m => m.id === replies[selected ?? '']);
   const setReply = (m: Message | null) => setReplies(values => ({ ...values, [selected ?? '']: m?.id ?? '' }));
   const [context, setContext] = useState<string | null>(null);
+  const longPress = useMessageLongPress(selected, foreground, setContext);
   const [details, setDetails] = useState(false);
   const typing = useDevice(s => s.jobs.some(j => j.kind === 'communication:reply' && j.state === 'queued' && j.payload.conversationId === selected));
   const [attach, setAttach] = useState(false);
@@ -264,21 +266,10 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
                     dir="auto"
                     onContextMenu={(e) => {
                       e.preventDefault();
+                      longPress.cancel();
                       setContext(m.id);
                     }}
-                    onPointerDown={(e) => {
-                      const timer = window.setTimeout(
-                        () => setContext(m.id),
-                        600,
-                      );
-                      const clear = () => clearTimeout(timer);
-                      e.currentTarget.addEventListener("pointerup", clear, {
-                        once: true,
-                      });
-                      e.currentTarget.addEventListener("pointermove", clear, {
-                        once: true,
-                      });
-                    }}
+                    onPointerDown={(e) => longPress.start(e, m.id)}
                   >
                     {conversation.participantIds.length > 2 && m.senderId !== content.owner.id && <b className="group-author">{ar ? content.contacts.find(c => c.id === m.senderId)?.nameAr : content.contacts.find(c => c.id === m.senderId)?.name}</b>}
                     {m.forwardedFromId && <small>{t('Forwarded', 'معاد توجيهها')}</small>}

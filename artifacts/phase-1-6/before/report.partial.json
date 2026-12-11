@@ -1,0 +1,4896 @@
+{
+  "startedAt": "2026-12-11T14:06:59.558Z",
+  "baseURL": "http://127.0.0.1:4176/lost-phone-os/",
+  "artifactSha256": "f19f419de25129ea12cae1cb9ae6022bf0c514539893885252997b264201fa17",
+  "sourceSha256": "2532a149d64c691a846a7dcf173e4e9ea5059237123216e0e6f04bb4fc91c165",
+  "sourceCommit": "28e38e47085ffd198107861d4a642b6980f080d4",
+  "environment": "Windows; headless Chromium; mobile viewport/touch emulation and desktop viewport; real production controls; no injected application state",
+  "scope": "Root and meaningful detail interaction in all 15 apps, plus system surfaces, across two languages, two themes and two viewports. This is an audit baseline, not a claim that every capability is authentic.",
+  "unverified": [
+    "Actual Android Chrome",
+    "Actual iPhone Safari",
+    "Arabic OS IME",
+    "Screen reader",
+    "Physical finger feel",
+    "Device GPU performance",
+    "Unavailable authored media"
+  ],
+  "variants": [
+    {
+      "id": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:07:03.054Z",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "notes",
+          "status": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "FAIL"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ],
+      "status": "FAIL",
+      "finishedAt": "2026-12-11T14:08:49.055Z"
+    },
+    {
+      "id": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:08:50.453Z",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "notes",
+          "status": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "RUNNING"
+    }
+  ],
+  "actions": [
+    {
+      "variant": "mobile-en-light",
+      "app": "messages",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:08.728Z",
+      "result": {
+        "typedDraft": true,
+        "retainedAcrossHome": true,
+        "attachmentsOpenedAndCancelled": true,
+        "sent": false
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:16.253Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:16.265Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:20.379Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "notes",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:20.390Z",
+      "result": {
+        "documentOpened": true,
+        "editAndUndoRestored": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:23.908Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "files",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:23.935Z",
+      "result": {
+        "folderNavigation": true,
+        "previewText": "Files\nAin Sokhna weekend.txt\n\n4 KB · 11 Apr 2025\n\nFriday · 08:00 · leave Cairo\n09:30 · breakfast near the beach\n18:00 · sunset walk\nSaturday · 16:00 · drive home\nDownload original file"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:28.108Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "phone",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:28.119Z",
+      "result": {
+        "dialedNumber": "123",
+        "transition": "Phone call\n123\n\nCalling…\n\nCancel call"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:31.916Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "contacts",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:31.937Z",
+      "result": {
+        "favoriteRoundtrip": true,
+        "messageCrossAppRoute": {
+          "current": "messages",
+          "locked": false,
+          "recent": [
+            "messages",
+            "contacts",
+            "phone",
+            "files",
+            "notes",
+            "photos",
+            "settings"
+          ],
+          "language": "en",
+          "direction": "ltr",
+          "theme": "light",
+          "activeRoute": "{\"selected\":\"local-messages-ahmed\"}",
+          "focus": "BODY"
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:35.285Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "mail",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:35.320Z",
+      "result": {
+        "threadOpened": true,
+        "replyEditor": true,
+        "sent": false
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:39.214Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "browser",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:39.234Z",
+      "result": {
+        "fictionalSite": "cafe",
+        "tabRows": 1
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:44.313Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "social",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:44.336Z",
+      "result": {
+        "commentsOpened": true,
+        "commentDraft": true,
+        "profileOpened": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:49.031Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "maps",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:49.046Z",
+      "result": {
+        "searchAndPlaceOpened": true,
+        "route": "Campus Station\nCampus shuttle along Library Lane\nBean & Brick"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:07:54.420Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:07:54.530Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.273842,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:08:01.186Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "calendar",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:08:01.198Z",
+      "result": {
+        "eventOpened": true,
+        "editorOpened": true,
+        "saved": false
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:08:05.871Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "clock",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:08:05.895Z",
+      "result": {
+        "stopwatchLap": true,
+        "pausedTimerSurvivedReload": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:08:12.348Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "calculator",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:08:12.369Z",
+      "result": {
+        "expression": "7+5",
+        "result": "12",
+        "history": "Percent divides the preceding value by 100.\n\n7+5 = 12\nClear history"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:08:15.812Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "settings",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:08:15.868Z",
+      "status": "FAIL",
+      "message": "page.waitForFunction: Timeout 5000ms exceeded.",
+      "failureCaptureError": "page.waitForFunction: Timeout 5000ms exceeded.",
+      "finishedAt": "2026-12-11T14:08:27.460Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "control-center",
+      "startedAt": "2026-12-11T14:08:32.677Z",
+      "result": {
+        "connectivityRoundtrip": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Control Center"
+      },
+      "finishedAt": "2026-12-11T14:08:37.427Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "notifications",
+      "startedAt": "2026-12-11T14:08:37.427Z",
+      "result": {
+        "groups": 2,
+        "clearConfirmationCancelled": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Notifications"
+      },
+      "finishedAt": "2026-12-11T14:08:39.269Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "search",
+      "startedAt": "2026-12-11T14:08:39.269Z",
+      "result": {
+        "results": [
+          "Notes"
+        ]
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "BUTTON"
+      },
+      "finishedAt": "2026-12-11T14:08:40.699Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "folder",
+      "startedAt": "2026-12-11T14:08:40.699Z",
+      "result": {
+        "labels": [
+          "Calculator",
+          "Clock",
+          "Voice Memos"
+        ]
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Home page 1"
+      },
+      "finishedAt": "2026-12-11T14:08:42.892Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "switcher",
+      "startedAt": "2026-12-11T14:08:42.892Z",
+      "result": {
+        "cards": 15,
+        "reopened": "settings"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:08:44.908Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "lock-and-passcode",
+      "startedAt": "2026-12-11T14:08:44.908Z",
+      "result": {
+        "lockedThenUnlocked": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "BODY"
+      },
+      "finishedAt": "2026-12-11T14:08:47.621Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "system",
+      "description": "game-controls",
+      "startedAt": "2026-12-11T14:08:47.621Z",
+      "result": {
+        "headings": [
+          "Phone controls & Help",
+          "Gestures & keyboard",
+          "Time & local storage",
+          "Offline & updates"
+        ]
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "BODY"
+      },
+      "finishedAt": "2026-12-11T14:08:49.054Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "messages",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:08:57.839Z",
+      "result": {
+        "typedDraft": true,
+        "retainedAcrossHome": true,
+        "attachmentsOpenedAndCancelled": true,
+        "sent": false
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:07.887Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:07.907Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:11.519Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "notes",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:11.537Z",
+      "result": {
+        "documentOpened": true,
+        "editAndUndoRestored": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:15.063Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "files",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:15.084Z",
+      "result": {
+        "folderNavigation": true,
+        "previewText": "Files\nAin Sokhna weekend.txt\n\n4 KB · 11 Apr 2025\n\nFriday · 08:00 · leave Cairo\n09:30 · breakfast near the beach\n18:00 · sunset walk\nSaturday · 16:00 · drive home\nDownload original file"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:19.116Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "phone",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:19.124Z",
+      "result": {
+        "dialedNumber": "123",
+        "transition": "Phone call\n123\n\nCalling…\n\nCancel call"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:23.264Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "contacts",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:23.282Z",
+      "result": {
+        "favoriteRoundtrip": true,
+        "messageCrossAppRoute": {
+          "current": "messages",
+          "locked": false,
+          "recent": [
+            "messages",
+            "contacts",
+            "phone",
+            "files",
+            "notes",
+            "photos",
+            "settings"
+          ],
+          "language": "en",
+          "direction": "ltr",
+          "theme": "dark",
+          "activeRoute": "{\"selected\":\"local-messages-ahmed\"}",
+          "focus": "BODY"
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:26.767Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "mail",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:26.861Z",
+      "result": {
+        "threadOpened": true,
+        "replyEditor": true,
+        "sent": false
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:30.902Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "browser",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:30.913Z",
+      "result": {
+        "fictionalSite": "cafe",
+        "tabRows": 1
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:35.625Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "social",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:35.660Z",
+      "result": {
+        "commentsOpened": true,
+        "commentDraft": true,
+        "profileOpened": true
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:39.973Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "maps",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:09:39.984Z",
+      "result": {
+        "searchAndPlaceOpened": true,
+        "route": "Campus Station\nCampus shuttle along Library Lane\nBean & Brick"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:09:44.900Z"
+    }
+  ],
+  "captures": [
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-en-light-system-home.png",
+      "sha256": "4583dde2b206aceb6245e364d401ec8d287b66082c79296feb57dce80bbc5fed",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "root",
+      "path": "captures/mobile-en-light-messages-root.png",
+      "sha256": "edfe8610cc47d09eb561342f3ed6f061a81f6ba366e61c6d8e7fc92460c1e193",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "attachments",
+      "path": "captures/mobile-en-light-messages-attachments.png",
+      "sha256": "f0cdee5692715133614a8ac7daf6912405675f736699d9e8a6ce3e4b32ad74fa",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"conv-sara\"}",
+        "focus": "Attach"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 37,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-messages-detail.png",
+      "sha256": "7b7118cbe8fda156468657b38f9ad3e3096c2271cb28d9f24aa44e739307a093",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"conv-sara\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-en-light-photos-root.png",
+      "sha256": "606a272726ed2a8e31919438b4ec0e73cee0d6f0f373d5ff156cf8674984e9da",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-photos-detail.png",
+      "sha256": "a77cafa1542c5b2a43cdc0f0af539462a1f25a854557bb8043c31aba0c7e6b4f",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "notes",
+      "surface": "root",
+      "path": "captures/mobile-en-light-notes-root.png",
+      "sha256": "73fae533188bcd4f9592b2b0a616b65be6b58cb791b5c7ef79f5239827fb4795",
+      "observed": {
+        "current": "notes",
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "notes",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-notes-detail.png",
+      "sha256": "abf533c012db0691a30e427bd82e7aa053b432067aac6ca6b118cce6e0eafea3",
+      "observed": {
+        "current": "notes",
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"note-2\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Move note to folder"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "root",
+      "path": "captures/mobile-en-light-files-root.png",
+      "sha256": "17f343342cbe613b2ec9b3038ec486e6969418d51db029b6d4c44b8138b19f28",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Sort files"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "folder",
+      "path": "captures/mobile-en-light-files-folder.png",
+      "sha256": "5268e489735eb30f79dadb97efff916161c918afc47bc99b4a9c13940ca9b360",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"parent\":\"root-docs\",\"selected\":null}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Sort files"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-files-detail.png",
+      "sha256": "60631530a9759546b0f896a925d8d73e495cab6a8aa5e739a54643d51f9e45a5",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"parent\":\"root-docs\",\"selected\":\"file-itinerary\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "root",
+      "path": "captures/mobile-en-light-phone-root.png",
+      "sha256": "919cd6f26d4f9e98f0e5664f402923802eb556c540716ff7b0d0b6e268dc2976",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "keypad",
+      "path": "captures/mobile-en-light-phone-keypad.png",
+      "sha256": "784bd65d80e88c7d411feb77307abdd76ca6b3969875bf203ee05bf33d38b102",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-phone-detail.png",
+      "sha256": "652cc2ed89bb6db4287fb486dcc77bc2cc7ad9b9a65743db6f4226522b0a8b9c",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "contacts",
+      "surface": "root",
+      "path": "captures/mobile-en-light-contacts-root.png",
+      "sha256": "31861031bb6b582bd9e7dd71ff59262a539aa4d6ea804e793cc94c8ab906b075",
+      "observed": {
+        "current": "contacts",
+        "locked": false,
+        "recent": [
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "contacts",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-contacts-detail.png",
+      "sha256": "167cd3c9b12544e071f2b7f0ae690e13931162db7b8b93ecdc6ec0e736b87a72",
+      "observed": {
+        "current": "contacts",
+        "locked": false,
+        "recent": [
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"contact\":\"ahmed\"}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "root",
+      "path": "captures/mobile-en-light-mail-root.png",
+      "sha256": "5387c605c6c72b9e3f506f606e125af80381ecd42468e79de252c64786cc3602",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-mail-detail.png",
+      "sha256": "b0d9149562447474081f402756e8a3fa44e43454278a1ce4b6efaf7586583bdb",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"email-5\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "reply",
+      "path": "captures/mobile-en-light-mail-reply.png",
+      "sha256": "36bed7af491889cd291bdbbb04724a499e67b37dd70267d90271bdf8d7821310",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"email-5\"}",
+        "focus": "Email body"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "root",
+      "path": "captures/mobile-en-light-browser-root.png",
+      "sha256": "335096d18b857c7764d4a05e25e4b69027f35ae95ee8b07cf0ac4d9c9b352e78",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-browser-detail.png",
+      "sha256": "42cbae45717c6e5506d590c0a11c9203fb5c5744831be9fb0a7968d90bc7db23",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"tabs\":[{\"id\":\"tab-first\",\"history\":[\"\",\"page-coffee\"],\"position\":1}],\"section\":\"page\"}",
+        "focus": "Address or fictional search"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "tabs",
+      "path": "captures/mobile-en-light-browser-tabs.png",
+      "sha256": "2334af9c41d34da00396343c52b61567955a7af10f5664c2fa18f7c1850f3cad",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"tabs\":[{\"id\":\"tab-first\",\"history\":[\"\",\"page-coffee\"],\"position\":1}],\"section\":\"tabs\"}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "root",
+      "path": "captures/mobile-en-light-social-root.png",
+      "sha256": "cdafbafca07b9cef0bc00bf2b046fb0b05678d2b28cdc7612a64446bfa7e9e7c",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 2,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-social-detail.png",
+      "sha256": "0cdbdfb911361e15069d57131becac4895d8fb32e240a33e5e4390da8b68a8bb",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "Write a comment"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "profile",
+      "path": "captures/mobile-en-light-social-profile.png",
+      "sha256": "f0f2b7a952cff1f7f9aaba9f6849f483e9f999bf6b3cefccfc302f1c7aeaf39e",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "root",
+      "path": "captures/mobile-en-light-maps-root.png",
+      "sha256": "b71fa179840cddb93856acb118f856bc5b377ae80d64c98c4ba2a79a24ef8c0c",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-maps-detail.png",
+      "sha256": "2d03dd27b335563cb1dd791e4496aee3a1875d0261bcfd9231a790b5c0c50d25",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"place-1\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "route",
+      "path": "captures/mobile-en-light-maps-route.png",
+      "sha256": "644aa401a4336e63781e5e5ff5e2fa56662705dd444f1abd7100dedbbad8b4b7",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"place-1\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/mobile-en-light-voice-memos-root.png",
+      "sha256": "bea9e85b5eed78eef3fce3223b8815534a0503bd8da06ccc8d83d2c35b502fdc",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-voice-memos-detail.png",
+      "sha256": "ae24c98350e451f934a67be3d9cb6d824591aac1f10691cd7b0f356f8304f80b",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "Play recording"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "Recording playback"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.273842,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "calendar",
+      "surface": "root",
+      "path": "captures/mobile-en-light-calendar-root.png",
+      "sha256": "aea6c8fb84b9d4614b14f4de49dca1f6f81a0b17fa76cece09294927c80eb2ab",
+      "observed": {
+        "current": "calendar",
+        "locked": false,
+        "recent": [
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "calendar",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-calendar-detail.png",
+      "sha256": "906e583bd84e411558c8965f6c80ce2e988703fc05fecaf2effc8ccd978ea0bb",
+      "observed": {
+        "current": "calendar",
+        "locked": false,
+        "recent": [
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"event-past-cafe\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "calendar",
+      "surface": "editor",
+      "path": "captures/mobile-en-light-calendar-editor.png",
+      "sha256": "d1e9deb2e094fae413d79cfbd19674a6b947b57aadede146b8f92e4ad57e256c",
+      "observed": {
+        "current": "calendar",
+        "locked": false,
+        "recent": [
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"event-past-cafe\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Event saved place"
+          },
+          {
+            "tag": "INPUT",
+            "type": "datetime-local",
+            "label": "Event start"
+          },
+          {
+            "tag": "INPUT",
+            "type": "datetime-local",
+            "label": "Event end"
+          },
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Event category"
+          },
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Event reminder"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "clock",
+      "surface": "root",
+      "path": "captures/mobile-en-light-clock-root.png",
+      "sha256": "823b8cad770453b208c1a1e370ab20a49a41f1354152c9292d918ffa0f10315b",
+      "observed": {
+        "current": "clock",
+        "locked": false,
+        "recent": [
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "clock",
+      "surface": "stopwatch",
+      "path": "captures/mobile-en-light-clock-stopwatch.png",
+      "sha256": "901e0796c7a768bfb7c892628c82e75ccf8976c9772cf89741cfb7cbf39071ba",
+      "observed": {
+        "current": "clock",
+        "locked": false,
+        "recent": [
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "clock",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-clock-detail.png",
+      "sha256": "29c6bdccc4d54f06f18447d8d9cd1cd6e176b329409743ddff3d6044f85995cb",
+      "observed": {
+        "current": "clock",
+        "locked": false,
+        "recent": [
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "calculator",
+      "surface": "root",
+      "path": "captures/mobile-en-light-calculator-root.png",
+      "sha256": "99c5dfef2193b0d27533e7da5a16c6c902565d60e6b955ed69d81fb3cb4c2197",
+      "observed": {
+        "current": "calculator",
+        "locked": false,
+        "recent": [
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "calculator",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-calculator-detail.png",
+      "sha256": "08bb0505c7826b97b5f36e1a8da9a820bab11e27eafa0dcc5b1c02d713037bba",
+      "observed": {
+        "current": "calculator",
+        "locked": false,
+        "recent": [
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "control-center",
+      "path": "captures/mobile-en-light-system-control-center.png",
+      "sha256": "8f092ac0879fe2e266e20d7268e58d0f3aff53b8a909b7dbfa90f8ef330cb9db",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Wi-Fi"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "notifications",
+      "path": "captures/mobile-en-light-system-notifications.png",
+      "sha256": "5c5f8789303625edb7cc40ffa89efb0e8734d7b88f62dd455d161e603dfea538",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Close"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "search",
+      "path": "captures/mobile-en-light-system-search.png",
+      "sha256": "a6f9680268aba1ff47e7534993dfa9c1a036721b93aa17269af6f3a80c0bf5f5",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Search phone"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "folder",
+      "path": "captures/mobile-en-light-system-folder.png",
+      "sha256": "df3a654a10c2ee89488ae2da41a54174ed41c581580a1af2e3ecfe49cfbc93a7",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Calculator"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "switcher",
+      "path": "captures/mobile-en-light-system-switcher.png",
+      "sha256": "4bc39831b5ae368763c1bceaee875066903d230ded661fde16493b1fec4e81f1",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Close"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 2,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "lock",
+      "path": "captures/mobile-en-light-system-lock.png",
+      "sha256": "a1d20ded9c4392486e11052bc0933efc9a09161092c58cc1e3dbdabafbb05448",
+      "observed": {
+        "current": null,
+        "locked": true,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Lock device"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "passcode",
+      "path": "captures/mobile-en-light-system-passcode.png",
+      "sha256": "0995711f5f021b22bc29cc6e1e7e2463ab1bb83126df16d765cd5af94aaf08df",
+      "observed": {
+        "current": null,
+        "locked": true,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Digit 1"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "game-controls",
+      "path": "captures/mobile-en-light-system-game-controls.png",
+      "sha256": "1ed23c528cdbb7a9e48696d510f0bfdb512748b8249f19b7c1c76806af244a33",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings",
+          "calculator",
+          "clock",
+          "calendar",
+          "voice-memos",
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Close"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-en-dark-system-home.png",
+      "sha256": "4583dde2b206aceb6245e364d401ec8d287b66082c79296feb57dce80bbc5fed",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-messages-root.png",
+      "sha256": "deb18c9730872241c4a39c6360c76ad6eebaffef6d3f954600c8c1bc8b7e9878",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "attachments",
+      "path": "captures/mobile-en-dark-messages-attachments.png",
+      "sha256": "6307a07f13eb884399269de7aff22ff6492b7d07dde8bd35bdb813702ff18ee3",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"conv-sara\"}",
+        "focus": "Attach"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 37,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "messages",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-messages-detail.png",
+      "sha256": "88c19d2b40addf7b678cbf87c6f6d86c16b5df2131b371ac09bb3d4a93b3e045",
+      "observed": {
+        "current": "messages",
+        "locked": false,
+        "recent": [
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"conv-sara\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-photos-root.png",
+      "sha256": "8453e93e2dca6c4130b26294836ca3bfcf11222adb51bfd93a3112f6492625a2",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-photos-detail.png",
+      "sha256": "3db8a8be003610df937c25b1d4ce4934fdfff54623f91e55b199e32ef1a001e8",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "notes",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-notes-root.png",
+      "sha256": "e2712ebaa0925bb56b0c254882e4e17350835587b2ae50489ee50960ad5b647c",
+      "observed": {
+        "current": "notes",
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "notes",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-notes-detail.png",
+      "sha256": "808868d15c0c62490e07a1f81d865c6738eb6f57679f22581878327fa9dd72ec",
+      "observed": {
+        "current": "notes",
+        "locked": false,
+        "recent": [
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"note-2\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Move note to folder"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-files-root.png",
+      "sha256": "083121b1124fb7b725574f1a4f9508b5a250e8b11d4f9915914d84689c676cf5",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Sort files"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "folder",
+      "path": "captures/mobile-en-dark-files-folder.png",
+      "sha256": "0171f3aea9e50324620e4647e476882187b51b3b84cebd7b8e15096876b9830e",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"parent\":\"root-docs\",\"selected\":null}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "SELECT",
+            "type": null,
+            "label": "Sort files"
+          }
+        ],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "files",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-files-detail.png",
+      "sha256": "bcc8cef5e7502a1b170242f4618ba74eb335bbdc3eaed9382b34c49866aa51e5",
+      "observed": {
+        "current": "files",
+        "locked": false,
+        "recent": [
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"parent\":\"root-docs\",\"selected\":\"file-itinerary\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-phone-root.png",
+      "sha256": "4c574888e0f617599aa600e2e0622de7bf2a05a5e94de809cd6ef18e93c1e964",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "keypad",
+      "path": "captures/mobile-en-dark-phone-keypad.png",
+      "sha256": "6fc45c59de71ba399aca163d11436d695369affcecfacc443ad6bb4aaa2e640b",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "phone",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-phone-detail.png",
+      "sha256": "652cc2ed89bb6db4287fb486dcc77bc2cc7ad9b9a65743db6f4226522b0a8b9c",
+      "observed": {
+        "current": "phone",
+        "locked": false,
+        "recent": [
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "contacts",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-contacts-root.png",
+      "sha256": "82ab1762e9b7a5011d002ae017d33058b9e7c167b87ff2c366a3f0d5ecf8653a",
+      "observed": {
+        "current": "contacts",
+        "locked": false,
+        "recent": [
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "contacts",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-contacts-detail.png",
+      "sha256": "45950ab0da6b2b316d7b8050e242cd2fe1056a43cbddd3ab715c70288f1dd559",
+      "observed": {
+        "current": "contacts",
+        "locked": false,
+        "recent": [
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "messages",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"contact\":\"ahmed\"}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-mail-root.png",
+      "sha256": "c382494ee77c38f5a343ed32cfb749325e25446716d4a2775bd10f89f82d4a32",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-mail-detail.png",
+      "sha256": "979aae63ec2604c4b3e9acde963b7ce69a3caf42d50f22799a452112369415af",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"email-5\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "mail",
+      "surface": "reply",
+      "path": "captures/mobile-en-dark-mail-reply.png",
+      "sha256": "99f342552af90fd3f107c5873d162f1760e013d536c884cd087e6118d68dbcad",
+      "observed": {
+        "current": "mail",
+        "locked": false,
+        "recent": [
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"email-5\"}",
+        "focus": "Email body"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-browser-root.png",
+      "sha256": "8604c083cf683baa4998cb889dd56fc0211e684152a44345027708be16379175",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-browser-detail.png",
+      "sha256": "145a8c14f5d4ae84c2a384ffb44e62f6415447a377ba0eda1c1210ee7b40b78e",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"tabs\":[{\"id\":\"tab-first\",\"history\":[\"\",\"page-coffee\"],\"position\":1}],\"section\":\"page\"}",
+        "focus": "Address or fictional search"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "browser",
+      "surface": "tabs",
+      "path": "captures/mobile-en-dark-browser-tabs.png",
+      "sha256": "8935dfbde946cb398cb0f81dfa6a4524369696c5457429703d83d31ab8d6af04",
+      "observed": {
+        "current": "browser",
+        "locked": false,
+        "recent": [
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"tabs\":[{\"id\":\"tab-first\",\"history\":[\"\",\"page-coffee\"],\"position\":1}],\"section\":\"tabs\"}",
+        "focus": "BUTTON"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-social-root.png",
+      "sha256": "915b17b1170b97cc8e4cfab2c55bafe5bc4597732bba4535b903209402f4a6a9",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 2,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-social-detail.png",
+      "sha256": "83b0e7919b46c9a40607b9cc359bb9c9ace3364d1ceb64680ec68e2399e63cc8",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "Write a comment"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "social",
+      "surface": "profile",
+      "path": "captures/mobile-en-dark-social-profile.png",
+      "sha256": "175a17a10c92c4b22872e9ef0db88ef9fd444b3d9d763684511a7d6a23becf1e",
+      "observed": {
+        "current": "social",
+        "locked": false,
+        "recent": [
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-maps-root.png",
+      "sha256": "51618bd69c2b23c56f038b0759ac19df6dac5022613a6abfe179a7f18c8e4c79",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-maps-detail.png",
+      "sha256": "829eacdd4eff15e56b58b0a3bac3e3852dc04c4f68bc6910590a22ae6b68f419",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"place-1\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "maps",
+      "surface": "route",
+      "path": "captures/mobile-en-dark-maps-route.png",
+      "sha256": "3956b11b39da53818063c01c60f006c35e0cb00d7849dcb26ec0358e0ea5f534",
+      "observed": {
+        "current": "maps",
+        "locked": false,
+        "recent": [
+          "maps",
+          "social",
+          "browser",
+          "mail",
+          "messages",
+          "contacts",
+          "phone",
+          "files",
+          "notes",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"place-1\"}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    }
+  ],
+  "videos": [
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "path": "video/mobile-en-light.webm",
+      "sha256": "488db280300ba543baedd69fd69eed7b563fc85d71373db84f8708e28a6c08a7",
+      "note": "Actual browser video of this complete normal-UI audit. Recording overhead means this is not frame-timing evidence."
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "variant": "mobile-en-light",
+      "app": "settings",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "message": "page.waitForFunction: Timeout 5000ms exceeded."
+    }
+  ],
+  "recoveries": [
+    {
+      "variant": "mobile-en-light",
+      "app": "settings",
+      "status": "PASS"
+    }
+  ],
+  "browserVersion": "159.0.8154.6"
+}

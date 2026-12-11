@@ -1,0 +1,27 @@
+{
+  "observed": "2026-12-11T14:05:58.805Z",
+  "voice": {
+    "controls": true,
+    "width": 358,
+    "height": 40,
+    "duration": 9.625,
+    "customTransport": 1
+  },
+  "messages": {
+    "cancelThenWait720ms": "context-actions opened after pointercancel"
+  },
+  "calculator": {
+    "entered": "2+3=",
+    "actual": "5",
+    "switcher": "0"
+  },
+  "clock": {
+    "action": "Alarms → Add alarm → Escape",
+    "actual": "Home shown; reopening Clock retains editor"
+  },
+  "photos": {
+    "action": "Photo → Add to album → real CDP edge swipe",
+    "actual": "Dialog dismissed; viewer retained",
+    "status": "PASS; source candidate not reproduced"
+  }
+}

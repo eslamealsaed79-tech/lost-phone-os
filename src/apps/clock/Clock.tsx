@@ -40,7 +40,7 @@ export function ClockApp({ language }: Props) {
           <h3>{editing.id ? t('Edit alarm', 'تعديل المنبه') : t('New alarm', 'منبه جديد')}</h3><label>{t('Time', 'الوقت')}<input aria-label={t('Alarm time', 'وقت المنبه')} type="time" required value={editing.time ?? ''} onChange={event => setEditing({ ...editing, time: event.target.value })} /></label>
           <label>{t('Label', 'الاسم')}<input aria-label={t('Alarm label', 'اسم المنبه')} maxLength={100} value={editing.label ?? ''} onChange={event => setEditing({ ...editing, label: event.target.value })} /></label>
           <label>{t('Repeat', 'التكرار')}<select value={editing.repeat ?? 'daily'} onChange={event => setEditing({ ...editing, repeat: event.target.value as 'daily' | 'once' })}><option value="daily">{t('Daily', 'كل يوم')}</option><option value="once">{t('Once', 'مرة واحدة')}</option></select></label>
-          <div><button type="button" onClick={() => setEditing(null)}>{t('Cancel', 'إلغاء')}</button><button type="submit">{t('Save alarm', 'حفظ المنبه')}</button></div><p role="alert">{error}</p></form>}
+          <div><button type="button" data-app-back="20" onClick={() => setEditing(null)}>{t('Cancel', 'إلغاء')}</button><button type="submit">{t('Save alarm', 'حفظ المنبه')}</button></div><p role="alert">{error}</p></form>}
         <label className="clock-sound"><input type="checkbox" checked={clock.sound} onChange={event => setClockSound(event.target.checked)} />{t('Play alert sound', 'تشغيل صوت التنبيه')}</label>
       </div>
       : tab === 'stopwatch' ? <div className="stopwatch"><output aria-label={t('Stopwatch elapsed', 'الوقت المنقضي')} dir="ltr">{duration(stopwatchElapsed(watch, now))}</output>

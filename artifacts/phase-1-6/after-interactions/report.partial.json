@@ -1,0 +1,880 @@
+{
+  "startedAt": "2026-12-11T15:43:51.287Z",
+  "baseURL": "http://127.0.0.1:4176/lost-phone-os/",
+  "sourceCommit": "4ab54a29ebad3ec6cac5e19c40fdbf7fd7c1a88f",
+  "sourceSha256": "896833cf5b3ed94ff524d7b40f8e6f3f70a901e24b82e0b57a0472d5603777f4",
+  "artifactSha256": "bdbb9c735d95e30d035518774b2f37a27a5c3d8e0685ebe0703b1458c2f08a35",
+  "environment": "Windows; headless Chromium; English/light; 390x844 mobile viewport and touch emulation; reduced motion no-preference",
+  "scope": "Four existing Phase 1.6 fixes only. Actual UI actions except deterministic pointercancel dispatch. Real audio playback; no application-state injection, developer bridge or media mocks.",
+  "unverified": [
+    "Physical touch",
+    "Android Chrome device",
+    "iPhone Safari device",
+    "Screen reader",
+    "Native Arabic IME"
+  ],
+  "actions": [
+    {
+      "id": "R-001",
+      "description": "Messages pointercancel revokes the pending long press",
+      "startedAt": "2026-12-11T15:43:52.877Z",
+      "result": {
+        "cancellation": "pointercancel",
+        "waitedMs": 720,
+        "menuCount": 0,
+        "screenshot": "captures/message-cancelled-long-press.png"
+      },
+      "status": "PASS",
+      "finishedAt": "2026-12-11T15:43:56.576Z"
+    },
+    {
+      "id": "R-002",
+      "description": "Clock Escape closes the unsaved local editor and preserves the alarm list",
+      "startedAt": "2026-12-11T15:43:56.577Z",
+      "result": {
+        "countBefore": 1,
+        "countAfter": 1,
+        "editorClosedAfterReopen": true
+      },
+      "status": "PASS",
+      "finishedAt": "2026-12-11T15:44:01.847Z"
+    },
+    {
+      "id": "R-003",
+      "description": "Voice has one custom transport operating real hidden audio",
+      "startedAt": "2026-12-11T15:44:01.848Z",
+      "result": {
+        "actualDurationSeconds": 9.625,
+        "timeAdvancedTo": 0.888168,
+        "paused": true,
+        "audioCount": 1,
+        "controls": false,
+        "hidden": true
+      },
+      "status": "PASS",
+      "finishedAt": "2026-12-11T15:44:05.861Z"
+    },
+    {
+      "id": "R-004",
+      "description": "Calculator switcher reflects 5 while protected Notes stay redacted",
+      "startedAt": "2026-12-11T15:44:05.862Z",
+      "result": {
+        "expression": "2+3=",
+        "actual": "5",
+        "switcher": "5",
+        "protectedNotesRedacted": true,
+        "reopenedValue": "5"
+      },
+      "status": "PASS",
+      "finishedAt": "2026-12-11T15:44:10.972Z"
+    }
+  ],
+  "captures": [
+    {
+      "surface": "message-cancelled-long-press",
+      "path": "captures/message-cancelled-long-press.png",
+      "sha256": "45af221cee2d633b9db3cfdd752df42ceb66713fdee971098be63839fa1d508a",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": []
+      }
+    },
+    {
+      "surface": "clock-editor-before-back",
+      "path": "captures/clock-editor-before-back.png",
+      "sha256": "c97f32bcd422a159afd8b467e6d815430b47a6244c77ad008469f723b7dce2ad",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": []
+      }
+    },
+    {
+      "surface": "clock-back-keeps-app",
+      "path": "captures/clock-back-keeps-app.png",
+      "sha256": "17909a2fb6ef1b71c2ddddb92f2d5b95851ec1a23be8f4c893a2c3fea529302a",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": []
+      }
+    },
+    {
+      "surface": "voice-single-player-playing",
+      "path": "captures/voice-single-player-playing.png",
+      "sha256": "4290554c21ea32175609eac7dadc5c465c8263dec968dc46993206362ebd5e82",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": [
+          {
+            "controls": false,
+            "hidden": true,
+            "ariaHidden": "true",
+            "duration": 9.625,
+            "currentTime": 0.789187,
+            "paused": false,
+            "readyState": 4,
+            "error": null,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "surface": "voice-single-player-paused",
+      "path": "captures/voice-single-player-paused.png",
+      "sha256": "324c622d4f4d5e16fd8002f681a5573a251975df26e72fcc6de4a79c6089ecbb",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": [
+          {
+            "controls": false,
+            "hidden": true,
+            "ariaHidden": "true",
+            "duration": 9.625,
+            "currentTime": 0.888168,
+            "paused": true,
+            "readyState": 4,
+            "error": null,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "surface": "calculator-result-five",
+      "path": "captures/calculator-result-five.png",
+      "sha256": "83788ef501a49a30bd024718ab8e33ca505fc92cbed835cd8cfeae1011a4c6fe",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": [
+          {
+            "controls": false,
+            "hidden": true,
+            "ariaHidden": "true",
+            "duration": 9.625,
+            "currentTime": 0.888168,
+            "paused": true,
+            "readyState": 4,
+            "error": null,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "surface": "calculator-current-switcher",
+      "path": "captures/calculator-current-switcher.png",
+      "sha256": "f7a292474352b6eb0206697733af9c4b9657868921b7b3a6cb01f1cb8deecc02",
+      "metrics": {
+        "language": "en",
+        "theme": "light",
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "pendingMotionCount": 0,
+        "brokenImages": [],
+        "audio": [
+          {
+            "controls": false,
+            "hidden": true,
+            "ariaHidden": "true",
+            "duration": 9.625,
+            "currentTime": 0.888168,
+            "paused": true,
+            "readyState": 4,
+            "error": null,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": false
+          }
+        ]
+      }
+    }
+  ],
+  "videos": [],
+  "errors": [],
+  "failures": [],
+  "httpBefore": {
+    "checkedAt": "2026-12-11T15:43:51.287Z",
+    "files": [
+      {
+        "name": "assets/arrow-left-BpsfG_xo.js",
+        "status": 200,
+        "sha256": "37ff39b0f0dba88c4c0644d90356101f8d92e5461579ec61f4123a4bb8b8bc62",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/clock-tone.wav",
+        "status": 200,
+        "sha256": "7b08e6a1196d4a8d1b65f8a2c606a84a04a681a739707cab55233f1c4d152636",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/memo-1.wav",
+        "status": 200,
+        "sha256": "bb82cf76d4e89ece21cfab0b20bdcf7e90048cdd61f3208b74170509b4937643",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/memo-2.wav",
+        "status": 200,
+        "sha256": "cde82f50336c7c7b9975dec5696fa85340c61c5acf982bcd31721fa0cccb1297",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/memo-3.wav",
+        "status": 200,
+        "sha256": "64cf68aa210824393b11ded62d2e293fc9082907c771ebd049719a86a7beab47",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/memo-4.wav",
+        "status": 200,
+        "sha256": "b8d247c5078c744d8b42625b87acc173ccf3913ed1f6222bad98056f09256b32",
+        "matches": true
+      },
+      {
+        "name": "assets/audio/memo-5.wav",
+        "status": 200,
+        "sha256": "816474d709dbfe327de9c5f38def45255325137c9a488e4087b95eaed2afdeb1",
+        "matches": true
+      },
+      {
+        "name": "assets/bookmark-BhNwTYzD.js",
+        "status": 200,
+        "sha256": "9635f24e6a011969a29521ee718667b1980091a4de2b7fa2a407e9baa7da8338",
+        "matches": true
+      },
+      {
+        "name": "assets/Browser-Db1hlfiT.js",
+        "status": 200,
+        "sha256": "38602c9456d224bdfefeb56f15339b5075b320ae3aace2ad17300089e03a5de3",
+        "matches": true
+      },
+      {
+        "name": "assets/Browser-nMLTZFwv.css",
+        "status": 200,
+        "sha256": "9b7ee90aad166f7cc87938bb82774d4a25ba67bc08b83c5855af97b0d7287c87",
+        "matches": true
+      },
+      {
+        "name": "assets/Calendar-Cep-nri5.css",
+        "status": 200,
+        "sha256": "9a78bdc02bc2e90f7b89d47a0b95ba716842c04f81fe9211f8c9e18cbb2c55dd",
+        "matches": true
+      },
+      {
+        "name": "assets/Calendar-DeiQxH7z.js",
+        "status": 200,
+        "sha256": "c98aab46ef2d4fab14baef0b3c9846bed26f5d207f160e3d24102701bd4a83eb",
+        "matches": true
+      },
+      {
+        "name": "assets/Clock-Calv0oPM.js",
+        "status": 200,
+        "sha256": "4b12ca9780a4c4ddaa514595a119ab68efabbe6dcc2857f9c2c3908f823440a5",
+        "matches": true
+      },
+      {
+        "name": "assets/Clock-D7nRmS8i.css",
+        "status": 200,
+        "sha256": "cc71afc4151aec0a6b313552edad3e14a2806c855fd6567a9762b36e3acd0fb6",
+        "matches": true
+      },
+      {
+        "name": "assets/DocumentPreview-D5ENDucZ.css",
+        "status": 200,
+        "sha256": "5df398390c39cb55ed4637c3e20ef7c2f8a9d7ff7343a0a05d60ff1dd3e62c88",
+        "matches": true
+      },
+      {
+        "name": "assets/DocumentPreview-n6MDqtsG.js",
+        "status": 200,
+        "sha256": "1958dac6ca63dc27e1798d0222336ec62f4c85732b24bb648c9063159a0da288",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/cafe-receipt.pdf",
+        "status": 200,
+        "sha256": "043b5ad6e14952535e14099c3b907a285f369d220ba867378762707a3db92a7f",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/maya-cv.pdf",
+        "status": 200,
+        "sha256": "d46014b063a4c8245be0c6ca6ae0f1ee8ec218c08d01ab2c98c67c5d5da17598",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/pages/cafe-receipt.png",
+        "status": 200,
+        "sha256": "19d516ec9db98d2256fc1f673c24c8d5826134b280a49d725528ddd372c555b7",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/pages/maya-cv.png",
+        "status": 200,
+        "sha256": "9d7a9516c3dd9ea48c2008b866a403f9bdcbb9780c0c972d48773fcf0213a914",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/pages/seminar-notes.png",
+        "status": 200,
+        "sha256": "077bb6c59af73e67391aec479806b35f11be219620bf6cf40416ca82ea03d95a",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/seminar-notes.pdf",
+        "status": 200,
+        "sha256": "f7fa2faba63af46ff0e56716d7c5c137d33fe942b1b2642ffbdf766e6b7f07d8",
+        "matches": true
+      },
+      {
+        "name": "assets/documents/weekend-plan.txt",
+        "status": 200,
+        "sha256": "ab8231988002189a972b6bb3f60c269aee8f9e4dce6812f507cae5d56309499c",
+        "matches": true
+      },
+      {
+        "name": "assets/index-BHxo-bNi.css",
+        "status": 200,
+        "sha256": "0ca3a0136f837f76e2003d340f4397afd2f1db3f85db6a348f1b755d05aed836",
+        "matches": true
+      },
+      {
+        "name": "assets/index-CUPbp9g4.js",
+        "status": 200,
+        "sha256": "f17c1a56eb6764b298f191160b5ab72ad8bf28b324d43aad7870ae64f27ebb84",
+        "matches": true
+      },
+      {
+        "name": "assets/Mail-OETEZ8-p.js",
+        "status": 200,
+        "sha256": "a5701c26779314bde719bfe7f54d13d2df9e4f044a5015438ea5c50fa888477f",
+        "matches": true
+      },
+      {
+        "name": "assets/Mail-pCRMzNqh.css",
+        "status": 200,
+        "sha256": "8be059a1d487d8ba7de10bc8edd602192ab9b0a0679b513382e27807ba7673b6",
+        "matches": true
+      },
+      {
+        "name": "assets/map-pin-5TwEQcpl.js",
+        "status": 200,
+        "sha256": "8795e400c9e6fe95f82ecc991305f44a7982ab2d6d96dfb95653af8fa6252115",
+        "matches": true
+      },
+      {
+        "name": "assets/Maps-Cde1FHOT.css",
+        "status": 200,
+        "sha256": "7620e392a1be417b2ed843e3e506d71c8ed66410842b552078e7f257585ffb79",
+        "matches": true
+      },
+      {
+        "name": "assets/Maps-D4mZw82n.js",
+        "status": 200,
+        "sha256": "e1b2756d9ccdd87099fe68f2a18734b2876bc5355355a44a11020d1662ce42a1",
+        "matches": true
+      },
+      {
+        "name": "assets/Messages-10gOi3H7.js",
+        "status": 200,
+        "sha256": "97107fa60619447fa3a0ad2c7146864944a305b55efe3c637b7732bbab322e7d",
+        "matches": true
+      },
+      {
+        "name": "assets/Messages-C6RH_h5N.css",
+        "status": 200,
+        "sha256": "3589d3162b89e25518ee53b188c5f38378a550e103be9744c317b390718b18e6",
+        "matches": true
+      },
+      {
+        "name": "assets/model-BSkhZwSL.js",
+        "status": 200,
+        "sha256": "7d707fdcbec9040e9ff8b70289010bbee82ca0322bedecb033714ec03ec9e3f4",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/asset-request.schema.json",
+        "status": 200,
+        "sha256": "c9068f7d0965b8519947358862ead725596603249de2d194bf476bb72c790805",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/baseline-waveforms.json",
+        "status": 200,
+        "sha256": "c04b506d4e2d279bfa045d33fb28d769680e36b90c937b4bce82ae709d015cc7",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced-page.png",
+        "status": 200,
+        "sha256": "9fe454ddbf4297500c46e78d281dc4c6c14c94e1ecf624d997e59734a055f053",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+        "status": 200,
+        "sha256": "977cb79df8a1fee988d9531ddf12813f7aa6efcfaf4d45843df2f8e3aa6b3eb1",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+        "status": 200,
+        "sha256": "7f4bc72b02bf9b1d52b327b236ee178b30f1380fc7d11cf998c10ae13b348b1e",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cairo-dawn-reference.mp4",
+        "status": 200,
+        "sha256": "52f2d3975a2fcaa8b1fab22020433d6647ec17e00d685569f4f7fc318560dc43",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cairo-night.jpg",
+        "status": 200,
+        "sha256": "797fa2c3abc1318dbd565fa5c47581d0b7b0696b39d00c6e6503e69dcea2186b",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cairo-street.jpg",
+        "status": 200,
+        "sha256": "499e1f91683707eb13fbbfb593292a338c9bd1dc58cc902db2aea52bbffb128a",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/cairo-traffic.jpg",
+        "status": 200,
+        "sha256": "98ec18d6e932039ce6f61ed08015b85fddd175b1bd4c18f35f9fac4c12188ac2",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/dayra-timetable-render.png",
+        "status": 200,
+        "sha256": "d16ee459c15eb3d478e5f76e050a14a23c537281c16c05907bfad0016615ed23",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference-poster.jpg",
+        "status": 200,
+        "sha256": "b8d4ef30fcdb691ad02e21cbbc9952fc0b3743390f26d7528f8fbf9c1148c09b",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/desert-road-reference.mp4",
+        "status": 200,
+        "sha256": "a5f86184e204de3cf79e42f2574af390e8099df133228fd5bab347d0ecd59254",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/LICENSES.md",
+        "status": 200,
+        "sha256": "f7498275779b154d5db60d4be2c2ee595fa78a0dd3c6ff00214f47cbed09851f",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/media-manifest.json",
+        "status": 200,
+        "sha256": "06d7bfb80056daa01acc9d75be6fa639076de258c38e716ca10613358a7c4148",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/metro-interior.jpg",
+        "status": 200,
+        "sha256": "35f3060dbdf9c38f912734824e04416d7d8bec0e1eadf5d5cd0f2cc6414c3ea6",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/pending-manifest.json",
+        "status": 200,
+        "sha256": "62c30cb0a534e89adc69a512d3beeb0e97e9155736065d4f625374852609afef",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/receipt-render.png",
+        "status": 200,
+        "sha256": "9c5193de530ae8dc15b2dd4ca86aae7d50b4d56388500bc72dc9fdf0321385f2",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced-page.png",
+        "status": 200,
+        "sha256": "70d42f0c7e132d5cdc4aa7a582c71bdf4c42183f49b3d6e62acdfe43fb1cfd92",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+        "status": 200,
+        "sha256": "60b1ef0ff98ee986c0bff8182d633c8c5166d32b950593cdb1c203bac899e2c4",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/seminar-room-render.png",
+        "status": 200,
+        "sha256": "801ba53666405a5aab376e42345d67d3d3b227ba86d519cea43af0b6c33b6e9f",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/shot-01-cafe-cups-thumb.jpg",
+        "status": 200,
+        "sha256": "20b1c2d1ced72fafc4c533700c389f3638d588271eb82f06beefe62a0af9009b",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/shot-01-cafe-cups.jpg",
+        "status": 200,
+        "sha256": "711b68706b5ef7e6d89ef95db9f8584e9a6e6679d546ac7889c9cba9dddc718d",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/shot-08-project-chat.png",
+        "status": 200,
+        "sha256": "d5c27081885049df847780230a878da9eccb8d0d942c5df7f33d1caa42119433",
+        "matches": true
+      },
+      {
+        "name": "assets/phase-1-5/shot-09-calendar-reminder.png",
+        "status": 200,
+        "sha256": "e044818e86c7d1cfe43b732bae41c7dacd4f93c174f055e1bcbb344ec01d0f12",
+        "matches": true
+      },
+      {
+        "name": "assets/Phone-CzYH6mNt.js",
+        "status": 200,
+        "sha256": "dd9e007add80238c576139cb893440e368fc3aab4be395beafc1ef2a7b4f8555",
+        "matches": true
+      },
+      {
+        "name": "assets/Phone-DUDiwyZu.css",
+        "status": 200,
+        "sha256": "5f4396937cda0001070be57a12f3bcc240527fe8c5bf03507fe9155bab6d2a66",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-01.jpg",
+        "status": 200,
+        "sha256": "7f9e9a5a31c16e7366ce981e99a98cdc27fd0027e45d141f9b8885094bc5dc59",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-02.jpg",
+        "status": 200,
+        "sha256": "35d5ed8d17fe54deff2e4e1486e868776aa0bd337a1cdf4e32e0cb5147170f83",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-03.jpg",
+        "status": 200,
+        "sha256": "d3bf1114005f31e6552ff04a6849fc7e74e591325b5ee4602bbd3c4fbd2579c8",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-04.jpg",
+        "status": 200,
+        "sha256": "d8053db597bfd15e3c3cb75b1e4d9b5b12f38553091ae7f51c7cc153c72a9a28",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-05.jpg",
+        "status": 200,
+        "sha256": "54284e223e451478f0ec20a5294cf9470b1c68c8de77488b598b3a840bcf8fd0",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-06.jpg",
+        "status": 200,
+        "sha256": "e6b95dd6771141bf2d56e77dc3d580204813370fb62450daded4093f10bb9de2",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-07.jpg",
+        "status": 200,
+        "sha256": "06c03177d49990dff36df6c384c24987e9ec0faba94601cebb44eff00bd7c370",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-08.jpg",
+        "status": 200,
+        "sha256": "0cadb4b4c7cb527fe738bde99c01b89ceca9a09e7a71cfa6b81105f3cc6489c7",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-09.jpg",
+        "status": 200,
+        "sha256": "0e8cfc689a102e7e45427db0ce0057b7ff50559e543bada78315125f81f939eb",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-10.jpg",
+        "status": 200,
+        "sha256": "d973221d1a826f6dd0918c9e95029bba737aba0891321752fec4dfeccda66974",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-11.jpg",
+        "status": 200,
+        "sha256": "b4d012f28bce484661f9f39752e4eb132e96ee868bfe2dfdaf72cba78fdda1ad",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-12.jpg",
+        "status": 200,
+        "sha256": "4b7f66ea46fc50edc0684001fe7d7773e3baa28bb395238efa0cc273784e4435",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-13.jpg",
+        "status": 200,
+        "sha256": "716327f2c2917ce91c3b6c62c65997eb5ddd8b7146db460565345cfd336656e3",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-14.jpg",
+        "status": 200,
+        "sha256": "c34301739ac8a5d53cd9a06b62b27acc43915ba3a3ed897d65543f0a61ef0330",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-15.jpg",
+        "status": 200,
+        "sha256": "5856df5f7d3f6c9b0e37dc43a68d7ca60c23f0b0089cb9e2a972b59622d5f429",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-16.jpg",
+        "status": 200,
+        "sha256": "24ef9da95430b5b1b46020ec9a1e9384bdd55fd92ad140cf02a9bfccbd54783d",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-17.jpg",
+        "status": 200,
+        "sha256": "129451b66bdbb6a38a6accd7679ff244760ae633fbc3f943e7572382094b73e1",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-18.jpg",
+        "status": 200,
+        "sha256": "375048409d458acd790905cbe320a700b5d23bf70477f9d11ed2b31da4de9672",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-19.jpg",
+        "status": 200,
+        "sha256": "82f35207233684cb2a3597d7a934655892d330cd8c927717ede7204118c9d1c3",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-20.jpg",
+        "status": 200,
+        "sha256": "424b67b707f27db9cf04a73db8652bd3bf0bf9c1dadae3e5a95a4ecf9688c676",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-21.jpg",
+        "status": 200,
+        "sha256": "ca3181f521ba95fd7a1ddfe93a344a460d2a84abeae5fd72dbc000ebfccb049c",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-22.jpg",
+        "status": 200,
+        "sha256": "e924e0938e38e512aafd17c6226fe14fd7921c5ce37649f06dd310fbbc2da548",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-23.jpg",
+        "status": 200,
+        "sha256": "258fadb37f4df3ac9b4bbe970edef145d25467ead2a4be494f964b52e52fde37",
+        "matches": true
+      },
+      {
+        "name": "assets/photos/photo-24.jpg",
+        "status": 200,
+        "sha256": "46c9e3bd9c5613c33ff59f24f1f73392155eb19c4e9d336b7bb9e98c24a8f141",
+        "matches": true
+      },
+      {
+        "name": "assets/plus-jWql0Pn9.js",
+        "status": 200,
+        "sha256": "9185c957aeb284f7517bb426cda2ffb4325d6f866a7e7fe096b526b01a155e74",
+        "matches": true
+      },
+      {
+        "name": "assets/PrimaryApps-CcoNKPB6.css",
+        "status": 200,
+        "sha256": "da8131a664e4b4eb5f3123d7d3b0359ff4851a8e4a22757862ded023ba2269e1",
+        "matches": true
+      },
+      {
+        "name": "assets/PrimaryApps-Dz0lNeQ5.js",
+        "status": 200,
+        "sha256": "9ea672e75db54ed5f07067484aeb9cf2ec39e783de5057be27bd775bdcb37dd3",
+        "matches": true
+      },
+      {
+        "name": "assets/ResourceControls-CaauJaXU.js",
+        "status": 200,
+        "sha256": "bc46bb4d2be00b7cc51ac72c2f2e84a378be894aa2edebe4a79e3102639cc5a5",
+        "matches": true
+      },
+      {
+        "name": "assets/rotate-ccw-clock-D0KXwGKO.js",
+        "status": 200,
+        "sha256": "f1386cc99046af4769665b304cc5d121ba2438f3ec17b1a82593abf86219f4a1",
+        "matches": true
+      },
+      {
+        "name": "assets/SecondaryApps-BAtJ0ELv.js",
+        "status": 200,
+        "sha256": "cac86f01d02da123288ebba19fc13aa4a323558b669e701065304adbbce17ff5",
+        "matches": true
+      },
+      {
+        "name": "assets/SecondaryApps-BcQZz2Hk.css",
+        "status": 200,
+        "sha256": "b4341b2dd7f5b460d312d562dcf098174592cf04228bf1e1e7dc4922a6ce3211",
+        "matches": true
+      },
+      {
+        "name": "assets/Social-BLL1wqAB.css",
+        "status": 200,
+        "sha256": "d82de3647e46229e3b5589ce0b70889df709461dba9dfeba66e72ab996af550a",
+        "matches": true
+      },
+      {
+        "name": "assets/Social-E2PuCQhe.js",
+        "status": 200,
+        "sha256": "64dd37425ecdfda008e14551ffc30924914c5f15015b31c2607839d3a94df881",
+        "matches": true
+      },
+      {
+        "name": "assets/source-manifest.json",
+        "status": 200,
+        "sha256": "bba406cb0f27918270366a3f0665a721e5c6a19817b226b647dbd43305a6e15d",
+        "matches": true
+      },
+      {
+        "name": "assets/star-Dgmnlxzq.js",
+        "status": 200,
+        "sha256": "0f84d680a15ebc4be47ea55f724708377c2ac0145af2036f3d59cb48ed5e9f1c",
+        "matches": true
+      },
+      {
+        "name": "assets/trash-CfDVMjrY.js",
+        "status": 200,
+        "sha256": "e5237116f38e8fb788351fa46c37c90190eff8042298d8337aa5249faef31fc0",
+        "matches": true
+      },
+      {
+        "name": "assets/users-S1QgLP5W.js",
+        "status": 200,
+        "sha256": "795d23c4255b058e5100039bcada994f2e8e425a070f0496e2318b2081abbf65",
+        "matches": true
+      },
+      {
+        "name": "assets/useVisibleResource-D7_HgwQ7.js",
+        "status": 200,
+        "sha256": "d36b3e8e28a6fc26f71199ed58d601e20b1b0e999a9a86d096aa5c6977e6e5a4",
+        "matches": true
+      },
+      {
+        "name": "assets/Voice--UNwd6Cr.css",
+        "status": 200,
+        "sha256": "89a4c71a3b4a7beaa414335d6e2748dd16d304d9ffba45b688a19780272fd49e",
+        "matches": true
+      },
+      {
+        "name": "assets/Voice-BrUy8pfT.js",
+        "status": 200,
+        "sha256": "5c208e91fab771da6fbb9da04f3a9cc391c29d14bbbff0f888793a071769207f",
+        "matches": true
+      },
+      {
+        "name": "favicon.svg",
+        "status": 200,
+        "sha256": "a08c2a2ba75917ec2d96139930152bb877a0c499730f1a287b13ee7ad556378a",
+        "matches": true
+      },
+      {
+        "name": "index.html",
+        "status": 200,
+        "sha256": "7cb998f763cf5f2b34fac51f804124c901f445da1025af5878251619d92b4d64",
+        "matches": true
+      },
+      {
+        "name": "manifest.webmanifest",
+        "status": 200,
+        "sha256": "1bd3560c9de309a446f472e255f8e50baf5bd702075ffb050ae5edc88b2fea7b",
+        "matches": true
+      },
+      {
+        "name": "sw.js",
+        "status": 200,
+        "sha256": "b17f463fc5c8f624114fd8dda8bb05d9cd60b8c92c2027b152a58a5ef2f2ab73",
+        "matches": true
+      }
+    ],
+    "failures": []
+  },
+  "browserVersion": "159.0.8154.6"
+}

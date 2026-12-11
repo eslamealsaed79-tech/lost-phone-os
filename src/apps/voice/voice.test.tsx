@@ -49,6 +49,7 @@ it('seeks through the real recording element with bounded custom transport and s
     expect(audio.currentTime).toBe(8);
     expect(useDevice.getState().appState['voice-memos']?.positions).toMatchObject({ 'memo-1': 8 });
     expect(host.querySelectorAll('audio')).toHaveLength(1);
-    expect(audio.controls).toBe(true);
+    expect(audio.controls).toBe(false);
+    expect(audio.hidden).toBe(true);
   } finally { await act(async () => root.unmount()); host.remove(); }
 });

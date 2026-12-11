@@ -1,0 +1,2559 @@
+{
+  "startedAt": "2026-12-11T14:30:37.686Z",
+  "baseURL": "http://127.0.0.1:4176/lost-phone-os/",
+  "artifactSha256": "f19f419de25129ea12cae1cb9ae6022bf0c514539893885252997b264201fa17",
+  "sourceSha256": "2532a149d64c691a846a7dcf173e4e9ea5059237123216e0e6f04bb4fc91c165",
+  "sourceCommit": "4ab54a29ebad3ec6cac5e19c40fdbf7fd7c1a88f",
+  "environment": "Windows; headless Chromium; mobile viewport/touch emulation and desktop viewport; real production controls; no injected application state",
+  "scope": "Root and meaningful detail interaction in all 15 apps, plus system surfaces, across two languages, two themes and two viewports. This is an audit baseline, not a claim that every capability is authentic.",
+  "unverified": [
+    "Actual Android Chrome",
+    "Actual iPhone Safari",
+    "Arabic OS IME",
+    "Screen reader",
+    "Physical finger feel",
+    "Device GPU performance",
+    "Unavailable authored media"
+  ],
+  "variants": [
+    {
+      "id": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:30:38.348Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:30:49.464Z"
+    },
+    {
+      "id": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:30:49.664Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:31:00.649Z"
+    },
+    {
+      "id": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:31:00.772Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:31:14.909Z"
+    },
+    {
+      "id": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "dimensions": {
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-12-11T14:31:15.024Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:31:29.043Z"
+    },
+    {
+      "id": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "dimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "startedAt": "2026-12-11T14:31:29.267Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:31:42.102Z"
+    },
+    {
+      "id": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "dimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "startedAt": "2026-12-11T14:31:42.431Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:31:53.531Z"
+    },
+    {
+      "id": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "dimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "startedAt": "2026-12-11T14:31:53.696Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:32:07.290Z"
+    },
+    {
+      "id": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "dimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "startedAt": "2026-12-11T14:32:07.443Z",
+      "apps": [
+        {
+          "id": "photos",
+          "status": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS"
+        }
+      ],
+      "system": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T14:32:22.721Z"
+    }
+  ],
+  "actions": [
+    {
+      "variant": "mobile-en-light",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:30:42.976Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:30:45.833Z"
+    },
+    {
+      "variant": "mobile-en-light",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:30:45.836Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.207207,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:30:49.462Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:30:53.738Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:30:57.262Z"
+    },
+    {
+      "variant": "mobile-en-dark",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:30:57.264Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.185875,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:31:00.648Z"
+    },
+    {
+      "variant": "mobile-ar-light",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:07.360Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:31:10.876Z"
+    },
+    {
+      "variant": "mobile-ar-light",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:10.879Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.204041,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:31:14.907Z"
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:21.716Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:31:25.417Z"
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:25.425Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.217797,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:31:29.040Z"
+    },
+    {
+      "variant": "desktop-en-light",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:33.688Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:31:37.446Z"
+    },
+    {
+      "variant": "desktop-en-light",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:37.526Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.213722,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:31:42.098Z"
+    },
+    {
+      "variant": "desktop-en-dark",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:47.160Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:31:50.413Z"
+    },
+    {
+      "variant": "desktop-en-dark",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:31:50.415Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.188153,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "finishedAt": "2026-12-11T14:31:53.528Z"
+    },
+    {
+      "variant": "desktop-ar-light",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:32:00.543Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:32:03.809Z"
+    },
+    {
+      "variant": "desktop-ar-light",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:32:03.811Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.207611,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:32:07.288Z"
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "app": "photos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:32:14.534Z",
+      "result": {
+        "doubleTapZoom": "transform: scale(2);",
+        "info": "Project room update\n\n390 × 760\n\nActual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version"
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:32:18.975Z"
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "app": "voice-memos",
+      "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+      "startedAt": "2026-12-11T14:32:18.981Z",
+      "result": {
+        "audioElements": 1,
+        "playbackAdvanced": true,
+        "transport": {
+          "duration": 9.625,
+          "currentTime": 0.220038,
+          "controls": true,
+          "error": null
+        }
+      },
+      "status": "PASS",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "finishedAt": "2026-12-11T14:32:22.718Z"
+    }
+  ],
+  "captures": [
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-en-light-system-home.png",
+      "sha256": "4583dde2b206aceb6245e364d401ec8d287b66082c79296feb57dce80bbc5fed",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-en-light-photos-root.png",
+      "sha256": "606a272726ed2a8e31919438b4ec0e73cee0d6f0f373d5ff156cf8674984e9da",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-photos-detail.png",
+      "sha256": "b5f70b0ddeb45d386d3e65c4a461c59ae365f2c4951ceacfad023118d652563a",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/mobile-en-light-voice-memos-root.png",
+      "sha256": "bea9e85b5eed78eef3fce3223b8815534a0503bd8da06ccc8d83d2c35b502fdc",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/mobile-en-light-voice-memos-detail.png",
+      "sha256": "01f372b95bae9d65ab458bc639e2256bf37bd8f23169cf66a85a627dab884dc0",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "Play recording"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "Recording playback"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.207207,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-en-dark-system-home.png",
+      "sha256": "4583dde2b206aceb6245e364d401ec8d287b66082c79296feb57dce80bbc5fed",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-photos-root.png",
+      "sha256": "8453e93e2dca6c4130b26294836ca3bfcf11222adb51bfd93a3112f6492625a2",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-photos-detail.png",
+      "sha256": "4bf34c14efe2e65ad0e78f91ac861578a325ea96ed41c5c8ecb5517f2f87ef86",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/mobile-en-dark-voice-memos-root.png",
+      "sha256": "d7114f7b407c05c25002c208121b3d9f34a6455100663f305e2825e0899675ca",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/mobile-en-dark-voice-memos-detail.png",
+      "sha256": "774a0910b35d1788fc2ee76c0b7b62c23abaa4d1a7d8628dadbbe42c810a0ec3",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "Play recording"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "Recording playback"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.185875,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-ar-light-system-home.png",
+      "sha256": "f96845fd55519a7886f63ab849dcec593fcb3569dc453a567bca4617edc07c2f",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-ar-light-photos-root.png",
+      "sha256": "d3677f6d546c4ae88f277f0c06d5608b3aab160b7c671a0a403d3b28928642d7",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-ar-light-photos-detail.png",
+      "sha256": "2f90030b1cf67744ef929e2bcaffc2fbca3d116ca4af06fee30483e506056099",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "معلومات الصورة"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/mobile-ar-light-voice-memos-root.png",
+      "sha256": "6a8263a698613a0931e7b07ced137f0d4538e9e132cb72896bd45d8bb5e7fcb7",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/mobile-ar-light-voice-memos-detail.png",
+      "sha256": "078728a4dc9367c93936840f5c3a4ce6ba73f8a1600951b61053acdc98c0b934",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "تشغيل التسجيل الصوتي"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "تشغيل التسجيل"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.204041,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/mobile-ar-dark-system-home.png",
+      "sha256": "f96845fd55519a7886f63ab849dcec593fcb3569dc453a567bca4617edc07c2f",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/mobile-ar-dark-photos-root.png",
+      "sha256": "edc9f701825a8183b634944e9c31c71a536b4196ec5c351e6edde6ad7976d4fd",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/mobile-ar-dark-photos-detail.png",
+      "sha256": "5ad5f5cb3c19161e873e7ac57c10ca0fdbba2c8950a16d13c6213c5172f51ff4",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "معلومات الصورة"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/mobile-ar-dark-voice-memos-root.png",
+      "sha256": "c6a357c97227a456aa2de401c5531fe7f8532d25b4ddac20f801293e91927c02",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "mobile-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "mobile",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/mobile-ar-dark-voice-memos-detail.png",
+      "sha256": "333ce2a7db994a57970b8c8f90f63a04a5ea317a09760fecc109b7c05723463c",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "تشغيل التسجيل الصوتي"
+      },
+      "metrics": {
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "documentWidth": 390,
+        "screen": {
+          "width": 390,
+          "height": 844
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "تشغيل التسجيل"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.217797,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/desktop-en-light-system-home.png",
+      "sha256": "463929ffeea98ca113d68b2f531d1470a5acbea2c2d3bcaf1771ad3a0355ed5d",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "desktop-stage",
+      "path": "captures/desktop-en-light-system-desktop-stage.png",
+      "sha256": "fcaf6908e3a3b5f1c89ae3deef4a0c474ce037e65b017906c3a96e99c7f2ee58"
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/desktop-en-light-photos-root.png",
+      "sha256": "6a5c434c6700cd9dbe3976292f7adde46b4b82ba10102ce316cbf8ce2698c1a9",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/desktop-en-light-photos-detail.png",
+      "sha256": "acd980492e19360b945399124271cff38df9eb3f105e63e50b5e6a72f2dbce35",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/desktop-en-light-voice-memos-root.png",
+      "sha256": "0ea047167ef9da7d58c7d9b1650ab72d9422d80f8ee84389a3a816ae8ccf2ea9",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/desktop-en-light-voice-memos-detail.png",
+      "sha256": "7fe4636040465b3f3ed7c0a58cce7f8947fe8789870691c570ba6ee0de819411",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "Play recording"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "Recording playback"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.213722,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/desktop-en-dark-system-home.png",
+      "sha256": "eb8c5a6880b131974ff79119516b08673b70ee0ab02585922229aebcfa160e9f",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "focus": "Go home"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "desktop-stage",
+      "path": "captures/desktop-en-dark-system-desktop-stage.png",
+      "sha256": "3b96c83e267e78ef1b3de6e31808607740aff48f0b5f4e43e2f6f7566eba9630"
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/desktop-en-dark-photos-root.png",
+      "sha256": "544ef1ffd4fcf4c5dbc94dd991446a117186678f9b1d08016700ee8fe99cc40d",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/desktop-en-dark-photos-detail.png",
+      "sha256": "8380f8f3f9c324cc399f62b50f42e5f8a59817b29d149212940245ca9f0ed284",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "Photo information"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/desktop-en-dark-voice-memos-root.png",
+      "sha256": "99cda060bb48ded45a74d696330ef4a99ac9df51f3e4b721566a0be7f7a0cc22",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-en-dark",
+      "language": "en",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/desktop-en-dark-voice-memos-detail.png",
+      "sha256": "3793145920e7901c3ff52809ffc464036eebd87ae8dd9bda98176fe77e70ffdc",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "en",
+        "direction": "ltr",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "Play recording"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "Recording playback"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.188153,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/desktop-ar-light-system-home.png",
+      "sha256": "bdb64e81c7f6f8a1881f1c1de1c1c17d9747d3dfb9f4e021c0a2ff26583bbbcc",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "focus": "الشاشة الرئيسية"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "desktop-stage",
+      "path": "captures/desktop-ar-light-system-desktop-stage.png",
+      "sha256": "3aace3cde462855acd95a54a9ec5f136dd46c36ec29b89b34064d193d6a0eb4c"
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/desktop-ar-light-photos-root.png",
+      "sha256": "30642475976728011c606ad5b29a526c4e37290e2ba577505b15198cfe49bf77",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/desktop-ar-light-photos-detail.png",
+      "sha256": "764d66698c3d708b24c99d9e30f4e1364f3ab4791ecf801c6180813b1a1622c4",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "معلومات الصورة"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/desktop-ar-light-voice-memos-root.png",
+      "sha256": "879dc47e6ed1b9b771045e6cb40d8f5342ab0de206f26c3b8276f824aa75a1a5",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-light",
+      "language": "ar",
+      "theme": "light",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/desktop-ar-light-voice-memos-detail.png",
+      "sha256": "3de4517c50a918e00aaba427b0c02515dce9bb5282fe878cf0c17f6d99d22f68",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "light",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "تشغيل التسجيل الصوتي"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "تشغيل التسجيل"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.207611,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "home",
+      "path": "captures/desktop-ar-dark-system-home.png",
+      "sha256": "d708c0b0691758a4062e43725231d239c74835edc7e195c4aeeaf2df050b1d3c",
+      "observed": {
+        "current": null,
+        "locked": false,
+        "recent": [
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "focus": "الشاشة الرئيسية"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": null,
+        "appScrollWidth": null,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "system",
+      "surface": "desktop-stage",
+      "path": "captures/desktop-ar-dark-system-desktop-stage.png",
+      "sha256": "9e00bb01bfcbb9f33f563746b046c083a50db07ecabd1e8b18ce380455197919"
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "root",
+      "path": "captures/desktop-ar-dark-photos-root.png",
+      "sha256": "261ce05eaf2fc1c75b8c86647f120f67875b457a0687a69756556c1c64ffad5d",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 36,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "photos",
+      "surface": "detail",
+      "path": "captures/desktop-ar-dark-photos-detail.png",
+      "sha256": "e9dc5bfd1dd3a24db36b1784f68376cb8a142eaf94a72aa3064878e131c315d9",
+      "observed": {
+        "current": "photos",
+        "locked": false,
+        "recent": [
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"photo-project-chat\"}",
+        "focus": "معلومات الصورة"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 1,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "root",
+      "path": "captures/desktop-ar-dark-voice-memos-root.png",
+      "sha256": "bc3dfaec5b43f4a95b0e52567a39d734eee9dc163d05d123a60cbaf428281fca",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{}",
+        "focus": "BODY"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [],
+        "audio": []
+      }
+    },
+    {
+      "variant": "desktop-ar-dark",
+      "language": "ar",
+      "theme": "dark",
+      "viewport": "desktop",
+      "app": "voice-memos",
+      "surface": "detail",
+      "path": "captures/desktop-ar-dark-voice-memos-detail.png",
+      "sha256": "7124cec16e5188d2ca469463bdecdecb7b3d85f2b91f5b8d1fa072d01a0d028a",
+      "observed": {
+        "current": "voice-memos",
+        "locked": false,
+        "recent": [
+          "voice-memos",
+          "photos",
+          "settings"
+        ],
+        "language": "ar",
+        "direction": "rtl",
+        "theme": "dark",
+        "activeRoute": "{\"selected\":\"memo-1\"}",
+        "focus": "تشغيل التسجيل الصوتي"
+      },
+      "metrics": {
+        "viewportWidth": 1280,
+        "viewportHeight": 900,
+        "documentWidth": 1280,
+        "screen": {
+          "width": 396.578125,
+          "height": 834
+        },
+        "pendingMotionCount": 0,
+        "appWidth": 397,
+        "appScrollWidth": 397,
+        "horizontalOverflow": false,
+        "images": {
+          "visible": 0,
+          "broken": [],
+          "pending": 0
+        },
+        "browserControls": [
+          {
+            "tag": "AUDIO",
+            "type": null,
+            "label": "تشغيل التسجيل"
+          }
+        ],
+        "audio": [
+          {
+            "controls": true,
+            "duration": 9.625,
+            "currentTime": 0.220038,
+            "paused": true,
+            "readyState": 4,
+            "src": "http://127.0.0.1:4176/lost-phone-os/assets/audio/memo-1.wav",
+            "visible": true
+          }
+        ]
+      }
+    }
+  ],
+  "videos": [
+    {
+      "variant": "mobile-en-light",
+      "language": "en",
+      "theme": "light",
+      "viewport": "mobile",
+      "path": "video/mobile-en-light.webm",
+      "sha256": "132c6bbc3d4d00889a4bac2efa5e35795d689e78fe30637ebd0bca585f72a065",
+      "note": "Actual browser video of this complete normal-UI audit. Recording overhead means this is not frame-timing evidence."
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "recoveries": [],
+  "browserVersion": "159.0.8154.6"
+}

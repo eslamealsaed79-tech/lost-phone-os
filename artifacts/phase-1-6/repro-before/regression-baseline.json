@@ -1,0 +1,458 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "e2e/realism-interactions.spec.ts",
+      "--project=chromium",
+      "--grep",
+      "pointercancel|Clock keyboard|Calculator preview|Voice Memos exposes",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/.codex/worktrees/native-motion-polish/Game/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4176/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "realism-interactions.spec.ts",
+      "file": "realism-interactions.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "R-001 Messages pointercancel prevents a delayed context menu",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13571,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-messages .message-list .context-actions')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.app-messages .message-list .context-actions') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-messages .message-list .context-actions')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-messages .message-list .context-actions')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.app-messages .message-list .context-actions') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-messages .message-list .context-actions')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:66:40",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                      "column": 40,
+                      "line": 66
+                    },
+                    "snippet": " \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m syntheticPointer(bubble\u001b[33m,\u001b[39m cancellation)\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(holdDeadline)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m expect(messageActions(page))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.app-messages .thread'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 69 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                        "column": 40,
+                        "line": 66
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-messages .message-list .context-actions')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.app-messages .message-list .context-actions') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-messages .message-list .context-actions')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  64 |     await syntheticPointer(bubble, cancellation);\n  65 |     await page.waitForTimeout(holdDeadline);\n> 66 |     await expect(messageActions(page)).toHaveCount(0);\n     |                                        ^\n  67 |     await expect(page.locator('.app-messages .thread')).toBeVisible();\n  68 |   });\n  69 | }\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:66:40"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T14:33:26.329Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-001-45d9d-ents-a-delayed-context-menu-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-001-45d9d-ents-a-delayed-context-menu-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-001-45d9d-ents-a-delayed-context-menu-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                    "column": 40,
+                    "line": 66
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e723a6e77e8b2aab6644-830c5f1c73396f0e00e9",
+          "file": "realism-interactions.spec.ts",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "title": "R-002 Clock keyboard and edge Back dismiss the unsaved alarm editor without leaving Clock",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11318,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-clock')\nExpected: visible\nReceived: hidden\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.app-clock') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-clock')\u001b[22m\n\u001b[2m    17 × locator resolved to <section inert=\"\" dir=\"ltr\" hidden=\"\" aria-hidden=\"true\" class=\"app-view app-clock \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-clock')\nExpected: visible\nReceived: hidden\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.app-clock') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-clock')\u001b[22m\n\u001b[2m    17 × locator resolved to <section inert=\"\" dir=\"ltr\" hidden=\"\" aria-hidden=\"true\" class=\"app-view app-clock \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:164:25",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                      "column": 25,
+                      "line": 164
+                    },
+                    "snippet": " \u001b[90m 162 |\u001b[39m     \u001b[36mif\u001b[39m (mode \u001b[33m===\u001b[39m \u001b[32m'keyboard'\u001b[39m) \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 163 |\u001b[39m     \u001b[36melse\u001b[39m \u001b[36mawait\u001b[39m edgeBack(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 164 |\u001b[39m     \u001b[36mawait\u001b[39m expect(clock)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 165 |\u001b[39m     \u001b[36mawait\u001b[39m expect(clock\u001b[33m.\u001b[39mlocator(\u001b[32m'.alarm-editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 166 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.home-screen'\u001b[39m))\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 167 |\u001b[39m     \u001b[36mawait\u001b[39m expect(clock\u001b[33m.\u001b[39mlocator(\u001b[32m'.alarm-entry'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(count)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                        "column": 25,
+                        "line": 164
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-clock')\nExpected: visible\nReceived: hidden\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.app-clock') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-clock')\u001b[22m\n\u001b[2m    17 × locator resolved to <section inert=\"\" dir=\"ltr\" hidden=\"\" aria-hidden=\"true\" class=\"app-view app-clock \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  162 |     if (mode === 'keyboard') await page.keyboard.press('Escape');\n  163 |     else await edgeBack(page);\n> 164 |     await expect(clock).toBeVisible();\n      |                         ^\n  165 |     await expect(clock.locator('.alarm-editor')).toHaveCount(0);\n  166 |     await expect(page.locator('.home-screen')).toBeHidden();\n  167 |     await expect(clock.locator('.alarm-entry')).toHaveCount(count);\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:164:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T14:33:43.929Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                    "column": 25,
+                    "line": 164
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e723a6e77e8b2aab6644-ec1e067e3fe6fad8cab2",
+          "file": "realism-interactions.spec.ts",
+          "line": 153,
+          "column": 1
+        },
+        {
+          "title": "R-004 Calculator preview shows 5 and protected Notes remain redacted",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12701,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\nExpected: \u001b[32m\"5\"\u001b[39m\nReceived: \u001b[31m\"0\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.switcher-card[data-app-id=\"calculator\"] .preview-result') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\u001b[22m\n\u001b[2m    18 × locator resolved to <output class=\"preview-result\">0</output>\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\nExpected: \u001b[32m\"5\"\u001b[39m\nReceived: \u001b[31m\"0\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.switcher-card[data-app-id=\"calculator\"] .preview-result') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\u001b[22m\n\u001b[2m    18 × locator resolved to <output class=\"preview-result\">0</output>\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:187:25",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                      "column": 25,
+                      "line": 187
+                    },
+                    "snippet": " \u001b[90m 185 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Open app switcher'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 186 |\u001b[39m   \u001b[36mconst\u001b[39m preview \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.switcher-card[data-app-id=\"calculator\"] .preview-result'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 187 |\u001b[39m   \u001b[36mawait\u001b[39m expect(preview)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'5'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 188 |\u001b[39m   \u001b[36mconst\u001b[39m privatePreview \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.switcher-card[data-app-id=\"notes\"]'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 189 |\u001b[39m   \u001b[36mawait\u001b[39m expect(privatePreview)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Private note · Locked'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 190 |\u001b[39m   \u001b[36mawait\u001b[39m expect(privatePreview)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[35m/Ideas for Mum|Flowers|chocolate cake|handwritten card|Ask Baba/\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                        "column": 25,
+                        "line": 187
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\nExpected: \u001b[32m\"5\"\u001b[39m\nReceived: \u001b[31m\"0\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.switcher-card[data-app-id=\"calculator\"] .preview-result') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.switcher-card[data-app-id=\"calculator\"] .preview-result')\u001b[22m\n\u001b[2m    18 × locator resolved to <output class=\"preview-result\">0</output>\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n  185 |   await page.getByRole('button', { name: 'Open app switcher', exact: true }).click();\n  186 |   const preview = page.locator('.switcher-card[data-app-id=\"calculator\"] .preview-result');\n> 187 |   await expect(preview).toHaveText('5');\n      |                         ^\n  188 |   const privatePreview = page.locator('.switcher-card[data-app-id=\"notes\"]');\n  189 |   await expect(privatePreview).toContainText('Private note · Locked');\n  190 |   await expect(privatePreview).not.toContainText(/Ideas for Mum|Flowers|chocolate cake|handwritten card|Ask Baba/);\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:187:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T14:33:58.687Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-004-37419-ected-Notes-remain-redacted-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-004-37419-ected-Notes-remain-redacted-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-004-37419-ected-Notes-remain-redacted-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                    "column": 25,
+                    "line": 187
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e723a6e77e8b2aab6644-bac622506026fdd8c98a",
+          "file": "realism-interactions.spec.ts",
+          "line": 176,
+          "column": 1
+        },
+        {
+          "title": "R-003 Voice Memos exposes one custom transport over hidden real audio and stops at Home",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11479,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-voice-memos').locator('audio')\nExpected: hidden\nReceived: visible\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.app-voice-memos').locator('audio') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-voice-memos').locator('audio')\u001b[22m\n\u001b[2m    17 × locator resolved to <audio controls=\"\" preload=\"metadata\" class=\"sample-audio\" aria-label=\"Recording playback\" src=\"/lost-phone-os/assets/audio/memo-1.wav\"></audio>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-voice-memos').locator('audio')\nExpected: hidden\nReceived: visible\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.app-voice-memos').locator('audio') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-voice-memos').locator('audio')\u001b[22m\n\u001b[2m    17 × locator resolved to <audio controls=\"\" preload=\"metadata\" class=\"sample-audio\" aria-label=\"Recording playback\" src=\"/lost-phone-os/assets/audio/memo-1.wav\"></audio>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:203:23",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                      "column": 23,
+                      "line": 203
+                    },
+                    "snippet": " \u001b[90m 201 |\u001b[39m   \u001b[36mconst\u001b[39m audio \u001b[33m=\u001b[39m voice\u001b[33m.\u001b[39mlocator(\u001b[32m'audio'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 202 |\u001b[39m   \u001b[36mawait\u001b[39m expect(audio)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 203 |\u001b[39m   \u001b[36mawait\u001b[39m expect(audio)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 204 |\u001b[39m   \u001b[36mawait\u001b[39m expect(audio)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'controls'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 205 |\u001b[39m   expect(\u001b[36mawait\u001b[39m audio\u001b[33m.\u001b[39mevaluate(element \u001b[33m=>\u001b[39m (element \u001b[36mas\u001b[39m \u001b[33mHTMLAudioElement\u001b[39m)\u001b[33m.\u001b[39mcontrols))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m   \u001b[36mawait\u001b[39m expect(voice\u001b[33m.\u001b[39mgetByRole(\u001b[32m'group'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Recording controls'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                        "column": 23,
+                        "line": 203
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.app-voice-memos').locator('audio')\nExpected: hidden\nReceived: visible\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.app-voice-memos').locator('audio') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('.app-voice-memos').locator('audio')\u001b[22m\n\u001b[2m    17 × locator resolved to <audio controls=\"\" preload=\"metadata\" class=\"sample-audio\" aria-label=\"Recording playback\" src=\"/lost-phone-os/assets/audio/memo-1.wav\"></audio>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n  201 |   const audio = voice.locator('audio');\n  202 |   await expect(audio).toHaveCount(1);\n> 203 |   await expect(audio).toBeHidden();\n      |                       ^\n  204 |   await expect(audio).not.toHaveAttribute('controls');\n  205 |   expect(await audio.evaluate(element => (element as HTMLAudioElement).controls)).toBe(false);\n  206 |   await expect(voice.getByRole('group', { name: 'Recording controls', exact: true })).toHaveCount(1);\n    at C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts:203:23"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T14:34:15.010Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\test-results\\realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\.codex\\worktrees\\native-motion-polish\\Game\\e2e\\realism-interactions.spec.ts",
+                    "column": 23,
+                    "line": 203
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e723a6e77e8b2aab6644-f917f5250e68f48b9feb",
+          "file": "realism-interactions.spec.ts",
+          "line": 195,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T14:33:25.137Z",
+    "duration": 64034.619000000006,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

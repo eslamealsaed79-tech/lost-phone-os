@@ -67,7 +67,7 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
           <button disabled={!mediaDuration || error} aria-label={t('Forward 10 seconds', 'تقديم عشر ثواني')} onClick={() => seek((audio.current?.currentTime ?? 0) + 10)}><RotateCw size={21}/><small>10</small></button>
         </div>
       </div>}
-      {memo.src ? <audio key={`${memo.id}:${attempt}`} ref={audio} className="sample-audio" aria-label={t('Recording playback', 'تشغيل التسجيل')} controls preload="metadata" src={mediaUrl(memo.src)} onTimeUpdate={event => setProgress(event.currentTarget.currentTime)} onPlay={() => setPlaying(true)} onPause={() => { setPlaying(false); remember(); }} onEnded={() => { setPlaying(false); setPositions(p => ({ ...p, [memo.id]: 0 })); }} onError={() => { setPlaying(false); setError(true); }} onLoadedMetadata={event => {
+      {memo.src ? <audio key={`${memo.id}:${attempt}`} ref={audio} className="sample-audio" aria-label={t('Recording playback', 'تشغيل التسجيل')} hidden aria-hidden="true" preload="metadata" src={mediaUrl(memo.src)} onTimeUpdate={event => setProgress(event.currentTarget.currentTime)} onPlay={() => setPlaying(true)} onPause={() => { setPlaying(false); remember(); }} onEnded={() => { setPlaying(false); setPositions(p => ({ ...p, [memo.id]: 0 })); }} onError={() => { setPlaying(false); setError(true); }} onLoadedMetadata={event => {
         setMediaDuration(Number.isFinite(event.currentTarget.duration) ? event.currentTarget.duration : 0);
         const saved = positions[memo.id];
         if (typeof saved === 'number' && saved >= 0 && saved < event.currentTarget.duration) { event.currentTarget.currentTime = saved; setProgress(saved); }

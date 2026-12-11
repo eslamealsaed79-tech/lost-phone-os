@@ -1,0 +1,1070 @@
+{
+  "at": "2026-12-11T14:37:35.186Z",
+  "artifactSha256": "f19f419de25129ea12cae1cb9ae6022bf0c514539893885252997b264201fa17",
+  "sourceSha256": "2532a149d64c691a846a7dcf173e4e9ea5059237123216e0e6f04bb4fc91c165",
+  "status": "PASS",
+  "scope": "Cumulative normal-UI route coverage. This is not a single comprehensive passing run and does not establish visual or interaction authenticity.",
+  "originalRun": {
+    "path": "before-sequential/report.json",
+    "status": "FAIL",
+    "passed": 115,
+    "total": 120,
+    "failures": [
+      {
+        "variant": "mobile-en-dark",
+        "app": "photos",
+        "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+        "message": "Expected \"actual\" to be strictly unequal to:\n\n'matrix(1, 0, 0, 1, 0, 0)'"
+      },
+      {
+        "variant": "mobile-ar-dark",
+        "app": "photos",
+        "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+        "message": "Expected \"actual\" to be strictly unequal to:\n\n'matrix(1, 0, 0, 1, 0, 0)'"
+      },
+      {
+        "variant": "desktop-en-light",
+        "app": "photos",
+        "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+        "message": "Expected \"actual\" to be strictly unequal to:\n\n'matrix(1, 0, 0, 1, 0, 0)'"
+      },
+      {
+        "variant": "desktop-en-dark",
+        "app": "photos",
+        "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+        "message": "Expected \"actual\" to be strictly unequal to:\n\n'matrix(1, 0, 0, 1, 0, 0)'"
+      },
+      {
+        "variant": "desktop-ar-light",
+        "app": "photos",
+        "description": "Open root, exercise a meaningful local interaction, inspect detail, and return Home",
+        "message": "Expected \"actual\" to be strictly unequal to:\n\n'matrix(1, 0, 0, 1, 0, 0)'"
+      }
+    ]
+  },
+  "supplement": {
+    "path": "before-supplement/report.json",
+    "status": "PASS",
+    "coverage": {
+      "expectedVariants": 8,
+      "observedVariants": 8,
+      "expectedAppInteractions": 16,
+      "attemptedAppInteractions": 16,
+      "passedAppInteractions": 16
+    },
+    "reason": "Poll committed React zoom style and enabled media transport after metadata to avoid immediate-read harness races; original failures retained."
+  },
+  "verifiedApps": 120,
+  "verifiedSystem": 56,
+  "variants": [
+    {
+      "id": "mobile-en-light",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "mobile-en-dark",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "FAIL"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "mobile-ar-light",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "mobile-ar-dark",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "FAIL"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "desktop-en-light",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "FAIL"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "desktop-en-dark",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "FAIL"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "desktop-ar-light",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "FAIL"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "desktop-ar-dark",
+      "apps": [
+        {
+          "id": "messages",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "photos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "notes",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "files",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "phone",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "contacts",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "mail",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "browser",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "social",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "maps",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "voice-memos",
+          "status": "PASS",
+          "evidence": "before-supplement/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calendar",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "clock",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "calculator",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        },
+        {
+          "id": "settings",
+          "status": "PASS",
+          "evidence": "before-sequential/report.json",
+          "originalStatus": "PASS"
+        }
+      ],
+      "system": [
+        {
+          "surface": "control-center",
+          "status": "PASS"
+        },
+        {
+          "surface": "notifications",
+          "status": "PASS"
+        },
+        {
+          "surface": "search",
+          "status": "PASS"
+        },
+        {
+          "surface": "folder",
+          "status": "PASS"
+        },
+        {
+          "surface": "switcher",
+          "status": "PASS"
+        },
+        {
+          "surface": "lock-and-passcode",
+          "status": "PASS"
+        },
+        {
+          "surface": "game-controls",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    "Actual Android Chrome",
+    "Actual iPhone Safari",
+    "Arabic OS IME",
+    "Screen reader",
+    "Physical finger feel",
+    "Device GPU performance",
+    "Unavailable authored media"
+  ]
+}
