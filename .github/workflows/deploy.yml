@@ -4,11 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      accept_documented_media_limitation:
-        description: Publish the explicitly approved Phase 1.5 Preview if only the documented Firefox AC-041 native-media assertion fails
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -33,10 +28,14 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Provide a real audio output for headless Linux browsers
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pulseaudio
+          bash scripts/start-ci-audio.sh
       - run: npm run build
       - name: Verify the optimized production build
         id: browser
-        continue-on-error: true
         env:
           PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
           PLAYWRIGHT_JSON_OUTPUT_FILE: ${{ runner.temp }}/qamar-browser-report.json
@@ -52,10 +51,6 @@ jobs:
           done
           curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null
           npm run test:e2e -- --workers=1 --reporter=list,json
-      - name: Enforce browser results and explicit Preview exception
-        env:
-          APPROVED_PREVIEW_MEDIA_EXCEPTION: ${{ github.event_name == 'workflow_dispatch' && inputs.accept_documented_media_limitation && github.ref == 'refs/heads/main' }}
-        run: node scripts/validate-preview-browser-result.mjs "${{ runner.temp }}/qamar-browser-report.json"
       - name: Preserve browser verification evidence
         if: always()
         uses: actions/upload-artifact@v7.0.2
