@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "policy": "Candidates only; no runtime or acceptance change. Require identity approval and matching side views before dependent avatars and selfie.",
+  "items": [
+    {
+      "assetId": "maya-reference-front",
+      "status": "candidate_pending_visual_approval",
+      "source": "AI-generated fictional adult reference",
+      "generationId": "5581f4ff-13a1-4637-a592-7e156bd89c4e",
+      "targetAfterApproval": "public/assets/phase-1-5/maya-reference-front.png",
+      "files": [
+        {
+          "name": "maya-reference-front-master.png",
+          "bytes": 2141007,
+          "sha256": "0a8f5e3f48575614ac3562b9f8cebd8411b064aed709b2de9e7df4e1c1686a84",
+          "dimensions": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "name": "maya-reference-front.png",
+          "bytes": 1488300,
+          "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "maya-reference-front-thumb.jpg",
+          "bytes": 9783,
+          "sha256": "b7f564dd22887f3e54a44233fe641c43caeada8843662a012bb3b172a00682a5",
+          "dimensions": [
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "assetId": "sara-reference-front",
+      "status": "candidate_pending_visual_approval",
+      "source": "AI-generated fictional adult reference",
+      "generationId": "738638c7-eb52-4a68-be98-df2a9cbbcf8d",
+      "targetAfterApproval": "public/assets/phase-1-5/sara-reference-front.png",
+      "files": [
+        {
+          "name": "sara-reference-front-master.png",
+          "bytes": 2248225,
+          "sha256": "eea44dd75289d37cf7576e8bde6bbad36c5dcb9e739cc7b86a8ccddd6d706d6f",
+          "dimensions": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "name": "sara-reference-front.png",
+          "bytes": 1561608,
+          "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "sara-reference-front-thumb.jpg",
+          "bytes": 10750,
+          "sha256": "d113044daaf5ff78bab084d339ff4c65bf8d05a4da66d1e4d997257203f7ed0a",
+          "dimensions": [
+            256,
+            256
+          ]
+        }
+      ]
+    }
+  ]
+}

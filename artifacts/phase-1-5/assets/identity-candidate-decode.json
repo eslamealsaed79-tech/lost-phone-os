@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "testedAtUtc": "2026-12-11T09:38:34.958Z",
+  "scope": "Exact-hash local candidate images; browser decode only. No runtime readiness or identity approval is asserted.",
+  "sourceManifest": "assets/phase-1-5/identity-review-candidates/candidate-manifest.json",
+  "files": [
+    {
+      "name": "maya-reference-front-master.png",
+      "bytes": 2141007,
+      "sha256": "0a8f5e3f48575614ac3562b9f8cebd8411b064aed709b2de9e7df4e1c1686a84",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "id": "maya-reference-front",
+      "integrity": "PASS"
+    },
+    {
+      "name": "maya-reference-front.png",
+      "bytes": 1488300,
+      "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "id": "maya-reference-front",
+      "integrity": "PASS"
+    },
+    {
+      "name": "maya-reference-front-thumb.jpg",
+      "bytes": 9783,
+      "sha256": "b7f564dd22887f3e54a44233fe641c43caeada8843662a012bb3b172a00682a5",
+      "dimensions": [
+        256,
+        256
+      ],
+      "id": "maya-reference-front",
+      "integrity": "PASS"
+    },
+    {
+      "name": "sara-reference-front-master.png",
+      "bytes": 2248225,
+      "sha256": "eea44dd75289d37cf7576e8bde6bbad36c5dcb9e739cc7b86a8ccddd6d706d6f",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "id": "sara-reference-front",
+      "integrity": "PASS"
+    },
+    {
+      "name": "sara-reference-front.png",
+      "bytes": 1561608,
+      "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "id": "sara-reference-front",
+      "integrity": "PASS"
+    },
+    {
+      "name": "sara-reference-front-thumb.jpg",
+      "bytes": 10750,
+      "sha256": "d113044daaf5ff78bab084d339ff4c65bf8d05a4da66d1e4d997257203f7ed0a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "id": "sara-reference-front",
+      "integrity": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "engine": "chromium",
+      "file": "maya-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "maya-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "maya-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "sara-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "sara-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "file": "sara-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "maya-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "maya-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "maya-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "sara-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "sara-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "firefox",
+      "file": "sara-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "maya-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "maya-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "maya-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "sara-reference-front-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "sara-reference-front.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "file": "sara-reference-front-thumb.jpg",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

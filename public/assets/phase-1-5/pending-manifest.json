@@ -29,7 +29,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/maya-reference-front.png",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Imported supplied Maya front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; final identity choice and matching Maya side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -51,7 +51,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/maya-reference-side.png",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "No Maya side image was included in the supplied ZIP. A matching three-quarter-left reference from the imported Maya front and continuity review are still required. Original generation failure is recorded separately; no side image substituted.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -70,7 +70,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/sara-reference-front.png",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "Imported supplied Sara front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; required Maya pair gate, final Sara identity choice and matching Sara side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",
@@ -92,7 +92,7 @@
       "category": "identity-reference",
       "status": "blocked",
       "expectedFile": "assets/phase-1-5/sara-reference-side.png",
-      "blocker": "Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.",
+      "blocker": "No Sara side image was included in the supplied ZIP. A matching three-quarter-right reference from the imported Sara front and continuity review are still required after the Maya pair. Original generation failure is recorded separately; no side image substituted.",
       "acceptanceIds": [
         "AC-065",
         "AC-101",

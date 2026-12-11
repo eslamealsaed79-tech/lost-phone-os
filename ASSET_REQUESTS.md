@@ -2,6 +2,10 @@
 
 These are missing production deliverables, not completed assets. No paid service or API fallback is authorized. Main remains unchanged.
 
+## Identity candidates imported — 11 December 2026
+
+The supplied ZIP was located in Downloads, not Desktop. Maya and Sara front candidates, their full masters and thumbnails are now preserved and reviewed in `assets/phase-1-5/identity-review-candidates/`. Exact hashes, dimensions, metadata and three-engine decode evidence are documented in `docs/phase-1-5-identity-review.md`. Both side references are absent. These two fronts are review candidates, not completed runtime portraits; no identity-dependent avatar or selfie was substituted. The original image-generation failure below is historical evidence, not evidence that these supplied files are missing.
+
 ## Observed blockers
 
 - Image generation: all four first calls failed HTTP 403 permission_error, “Image generation is not enabled for this group.” No output images were produced. The imagegen skill requires explicit user choice before API/CLI fallback.
@@ -19,7 +23,7 @@ Image prompt definition: the exact prompt is the common paragraph below followed
 
 ## maya-reference-front — maya-reference-front.png
 
-- Status: BLOCKED. Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.
+- Status: BLOCKED for production readiness. Imported supplied Maya front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; final identity choice and matching Maya side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.
 - Delivery path: `assets/phase-1-5/maya-reference-front.png`. 1024×1024px. 
 - Identity/scene: char-maya-v1.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -31,7 +35,7 @@ Exact specific image prompt:
 
 ## maya-reference-side — maya-reference-side.png
 
-- Status: BLOCKED. Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.
+- Status: BLOCKED for production readiness. No Maya side image was included in the supplied ZIP. A matching three-quarter-left reference from the imported Maya front and continuity review are still required. Original generation failure is recorded separately; no side image substituted.
 - Delivery path: `assets/phase-1-5/maya-reference-side.png`. 1024×1024px. 
 - Identity/scene: char-maya-v1. Required approved references: maya-reference-front.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -43,7 +47,7 @@ Exact specific image prompt:
 
 ## sara-reference-front — sara-reference-front.png
 
-- Status: BLOCKED. Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.
+- Status: BLOCKED for production readiness. Imported supplied Sara front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; required Maya pair gate, final Sara identity choice and matching Sara side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.
 - Delivery path: `assets/phase-1-5/sara-reference-front.png`. 1024×1024px. 
 - Identity/scene: char-sara-v1.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -55,7 +59,7 @@ Exact specific image prompt:
 
 ## sara-reference-side — sara-reference-side.png
 
-- Status: BLOCKED. Built-in image_gen returned HTTP 403 permission_error: Image generation is not enabled for this group. No paid/API fallback authorized. No actual licensed fictional identity references supplied.
+- Status: BLOCKED for production readiness. No Sara side image was included in the supplied ZIP. A matching three-quarter-right reference from the imported Sara front and continuity review are still required after the Maya pair. Original generation failure is recorded separately; no side image substituted.
 - Delivery path: `assets/phase-1-5/sara-reference-side.png`. 1024×1024px. 
 - Identity/scene: char-sara-v1. Required approved references: sara-reference-front.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
