@@ -1,0 +1,22 @@
+{
+  "label": "completion-message-order",
+  "startedAt": "2026-12-11T09:45:36.048Z",
+  "limitMs": 120000,
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "e2e/phase15-completion.spec.ts",
+    "-g",
+    "AC-046",
+    "--workers=1",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-5/completion/message-order-traces"
+  ],
+  "workers": 1,
+  "status": "failed",
+  "pid": 16000,
+  "code": 1,
+  "signal": null,
+  "endedAt": "2026-12-11T09:46:54.593Z",
+  "elapsedMs": 78545
+}

@@ -92,3 +92,30 @@ test('AC-089 local map search and keyboard pan require no external tiles or perm
   await expect(page.locator('.qamar-maps')).toContainText('Bean & Brick');
   expect(external).toEqual([]);
 });
+
+test('AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp', async ({ page }) => {
+  test.setTimeout(45_000); // Includes the provider's actual eight-second reply delay.
+  await enter(page); await open(page, 'Messages');
+  const row = page.locator('.conversation-row').filter({ hasText: 'Kareem Mostafa' });
+  // Select by authored contact name from this fixture; no injected narrative event.
+  const target = (await row.count()) ? row : page.locator('.conversation-row').filter({ hasText: 'Kareem' });
+  const oldTime = await target.locator('time').innerText();
+  await target.click();
+  await page.locator('.compose textarea').fill('version');
+  await page.locator('.compose textarea').press('Enter');
+  await page.locator('.app-messages .thread > .inline-back').click();
+  await expect(target).toContainText("Thanks, I'll check it after the call.", { timeout: 15_000 });
+  await expect(target.locator('.row-meta i')).toHaveText('1');
+  await expect(target.locator('time')).not.toHaveText(oldTime);
+  const order = await page.locator('.conversation-row .row-main > b').allTextContents();
+  const position = order.findIndex(name => name.includes('Kareem'));
+  expect(position).toBeGreaterThan(0);
+  expect(order.slice(0, position).every(name => name.startsWith('⌖'))).toBe(true);
+  expect(order.slice(position + 1).every(name => !name.startsWith('⌖'))).toBe(true);
+  await target.click();
+  await expect(page.locator('.message-list')).toContainText("Thanks, I'll check it after the call.");
+  await expect.poll(() => page.evaluate(() => {
+    const save = JSON.parse(localStorage.getItem('qamar-runtime-v2')!);
+    return save.content.conversations.find((item: { id: string }) => item.id === save.appState.messages.selected).unreadCount;
+  })).toBe(0);
+});

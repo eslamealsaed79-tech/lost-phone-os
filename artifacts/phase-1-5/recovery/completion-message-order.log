@@ -1,0 +1,52 @@
+
+Running 3 tests using 1 worker
+
+  ok 1 [chromium] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp (13.2s)
+  ok 2 [firefox] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp (19.2s)
+  x  3 [webkit] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp (31.4s)
+
+
+  1) [webkit] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.conversation-row').filter({ hasText: 'Kareem' })
+    Expected substring: "Thanks, I'll check it after the call."
+    Received string:    "KMKareem Mostafaversion10:42"
+
+    Call log:
+      - Expect "toContainText" locator('.conversation-row').filter({ hasText: 'Kareem' }) with timeout 15000ms
+      - waiting for locator('.conversation-row').filter({ hasText: 'Kareem' })
+        5 × locator resolved to <button class="conversation-row">…</button>
+          - unexpected value "KMKareem Mostafaversion10:42"
+      - Test timeout of 30000ms exceeded.
+
+
+      104 |   await page.locator('.compose textarea').press('Enter');
+      105 |   await page.locator('.app-messages .thread > .inline-back').click();
+    > 106 |   await expect(target).toContainText("Thanks, I'll check it after the call.", { timeout: 15_000 });
+          |                        ^
+      107 |   await expect(target.locator('.row-meta i')).toHaveText('1');
+      108 |   await expect(target.locator('time')).not.toHaveText(oldTime);
+      109 |   const order = await page.locator('.conversation-row .row-main > b').allTextContents();
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-completion.spec.ts:106:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\completion\message-order-traces\phase15-completion-AC-046--96676-nd-updates-unread-timestamp-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\completion\message-order-traces\phase15-completion-AC-046--96676-nd-updates-unread-timestamp-webkit\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\completion\message-order-traces\phase15-completion-AC-046--96676-nd-updates-unread-timestamp-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\completion\message-order-traces\phase15-completion-AC-046--96676-nd-updates-unread-timestamp-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [webkit] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp 
+  2 passed (1.3m)
