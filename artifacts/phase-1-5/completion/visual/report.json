@@ -1,0 +1,2664 @@
+{
+  "testedAt": "2026-12-11T09:59:38.687Z",
+  "url": "http://127.0.0.1:4174/lost-phone-os/",
+  "environment": "Windows Chromium headless; actual optimized UI through normal controls; desktop viewport simulation, no physical-device or human signoff claim",
+  "serviceWorkerSha256": "480dd45244ded0110b689ad977e4104bde5c719cd129c1634e90f955f7440389",
+  "captures": [
+    {
+      "variant": "320-en-light",
+      "screen": "photos-grid",
+      "path": "320-en-light-photos-grid.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "photos-day",
+      "path": "320-en-light-photos-day.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "photos-albums",
+      "path": "320-en-light-photos-albums.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "maps-saved",
+      "path": "320-en-light-maps-saved.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "maps-place",
+      "path": "320-en-light-maps-place.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "maps-route",
+      "path": "320-en-light-maps-route.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "midan-feed",
+      "path": "320-en-light-midan-feed.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "midan-image",
+      "path": "320-en-light-midan-image.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "midan-comments",
+      "path": "320-en-light-midan-comments.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "midan-profile",
+      "path": "320-en-light-midan-profile.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-campus",
+      "path": "320-en-light-browser-campus.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-cafe",
+      "path": "320-en-light-browser-cafe.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-news",
+      "path": "320-en-light-browser-news.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-transit",
+      "path": "320-en-light-browser-transit.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-forum",
+      "path": "320-en-light-browser-forum.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "browser-shop",
+      "path": "320-en-light-browser-shop.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-light",
+      "screen": "voice-detail",
+      "path": "320-en-light-voice-detail.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "photos-grid",
+      "path": "320-en-dark-photos-grid.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "photos-day",
+      "path": "320-en-dark-photos-day.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "photos-albums",
+      "path": "320-en-dark-photos-albums.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "maps-saved",
+      "path": "320-en-dark-maps-saved.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "maps-place",
+      "path": "320-en-dark-maps-place.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "maps-route",
+      "path": "320-en-dark-maps-route.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "midan-feed",
+      "path": "320-en-dark-midan-feed.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "midan-image",
+      "path": "320-en-dark-midan-image.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "midan-comments",
+      "path": "320-en-dark-midan-comments.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "midan-profile",
+      "path": "320-en-dark-midan-profile.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-campus",
+      "path": "320-en-dark-browser-campus.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-cafe",
+      "path": "320-en-dark-browser-cafe.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-news",
+      "path": "320-en-dark-browser-news.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-transit",
+      "path": "320-en-dark-browser-transit.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-forum",
+      "path": "320-en-dark-browser-forum.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "browser-shop",
+      "path": "320-en-dark-browser-shop.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-en-dark",
+      "screen": "voice-detail",
+      "path": "320-en-dark-voice-detail.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "photos-grid",
+      "path": "320-ar-light-photos-grid.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "photos-day",
+      "path": "320-ar-light-photos-day.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "photos-albums",
+      "path": "320-ar-light-photos-albums.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "maps-saved",
+      "path": "320-ar-light-maps-saved.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "maps-place",
+      "path": "320-ar-light-maps-place.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "maps-route",
+      "path": "320-ar-light-maps-route.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "midan-feed",
+      "path": "320-ar-light-midan-feed.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "midan-image",
+      "path": "320-ar-light-midan-image.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "midan-comments",
+      "path": "320-ar-light-midan-comments.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "midan-profile",
+      "path": "320-ar-light-midan-profile.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-campus",
+      "path": "320-ar-light-browser-campus.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-cafe",
+      "path": "320-ar-light-browser-cafe.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-news",
+      "path": "320-ar-light-browser-news.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-transit",
+      "path": "320-ar-light-browser-transit.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-forum",
+      "path": "320-ar-light-browser-forum.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "browser-shop",
+      "path": "320-ar-light-browser-shop.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-light",
+      "screen": "voice-detail",
+      "path": "320-ar-light-voice-detail.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "photos-grid",
+      "path": "320-ar-dark-photos-grid.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "photos-day",
+      "path": "320-ar-dark-photos-day.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "photos-albums",
+      "path": "320-ar-dark-photos-albums.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "maps-saved",
+      "path": "320-ar-dark-maps-saved.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "maps-place",
+      "path": "320-ar-dark-maps-place.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "maps-route",
+      "path": "320-ar-dark-maps-route.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "midan-feed",
+      "path": "320-ar-dark-midan-feed.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "midan-image",
+      "path": "320-ar-dark-midan-image.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "midan-comments",
+      "path": "320-ar-dark-midan-comments.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "midan-profile",
+      "path": "320-ar-dark-midan-profile.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-campus",
+      "path": "320-ar-dark-browser-campus.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-cafe",
+      "path": "320-ar-dark-browser-cafe.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-news",
+      "path": "320-ar-dark-browser-news.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-transit",
+      "path": "320-ar-dark-browser-transit.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-forum",
+      "path": "320-ar-dark-browser-forum.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "browser-shop",
+      "path": "320-ar-dark-browser-shop.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "320-ar-dark",
+      "screen": "voice-detail",
+      "path": "320-ar-dark-voice-detail.png",
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "photos-grid",
+      "path": "390-en-light-photos-grid.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "photos-day",
+      "path": "390-en-light-photos-day.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "photos-albums",
+      "path": "390-en-light-photos-albums.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "maps-saved",
+      "path": "390-en-light-maps-saved.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "maps-place",
+      "path": "390-en-light-maps-place.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "maps-route",
+      "path": "390-en-light-maps-route.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "midan-feed",
+      "path": "390-en-light-midan-feed.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "midan-image",
+      "path": "390-en-light-midan-image.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "midan-comments",
+      "path": "390-en-light-midan-comments.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "midan-profile",
+      "path": "390-en-light-midan-profile.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-campus",
+      "path": "390-en-light-browser-campus.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-cafe",
+      "path": "390-en-light-browser-cafe.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-news",
+      "path": "390-en-light-browser-news.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-transit",
+      "path": "390-en-light-browser-transit.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-forum",
+      "path": "390-en-light-browser-forum.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "browser-shop",
+      "path": "390-en-light-browser-shop.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-light",
+      "screen": "voice-detail",
+      "path": "390-en-light-voice-detail.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "photos-grid",
+      "path": "390-en-dark-photos-grid.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "photos-day",
+      "path": "390-en-dark-photos-day.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "photos-albums",
+      "path": "390-en-dark-photos-albums.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "maps-saved",
+      "path": "390-en-dark-maps-saved.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "maps-place",
+      "path": "390-en-dark-maps-place.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "maps-route",
+      "path": "390-en-dark-maps-route.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "midan-feed",
+      "path": "390-en-dark-midan-feed.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "midan-image",
+      "path": "390-en-dark-midan-image.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "midan-comments",
+      "path": "390-en-dark-midan-comments.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "midan-profile",
+      "path": "390-en-dark-midan-profile.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-campus",
+      "path": "390-en-dark-browser-campus.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-cafe",
+      "path": "390-en-dark-browser-cafe.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-news",
+      "path": "390-en-dark-browser-news.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-transit",
+      "path": "390-en-dark-browser-transit.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-forum",
+      "path": "390-en-dark-browser-forum.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "browser-shop",
+      "path": "390-en-dark-browser-shop.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-en-dark",
+      "screen": "voice-detail",
+      "path": "390-en-dark-voice-detail.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "photos-grid",
+      "path": "390-ar-light-photos-grid.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "photos-day",
+      "path": "390-ar-light-photos-day.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "photos-albums",
+      "path": "390-ar-light-photos-albums.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "maps-saved",
+      "path": "390-ar-light-maps-saved.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "maps-place",
+      "path": "390-ar-light-maps-place.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "maps-route",
+      "path": "390-ar-light-maps-route.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "midan-feed",
+      "path": "390-ar-light-midan-feed.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "midan-image",
+      "path": "390-ar-light-midan-image.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "midan-comments",
+      "path": "390-ar-light-midan-comments.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "midan-profile",
+      "path": "390-ar-light-midan-profile.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-campus",
+      "path": "390-ar-light-browser-campus.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-cafe",
+      "path": "390-ar-light-browser-cafe.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-news",
+      "path": "390-ar-light-browser-news.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-transit",
+      "path": "390-ar-light-browser-transit.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-forum",
+      "path": "390-ar-light-browser-forum.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "browser-shop",
+      "path": "390-ar-light-browser-shop.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-light",
+      "screen": "voice-detail",
+      "path": "390-ar-light-voice-detail.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "photos-grid",
+      "path": "390-ar-dark-photos-grid.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "photos-day",
+      "path": "390-ar-dark-photos-day.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "photos-albums",
+      "path": "390-ar-dark-photos-albums.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "maps-saved",
+      "path": "390-ar-dark-maps-saved.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "maps-place",
+      "path": "390-ar-dark-maps-place.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "maps-route",
+      "path": "390-ar-dark-maps-route.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "midan-feed",
+      "path": "390-ar-dark-midan-feed.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "midan-image",
+      "path": "390-ar-dark-midan-image.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "midan-comments",
+      "path": "390-ar-dark-midan-comments.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "midan-profile",
+      "path": "390-ar-dark-midan-profile.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-campus",
+      "path": "390-ar-dark-browser-campus.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-cafe",
+      "path": "390-ar-dark-browser-cafe.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-news",
+      "path": "390-ar-dark-browser-news.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-transit",
+      "path": "390-ar-dark-browser-transit.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-forum",
+      "path": "390-ar-dark-browser-forum.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "browser-shop",
+      "path": "390-ar-dark-browser-shop.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "390-ar-dark",
+      "screen": "voice-detail",
+      "path": "390-ar-dark-voice-detail.png",
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "appWidth": 390,
+        "appScrollWidth": 390,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "photos-grid",
+      "path": "683-en-light-photos-grid.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "photos-day",
+      "path": "683-en-light-photos-day.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "photos-albums",
+      "path": "683-en-light-photos-albums.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "maps-saved",
+      "path": "683-en-light-maps-saved.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "maps-place",
+      "path": "683-en-light-maps-place.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "maps-route",
+      "path": "683-en-light-maps-route.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "midan-feed",
+      "path": "683-en-light-midan-feed.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "midan-image",
+      "path": "683-en-light-midan-image.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "midan-comments",
+      "path": "683-en-light-midan-comments.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "midan-profile",
+      "path": "683-en-light-midan-profile.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-campus",
+      "path": "683-en-light-browser-campus.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-cafe",
+      "path": "683-en-light-browser-cafe.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-news",
+      "path": "683-en-light-browser-news.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-transit",
+      "path": "683-en-light-browser-transit.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-forum",
+      "path": "683-en-light-browser-forum.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "browser-shop",
+      "path": "683-en-light-browser-shop.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-light",
+      "screen": "voice-detail",
+      "path": "683-en-light-voice-detail.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "photos-grid",
+      "path": "683-en-dark-photos-grid.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "photos-day",
+      "path": "683-en-dark-photos-day.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "photos-albums",
+      "path": "683-en-dark-photos-albums.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "maps-saved",
+      "path": "683-en-dark-maps-saved.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "maps-place",
+      "path": "683-en-dark-maps-place.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "maps-route",
+      "path": "683-en-dark-maps-route.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "midan-feed",
+      "path": "683-en-dark-midan-feed.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "midan-image",
+      "path": "683-en-dark-midan-image.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "midan-comments",
+      "path": "683-en-dark-midan-comments.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "midan-profile",
+      "path": "683-en-dark-midan-profile.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-campus",
+      "path": "683-en-dark-browser-campus.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-cafe",
+      "path": "683-en-dark-browser-cafe.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-news",
+      "path": "683-en-dark-browser-news.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-transit",
+      "path": "683-en-dark-browser-transit.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-forum",
+      "path": "683-en-dark-browser-forum.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "browser-shop",
+      "path": "683-en-dark-browser-shop.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-en-dark",
+      "screen": "voice-detail",
+      "path": "683-en-dark-voice-detail.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "ltr",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "photos-grid",
+      "path": "683-ar-light-photos-grid.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "photos-day",
+      "path": "683-ar-light-photos-day.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "photos-albums",
+      "path": "683-ar-light-photos-albums.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "maps-saved",
+      "path": "683-ar-light-maps-saved.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "maps-place",
+      "path": "683-ar-light-maps-place.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "maps-route",
+      "path": "683-ar-light-maps-route.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "midan-feed",
+      "path": "683-ar-light-midan-feed.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "midan-image",
+      "path": "683-ar-light-midan-image.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "midan-comments",
+      "path": "683-ar-light-midan-comments.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "midan-profile",
+      "path": "683-ar-light-midan-profile.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-campus",
+      "path": "683-ar-light-browser-campus.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-cafe",
+      "path": "683-ar-light-browser-cafe.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-news",
+      "path": "683-ar-light-browser-news.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-transit",
+      "path": "683-ar-light-browser-transit.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-forum",
+      "path": "683-ar-light-browser-forum.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "browser-shop",
+      "path": "683-ar-light-browser-shop.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-light",
+      "screen": "voice-detail",
+      "path": "683-ar-light-voice-detail.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "light"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "photos-grid",
+      "path": "683-ar-dark-photos-grid.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "photos-day",
+      "path": "683-ar-dark-photos-day.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "photos-albums",
+      "path": "683-ar-dark-photos-albums.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "maps-saved",
+      "path": "683-ar-dark-maps-saved.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "maps-place",
+      "path": "683-ar-dark-maps-place.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "maps-route",
+      "path": "683-ar-dark-maps-route.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "midan-feed",
+      "path": "683-ar-dark-midan-feed.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "midan-image",
+      "path": "683-ar-dark-midan-image.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "midan-comments",
+      "path": "683-ar-dark-midan-comments.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "midan-profile",
+      "path": "683-ar-dark-midan-profile.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-campus",
+      "path": "683-ar-dark-browser-campus.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-cafe",
+      "path": "683-ar-dark-browser-cafe.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-news",
+      "path": "683-ar-dark-browser-news.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-transit",
+      "path": "683-ar-dark-browser-transit.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-forum",
+      "path": "683-ar-dark-browser-forum.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "browser-shop",
+      "path": "683-ar-dark-browser-shop.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    },
+    {
+      "variant": "683-ar-dark",
+      "screen": "voice-detail",
+      "path": "683-ar-dark-voice-detail.png",
+      "metrics": {
+        "width": 683,
+        "documentWidth": 683,
+        "appWidth": 683,
+        "appScrollWidth": 683,
+        "direction": "rtl",
+        "theme": "dark"
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "serviceWorkerUnchanged": true,
+  "status": "PASS"
+}
