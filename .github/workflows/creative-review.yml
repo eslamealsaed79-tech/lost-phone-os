@@ -1,0 +1,49 @@
+name: Creative branch verification
+on:
+  push:
+    branches: [chatgpt/phase-1-5-visual-realism]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Save runnable production build
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: creative-review-dist
+          path: dist
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Verify production browser suite without exceptions
+        env:
+          PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4174 --strictPort > /tmp/qamar-preview.log 2>&1 &
+          preview_pid=$!
+          trap 'kill "$preview_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null
+          npm run test:e2e -- --workers=1 --reporter=list
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: creative-review-browser-results
+          path: |
+            test-results
+            /tmp/qamar-preview.log
+          if-no-files-found: warn

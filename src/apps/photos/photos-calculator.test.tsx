@@ -54,6 +54,23 @@ describe('gallery collection model', () => {
 });
 
 describe('gallery authorized media UI', () => {
+  it('offers a continuous chronological grid and a persisted grouped layout without changing the media', async () => {
+    const state = useDevice.getState(); state.openApp('photos');
+    await mount(<Photos />);
+    const count = photoCollection(useDevice.getState().content.photos, 'library').length;
+    expect(host.querySelectorAll('.photo-continuous-grid button')).toHaveLength(count);
+    expect(button('Grid').getAttribute('aria-pressed')).toBe('true');
+    await click(button('By day'));
+    expect(host.querySelectorAll('.photo-day .photo-grid button')).toHaveLength(count);
+    expect(useDevice.getState().appState.photos?.galleryLayout).toBe('day');
+    expect(button('By day').getAttribute('aria-pressed')).toBe('true');
+    expect(actions.filter(event => event.type === 'PHOTO_VIEWED')).toHaveLength(0);
+    await click(button('Grid'));
+    expect(host.querySelectorAll('.photo-continuous-grid button')).toHaveLength(count);
+    await act(async () => useDevice.getState().setSetting('language', 'ar'));
+    expect(button('حسب اليوم')).toBeTruthy();
+  });
+
   it('records a photo view only after actual image load in the foreground', async () => {
     const state = useDevice.getState(); state.openApp('photos'); state.setAppValue('photos', 'selected', 'photo-1');
     await mount(<Photos />);

@@ -56,8 +56,18 @@ export function MapsApp({ language }: { language: 'en' | 'ar' }) {
           <rect width="100" height="100" className="map-ground"/>
           <path d="M90-4C85 15 89 25 87 40S79 64 83 79s4 18 1 25" className="district-canal"/>
           <path d="M82-4C77 19 81 29 79 40s-7 22-6 34" className="canal-bank"/>
-          <g className="district-blocks">{[[6,9,11,15],[24,10,13,12],[41,10,18,12],[63,12,14,12],[5,28,12,12],[25,27,12,13],[41,27,19,12],[5,49,10,13],[26,50,11,11],[41,50,17,10],[69,51,10,8],[5,69,12,15],[22,68,9,17],[39,68,18,12],[62,69,13,17],[22,89,17,8],[43,86,14,10]].map(([x,y,w,h], index) => <rect key={index} x={x} y={y} width={w} height={h} rx="1.1"/>)}</g>
+          <g className="district-blocks">{[[6,9,11,15],[24,10,13,12],[41,10,18,12],[63,12,14,12],[5,28,12,12],[25,27,12,13],[41,27,19,12],[5,49,10,13],[26,50,11,11],[41,50,17,10],[69,51,10,8],[5,69,12,15],[22,68,9,17],[39,68,18,12],[62,69,13,17],[22,89,17,8],[43,86,14,10]].map(([x,y,w,h], index) => <g key={index}>
+            <rect x={x} y={y} width={w} height={h} rx=".7"/>
+            <g className="district-buildings">
+              <rect x={x+.8} y={y+.8} width={w*.43-.8} height={h*.48-.8} rx=".35"/>
+              <rect x={x+w*.55} y={y+.8} width={w*.45-.8} height={h*.48-.8} rx=".35"/>
+              <rect x={x+.8} y={y+h*.57} width={w*.43-.8} height={h*.43-.8} rx=".35"/>
+              <rect x={x+w*.55} y={y+h*.57} width={w*.45-.8} height={h*.43-.8} rx=".35"/>
+            </g>
+          </g>)}</g>
           <path d="M43 34h16v9H43z M59 46h13v14H59z M43 70h13v8H43z" className="district-park"/>
+          <g className="district-park-paths"><path d="M45 35.5H57V41H45Z M61 48H70V58H61Z M45 71.5H54V76.5H45Z"/></g>
+          <g className="district-trees">{[[44.5,36],[44.5,40],[56,36],[56,40],[62,49],[69,49],[62,57],[69,57],[46,73],[53,75]].map(([x,y],index)=><circle key={index} cx={x} cy={y} r=".65"/>)}</g>
           <g className="district-streets"><path d="M0 45H100 M20 0V100 M65 0V100 M0 64H84 M0 25H85 M0 87H85 M39 0V100 M0 6H90"/></g>
           <g className="district-lanes"><path d="M0 45H100 M20 0V100 M65 0V100 M0 64H84 M0 25H85 M0 87H85 M39 0V100 M0 6H90"/></g>
           <path d="M0 54H25L39 45H90" className="district-transit"/>

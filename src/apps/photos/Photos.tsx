@@ -19,6 +19,8 @@ export function Photos() {
   const [selected, setSelected] = useAppState<string | null>('photos', 'selected', null);
   const [collection, setCollection] = useAppState('photos', 'collection', 'library');
   const [query, setQuery] = useAppState('photos', 'query', '');
+  const [layout, setLayout] = useAppState('photos', 'galleryLayout', 'grid');
+  const byDay = layout === 'day';
   const [selecting, setSelecting] = useState(false);
   const [selectionState, setSelectionState] = useState<{ session: string; ids: string[] }>({ session: sessionId, ids: [] });
   const selection = selectionState.session === sessionId ? selectionState.ids : [];
@@ -95,9 +97,13 @@ export function Photos() {
         <b>{album.title}</b><span>{album.photos.length}</span></button>;
     })}</div> : <>
       <div className="section-title-row"><b>{collection === 'library' ? t('All photos', 'كل الصور') : albums.find(item => item.id === collection)?.title ?? t('Album', 'ألبوم')}</b><span>{photos.length} {t('items', 'عنصر')}</span></div>
-      {groups.map(group => <section className="photo-day" key={group.date}><h3>{group.date === today ? t('Today', 'النهارده') : new Date(`${group.date}T12:00:00`).toLocaleDateString(ar ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</h3>
+      {photos.length > 0 && <div className="photo-layout-toggle" role="group" aria-label={t('Gallery layout', 'طريقة عرض الصور')}>
+        <button aria-pressed={!byDay} onClick={() => setLayout('grid')}>{t('Grid', 'شبكة')}</button>
+        <button aria-pressed={byDay} onClick={() => setLayout('day')}>{t('By day', 'حسب اليوم')}</button>
+      </div>}
+      {byDay ? groups.map(group => <section className="photo-day" key={group.date}><h3>{group.date === today ? t('Today', 'النهارده') : new Date(`${group.date}T12:00:00`).toLocaleDateString(ar ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</h3>
         <div className="photo-grid">{group.photos.map(item => <PhotoTile key={item.id} photo={item} selecting={selecting} selected={selection.includes(item.id)} onOpen={() => selecting ? setSelection(selection.includes(item.id) ? selection.filter(value => value !== item.id) : [...selection, item.id]) : choose(item.id)} />)}</div>
-      </section>)}
+      </section>) : <div className="photo-grid photo-continuous-grid">{photos.map(item => <PhotoTile key={item.id} photo={item} selecting={selecting} selected={selection.includes(item.id)} onOpen={() => selecting ? setSelection(selection.includes(item.id) ? selection.filter(value => value !== item.id) : [...selection, item.id]) : choose(item.id)} />)}</div>}
       {!photos.length && <p className="empty-state">{t('No media in this collection', 'مفيش صور أو فيديوهات هنا')}</p>}
       {collection === 'deleted' && <p className="photo-delete-policy">{t('Items stay recoverable here until you reset the local phone.', 'العناصر بتفضل قابلة للاسترجاع هنا لحد ما تعيد ضبط الموبايل المحلي.')}</p>}
       {selecting && selection.length > 0 && <div className="photo-selection-actions"><span>{selection.length} {t('selected', 'محدد')}</span>

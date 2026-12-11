@@ -34,6 +34,16 @@ const byLabel = (label: string) => host.querySelector<HTMLButtonElement>(`button
 const click = async (element: HTMLElement) => { expect(element).toBeTruthy(); await act(async () => element.click()); };
 
 describe('offline map geography and actual visibility', () => {
+  it('adds decorative buildings and greenery without changing the authored map pins or visits', async () => {
+    const state = useDevice.getState(); state.openApp('maps');
+    const before = JSON.stringify({ places: state.content.mapPlaces, visits: state.content.mapVisits, routes: state.content.mapRoutes });
+    await mount(<MapsApp language="en"/>);
+    expect(host.querySelectorAll('.district-buildings rect').length).toBeGreaterThan(50);
+    expect(host.querySelectorAll('.district-pin')).toHaveLength(state.content.mapPlaces.length);
+    expect(JSON.stringify({ places: useDevice.getState().content.mapPlaces, visits: useDevice.getState().content.mapVisits, routes: useDevice.getState().content.mapRoutes })).toBe(before);
+    expect(events.filter(event => event.type === 'PLACE_VIEWED')).toHaveLength(0);
+  });
+
   it('separates authored past presence from map viewing and rejects malformed planned routes', () => {
     const content = enhanceDemoContent(demoContent);
     expect(pastVisits(content, content.system.startedAt)).toHaveLength(3);
