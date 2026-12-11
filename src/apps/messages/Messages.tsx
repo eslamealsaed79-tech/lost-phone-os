@@ -18,6 +18,8 @@ import { markMessageVisible, sendMessage } from '../../core/communications-runti
 import { normalizeSearch } from '../../core/communications';
 import { canView } from '../../core/access';
 import { DocumentPreview } from '../files/DocumentPreview';
+import { InternalMessageText } from './InternalMessageText';
+import { openInternalBrowserPage } from './internal-links';
 import './messages.css';
 
 const id = () => crypto.randomUUID();
@@ -151,7 +153,7 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
   const showAttachment = (a: MessageAttachment) => {
     const s = useDevice.getState();
     if (a.fileId) { s.setAppValue('files', 'selected', a.fileId); s.openApp('files'); }
-    else if (a.pageId) { s.setAppValue('browser', 'pendingPage', a.pageId); s.openApp('browser'); }
+    else if (a.pageId) { openInternalBrowserPage(a.pageId); }
     else if (a.placeId) { s.setAppValue('maps', 'selected', a.placeId); s.openApp('maps'); }
     else if (a.storyId) { s.setAppValue('social', 'story', a.storyId); s.setAppValue('social', 'section', 'feed'); s.openApp('social'); }
     else setPreview(a);
@@ -165,7 +167,7 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
           const threadId = existing?.id ?? `local-${channel}-${person.id}`;
           if (!existing) mutate(c => c.conversations.push({ id: threadId, participantIds: [c.owner.id, person.id], messageIds: [], channel, unreadCount: 0 }));
           openThread(threadId); setCompose(false);
-        }}>{ar ? person.nameAr : person.name}</button>)}</section>}
+        }}>{ar ? person.nameAr : person.name}</button>)}<button data-app-back="10" onClick={() => setCompose(false)}>{t('Cancel', 'إلغاء')}</button></section>}
         <div className="list-section">
           <span className="section-title">{t('Messages', 'الرسائل')}</span>
           {threads
@@ -219,12 +221,17 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
     <div className="thread">
       <button
         className="inline-back"
+        data-app-back="10"
         onClick={() => {
+          if (preview) { setPreview(null); return; }
+          if (forward) { setForward(null); return; }
+          if (attach) { setAttach(false); return; }
+          if (context) { setContext(null); return; }
+          if (details) { setDetails(false); return; }
           setSelected(null);
-          setDetails(false);
         }}
       >
-        <ArrowLeft size={17} /> {t('Messages', 'الرسائل')}
+        <ArrowLeft size={17} /> {details ? t('Conversation', 'المحادثة') : t('Messages', 'الرسائل')}
       </button>
       <button className="thread-profile" onClick={() => setDetails(!details)}>
         <span className="avatar large">{contact?.initials}</span>
@@ -283,7 +290,7 @@ export default function Messages({ channel = 'messages' }: { channel?: 'messages
                             ?.text}
                       </blockquote>
                     )}
-                    <span className={threadQuery && normalizeSearch(m.textAr ?? m.text ?? '').includes(normalizeSearch(threadQuery)) ? 'matched-message' : ''}>{m.deletedAt ? t('Message deleted', 'الرسالة اتحذفت') : m.textAr ?? m.text}</span>
+                    <span className={threadQuery && normalizeSearch(m.textAr ?? m.text ?? '').includes(normalizeSearch(threadQuery)) ? 'matched-message' : ''}>{m.deletedAt ? t('Message deleted', 'الرسالة اتحذفت') : <InternalMessageText text={m.textAr ?? m.text ?? ''}/>}</span>
                     {!m.deletedAt && m.attachments?.map((a) => (
                       <div key={a.id} className="attachment">
                         {a.kind === "image" && a.src ? (

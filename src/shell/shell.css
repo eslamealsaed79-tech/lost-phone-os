@@ -47,3 +47,9 @@
 @media(prefers-reduced-motion:reduce){.qamar-shell *,.qamar-shell *:before,.qamar-shell *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* A short landscape or zoomed viewport needs usable controls rather than a tiny frame. */
 @media(max-height:500px){.qamar-shell{padding:0;min-height:var(--visual-height,100dvh)}.qamar-shell .device{width:100%;max-width:none;height:var(--visual-height,100dvh);padding:0;border-radius:0;box-shadow:none}.qamar-shell .device-bezel{padding:0;border-radius:0;box-shadow:none}.qamar-shell .screen{border-radius:0}.qamar-shell .sensor{display:none}.qamar-shell .home-screen{overflow-y:auto;overscroll-behavior:contain}.qamar-shell .home-screen>.calendar-widget,.qamar-shell .home-screen>.app-grid,.qamar-shell .home-screen>.home-search,.qamar-shell .home-screen>.page-dots,.qamar-shell .home-screen>.dock{flex-shrink:0}}
+
+/* Local interface rotation; never changes native device orientation. */
+.qamar-shell .device[data-interface-orientation="landscape"]{width:min(880px,calc(100vw - 44px));max-width:880px;height:min(430px,calc(var(--visual-height,100dvh) - 44px))}
+.qamar-shell .device[data-interface-orientation="landscape"] .home-screen{overflow-y:auto;overscroll-behavior:contain}
+.qamar-shell .device[data-interface-orientation="landscape"] .home-screen>*{flex-shrink:0}
+@media(max-width:600px),(max-height:500px){.qamar-shell .device[data-interface-orientation="landscape"]{width:100%;max-width:none;height:var(--visual-height,100dvh)}.qamar-shell .device[data-interface-orientation="landscape"] .home-screen .app-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}

@@ -37,3 +37,5 @@
 .new-messages { position:absolute; bottom:80px; inset-inline-end:18px; background:var(--accent,#1768c5); color:white; border-radius:20px; padding:10px 16px; min-height:44px; }
 .message-feedback { font-size:12px; padding:3px 12px; margin:0; }
 .forward-picker { position:absolute; inset:40px 12px auto; z-index:12; max-height:65%; box-shadow:0 6px 28px #0005; }
+.message-internal-url { display:inline; padding:0; min-height:0; min-width:0; font:inherit; color:inherit; text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere; background:none; border:0; text-align:inherit; }
+.message-internal-url:focus-visible { outline:2px solid currentColor; outline-offset:3px; border-radius:2px; }
