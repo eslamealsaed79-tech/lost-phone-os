@@ -34,3 +34,13 @@ Visual inspection covers the twelve contact sheets and full-sized recording deta
 ## Remaining limits
 
 This evidence supports the creative handoff's changed applications and improves AC-043/066/068/089/108 coverage. It does not establish exhaustive visual signoff for every state in every application. Physical Android/iPhone screenshots, native touch, actual Arabic IME, a manual screen-reader pass and Egyptian human editorial/listening review remain unperformed. Identity approval, missing production photographs/voices/videos, Firefox decoding and first-install media reliability are owned by their separate completion reports. No blanket acceptance or release approval is implied.
+
+## Nested navigation follow-up
+
+An additional source audit identified AC-032 behavior needing direct review. The actual production UI reproduced Calendar Escape leaving `eventEditor` active: new-event cancellation returned Home, while edit cancellation could clear selection underneath a still-open editor. Messages likewise treated details and attachment dialogs as the thread itself; Midan's outer inbox Back took precedence over nested DM layers.
+
+The shell now honors explicit app Back depth before its visible `.inline-back` fallback. Calendar's editor marks its Cancel action, Mail's attachment picker precedes Save draft, and Messages routes the shared Back action through preview, forwarding, attachment picker, message context and contact details before leaving the thread. The nested Messages header remains usable by shell navigation while visually hidden in Midan; its explicit priority prevents the outer inbox Back from skipping a layer. New-conversation selection also offers Cancel. Existing editable composition and modal Escape guards remain in place.
+
+`e2e/phase15-navigation.spec.ts` records normal-control regressions for new/edit Calendar cancellation with original event persistence; Messages picker/details/actual image preview closure with draft retention; Mail picker closure then saving/reopening the same unsent draft; and Midan DM picker/details before inbox. These passed **12/12** in Chromium, Firefox and WebKit (53 seconds), against service-worker version `7b34e4496ded15bd5dfb`. The original failed Calendar screenshot/trace remains in `completion/navigation-before/`; structured passing evidence is `completion/navigation-tests.json`.
+
+The follow-up also exposes a local Help rotation action, governed by the existing rotation-lock setting. It persists only the simulated interface orientation; the visual behavior and regression are documented with the separate technical settings check. It requests no native device-orientation permission.

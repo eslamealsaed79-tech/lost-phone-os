@@ -43,7 +43,10 @@ function PhoneShell(){
     if(!s.current)return;
     // Give the active app's own topmost back action priority over shell navigation.
     const active=screenRef.current?.querySelector<HTMLElement>(`.app-${s.current}`);
-    const localBack=active?.querySelector<HTMLButtonElement>('.inline-back');
+    // Explicit app actions describe the topmost route even when a nested app's
+    // duplicate header is visually hidden (for example Messages inside Midan).
+    const markedBack=[...(active?.querySelectorAll<HTMLButtonElement>('button[data-app-back]:not(:disabled)')??[])].sort((a,b)=>Number(b.dataset.appBack)-Number(a.dataset.appBack))[0];
+    const localBack=markedBack??[...(active?.querySelectorAll<HTMLButtonElement>('.inline-back:not(:disabled)')??[])].find(button=>button.getClientRects().length>0);
     if(localBack){localBack.click();return;}
     const state=s.appState[s.current]??{};
     if(state.selected)s.setAppValue(s.current,'selected',null);
@@ -95,7 +98,7 @@ function PhoneShell(){
   const homePages=[homeItems.filter(i=>i.type==='app').slice(0,8),[...homeItems.filter(i=>i.type==='app').slice(8),...homeItems.filter(i=>i.type==='folder')]];
   const pageItems=homePages[page]??[];
   const panelLabel=tr(ar,{control:'Control Center',notifications:'Notifications',switcher:'Open Apps',search:'Search',help:'Help',none:''}[panel],{control:'مركز التحكم',notifications:'الإشعارات',switcher:'التطبيقات المفتوحة',search:'بحث',help:'المساعدة',none:''}[panel]);
-  return <div className="stage qamar-shell"><div className="device" data-theme={s.settings.theme}><StorageNotice/><div className="device-bezel"><div className="sensor" aria-hidden="true"><span/></div>
+  return <div className="stage qamar-shell"><div className="device" data-theme={s.settings.theme} data-interface-orientation={s.appState.settings?.interfaceOrientation==='landscape'?'landscape':'portrait'}><StorageNotice/><div className="device-bezel"><div className="sensor" aria-hidden="true"><span/></div>
     <main ref={screenRef} dir={ar?'rtl':'ltr'} className={`screen ${s.current===null||s.locked?'wallpaper-active':''} ${s.settings.flashlight?'flashlight-on':''}`} style={{filter:`brightness(${s.settings.brightness})`}} onPointerDown={start} onPointerUp={end} onPointerCancel={()=>{gesture.current=null;}}>
       <div className="status-bar" inert={!!s.call||notice||exited||panel!=='none'}><button className="status-time" aria-label={tr(ar,'Notifications','الإشعارات')} onClick={e=>showPanel('notifications',e.currentTarget)}>{time}</button><button className="status-right" aria-label={tr(ar,'Control Center','مركز التحكم')} onClick={e=>showPanel('control',e.currentTarget)}>{s.settings.airplaneMode?<Plane size={15}/>:s.settings.wifi?<Wifi size={16}/>:<span className="signal">▂▄▆</span>}<BatteryFull size={22}/><span>{s.settings.virtualBattery}%</span></button></div>
       <div className="device-workspace" inert={s.locked||notice||exited||panel!=='none'||!!s.call||!!folder} aria-hidden={s.locked||notice||exited||panel!=='none'||!!s.call||!!folder}>
