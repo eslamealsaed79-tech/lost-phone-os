@@ -1,0 +1,132 @@
+
+Running 4 tests using 1 worker
+
+(node:16868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/4] [chromium] › e2e\phase15-shell-completion.spec.ts:15:1 › AC-026 every installed app launches from search and every Utilities item launches
+[2/4] [chromium] › e2e\phase15-shell-completion.spec.ts:40:1 › AC-031 relocking a protected note removes its body from background and switcher
+  1) [chromium] › e2e\phase15-shell-completion.spec.ts:40:1 › AC-031 relocking a protected note removes its body from background and switcher 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.app-view:visible')
+    Expected: 0
+    Received: 1
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.app-view:visible') with timeout 7000ms
+      - waiting for locator('.app-view:visible')
+        18 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      53 |   await page.keyboard.press('Alt+Tab');
+      54 |   await expect(page.locator('.switcher-overlay')).toHaveCount(0);
+    > 55 |   await expect(page.locator('.app-view:visible')).toHaveCount(0);
+         |                                                   ^
+      56 |   await page.screenshot({ path: test.info().outputPath('protected-note-locked.png') });
+      57 |   await page.getByRole('button', { name: 'Show passcode', exact: true }).click();
+      58 |   for (const digit of '0426') await page.getByRole('button', { name: `Digit ${digit}`, exact: true }).click();
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-shell-completion.spec.ts:55:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:34664) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[3/4] [chromium] › e2e\phase15-shell-completion.spec.ts:67:1 › AC-039 grouped individual dismissal and clear preserve unread message badges
+  2) [chromium] › e2e\phase15-shell-completion.spec.ts:67:1 › AC-039 grouped individual dismissal and clear preserve unread message badges 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 1
+    Received:   1
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+      72 |   await page.locator('.compose textarea').press('Enter');
+      73 |   await page.getByRole('button', { name: 'Go home', exact: true }).click();
+    > 74 |   await expect.poll(async () => (await saved(page)).notifications.filter((item: { appId: string }) => item.appId === 'messages').length, { timeout: 20_000 }).toBeGreaterThan(1);
+         |                                                                                                                                                               ^
+      75 |   const before = await saved(page);
+      76 |   const badge = await page.locator('.dock .app-badge').innerText();
+      77 |   await page.getByRole('button', { name: 'Notifications', exact: true }).click();
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-shell-completion.spec.ts:74:159
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-08f35-serve-unread-message-badges-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-08f35-serve-unread-message-badges-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-08f35-serve-unread-message-badges-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-08f35-serve-unread-message-badges-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:28828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[4/4] [chromium] › e2e\phase15-shell-completion.spec.ts:104:1 › AC-097 all supported simulated setting values and observable controls persist
+  3) [chromium] › e2e\phase15-shell-completion.spec.ts:104:1 › AC-097 all supported simulated setting values and observable controls persist 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('button', { name: 'العربية', exact: true })
+    Expected: "true"
+    Timeout: 7000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('button', { name: 'العربية', exact: true }) with timeout 7000ms
+      - waiting for getByRole('button', { name: 'العربية', exact: true })
+
+
+      145 |   await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
+      146 |   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+    > 147 |   await expect(page.getByRole('button', { name: 'العربية', exact: true })).toHaveAttribute('aria-pressed', 'true');
+          |                                                                            ^
+      148 | });
+      149 |
+        at C:\Users\eslam\Desktop\Game\e2e\phase15-shell-completion.spec.ts:147:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-6e65b-observable-controls-persist-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-6e65b-observable-controls-persist-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-6e65b-observable-controls-persist-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\phase-1-5\tests\completion-shell-targeted\phase15-shell-completion-A-6e65b-observable-controls-persist-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  3 failed
+    [chromium] › e2e\phase15-shell-completion.spec.ts:40:1 › AC-031 relocking a protected note removes its body from background and switcher 
+    [chromium] › e2e\phase15-shell-completion.spec.ts:67:1 › AC-039 grouped individual dismissal and clear preserve unread message badges 
+    [chromium] › e2e\phase15-shell-completion.spec.ts:104:1 › AC-097 all supported simulated setting values and observable controls persist 
+  1 passed (1.7m)
