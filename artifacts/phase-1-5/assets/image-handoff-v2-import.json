@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-12-11T10:06:03.668113+00:00",
+  "sourceArchive": "Qamar-OS-Image-Handoff-v2.zip",
+  "locatedAt": "Downloads",
+  "sourceArchiveSha256": "5a35c6d2435ee6421993cf87895e1c224f28173eb8035320a5dae50a1dff6a2c",
+  "archiveBytes": 8057879,
+  "items": [
+    {
+      "file": "alternate/maya-alternate-portrait.jpg",
+      "bytes": 298928,
+      "sha256": "039d0f4cfe2350b7aac149470ed96e145c61fd29e7d850c5508b61c18e8d731e",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "alternate/sara-alternate-portrait.jpg",
+      "bytes": 303920,
+      "sha256": "ce9b082c7513eae7fb0de7ae363213767a0ecd683f267aba56e88d1d0858ae63",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "draft/shot-01-cafe-cups.jpg",
+      "bytes": 426390,
+      "sha256": "a331d5533e21d455fa099156fa29607ba26dd80d55e57e032dbca4f26a14f3d4",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "draft/shot-05-taxi-dusk.jpg",
+      "bytes": 313160,
+      "sha256": "945247d7b71293b637fac2a0f462ad8ff990e662a500c92bed2ca5bcff15b210",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "draft/shot-12-maya-sara-selfie.jpg",
+      "bytes": 378453,
+      "sha256": "eba4a8548eb773ef700a2ff7405e14eba4c697da35cac664c80d7d434a376062",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "identity/maya-reference-front.png",
+      "bytes": 1488300,
+      "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "metadataKeys": [],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "identity/maya-reference-side.png",
+      "bytes": 1573679,
+      "sha256": "90d9fdb21aa4f99dd8c2155608f78bf5c6063f2f4d5d14905034cb129f016879",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "metadataKeys": [],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "identity/sara-reference-front.png",
+      "bytes": 1561608,
+      "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "metadataKeys": [],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "identity/sara-reference-side.png",
+      "bytes": 1606495,
+      "sha256": "8f5d28f0a626853465cd60acc1e36bd6f63da54b34822b01695581e9623af4d6",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "metadataKeys": [],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/maya-alternate-portrait.jpg",
+      "bytes": 10554,
+      "sha256": "615a679743594d252d8df24c2e84916da26c197d9026799cb5744fb8dffa9836",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/maya-reference-front.jpg",
+      "bytes": 9379,
+      "sha256": "cb6dc5956987e303b00862993531d66a7f46685d498b4f34f40a5e8998f5a867",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/maya-reference-side.jpg",
+      "bytes": 9908,
+      "sha256": "d4d0f22d1e1ad42b6388888122806007639601e1defdd53036538df35c76b187",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/sara-alternate-portrait.jpg",
+      "bytes": 10867,
+      "sha256": "12f3388369f3c5de4f771b811288e4fcd88a52f6f6a097d1359ec14953875238",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/sara-reference-front.jpg",
+      "bytes": 10317,
+      "sha256": "f1f0178d0ab1a486ca2eb590f79fa7236418aa0e9c464b6853b68491913a40c2",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/sara-reference-side.jpg",
+      "bytes": 10198,
+      "sha256": "4c7ab3bfc6358483fa1b433f8a51ea288671cf9a0fdfb7f441de217ee2e6990e",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/shot-01-cafe-cups.jpg",
+      "bytes": 15475,
+      "sha256": "6730abea328ec20e54f45de34fd12b47eb8ad66f16d42aabfb0c549819a0812f",
+      "dimensions": [
+        205,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/shot-05-taxi-dusk.jpg",
+      "bytes": 12242,
+      "sha256": "cd473b2147a97ce16b60123372f6ed003bba490438d6a3e0b2244aa2c41b9637",
+      "dimensions": [
+        205,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    },
+    {
+      "file": "thumbnails/shot-12-maya-sara-selfie.jpg",
+      "bytes": 14659,
+      "sha256": "4882ce70b3d2e5ee9931136121ca518c6673df545527b87381208e85f0d13561",
+      "dimensions": [
+        205,
+        256
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "metadataKeys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exifTags": 0,
+      "decoded": true
+    }
+  ]
+}

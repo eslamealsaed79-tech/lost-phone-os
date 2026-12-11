@@ -1,0 +1,167 @@
+{
+  "status": "review_only",
+  "records": [
+    {
+      "id": "maya-reference-front",
+      "status": "candidate_not_ready",
+      "category": "identity",
+      "file": "identity/maya-reference-front.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1488300,
+      "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/maya-reference-front.jpg",
+      "thumbnail_sha256": "cb6dc5956987e303b00862993531d66a7f46685d498b4f34f40a5e8998f5a867",
+      "note": "Front reference, previously supplied; retain identity.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "maya-reference-side",
+      "status": "candidate_not_ready",
+      "category": "identity",
+      "file": "identity/maya-reference-side.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1573679,
+      "sha256": "90d9fdb21aa4f99dd8c2155608f78bf5c6063f2f4d5d14905034cb129f016879",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/maya-reference-side.jpg",
+      "thumbnail_sha256": "d4d0f22d1e1ad42b6388888122806007639601e1defdd53036538df35c76b187",
+      "note": "Three-quarter reference; confirm required angle and identity continuity.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "sara-reference-front",
+      "status": "candidate_not_ready",
+      "category": "identity",
+      "file": "identity/sara-reference-front.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1561608,
+      "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/sara-reference-front.jpg",
+      "thumbnail_sha256": "f1f0178d0ab1a486ca2eb590f79fa7236418aa0e9c464b6853b68491913a40c2",
+      "note": "Front reference, previously supplied; retain identity.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "sara-reference-side",
+      "status": "candidate_not_ready",
+      "category": "identity",
+      "file": "identity/sara-reference-side.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1606495,
+      "sha256": "8f5d28f0a626853465cd60acc1e36bd6f63da54b34822b01695581e9623af4d6",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/sara-reference-side.jpg",
+      "thumbnail_sha256": "4c7ab3bfc6358483fa1b433f8a51ea288671cf9a0fdfb7f441de217ee2e6990e",
+      "note": "Three-quarter reference; confirm required angle and identity continuity.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "shot-12-maya-sara-selfie",
+      "status": "candidate_not_ready",
+      "category": "draft",
+      "file": "draft/shot-12-maya-sara-selfie.jpg",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 378453,
+      "sha256": "eba4a8548eb773ef700a2ff7405e14eba4c697da35cac664c80d7d434a376062",
+      "source_dimensions": [
+        1122,
+        1402
+      ],
+      "thumbnail": "thumbnails/shot-12-maya-sara-selfie.jpg",
+      "thumbnail_sha256": "4882ce70b3d2e5ee9931136121ca518c6673df545527b87381208e85f0d13561",
+      "note": "Portrait rather than requested landscape; drinks/table do not match iced latte/pastry continuity. Regenerate before final import.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "shot-01-cafe-cups",
+      "status": "candidate_not_ready",
+      "category": "draft",
+      "file": "draft/shot-01-cafe-cups.jpg",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 426390,
+      "sha256": "a331d5533e21d455fa099156fa29607ba26dd80d55e57e032dbca4f26a14f3d4",
+      "source_dimensions": [
+        1122,
+        1402
+      ],
+      "thumbnail": "thumbnails/shot-01-cafe-cups.jpg",
+      "thumbnail_sha256": "6730abea328ec20e54f45de34fd12b47eb8ad66f16d42aabfb0c549819a0812f",
+      "note": "Hot ceramic cups, flowers and missing pastry differ from requested two iced lattes and cinnamon pastry. Regenerate.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "shot-05-taxi-dusk",
+      "status": "candidate_not_ready",
+      "category": "draft",
+      "file": "draft/shot-05-taxi-dusk.jpg",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 313160,
+      "sha256": "945247d7b71293b637fac2a0f462ad8ff990e662a500c92bed2ca5bcff15b210",
+      "source_dimensions": [
+        1122,
+        1402
+      ],
+      "thumbnail": "thumbnails/shot-05-taxi-dusk.jpg",
+      "thumbnail_sha256": "cd473b2147a97ce16b60123372f6ed003bba490438d6a3e0b2244aa2c41b9637",
+      "note": "Portrait rather than landscape; apparent plates/signs and pedestrians. Regenerate for exact brief.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "maya-alternate-portrait",
+      "status": "candidate_not_ready",
+      "category": "alternate",
+      "file": "alternate/maya-alternate-portrait.jpg",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 298928,
+      "sha256": "039d0f4cfe2350b7aac149470ed96e145c61fd29e7d850c5508b61c18e8d731e",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/maya-alternate-portrait.jpg",
+      "thumbnail_sha256": "615a679743594d252d8df24c2e84916da26c197d9026799cb5744fb8dffa9836",
+      "note": "Alternate front portrait, not the requested cafe avatar.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    },
+    {
+      "id": "sara-alternate-portrait",
+      "status": "candidate_not_ready",
+      "category": "alternate",
+      "file": "alternate/sara-alternate-portrait.jpg",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 303920,
+      "sha256": "ce9b082c7513eae7fb0de7ae363213767a0ecd683f267aba56e88d1d0858ae63",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "thumbnail": "thumbnails/sara-alternate-portrait.jpg",
+      "thumbnail_sha256": "12f3388369f3c5de4f771b811288e4fcd88a52f6f6a097d1359ec14953875238",
+      "note": "Alternate front portrait, not the requested cafe avatar.",
+      "provenance": "AI-generated fictional image; no actual photo capture claimed"
+    }
+  ]
+}

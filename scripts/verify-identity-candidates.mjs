@@ -5,9 +5,13 @@ import { createServer } from 'node:http';
 import { chromium, firefox, webkit } from '@playwright/test';
 
 // Review-only files deliberately live outside public/ and never enter the app cache.
-const directory = 'assets/phase-1-5/identity-review-candidates';
+const version2 = process.argv.includes('--v2');
+const directory = version2 ? 'assets/phase-1-5/image-handoff-v2' : 'assets/phase-1-5/identity-review-candidates';
 const manifest = JSON.parse(await readFile(`${directory}/candidate-manifest.json`, 'utf8'));
-const files = manifest.items.flatMap(item => item.files.map(file => ({ ...file, id: item.assetId })));
+const files = version2 ? manifest.records.filter(item => item.category === 'identity').flatMap(item => [
+  { name: item.file, id: item.id, bytes: item.bytes, sha256: item.sha256, dimensions: [item.width, item.height] },
+  { name: item.thumbnail, id: item.id, sha256: item.thumbnail_sha256, dimensions: [256, 256] },
+]) : manifest.items.flatMap(item => item.files.map(file => ({ ...file, id: item.assetId })));
 const bytesByName = new Map();
 const report = {
   schemaVersion: 1,
@@ -33,9 +37,10 @@ const server = createServer((request, response) => {
 
 try {
   for (const file of files) {
-    assert(/^(maya|sara)-reference-front(-master|-thumb)?\.(png|jpg)$/.test(file.name));
+    assert(version2 ? /^(identity|thumbnails)\/(maya|sara)-reference-(front|side)\.(png|jpg)$/.test(file.name)
+      : /^(maya|sara)-reference-front(-master|-thumb)?\.(png|jpg)$/.test(file.name));
     const bytes = await readFile(`${directory}/${file.name}`);
-    assert.equal(bytes.length, file.bytes, `${file.name}: bytes`);
+    if (file.bytes !== undefined) assert.equal(bytes.length, file.bytes, `${file.name}: bytes`);
     assert.equal(createHash('sha256').update(bytes).digest('hex'), file.sha256, `${file.name}: SHA-256`);
     bytesByName.set(file.name, bytes);
     report.files.push({ ...file, integrity: 'PASS' });
@@ -64,5 +69,5 @@ try {
 } finally {
   if (server.listening) await new Promise(resolve => server.close(resolve));
 }
-await writeFile('artifacts/phase-1-5/assets/identity-candidate-decode.json', `${JSON.stringify(report, null, 2)}\n`);
+await writeFile(`artifacts/phase-1-5/assets/${version2 ? 'image-handoff-v2' : 'identity-candidate'}-decode.json`, `${JSON.stringify(report, null, 2)}\n`);
 console.log(JSON.stringify({ status: report.status, files: report.files.length, browserDecodes: report.results.length, error: report.error }));

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-12-11T10:12:17.952714+00:00",
+  "purpose": "Approved nonpublic generation identity references, not camera-roll photography or runtime contact avatars",
+  "sourceArchiveSha256": "5a35c6d2435ee6421993cf87895e1c224f28173eb8035320a5dae50a1dff6a2c",
+  "reviewer": "Codex visual review under user authorization to review/import compliant references",
+  "policy": "No additional user approval gate invented. Approved identities may be reused only with the still-required angle, scene, wardrobe and technical acceptance checks. No runtime source or acceptance PASS is implied.",
+  "items": [
+    {
+      "id": "maya-reference-front",
+      "status": "approved_reference",
+      "kind": "image",
+      "file": "maya-reference-front.png",
+      "thumbnail": "maya-reference-front-thumb.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1488300,
+      "sha256": "2053144be6b4def30d3380765ca6c8b3ae955067ce766fed022bdd84b81ab4cd",
+      "thumbnailSha256": "cb6dc5956987e303b00862993531d66a7f46685d498b4f34f40a5e8998f5a867",
+      "source": "AI-generated fictional image; no actual photo capture claimed",
+      "sourceArchiveFile": "identity/maya-reference-front.png",
+      "review": "Front matches appearance, teal top, natural waves, anatomical-left beauty mark, cream wall; retained exact v1 reference.",
+      "licenseProvenance": "User-supplied AI-generated fictional content; generation provenance claims retained in source handoff. No independent capture or additional license grant asserted.",
+      "changes": "Exact supplied bytes, no crop, retouch, mirroring or metadata modification.",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "maya-reference-side",
+      "status": "approved_reference",
+      "kind": "image",
+      "file": "maya-reference-side.png",
+      "thumbnail": "maya-reference-side-thumb.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1573679,
+      "sha256": "90d9fdb21aa4f99dd8c2155608f78bf5c6063f2f4d5d14905034cb129f016879",
+      "thumbnailSha256": "d4d0f22d1e1ad42b6388888122806007639601e1defdd53036538df35c76b187",
+      "source": "AI-generated fictional image; no actual photo capture claimed",
+      "sourceArchiveFile": "identity/maya-reference-side.png",
+      "review": "Matching Maya identity and facial details in the requested left-facing three-quarter view; same teal top, waves, cream wall and ordinary light.",
+      "licenseProvenance": "User-supplied AI-generated fictional content; generation provenance claims retained in source handoff. No independent capture or additional license grant asserted.",
+      "changes": "Exact supplied bytes, no crop, retouch, mirroring or metadata modification.",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "sara-reference-front",
+      "status": "approved_reference",
+      "kind": "image",
+      "file": "sara-reference-front.png",
+      "thumbnail": "sara-reference-front-thumb.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1561608,
+      "sha256": "d49a692d5085da61f965c2a7279f6e4d321db0180aa416e955657f41829f5b89",
+      "thumbnailSha256": "f1f0178d0ab1a486ca2eb590f79fa7236418aa0e9c464b6853b68491913a40c2",
+      "source": "AI-generated fictional image; no actual photo capture claimed",
+      "sourceArchiveFile": "identity/sara-reference-front.png",
+      "review": "Distinct Sara front matches rust top, hoops, curly gathered hair, cream wall and friendly smile; retained exact v1 reference.",
+      "licenseProvenance": "User-supplied AI-generated fictional content; generation provenance claims retained in source handoff. No independent capture or additional license grant asserted.",
+      "changes": "Exact supplied bytes, no crop, retouch, mirroring or metadata modification.",
+      "runtimeEnabled": false
+    }
+  ],
+  "notApproved": [
+    {
+      "id": "sara-reference-side",
+      "status": "correction_required",
+      "sourceArchiveFile": "identity/sara-reference-side.png",
+      "sha256": "8f5d28f0a626853465cd60acc1e36bd6f63da54b34822b01695581e9623af4d6",
+      "reason": "Face, rust top, hoops and bun are consistent, but the nose points toward image-left like Maya. ASSET_REQUESTS requires the opposite three-quarter-right view. No flip or relabel was applied."
+    },
+    {
+      "id": "shot-12-maya-sara-selfie",
+      "status": "draft_excluded",
+      "sourceArchiveFile": "draft/shot-12-maya-sara-selfie.jpg",
+      "sha256": "eba4a8548eb773ef700a2ff7405e14eba4c697da35cac664c80d7d434a376062",
+      "reason": "Portrait rather than requested landscape; drinks/table do not match iced latte/pastry continuity. Regenerate before final import."
+    },
+    {
+      "id": "shot-01-cafe-cups",
+      "status": "draft_excluded",
+      "sourceArchiveFile": "draft/shot-01-cafe-cups.jpg",
+      "sha256": "a331d5533e21d455fa099156fa29607ba26dd80d55e57e032dbca4f26a14f3d4",
+      "reason": "Hot ceramic cups, flowers and missing pastry differ from requested two iced lattes and cinnamon pastry. Regenerate."
+    },
+    {
+      "id": "shot-05-taxi-dusk",
+      "status": "draft_excluded",
+      "sourceArchiveFile": "draft/shot-05-taxi-dusk.jpg",
+      "sha256": "945247d7b71293b637fac2a0f462ad8ff990e662a500c92bed2ca5bcff15b210",
+      "reason": "Portrait rather than landscape; apparent plates/signs and pedestrians. Regenerate for exact brief."
+    },
+    {
+      "id": "maya-alternate-portrait",
+      "status": "alternate_excluded",
+      "sourceArchiveFile": "alternate/maya-alternate-portrait.jpg",
+      "sha256": "039d0f4cfe2350b7aac149470ed96e145c61fd29e7d850c5508b61c18e8d731e",
+      "reason": "Alternate front portrait, not the requested cafe avatar."
+    },
+    {
+      "id": "sara-alternate-portrait",
+      "status": "alternate_excluded",
+      "sourceArchiveFile": "alternate/sara-alternate-portrait.jpg",
+      "sha256": "ce9b082c7513eae7fb0de7ae363213767a0ecd683f267aba56e88d1d0858ae63",
+      "reason": "Alternate front portrait, not the requested cafe avatar."
+    }
+  ]
+}

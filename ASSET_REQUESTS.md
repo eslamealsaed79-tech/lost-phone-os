@@ -2,6 +2,10 @@
 
 These are missing production deliverables, not completed assets. No paid service or API fallback is authorized. Main remains unchanged.
 
+## Image handoff v2 reviewed — 11 December 2026
+
+Latest reference delivery: `assets/phase-1-5/identity-references/reference-manifest.json`. Codex visually approved and imported Maya front, Maya left three-quarter side and Sara front under the user's review/import authorization. Sara side retains matching appearance but faces left; the required right-facing angle needs correction, and original side masters were not supplied. V2 scenes and alternate portraits remain separate review drafts because they fail exact scene/format requirements. See `docs/phase-1-5-image-handoff-v2-review.md` and exact-hash/three-engine evidence. This supersedes the earlier claim that no sides were supplied and that front selection was unrecorded. No extra human approval gate is imposed; runtime avatars/selfie and the other missing media remain separate unresolved requests.
+
 ## Identity candidates imported — 11 December 2026
 
 The supplied ZIP was located in Downloads, not Desktop. Maya and Sara front candidates, their full masters and thumbnails are now preserved and reviewed in `assets/phase-1-5/identity-review-candidates/`. Exact hashes, dimensions, metadata and three-engine decode evidence are documented in `docs/phase-1-5-identity-review.md`. Both side references are absent. These two fronts are review candidates, not completed runtime portraits; no identity-dependent avatar or selfie was substituted. The original image-generation failure below is historical evidence, not evidence that these supplied files are missing.
@@ -23,7 +27,7 @@ Image prompt definition: the exact prompt is the common paragraph below followed
 
 ## maya-reference-front — maya-reference-front.png
 
-- Status: BLOCKED for production readiness. Imported supplied Maya front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; final identity choice and matching Maya side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.
+- Status: APPROVED as a nonpublic generation identity reference from the supplied v2 handoff; exact PNG/thumbnail bytes, clean metadata and three-engine decode verified. Delivered under assets/phase-1-5/identity-references/. This is not the separate cafe avatar shot-10.
 - Delivery path: `assets/phase-1-5/maya-reference-front.png`. 1024×1024px. 
 - Identity/scene: char-maya-v1.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -35,7 +39,7 @@ Exact specific image prompt:
 
 ## maya-reference-side — maya-reference-side.png
 
-- Status: BLOCKED for production readiness. No Maya side image was included in the supplied ZIP. A matching three-quarter-left reference from the imported Maya front and continuity review are still required. Original generation failure is recorded separately; no side image substituted.
+- Status: APPROVED as the matching left-facing three-quarter generation reference from the supplied v2 handoff; face, mark, wardrobe and lighting continuity reviewed. Supplied 1024 PNG preserved; original 1254 source master was not supplied. Delivered under assets/phase-1-5/identity-references/.
 - Delivery path: `assets/phase-1-5/maya-reference-side.png`. 1024×1024px. 
 - Identity/scene: char-maya-v1. Required approved references: maya-reference-front.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -47,7 +51,7 @@ Exact specific image prompt:
 
 ## sara-reference-front — sara-reference-front.png
 
-- Status: BLOCKED for production readiness. Imported supplied Sara front candidate (master, 1024 PNG and <=80KB thumbnail), verified and visually reviewed; required Maya pair gate, final Sara identity choice and matching Sara side continuity remain outstanding. See docs/phase-1-5-identity-review.md. No runtime source enabled.
+- Status: APPROVED as a distinct nonpublic generation identity reference from the supplied v2 handoff; exact PNG/thumbnail bytes, clean metadata and three-engine decode verified. Delivered under assets/phase-1-5/identity-references/. This is not the separate cafe avatar shot-11.
 - Delivery path: `assets/phase-1-5/sara-reference-front.png`. 1024×1024px. 
 - Identity/scene: char-sara-v1.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
@@ -59,7 +63,7 @@ Exact specific image prompt:
 
 ## sara-reference-side — sara-reference-side.png
 
-- Status: BLOCKED for production readiness. No Sara side image was included in the supplied ZIP. A matching three-quarter-right reference from the imported Sara front and continuity review are still required after the Maya pair. Original generation failure is recorded separately; no side image substituted.
+- Status: CORRECTION REQUIRED. Supplied v2 side is technically valid and visually matches Sara but faces image-left like Maya; the brief requires three-quarter right. No mirroring or relabeling substituted. Original side source master was not supplied. Preserved as review material under assets/phase-1-5/image-handoff-v2/.
 - Delivery path: `assets/phase-1-5/sara-reference-side.png`. 1024×1024px. 
 - Identity/scene: char-sara-v1. Required approved references: sara-reference-front.
 - Format: PNG lossless for references/screenshots, JPEG sRGB quality~80 for photos; strip GPS, private EXIF, comments and device identifiers. Supply full original plus <=80KB typical thumbnail.
