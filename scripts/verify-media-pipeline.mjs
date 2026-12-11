@@ -13,7 +13,7 @@ const manifest = await readJSON('public/assets/phase-1-5/media-manifest.json');
 const pending = await readJSON('public/assets/phase-1-5/pending-manifest.json');
 const prior = await readJSON(`${directory}/decode-verification.json`);
 const waveforms = await readJSON('public/assets/phase-1-5/baseline-waveforms.json');
-const report = { testedAt: new Date().toISOString(), environment: 'Windows; local files; three Playwright headless engines for newly delivered UI images; retained hash-matched prior media decode coverage', checks: [], newImageDecodes: [], blockers: [] };
+const report = { testedAt: new Date().toISOString(), environment: `${process.platform}; local files; three Playwright headless engines for new image/audio/video files; retained hash-matched prior media decode coverage`, checks: [], newImageDecodes: [], newMediaDecodes: [], blockers: [] };
 const ids = new Set();
 const files = new Set();
 function localPath(file) {
@@ -33,7 +33,8 @@ async function main() {
     const bytes = await readFile(localPath(item.file));
     assert.equal(bytes.length, item.bytes, `${item.id}: byte count changed`);
     assert.equal(digest(bytes), item.sha256, `${item.id}: hash changed`);
-    assert(item.width > 0 && item.height > 0, `${item.id}: invalid dimensions`);
+    if (item.kind !== 'audio') assert(item.width > 0 && item.height > 0, `${item.id}: invalid dimensions`);
+    if (item.kind === 'audio') assert(Number.isFinite(item.durationSeconds) && item.durationSeconds > 0, `${item.id}: invalid audio duration`);
     if (item.mime === 'image/png') {
       assert.equal(bytes.readUInt32BE(16), item.width); assert.equal(bytes.readUInt32BE(20), item.height);
       for (let at = 8; at + 12 <= bytes.length;) {
@@ -81,10 +82,11 @@ async function main() {
     for (const photo of content.photos.filter(photo => photo.assetId)) assert(manifest.items.some(item => item.id === photo.assetId && item.file === photo.src), `${photo.id}: fixture/ready manifest mismatch`);
     report.content = { messages: content.messages.length, photos: content.photos.length, blockedPathsReferenced: 0, readyPhotoReferences: content.photos.filter(photo => photo.assetId).length };
   } finally { await vite.close(); }
-  // Old files keep their exact-hash decode evidence; decode only the new UI screenshots.
-  const freshImages = manifest.items.filter(item => item.role === 'actual-ui-screenshot');
+  // Retain exact-hash decode evidence; every new image/audio/video requires a real decode.
+  // PDFs have separate document-preview evidence and are not claimed as browser media decodes.
+  const freshMedia = manifest.items.filter(item => ['image', 'audio', 'video'].includes(item.kind) && !prior.files.some(file => file.file === basename(item.file) && file.sha256 === item.sha256));
   const server = createServer(async (request, response) => {
-    const item = freshImages.find(item => '/' + item.file === request.url);
+    const item = freshMedia.find(item => '/' + item.file === request.url);
     if (!item) { response.writeHead(200, { 'Content-Type': 'text/html' }); response.end('<!doctype html><title>Qamar new image decode</title>'); return; }
     const bytes = await readFile(localPath(item.file)); response.writeHead(200, { 'Content-Type': item.mime }); response.end(bytes);
   });
@@ -95,9 +97,35 @@ async function main() {
       const browser = await launcher.launch({ headless: true });
       try {
         const page = await browser.newPage(); await page.goto(origin);
-        for (const item of freshImages) {
-          const actual = await page.evaluate(async file => { const image = new Image(); image.src = file; await image.decode(); return [image.naturalWidth, image.naturalHeight]; }, '/' + item.file);
-          assert.deepEqual(actual, [item.width, item.height]); report.newImageDecodes.push({ engine, id: item.id, width: actual[0], height: actual[1], status: 'PASS' });
+        for (const item of freshMedia) {
+          if (item.kind === 'image') {
+            const actual = await page.evaluate(async file => { const image = new Image(); image.src = file; await image.decode(); return [image.naturalWidth, image.naturalHeight]; }, '/' + item.file);
+            assert.deepEqual(actual, [item.width, item.height], `${engine}: ${item.id} image dimensions`);
+            report.newImageDecodes.push({ engine, id: item.id, width: actual[0], height: actual[1], status: 'PASS' });
+          } else {
+            const actual = await page.evaluate(async ({ file, kind }) => {
+              const media = document.createElement(kind === 'video' ? 'video' : 'audio');
+              media.preload = 'auto'; media.muted = true;
+              media.setAttribute('playsinline', '');
+              document.body.append(media);
+              let timeout;
+              try {
+                await new Promise((resolve, reject) => {
+                  timeout = setTimeout(() => reject(new Error('Media decode timed out')), 15000);
+                  media.addEventListener('error', () => reject(new Error(`Media error ${media.error?.code}: ${media.error?.message}`)), { once: true });
+                  media.addEventListener('loadeddata', resolve, { once: true });
+                  media.src = file; media.load();
+                });
+                if (!Number.isFinite(media.duration) || media.duration <= 0 || media.error || media.readyState < 2) throw new Error('No decoded media data');
+                return { duration: media.duration, width: media.videoWidth ?? 0, height: media.videoHeight ?? 0 };
+              } finally {
+                clearTimeout(timeout); media.pause(); media.removeAttribute('src'); media.load(); media.remove();
+              }
+            }, { file: '/' + item.file, kind: item.kind });
+            assert(Number.isFinite(item.durationSeconds) && Math.abs(actual.duration - item.durationSeconds) <= 0.25, `${engine}: ${item.id} duration mismatch`);
+            if (item.kind === 'video') assert.deepEqual([actual.width, actual.height], [item.width, item.height], `${engine}: ${item.id} video dimensions`);
+            report.newMediaDecodes.push({ engine, id: item.id, ...actual, status: 'PASS', scope: 'decoded metadata and first frame; playback and offline behavior tested separately' });
+          }
         }
       } finally { await browser.close(); }
     }
@@ -108,4 +136,4 @@ async function main() {
 try { await main(); } catch (error) { report.status = 'FAIL'; report.error = error.stack; process.exitCode = 1; }
 await mkdir(directory, { recursive: true });
 await writeFile(`${directory}/pipeline-verification.json`, JSON.stringify(report, null, 2));
-console.log(JSON.stringify({ status: report.status, ready: report.checks.length, newDecodes: report.newImageDecodes.length, blocked: report.blockers.length, error: report.error }, null, 2));
+console.log(JSON.stringify({ status: report.status, ready: report.checks.length, newDecodes: report.newImageDecodes.length + report.newMediaDecodes.length, blocked: report.blockers.length, error: report.error }, null, 2));

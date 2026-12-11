@@ -25,6 +25,8 @@ jobs:
           name: creative-review-dist
           path: dist
       - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Verify media provenance and new decodes
+        run: npm run verify:media
       - name: Verify production browser suite without exceptions
         env:
           PLAYWRIGHT_BASE_URL: http://127.0.0.1:4174/lost-phone-os/
@@ -46,4 +48,5 @@ jobs:
           path: |
             test-results
             /tmp/qamar-preview.log
+            artifacts/phase-1-5/assets/pipeline-verification.json
           if-no-files-found: warn

@@ -28,3 +28,7 @@ ASSET_REQUESTS.md is the source of truth for exact file paths, scripts, identiti
 ## Second implementation pass
 
 Voice Memos now adds a bounded seek slider, ten-second rewind/forward and play/pause over the same registered HTMLAudioElement. Native controls remain visible as an accessibility/browser fallback and the original AC-041 test is unchanged. No claim is made that the Firefox decoder defect is resolved. Architecture and readiness documentation now describe the actual v3 runtime snapshot, journal, scheduler and production-only developer gating. Physical-device and independent visual review remain outstanding.
+
+## Media verification improvement
+
+The pipeline now decodes every newly delivered image, audio and video in all three Playwright engines, instead of only UI screenshots. Exact-hash prior evidence remains valid; new audio/video decode checks compare measured duration and video dimensions, and do not claim playback or offline success. PDFs retain separate preview evidence. The isolated review workflow runs this verifier and preserves its report. Egyptian voice production, actual scene video, candidate identity approval, fixture wiring and full first-install playback are still required. The generated portrait candidates are supplied separately, outside public runtime; rejected generated promotional collages are not project evidence.
