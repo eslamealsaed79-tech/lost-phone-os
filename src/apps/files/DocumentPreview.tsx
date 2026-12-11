@@ -40,7 +40,7 @@ function PreviewBody({ id, name, kind, src, text, pages, onReady, appId }: Docum
   const sessionId = useDevice(state => state.sessionId);
   const mediaForeground = useDevice(state => !state.locked && state.current === appId);
   const [failed, setFailed] = useState(false);
-  const [retry, setRetry] = useState(0);
+  const [retry, setRetry] = useState('');
   const [showText, setShowText] = useState(false);
   const [video, setVideo] = useState<HTMLMediaElement | null>(null);
   const reportReady = useEffectEvent((value: boolean) => onReady?.(value));
@@ -51,6 +51,16 @@ function PreviewBody({ id, name, kind, src, text, pages, onReady, appId }: Docum
   const media = ['audio', 'video'].includes(kind);
   let url: string | undefined;
   try { if (src) url = mediaUrl(src); } catch { /* Explicit unavailable state below. */ }
+  // Firefox can retain a failed image decode even after the server recovers.
+  // A user retry needs a new image request; the offline worker resolves its
+  // existing canonical path, so a healthy cached image remains available offline.
+  const imageSource = (source: string) => {
+    const local = mediaUrl(source);
+    if (!retry) return local;
+    const target = new URL(local, window.location.href);
+    target.searchParams.set('qamar-preview-retry', retry);
+    return `${target.pathname}${target.search}${target.hash}`;
+  };
   useEffect(() => { reportReady(false); }, [id, retry]);
   useEffect(() => {
     if (!media && kind !== 'image' && !!fullText && !pageSources.length) reportReady(true);
@@ -64,17 +74,17 @@ function PreviewBody({ id, name, kind, src, text, pages, onReady, appId }: Docum
   if (unavailable) return <div className="document-unavailable" role="status">
     <b>{t('Preview unavailable', 'المعاينة مش متاحة')}</b>
     <p>{t('This local file could not be opened. Try again or return to your files.', 'الملف المحلي ده مش بيفتح دلوقتي. جرب تاني أو ارجع للملفات.')}</p>
-    <button onClick={() => { setFailed(false); setRetry(value => value + 1); }}>{t('Retry', 'حاول تاني')}</button>
+    <button onClick={() => { setFailed(false); setRetry(crypto.randomUUID()); }}>{t('Retry', 'حاول تاني')}</button>
     {fullText && <pre dir="auto">{fullText}</pre>}
   </div>;
   return <div className="document-renderer" key={`${id}:${retry}`}>
     {pageSources.length ? <>
-      <div className="document-pages">{pageSources.map((page, index) => <img key={page} src={mediaUrl(page)}
+      <div className="document-pages">{pageSources.map((page, index) => <img key={page} src={imageSource(page)}
         alt={t(`${name}, page ${index + 1}`, `${name}، صفحة ${index + 1}`)}
         onLoad={() => { if (index === 0) onReady?.(true); }} onError={() => { setFailed(true); onReady?.(false); }} />)}</div>
       {!!fullText && <><button className="document-text-toggle" onClick={() => setShowText(value => !value)} aria-expanded={showText}>{t('Selectable text', 'نص قابل للتحديد')}</button>
         {showText && <pre className="document-text" dir="auto">{fullText}</pre>}</>}
-    </> : kind === 'image' && url ? <img className="document-image" src={url} alt={name} onLoad={() => onReady?.(true)} onError={() => { setFailed(true); onReady?.(false); }} />
+    </> : kind === 'image' && url ? <img className="document-image" src={imageSource(src!)} alt={name} onLoad={() => onReady?.(true)} onError={() => { setFailed(true); onReady?.(false); }} />
       : media && url ? kind === 'video' ? <video ref={setVideo} controls playsInline preload="metadata" aria-label={name} src={url} onLoadedMetadata={() => onReady?.(true)} onError={() => { setFailed(true); onReady?.(false); }} />
         : <audio ref={setVideo} controls preload="metadata" aria-label={name} src={url} onLoadedMetadata={() => onReady?.(true)} onError={() => { setFailed(true); onReady?.(false); }} />
       : fullText ? <pre className="document-text" dir="auto">{fullText}</pre>
