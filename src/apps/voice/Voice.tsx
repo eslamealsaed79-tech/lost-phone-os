@@ -22,6 +22,10 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
   const [error, setError] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const audio = useRef<HTMLAudioElement>(null);
+  const playbackRequest = useRef(0);
+  const foregroundRef = useRef(foreground);
+  const recovered = useRef<string | null>(null);
+  useEffect(() => { foregroundRef.current = foreground; }, [foreground]);
   const memo = content.voiceMemos.find(item => item.id === selected);
   const memoId = memo?.id, memoTitle = memo?.title, memoSrc = memo?.src;
   const t = (en: string, ar: string) => language === 'ar' ? ar : en;
@@ -34,7 +38,13 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
   const togglePlayback = () => {
     const element = audio.current;
     if (!element || !foreground || error) return;
-    if (element.paused) void element.play().catch(() => { setPlaying(false); setError(true); });
+    const request = ++playbackRequest.current;
+    if (element.paused) void element.play().catch((reason: unknown) => {
+      // A superseded play request or a pause while leaving the app is not a decode failure.
+      if (request !== playbackRequest.current || audio.current !== element || !foregroundRef.current) return;
+      setPlaying(!element.paused);
+      if (!(reason instanceof DOMException && reason.name === 'AbortError')) setError(true);
+    });
     else element.pause();
   };
   const remember = () => {
@@ -45,7 +55,20 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
     if (!memoId || !element) return;
     return registerMediaElement(element, { id: memoId, title: memoTitle, sessionId, kind: 'audio' });
   }, [memoId, memoSrc, memoTitle, sessionId, attempt]);
-  useEffect(() => { if (!foreground) audio.current?.pause(); }, [foreground]);
+  useEffect(() => {
+    const element = audio.current;
+    if (!element) return;
+    if (!foreground) { ++playbackRequest.current; element.pause(); return; }
+    // Hidden/suspended native media can lose readiness. Reconcile real metadata on return.
+    if (Number.isFinite(element.duration) && element.duration > 0) setMediaDuration(element.duration);
+    setPlaying(!element.paused);
+    // Retry a genuine native error once per selected recording, preserving the saved position.
+    // Persistent errors remain visible with the normal manual Retry action.
+    if (element.error && memoId && recovered.current !== memoId) {
+      recovered.current = memoId;
+      setError(false); setMediaDuration(0); setAttempt(n => n + 1);
+    }
+  }, [foreground, memoId]);
   useEffect(() => {
     const element = audio.current;
     const hide = () => { if (document.visibilityState === 'hidden') element?.pause(); };
@@ -67,7 +90,7 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
           <button disabled={!mediaDuration || error} aria-label={t('Forward 10 seconds', 'تقديم عشر ثواني')} onClick={() => seek((audio.current?.currentTime ?? 0) + 10)}><RotateCw size={21}/><small>10</small></button>
         </div>
       </div>}
-      {memo.src ? <audio key={`${memo.id}:${attempt}`} ref={audio} className="sample-audio" aria-label={t('Recording playback', 'تشغيل التسجيل')} hidden aria-hidden="true" preload="metadata" src={mediaUrl(memo.src)} onTimeUpdate={event => setProgress(event.currentTarget.currentTime)} onPlay={() => setPlaying(true)} onPause={() => { setPlaying(false); remember(); }} onEnded={() => { setPlaying(false); setPositions(p => ({ ...p, [memo.id]: 0 })); }} onError={() => { setPlaying(false); setError(true); }} onLoadedMetadata={event => {
+      {memo.src ? <audio key={`${memo.id}:${attempt}`} ref={audio} className="sample-audio" aria-label={t('Recording playback', 'تشغيل التسجيل')} hidden aria-hidden="true" preload="metadata" src={mediaUrl(memo.src)} onDurationChange={event => { const seconds = event.currentTarget.duration; if (Number.isFinite(seconds) && seconds > 0) setMediaDuration(seconds); }} onTimeUpdate={event => setProgress(event.currentTarget.currentTime)} onPlay={() => setPlaying(true)} onPause={() => { setPlaying(false); remember(); }} onEnded={() => { setPlaying(false); setPositions(p => ({ ...p, [memo.id]: 0 })); }} onError={() => { setPlaying(false); setError(true); }} onLoadedMetadata={event => {
         setMediaDuration(Number.isFinite(event.currentTarget.duration) ? event.currentTarget.duration : 0);
         const saved = positions[memo.id];
         if (typeof saved === 'number' && saved >= 0 && saved < event.currentTarget.duration) { event.currentTarget.currentTime = saved; setProgress(saved); }
@@ -79,7 +102,7 @@ export function VoiceApp({ language }: { language: 'en' | 'ar' }) {
         <button type="button" onClick={() => setRenaming(false)}>{t('Cancel', 'إلغاء')}</button><button type="submit" disabled={!title.trim()}>{t('Save', 'حفظ')}</button>
       </form>}
     </section> : <><label className="search-field"><Search size={18}/><input aria-label={t('Search recordings', 'بحث في التسجيلات')} placeholder={t('Search recordings', 'بحث في التسجيلات')} value={query} onChange={event => setQuery(event.target.value)}/></label>
-      <div className="voice-list">{content.voiceMemos.filter(item => normalizeSearch(item.title).includes(normalizeSearch(query))).map(item => <button className="memo-row" key={item.id} onClick={() => { setSelected(item.id); setProgress(0); setError(false); setPlaying(false); setMediaDuration(0); }}><Play size={19}/><span><b dir="auto">{item.title}</b><small>{new Date(item.createdAt).toLocaleDateString(language === 'ar' ? 'ar-EG' : 'en-GB', { timeZone: content.system.timezone })}</small></span><time dir="ltr">{duration(item.durationSeconds)}</time><ChevronRight size={17}/></button>)}</div>
+      <div className="voice-list">{content.voiceMemos.filter(item => normalizeSearch(item.title).includes(normalizeSearch(query))).map(item => <button className="memo-row" key={item.id} onClick={() => { recovered.current = null; ++playbackRequest.current; setSelected(item.id); setProgress(0); setError(false); setPlaying(false); setMediaDuration(0); }}><Play size={19}/><span><b dir="auto">{item.title}</b><small>{new Date(item.createdAt).toLocaleDateString(language === 'ar' ? 'ar-EG' : 'en-GB', { timeZone: content.system.timezone })}</small></span><time dir="ltr">{duration(item.durationSeconds)}</time><ChevronRight size={17}/></button>)}</div>
       {!content.voiceMemos.some(item => normalizeSearch(item.title).includes(normalizeSearch(query))) && <p className="empty-state">{t('No recordings found', 'مفيش تسجيلات مطابقة')}</p>}
     </>}
   </div>;

@@ -108,10 +108,16 @@ test('Browser has touch-sized controls and distinct local templates with working
     await expect(page.locator(`.fictional-page.site-${layout}`)).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   }
+  await expect(page.locator('.screen')).toHaveAttribute('data-motion-count', '0');
   for (const control of await page.locator('.browser-toolbar button,.address-bar button').all()) {
     const bounds = await control.boundingBox();
-    expect(bounds!.width).toBeGreaterThanOrEqual(44);
-    expect(bounds!.height).toBeGreaterThanOrEqual(44);
+    expect(bounds).not.toBeNull();
+    // Layout size is exact; WebKit's transformed client rect can differ by a float ULP.
+    const size = await control.evaluate(element => ({ width: (element as HTMLElement).offsetWidth, height: (element as HTMLElement).offsetHeight }));
+    expect(size.width).toBeGreaterThanOrEqual(44);
+    expect(size.height).toBeGreaterThanOrEqual(44);
+    expect(bounds!.width).toBeGreaterThanOrEqual(44 - 0.0001);
+    expect(bounds!.height).toBeGreaterThanOrEqual(44 - 0.0001);
   }
   await page.getByRole('button', { name: 'Back in browser', exact: true }).click();
   await expect(page.locator('.fictional-page.site-transit')).toBeVisible();

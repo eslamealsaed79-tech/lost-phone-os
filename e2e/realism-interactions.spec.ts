@@ -237,5 +237,9 @@ test('R-003 Voice Memos exposes one custom transport over hidden real audio and 
   await openApp(page, 'Voice Memos');
   await expect(play).toBeEnabled();
   await expect(audio).toHaveCount(1);
+  expect(await audio.evaluate(element => (element as HTMLAudioElement).error?.code ?? null)).toBeNull();
   expect(await audio.evaluate(element => (element as HTMLAudioElement).currentTime)).toBeCloseTo(stoppedAt, 1);
+  await play.click();
+  await expect.poll(() => audio.evaluate(element => (element as HTMLAudioElement).currentTime)).toBeGreaterThan(stoppedAt + .1);
+  await voice.getByRole('button', { name: 'Pause recording', exact: true }).click();
 });

@@ -49,6 +49,10 @@ jobs:
           done
           curl --fail --silent "$PLAYWRIGHT_BASE_URL" > /dev/null
           npm run test:e2e -- --workers=1 --reporter=list,json
+      - name: Verify development-only event injection on all engines
+        env:
+          QAMAR_DEV_INJECTION: '1'
+        run: npm run test:e2e -- --workers=1 --reporter=list
       - name: Preserve browser evidence
         if: always()
         uses: actions/upload-artifact@v7.0.2

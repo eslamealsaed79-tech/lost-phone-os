@@ -9,6 +9,8 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: 'list',
+  // The injection contract needs Vite DEV; production never exposes window.__qamar.
+  ...(process.env.QAMAR_DEV_INJECTION === '1' ? { grep: /@dev-injection/ } : { grepInvert: /@dev-injection/ }),
   use: {
     baseURL: process.env.PLAYWRIGHT_BASE_URL ?? 'http://127.0.0.1:4173',
     trace: 'retain-on-failure',

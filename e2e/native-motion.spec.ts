@@ -246,8 +246,40 @@ test('App Switcher card cancellation preserves recents and an upward fling dismi
   expect((await save(page)).current).toBe('messages');
 });
 
-test('locking or an incoming call during a held gesture cancels it before release can navigate', async ({ page }) => {
+test('production lock during a held gesture cancels it before release can navigate', async ({ page }) => {
   await enter(page);
+  await openApp(page, 'Messages');
+  const beginHomeDrag = () => page.locator('.screen').evaluate(async screen => {
+    const rect = screen.getBoundingClientRect();
+    const emit = (type: string, y: number) => screen.dispatchEvent(new PointerEvent(type, {
+      bubbles: true, cancelable: true, pointerId: 41, pointerType: 'touch', isPrimary: true,
+      button: 0, buttons: 1, clientX: rect.left + rect.width / 2, clientY: rect.top + y,
+    }));
+    emit('pointerdown', rect.height - 10);
+    await new Promise<void>(resolve => requestAnimationFrame(() => resolve()));
+    emit('pointermove', rect.height - 180);
+    await new Promise<void>(resolve => requestAnimationFrame(() => resolve()));
+  });
+  const release = () => page.locator('.screen').dispatchEvent('pointerup', {
+    pointerId: 41, pointerType: 'touch', isPrimary: true, button: 0, buttons: 0, clientX: 195, clientY: 350,
+  });
+  await beginHomeDrag();
+  await expect(page.locator('.screen')).toHaveAttribute('data-gesture', 'home');
+  await page.getByRole('button', { name: 'Lock device', exact: true }).dispatchEvent('click');
+  await expect(page.locator('.lock-clock')).toBeVisible();
+  await release();
+  await expect(page.locator('.passcode')).toHaveCount(0);
+  expect((await save(page)).current).toBe('messages');
+  await expect(page.locator('.screen')).not.toHaveAttribute('data-gesture', 'home');
+  await page.getByRole('button', { name: 'Show passcode', exact: true }).click();
+  for (const digit of '0426') await page.getByRole('button', { name: `Digit ${digit}`, exact: true }).click();
+  await page.getByRole('button', { name: 'Unlock', exact: true }).click();
+  await expect(page.locator('.app-messages:not([data-motion-ghost])')).toBeVisible();
+});
+
+test('locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection', async ({ page }) => {
+  await enter(page);
+  expect(await page.evaluate(() => '__qamar' in window), 'Requires development-only event injection').toBe(true);
   await openApp(page, 'Messages');
   const beginHomeDrag = () => page.locator('.screen').evaluate(async screen => {
     const rect = screen.getBoundingClientRect();
