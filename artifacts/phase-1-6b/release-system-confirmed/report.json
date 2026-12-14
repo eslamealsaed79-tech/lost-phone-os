@@ -1,0 +1,168 @@
+{
+  "at": "2026-12-11T21:53:52.441Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [],
+  "captures": [],
+  "system": [
+    {
+      "engine": "chromium",
+      "status": "PASS",
+      "checks": [
+        "Published-checkpoint exported save imported through UI without losing selected thread or message draft",
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 1168.2999999523163,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 1181.7000000476837,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 1219.7999999523163,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 1340.5,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home"
+    },
+    {
+      "engine": "firefox",
+      "status": "PASS",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 5674,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 5712,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 5809,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 5983,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home"
+    },
+    {
+      "engine": "webkit",
+      "status": "PASS",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 2205,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 2238,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 2251,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 2285,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home"
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "installManifest": {
+    "display": "standalone",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
+    "icons": [
+      {
+        "src": "icons/qamar-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "favicon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      }
+    ],
+    "validation": "PNG dimensions checked; manifest install metadata served under scoped preview. OS installation remains unverified."
+  },
+  "browserVersion": "159.0.8154.6",
+  "finishedAt": "2026-12-11T21:56:30.496Z"
+}

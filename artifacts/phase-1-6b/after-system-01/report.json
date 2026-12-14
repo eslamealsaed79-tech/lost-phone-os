@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-11T21:33:29.553Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "9917e538e0c8a4e45462a907c5977060214d710b0dff6dcdb31516032d33e68a",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [],
+  "captures": [],
+  "system": [
+    {
+      "engine": "chromium",
+      "status": "FAIL",
+      "checks": [],
+      "error": "locator.inputValue: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.compose textarea')\u001b[22m\n"
+    },
+    {
+      "engine": "firefox",
+      "status": "FAIL",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)"
+      ],
+      "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.home-screen') to be visible\u001b[22m\n\u001b[2m    16 × locator resolved to hidden <section hidden=\"\" class=\"home-screen\">…</section>\u001b[22m\n"
+    },
+    {
+      "engine": "webkit",
+      "status": "FAIL",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored"
+      ],
+      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.conversation-row').first()\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"conversation-row\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "engine": "chromium",
+      "id": "system",
+      "message": "locator.inputValue: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.compose textarea')\u001b[22m\n"
+    },
+    {
+      "engine": "firefox",
+      "id": "system",
+      "message": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.home-screen') to be visible\u001b[22m\n\u001b[2m    16 × locator resolved to hidden <section hidden=\"\" class=\"home-screen\">…</section>\u001b[22m\n"
+    },
+    {
+      "engine": "webkit",
+      "id": "system",
+      "message": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.conversation-row').first()\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"conversation-row\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    }
+  ],
+  "browserVersion": "159.0.8154.6",
+  "finishedAt": "2026-12-11T21:35:56.724Z"
+}

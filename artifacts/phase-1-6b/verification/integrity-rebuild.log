@@ -1,0 +1,46 @@
+> tsc -b && vite build && node scripts/build-offline.mjs
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2298 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               1.18 kB │ gzip:   0.52 kB
+dist/assets/Voice--UNwd6Cr.css                2.61 kB │ gzip:   0.87 kB
+dist/assets/Clock-D7nRmS8i.css                3.72 kB │ gzip:   1.02 kB
+dist/assets/Calendar-Cep-nri5.css             3.93 kB │ gzip:   1.10 kB
+dist/assets/DocumentPreview-D5ENDucZ.css      4.08 kB │ gzip:   1.30 kB
+dist/assets/Messages-C6RH_h5N.css             4.73 kB │ gzip:   1.33 kB
+dist/assets/Phone-DUDiwyZu.css                6.57 kB │ gzip:   1.65 kB
+dist/assets/Mail-pCRMzNqh.css                 7.29 kB │ gzip:   1.62 kB
+dist/assets/Browser-nMLTZFwv.css              8.97 kB │ gzip:   1.95 kB
+dist/assets/SecondaryApps-BcQZz2Hk.css       10.06 kB │ gzip:   2.80 kB
+dist/assets/Maps-Cde1FHOT.css                10.21 kB │ gzip:   2.34 kB
+dist/assets/PrimaryApps-CcoNKPB6.css         11.92 kB │ gzip:   2.76 kB
+dist/assets/Social-BLL1wqAB.css              15.00 kB │ gzip:   3.20 kB
+dist/assets/index-Ctn3bNmT.css              111.00 kB │ gzip:  21.26 kB
+dist/assets/plus-B5Kx36l4.js                  0.18 kB │ gzip:   0.16 kB
+dist/assets/arrow-left-BsZTkUjX.js            0.19 kB │ gzip:   0.18 kB
+dist/assets/bookmark-DyfhX7ED.js              0.26 kB │ gzip:   0.21 kB
+dist/assets/map-pin-lugrlNuL.js               0.28 kB │ gzip:   0.24 kB
+dist/assets/rotate-ccw-clock-BnLgfv6h.js      0.29 kB │ gzip:   0.23 kB
+dist/assets/trash-DstAlpVX.js                 0.37 kB │ gzip:   0.24 kB
+dist/assets/star-nZcB0BKL.js                  0.49 kB │ gzip:   0.30 kB
+dist/assets/users-OebjakAa.js                 0.54 kB │ gzip:   0.34 kB
+dist/assets/useVisibleResource-BDyen_Ep.js    0.63 kB │ gzip:   0.35 kB
+dist/assets/model-DloJnPMw.js                 0.81 kB │ gzip:   0.51 kB
+dist/assets/ResourceControls-DMfxUbdM.js      2.26 kB │ gzip:   1.11 kB
+dist/assets/SecondaryApps-NcdurlTN.js         2.75 kB │ gzip:   1.09 kB
+dist/assets/DocumentPreview-B4YZgJri.js       4.99 kB │ gzip:   2.40 kB
+dist/assets/Voice-CwEqNXFR.js                 6.82 kB │ gzip:   2.74 kB
+dist/assets/Clock-CkVLFSeT.js                 6.92 kB │ gzip:   2.56 kB
+dist/assets/Browser-RXEWQn7k.js               9.27 kB │ gzip:   3.47 kB
+dist/assets/Phone-DYkecpQM.js                11.89 kB │ gzip:   4.50 kB
+dist/assets/Calendar-B1b-6_LK.js             12.19 kB │ gzip:   4.24 kB
+dist/assets/Maps-DSqyT83L.js                 13.45 kB │ gzip:   5.00 kB
+dist/assets/Mail-BXtVGaQ4.js                 15.94 kB │ gzip:   5.67 kB
+dist/assets/Messages-Dns5Hc-W.js             18.19 kB │ gzip:   6.25 kB
+dist/assets/Social-m9gBQb0r.js               26.78 kB │ gzip:   8.46 kB
+dist/assets/PrimaryApps-Dr2nfi91.js          33.36 kB │ gzip:  10.94 kB
+dist/assets/index-BTxCLQu2.js               457.17 kB │ gzip: 145.07 kB
+✓ built in 2.18s
+Offline build: 104 files, base /lost-phone-os/, version 0e1a3181a8c585296570

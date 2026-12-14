@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+(node:25944) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [firefox] › e2e\phase15-creative.spec.ts:104:1 › Browser has touch-sized controls and distinct local templates with working history (15.7s)
+  ok 2 [firefox] › e2e\phase15-navigation.spec.ts:17:1 › Calendar Escape cancels only the active editor and preserves the original event (11.0s)
+
+  2 passed (30.8s)

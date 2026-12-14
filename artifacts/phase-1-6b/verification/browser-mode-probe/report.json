@@ -1,0 +1,234 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--workers=1",
+      "--retries=0",
+      "--reporter=list,json",
+      "--output=artifacts/phase-1-6b/verification/browser-mode-probe/results",
+      "--project=firefox",
+      "e2e/phase15-navigation.spec.ts",
+      "e2e/phase15-creative.spec.ts",
+      "--grep",
+      "Calendar Escape|Browser has touch"
+    ],
+    "configFile": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": {},
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/artifacts/phase-1-6b/verification/browser-mode-probe/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/artifacts/phase-1-6b/verification/browser-mode-probe/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/artifacts/phase-1-6b/verification/browser-mode-probe/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": {},
+        "outputDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\artifacts\\phase-1-6b\\verification\\browser-mode-probe\\results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "testIgnore": "**/responsive.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "phase15-creative.spec.ts",
+      "file": "phase15-creative.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Browser has touch-sized controls and distinct local templates with working history",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T03:53:50.895Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0ee401f2de1810c29d2-141d5df43df9d1a77f2e",
+          "file": "phase15-creative.spec.ts",
+          "line": 104,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase15-navigation.spec.ts",
+      "file": "phase15-navigation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Calendar Escape cancels only the active editor and preserves the original event",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11041,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T03:54:08.320Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b1fbd6bd50449cc10ed2-695ce2ed0e5fdd5cdb16",
+          "file": "phase15-navigation.spec.ts",
+          "line": 17,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T03:53:50.056Z",
+    "duration": 30844.91,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

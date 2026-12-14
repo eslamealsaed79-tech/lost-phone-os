@@ -1,0 +1,1182 @@
+{
+  "at": "2026-12-14T19:58:40.049Z",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "auditPath": "artifacts/phase-1-6b/verification/checkpoint-audit.json",
+  "tracePath": "artifacts/phase-1-6b/verification/checkpoint-trace-audit.json",
+  "originalRun": {
+    "log": "artifacts/phase-1-6b/verification/production-release.log",
+    "sha256": "1581e8f56c8364b543602f35d3038f480a80bd0dca338662474d6b8abba0d245",
+    "recordedPasses": 237,
+    "recordedFailures": 16,
+    "recordedSkips": 3,
+    "unrecordedCases": 11,
+    "completed": false,
+    "retries": 0,
+    "notes": "Log ends after test256/267 and cannot establish a complete production run."
+  },
+  "failureCases": [
+    {
+      "case": "phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/trace.zip",
+        "traceSha256": "72b5a6b65e14a1b60ab71f4b74a28df82296367c66c32e9a78f089bc8a3cf159",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Control Center retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after the real entry gesture; leave fullscreen through public Help and wait for exit before testing app keyboard scope.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-accessibility.spec.ts",
+        "title": "modal keyboard scope wraps, returns focus and excludes suspended apps",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 5114
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('dialog', { name: 'Control Center', exact: true })\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/trace.zip",
+          "sha256": "72b5a6b65e14a1b60ab71f4b74a28df82296367c66c32e9a78f089bc8a3cf159"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/error-context.md",
+          "sha256": "fe96ba9fef64e86d687724c92f67d9d85476d2f3b7fd9acc9b2361c98cc497fc"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/test-failed-1.png",
+          "sha256": "709c136ecaadd83cc0caa80e78040d7b67a3acf99a9277adc8acf7d700010928"
+        }
+      ]
+    },
+    {
+      "case": "phase15-creative-Browser-h-2790e-plates-with-working-history-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/trace.zip",
+        "traceSha256": "50436aba1447fd17aaadb6354f50ca8504996463e1506b680937fc00f03feef1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Native fullscreen replaces the configured viewport",
+      "traceFinding": "Document scrollWidth is 1366, expected <=320.",
+      "correction": "Exit fullscreen through public Help and verify configured viewport restoration before layout assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-creative.spec.ts",
+        "title": "Browser has touch-sized controls and distinct local templates with working history",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 6200
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 320\nReceived:    1366"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/trace.zip",
+          "sha256": "50436aba1447fd17aaadb6354f50ca8504996463e1506b680937fc00f03feef1"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/error-context.md",
+          "sha256": "ecfa71c1acdbbc20b16b5ad529510d4c49e0e2ade231101a3fb30b5d6183d02c"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/test-failed-1.png",
+          "sha256": "ff98550aba99301ab13824b6d6f984ff96b864c587fa5873dbd495f9773fe18a"
+        }
+      ]
+    },
+    {
+      "case": "phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/trace.zip",
+        "traceSha256": "a8541fe77221d8294625477cdac4e91de933fb3fd58fb9fba90ac7d45cc9861b",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Native fullscreen replaces the configured viewport",
+      "traceFinding": "Document scrollWidth is 1366, expected <=320.",
+      "correction": "Exit fullscreen through public Help and verify configured viewport restoration before layout assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-creative.spec.ts",
+        "title": "Midan preserves complete images and usable actions in feed, comments and profile",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 10469
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 320\nReceived:    1366"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/trace.zip",
+          "sha256": "a8541fe77221d8294625477cdac4e91de933fb3fd58fb9fba90ac7d45cc9861b"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/error-context.md",
+          "sha256": "559ef5d457fc4948e786d1fef9c7f2e8431dcbcb1156eb44000849c6bb048a00"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/test-failed-1.png",
+          "sha256": "1bb3daa01887cf3b4c5f421b92619333c81870cf5308f9dfcd04d5158b311394"
+        }
+      ]
+    },
+    {
+      "case": "phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/trace.zip",
+        "traceSha256": "d43ebd259260a8b925e1b7e249664e02e2b46bf20031a91e3178b0a75453f7f3",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Calendar editor retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original keyboard Back and original-title assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-navigation.spec.ts",
+        "title": "Calendar Escape cancels only the active editor and preserves the original event",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 10519
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.qamar-calendar-editor')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/trace.zip",
+          "sha256": "d43ebd259260a8b925e1b7e249664e02e2b46bf20031a91e3178b0a75453f7f3"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/error-context.md",
+          "sha256": "8612fb81acc6b2d8cbac9287ae9e3dee8a6364bedd400d8ddc56ba563ed7271f"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/test-failed-1.png",
+          "sha256": "0021f1f48df45d5af09377a8b98d29ad68edf15842c4cd17ff2f130606cb8367"
+        }
+      ]
+    },
+    {
+      "case": "phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/trace.zip",
+        "traceSha256": "dd20f9f8aea94dbc57a3f747ccdeafa6f5aaa269c2ac3a3c1ea3c8a4a93b2339",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Mail file picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/draft/Back assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-navigation.spec.ts",
+        "title": "Mail Escape closes the picker before saving the same unsent draft",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 11191
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.mail-file-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/trace.zip",
+          "sha256": "dd20f9f8aea94dbc57a3f747ccdeafa6f5aaa269c2ac3a3c1ea3c8a4a93b2339"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/error-context.md",
+          "sha256": "f06a1799aa8f16e54a0c14c22501fb546118c1faf676ee2987e8e9d9bced10f0"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/test-failed-1.png",
+          "sha256": "7581cb2f9c75de069f5133b10bc4463d4f2ddde1108db989515f2e49278fd7d4"
+        }
+      ]
+    },
+    {
+      "case": "phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/trace.zip",
+        "traceSha256": "19e815f9830486a6d5a8e1bbe838dfa33a310f29a94c0582514ac61a77426cb1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Attachment picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/detail/preview/draft/Back assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-navigation.spec.ts",
+        "title": "Messages Escape closes one local layer before leaving a thread and preserves the draft",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 10032
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.attachment-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/trace.zip",
+          "sha256": "19e815f9830486a6d5a8e1bbe838dfa33a310f29a94c0582514ac61a77426cb1"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/error-context.md",
+          "sha256": "dfd40f0cb741b66ba86d247d48051646e1ca5163d6defa2b1ecfee2580002fbe"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/test-failed-1.png",
+          "sha256": "53e91fd51e5cac59cd10c8977946658bb33ec91ceff161404d28a932d341cf09"
+        }
+      ]
+    },
+    {
+      "case": "phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/trace.zip",
+        "traceSha256": "fcefe14febd174ea0c0fe7759895319668fa28ec2349d073c4c3223b47bb077d",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "DM attachment picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/detail/draft/Back assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-navigation.spec.ts",
+        "title": "Midan DM Escape closes nested details and picker before returning to its inbox",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 7078
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.attachment-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/trace.zip",
+          "sha256": "fcefe14febd174ea0c0fe7759895319668fa28ec2349d073c4c3223b47bb077d"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/error-context.md",
+          "sha256": "f455f066f4d15d0476b7c0499bb574489bb40b49a749e05d855572db4562ea18"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/test-failed-1.png",
+          "sha256": "a9d97b1cf9c5c72528402662a6bb6639ea00775099bf3e9c88ed30caac0493d1"
+        }
+      ]
+    },
+    {
+      "case": "phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/trace.zip",
+        "traceSha256": "f0f36ddae41877d8f86ad0871af86e23719750e87e2eae019a457b1e61d4be5f",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario time budget exhausted",
+      "traceFinding": "All intermediate layout/orientation assertions succeed. Final Go home toBeInViewport starts 72ms before the 30000ms deadline.",
+      "correction": "Use a 60000ms aggregate budget for the multi-overlay/reload/resize scenario; retain viewport and rotation-lock assertions and run serially.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "webkit",
+        "file": "phase15-rotation.spec.ts",
+        "title": "AC-097 virtual rotation changes layout, persists and obeys rotation lock while fitting mobile",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 25810
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Test timeout of 30000ms exceeded.",
+        "Error: expect(locator).toBeInViewport() failed\n\nLocator: getByRole('button', { name: 'Go home', exact: true })\nExpected: in viewport\nError: Test timeout of 30000ms exceeded.\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/trace.zip",
+          "sha256": "f0f36ddae41877d8f86ad0871af86e23719750e87e2eae019a457b1e61d4be5f"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/error-context.md",
+          "sha256": "559d54aa7c3e05b15f8fd4091490114d8e561e54dbc751fec3fdf0fa6db81313"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/test-failed-1.png",
+          "sha256": "b3f08c0becbaf01e72b88c98645b7273adeddd5ef6ed831912e7abb60065e5ee"
+        }
+      ]
+    },
+    {
+      "case": "phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/trace.zip",
+        "traceSha256": "f9b50947660e0bd2126522f3f986f63e7c3b572abcd8fd7e7abd461e2d1c3059",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario deadline and fullscreen viewport",
+      "traceFinding": "All 15 app and 3 Utilities launches reach final Home item count at ~60s. Timeout records no failed individual assertion.",
+      "correction": "Leave fullscreen with shared helper and serialize verification. Preserve final item count and all launch assertions; investigate further if serial deadline persists.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-shell-completion.spec.ts",
+        "title": "AC-026 every installed app launches from search and every Utilities item launches",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 22112
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Test timeout of 60000ms exceeded."
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/trace.zip",
+          "sha256": "f9b50947660e0bd2126522f3f986f63e7c3b572abcd8fd7e7abd461e2d1c3059"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/error-context.md",
+          "sha256": "03aa85802e0e9209f23f4f5ff83d89ba4cccce2fe016a0b99ac182d3dd0e89ab"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/test-failed-1.png",
+          "sha256": "9d29396edb5f99d32b45869bb41a3f01109fb1eff8a6b775f1e91187767950bb"
+        }
+      ]
+    },
+    {
+      "case": "phase15-shell-completion-A-6e65b-observable-controls-persist-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/trace.zip",
+        "traceSha256": "1a3c55a00e5ad39462e88c5f6b3407054bbf3d70ab8102b9807347cb04a07120",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario time budget exhausted under parallel load",
+      "traceFinding": "Controls and 69 slider keypresses pass. Second reload starts t319476 and takes about30s; final locale assertions run at t349799 near/exceeding60000ms.",
+      "correction": "Use one browser worker and avoid simultaneous browser collectors; preserve all controls/key inputs/reloads. Increase a scoped aggregate budget only if a serial trace still proves bounded successful progress.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "phase15-shell-completion.spec.ts",
+        "title": "AC-097 all supported simulated setting values and observable controls persist",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 16968
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Test timeout of 60000ms exceeded."
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/trace.zip",
+          "sha256": "1a3c55a00e5ad39462e88c5f6b3407054bbf3d70ab8102b9807347cb04a07120"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/error-context.md",
+          "sha256": "4dcbdb19e588c39380eaeb23b1d9dd2c2144ef581e7ac759cf0a8f217cdbd49c"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/test-failed-1.png",
+          "sha256": "0ef31582eae6bf5d448d1f99795d7dbe7851440d3ce9be8e93f7788c63f6ee72"
+        }
+      ]
+    },
+    {
+      "case": "phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/trace.zip",
+        "traceSha256": "565760bc66703635400d5acb1002cb97c3678e529b8bba06c17de18587cdd739",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Localized Help retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode before language change; preserve reset cancellation and keyboard close assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phase15-shell.spec.ts",
+        "title": "localized settings, Arabic direction, separate Help reset and accessible cancellation",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 9339
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.help-overlay')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/trace.zip",
+          "sha256": "565760bc66703635400d5acb1002cb97c3678e529b8bba06c17de18587cdd739"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/error-context.md",
+          "sha256": "1bd724415c3a93b93fe8e1a2166bceb0fa3fe40549fc7f1392896e098f50c5ae"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/test-failed-1.png",
+          "sha256": "57b062d91f905192955e824e06aa1f6384a953b758add35c3b6867ec092eeccb"
+        }
+      ]
+    },
+    {
+      "case": "phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/trace.zip",
+        "traceSha256": "744d8ddd6b9b42554b1857b581461efc05209526b3c91b633338837b9150bf81",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Firefox context teardown timeout",
+      "traceFinding": "Functional connected/speaker/end-call assertions finish at t1230654; only context.close exceeds30000ms. Browser logs include SWGL framebuffer/cache errors.",
+      "correction": "Serialize browser workload and confirm complete test including context teardown. Do not weaken call assertions or label earlier interrupted results passed.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phone-smoke.spec.ts",
+        "title": "fictional call controls preserve contact and speaker state",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 10573
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Tearing down \"context\" exceeded the test timeout of 30000ms.",
+        "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\eslam\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\eslam\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-XwPTKk -juggler-pipe -silent\n<launched> pid=29564\n[pid=29564][err] *** You are running in headless mode.\n[pid=29564][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 125: unreachable code after return statement\n[pid=29564][out] \n[pid=29564][out] Juggler listening to the pipe\n[pid=29564][err] [WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.\n[pid=29564][out] Crash Annotation GraphicsCriticalError: |[0][GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt (t=5.61517)"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/trace.zip",
+          "sha256": "744d8ddd6b9b42554b1857b581461efc05209526b3c91b633338837b9150bf81"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/error-context.md",
+          "sha256": "4a968cd0a02c8b27088111f53b4addf0edfb80ff16f5dced164625570661a8cc"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/test-failed-1.png",
+          "sha256": "25d8a26761bcb4c5d7c0b11416022b7e40f38b262521af5d29dcb9d39ad9f1db"
+        }
+      ]
+    },
+    {
+      "case": "phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+        "traceSha256": "1b04b8923645782b7397d961ae8180ed79f95cce749aa278b46a3942859cc5dc",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Gesture geometry/timing harness",
+      "traceFinding": "Home remains hidden after pointer swipe starting from a cached pre-launch screen bound; native-move scheduling took hundreds of milliseconds.",
+      "correction": "Derive fresh gesture coordinates from rendered Home bar and current screen after layout/motion settlement. Keep real pointer events and hold-vs-release distinction.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 15143
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toBeVisible() failed\n\nLocator:  locator('.home-screen')\nExpected: visible\nReceived: hidden\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+          "sha256": "1b04b8923645782b7397d961ae8180ed79f95cce749aa278b46a3942859cc5dc"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+          "sha256": "00e9c5a21497dafc212accdce67f010660232bb3bd2f75993cc0e547a2ae9f0b"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+          "sha256": "e3aa586c05305a469485ec0ae6afb09389d7de449b4d700d56645554e24ca9d3"
+        }
+      ]
+    },
+    {
+      "case": "realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/trace.zip",
+        "traceSha256": "51e11e57cd5e100411f0d5321e15df3a181e965e025a6980243723bb2a293b61",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Firefox context teardown timeout",
+      "traceFinding": "All movement/slop/blur cancellation assertions finish; context.close alone exceeds60000ms.",
+      "correction": "Serialize browser workload and confirm complete test including teardown. Retain all cancellation assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "realism-interactions.spec.ts",
+        "title": "R-001 Messages movement beyond slop and window blur cancel a held press",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 6616
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Tearing down \"context\" exceeded the test timeout of 60000ms."
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/trace.zip",
+          "sha256": "51e11e57cd5e100411f0d5321e15df3a181e965e025a6980243723bb2a293b61"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/error-context.md",
+          "sha256": "31b34ced4b16e9341fdd99e41c5a0a36672cbd036575b76a274148b2bf9f5efc"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/test-failed-1.png",
+          "sha256": "7502a9d59f41b333086119796b42066edbc8be8439c23d8e17c2c1828c1885e8"
+        }
+      ]
+    },
+    {
+      "case": "realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/trace.zip",
+        "traceSha256": "f4cea5ee2360ea8e94262d19169220e6bdf3282f6128a2093c174e4560329ef5",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Clock alarm editor retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after actual entry. Preserve keyboard and leading-edge Back behavior assertions.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "realism-interactions.spec.ts",
+        "title": "R-002 Clock keyboard and edge Back dismiss the unsaved alarm editor without leaving Clock",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 6264
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.app-clock').locator('.alarm-editor')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/trace.zip",
+          "sha256": "f4cea5ee2360ea8e94262d19169220e6bdf3282f6128a2093c174e4560329ef5"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/error-context.md",
+          "sha256": "26a9ee25d0ea738baaab8e0e188c367255a80cda1a0dd4f0edf225e2faf900bc"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/test-failed-1.png",
+          "sha256": "6a8144ec92a63252d0236385173360a50ba535712d5dde03a212025b57d0cb93"
+        }
+      ]
+    },
+    {
+      "case": "realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/trace.zip",
+        "traceSha256": "a2a06622188bc9ca59bba11f8796106df097fff1e0f1cc701847bb51658b51b1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Pause control disappears after actual playback advances",
+      "traceFinding": "Play begins t550161; currentTime>.2 is established t551528. Pause recording selector then disappears and times out. The old trace does not record the native pause reason or visibility transition.",
+      "correction": "Run the full production suite serially and confirm actual Play/Pause/seek/Home/single-player assertions. The source pauses media when document visibility becomes hidden, but that possible cause remains unproven for this old trace; do not claim it as a measured cause.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "realism-interactions.spec.ts",
+        "title": "R-003 Voice Memos exposes one custom transport over hidden real audio and stops at Home",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 7173
+      },
+      "originalStatus": "FAIL",
+      "originalErrors": [
+        "Test timeout of 60000ms exceeded.",
+        "Error: locator.click: Test timeout of 60000ms exceeded.\n"
+      ],
+      "digests": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/trace.zip",
+          "sha256": "a2a06622188bc9ca59bba11f8796106df097fff1e0f1cc701847bb51658b51b1"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/error-context.md",
+          "sha256": "2fc1d8dc08019ae4cab187b5dc391576a8f2f473dbdcb74b76ae1890a7b8d004"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/test-failed-1.png",
+          "sha256": "d7c1e89c5f2f782892ded8c3f65c8b69fa7bf3ee9b29d4c05926388bfd8eaa03"
+        }
+      ]
+    }
+  ],
+  "otherAttempts": [
+    {
+      "id": "production-before-freeze-interrupted",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-gate-interrupted-before-freeze.log",
+          "bytes": 4083,
+          "sha256": "ce15b0681cce8b51cc1fe8a3979cb74750f05be291198037996d88c067ee33f5"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 25,
+        "recordedFailures": 0,
+        "recordedSkips": 0,
+        "unrecordedCases": 242,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "observedFailure": "No failed case is recorded. Log ends after Chromium test25 without a suite summary.",
+      "causeConfidence": "Interruption is established by incomplete log. Original stop mechanism and artifact identity are not recorded in this log, so no application cause or final-build result is inferred.",
+      "correction": "Freeze and HTTP-bind the production artifact before starting a new suite; run the entire267-case suite to a final machine-readable result.",
+      "resolutionVerification": {
+        "configured": 267,
+        "executed": 264,
+        "pass": 264,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 3,
+        "retries": 0,
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "sha256": "fa58ea5785171379b59575088c3e36b13119df6d76b9b5b0929cab9f5423f42e",
+        "workers": 1,
+        "engines": {
+          "chromium": {
+            "configured": 95,
+            "executed": 95,
+            "pass": 95,
+            "fail": 0,
+            "flaky": 0,
+            "skip": 0,
+            "retries": 0
+          },
+          "firefox": {
+            "configured": 86,
+            "executed": 85,
+            "pass": 85,
+            "fail": 0,
+            "flaky": 0,
+            "skip": 1,
+            "retries": 0
+          },
+          "webkit": {
+            "configured": 86,
+            "executed": 84,
+            "pass": 84,
+            "fail": 0,
+            "flaky": 0,
+            "skip": 2,
+            "retries": 0
+          }
+        },
+        "skippedCases": [
+          {
+            "engine": "firefox",
+            "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+            "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+          },
+          {
+            "engine": "webkit",
+            "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+            "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+          },
+          {
+            "engine": "webkit",
+            "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+            "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+          }
+        ],
+        "testSourcesSha256": "56a51c2b22a7e4b42bbb2e4072ccdd7a19e8ec55777fa71b651efaac5df2b217",
+        "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+        "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+      }
+    },
+    {
+      "id": "production-output-collision-interrupted",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-gate-output-collision.log",
+          "bytes": 3767,
+          "sha256": "fecd9dcf4cba399927b4f1fd5478a44626a43fbf6b0397fa8b7405849d6074bd"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/trace.zip",
+          "bytes": 74527,
+          "sha256": "d281ab880bb64e89bd361d64c410f92365ec2489b04444f24bbbbd849dd8f6b9"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/error-context.md",
+          "bytes": 602,
+          "sha256": "4a063a2566ec3665cafae89e39b541b638dac2536f5aa42758ec9060d98598e1"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 21,
+        "recordedFailures": 1,
+        "recordedSkips": 0,
+        "unrecordedCases": 245,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "failedCase": "[chromium] native-motion.spec.ts:392 all15 apps retain working local interactions, Home return, and suspended navigation",
+      "observedFailure": "browserContext.close: ENOENT opening test-results/.playwright-artifacts-0/traces/d2d5a76ddc4d7711dd36-acf530d792a2d53f4929-recording24.trace",
+      "traceFinding": "All15 app actions, final Settings state equality and No uncaught browser errors assertion complete; failure occurs during context teardown while writing the trace.",
+      "causeConfidence": "Missing trace output is proven; the historical file name labels an output collision. The saved trace cannot identify which other process removed the file.",
+      "correction": "Use a unique output directory and JSON/log path per invocation, keep original trace folders immutable, and run browser suites serially with no shared output mutation.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "native-motion.spec.ts",
+        "title": "all 15 apps retain working local interactions, Home return, and suspended navigation",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 36328
+      }
+    },
+    {
+      "id": "production-final-interrupted-server404",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-final.log",
+          "bytes": 4246,
+          "sha256": "30ca513a2e96ec872835db4779e66e9a95a561a1e5e8c404137deacdd9790ba5"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-results/phase15-attachments-comple-9cb7c-d-unknown-URLs-remain-inert-chromium/trace.zip",
+          "bytes": 10757,
+          "sha256": "2dcf3e7a820c05b5309c82f3ad8e31683547b75ba4326f4ff45f74fea70e75c6"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-results/phase15-attachments-comple-9cb7c-d-unknown-URLs-remain-inert-chromium/error-context.md",
+          "bytes": 5597,
+          "sha256": "e7a2cd7098ea6c22d310ef1a3e3631a864285f4687ad8bc2f163cbe662cf630c"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 24,
+        "recordedFailures": 1,
+        "recordedSkips": 0,
+        "unrecordedCases": 242,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "failedCase": "[chromium] phase15-attachments-completion.spec.ts:10 AC-055 known internal message URLs route locally and unknown URLs remain inert",
+      "observedFailure": "30000ms timeout waiting to click Enter phone.",
+      "traceFinding": {
+        "documentRequest": "GET http://127.0.0.1:4186/lost-phone-os/",
+        "at": "2026-12-11T21:45:57.562Z",
+        "httpStatus": 404,
+        "bodyBytes": 0,
+        "console": "Failed to load resource: the server responded with a status of404(Not Found)",
+        "result": "The document did not load the application, so the Enter phone control never existed."
+      },
+      "causeConfidence": "HTTP404 is proven by original1-trace.network. The exact reason the preview had no document at that instant is absent from evidence; do not infer an app timing defect or rebuild overlap as proven.",
+      "correction": "Require HTTP200 and compare every served response to the frozen build manifest before browser execution; never rebuild or replace dist while verification runs.",
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "phase15-attachments-completion.spec.ts",
+        "title": "AC-055 known internal message URLs route locally and unknown URLs remain inert",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 6215
+      }
+    },
+    {
+      "id": "development-server-stopped-original",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/development-gate.json",
+          "bytes": 15087,
+          "sha256": "21c85ee02814c6be78ac17c9860ef70986732042cc406c22661267727ebdc53b"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/development-gate-server-stopped.log",
+          "bytes": 4340,
+          "sha256": "e143fd67042d9405d9c4053d827e30aa335e4c14adbe947abe7fd2045462a94f"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/trace.zip",
+          "bytes": 15508,
+          "sha256": "db360129f726db4d7f3e0aa9e0901a86a0fc7e8c17f01c9a526caf9fd8da5adf"
+        }
+      ],
+      "counts": {
+        "configured": 3,
+        "pass": 2,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 0,
+        "complete": true
+      },
+      "failedCase": "[chromium] native-motion.spec.ts:280 locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection",
+      "observedFailure": [
+        "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1",
+        "Secondary afterEach error: Failed to read localStorage property from Window: Access is denied for this document."
+      ],
+      "causeConfidence": "Connection refusal before app navigation is proven. The secondary localStorage exception occurs on the failed browser error document, not a loaded Qamar page. The original log title says server stopped; its stop process is not captured.",
+      "correction": "Restart the dedicated Vite development server, verify it is reachable, and rerun all3 DEV-only injection cases using separate output from production.",
+      "resolutionEvidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/development-final.json",
+          "bytes": 9801,
+          "sha256": "3a4c0812263b56d85300976099535ad3969a9cfb0714086eafa171d510d960de"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/development-final.log",
+          "bytes": 1048,
+          "sha256": "0f2157558bdb58875c4a876d572f88e0dd236c84732d067f628b981bcfc73d62"
+        }
+      ],
+      "resolutionCounts": {
+        "pass": 3,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 0,
+        "configured": 3
+      },
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/development-final.json",
+        "engine": "chromium",
+        "file": "native-motion.spec.ts",
+        "title": "locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 9213
+      }
+    }
+  ],
+  "firstCompleteRun": {
+    "configured": 267,
+    "executed": 264,
+    "pass": 261,
+    "fail": 3,
+    "flaky": 0,
+    "skip": 3,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+    "sha256": "e429b4582a6fb1af906b101d7321459084b28e3505d004e94cde056f7c35cabf",
+    "workers": 1,
+    "engines": {
+      "chromium": {
+        "configured": 95,
+        "executed": 95,
+        "pass": 94,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 0,
+        "retries": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "executed": 85,
+        "pass": 84,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 1,
+        "retries": 0
+      },
+      "webkit": {
+        "configured": 86,
+        "executed": 84,
+        "pass": 83,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 2,
+        "retries": 0
+      }
+    },
+    "skippedCases": [
+      {
+        "engine": "firefox",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+        "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+      }
+    ],
+    "testSourcesSha256": "d3e9353ac40926c1f1adf3f0ce87304d904c4b40dbf85822b824507c6368723c",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "serialFailures": [
+    {
+      "engine": "chromium",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "originalStatus": "FAIL",
+      "originalError": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.screen')\nExpected: \"0\"\nReceived: \"\"\nTimeout:  7000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('.screen') with timeout 7000ms\n  - waiting for locator('.screen')\n    17 × locator resolved to <main dir=\"ltr\" data-input-modality=\"pointer\" class=\"screen wallpaper-active \">…</main>\n       - unexpected value \"null\"\n",
+      "originalEvidence": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+        "screenshot": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+          "sha256": "7ac6b2a36e017a01b8c98a55e9f1489cd81047dc07371ad15ec7f58534e652d2"
+        },
+        "error-context": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+          "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+        },
+        "trace": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+          "sha256": "d4087063c2f29b3498c8e3d6048b10e15c522a6b1b6088b34d8fea3bb7dccd88"
+        }
+      },
+      "diagnosis": "The first idle wait timed out before any swipe. Motion starts with an empty flights map and creates data-motion-count only when publishing its count. Fresh Home had no attribute.",
+      "correction": "Require a visible initial screen with either no counter or zero flights. After gestures, waits still require explicit zero. The page, quick swipe, held swipe and notification assertions remain in place.",
+      "targetedVerification": {
+        "report": "artifacts/phase-1-6b/verification/gesture-02/report.json",
+        "engine": "chromium",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 9584
+      },
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "chromium",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 15143
+      }
+    },
+    {
+      "engine": "firefox",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "originalStatus": "FAIL",
+      "originalError": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.screen')\nExpected: \"0\"\nReceived: \"\"\nTimeout:  7000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('.screen') with timeout 7000ms\n  - waiting for locator('.screen')\n    17 × locator resolved to <main dir=\"ltr\" data-input-modality=\"pointer\" class=\"screen wallpaper-active \">…</main>\n       - unexpected value \"null\"\n",
+      "originalEvidence": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+        "screenshot": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/test-failed-1.png",
+          "sha256": "3c2c5c1ffa9851130f37ff89f9380c54ac6c0c98ea4845dd443733a7879ab11e"
+        },
+        "error-context": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/error-context.md",
+          "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+        },
+        "trace": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/trace.zip",
+          "sha256": "3826abe0cfd8be172f6d5a3d8be5d306d28d387df08b2d8b4f682301a674892e"
+        }
+      },
+      "diagnosis": "The first idle wait timed out before any swipe. Motion starts with an empty flights map and creates data-motion-count only when publishing its count. Fresh Home had no attribute.",
+      "correction": "Require a visible initial screen with either no counter or zero flights. After gestures, waits still require explicit zero. The page, quick swipe, held swipe and notification assertions remain in place.",
+      "targetedVerification": {
+        "report": "artifacts/phase-1-6b/verification/gesture-02/report.json",
+        "engine": "firefox",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 10979
+      },
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "firefox",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 7549
+      }
+    },
+    {
+      "engine": "webkit",
+      "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+      "originalStatus": "FAIL",
+      "originalError": "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('.screen')\nExpected: \"0\"\nReceived: \"\"\nTimeout:  7000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('.screen') with timeout 7000ms\n  - waiting for locator('.screen')\n    17 × locator resolved to <main dir=\"ltr\" data-input-modality=\"pointer\" class=\"screen wallpaper-active \">…</main>\n       - unexpected value \"null\"\n",
+      "originalEvidence": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+        "screenshot": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/test-failed-1.png",
+          "sha256": "6db8bfcec42c4e5370635d06107c78978a1a430372424349328b6a1f76218af2"
+        },
+        "error-context": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/error-context.md",
+          "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+        },
+        "trace": {
+          "path": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/trace.zip",
+          "sha256": "c3c244d5d7a87d544ed7b9cbf32d144c2a5e3c3e1eba193d53732e165858e0e2"
+        }
+      },
+      "diagnosis": "The first idle wait timed out before any swipe. Motion starts with an empty flights map and creates data-motion-count only when publishing its count. Fresh Home had no attribute.",
+      "correction": "Require a visible initial screen with either no counter or zero flights. After gestures, waits still require explicit zero. The page, quick swipe, held swipe and notification assertions remain in place.",
+      "targetedVerification": {
+        "report": "artifacts/phase-1-6b/verification/gesture-02/report.json",
+        "engine": "webkit",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 12658
+      },
+      "resolutionVerification": {
+        "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+        "engine": "webkit",
+        "file": "phone-smoke.spec.ts",
+        "title": "pointer gestures page Home, return Home, open multitasking and pull notifications",
+        "status": "PASS",
+        "attempts": 1,
+        "retry": 0,
+        "durationMs": 9164
+      }
+    }
+  ],
+  "finalRun": {
+    "configured": 267,
+    "executed": 264,
+    "pass": 264,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 3,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+    "sha256": "fa58ea5785171379b59575088c3e36b13119df6d76b9b5b0929cab9f5423f42e",
+    "workers": 1,
+    "engines": {
+      "chromium": {
+        "configured": 95,
+        "executed": 95,
+        "pass": 95,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 0,
+        "retries": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "executed": 85,
+        "pass": 85,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 1,
+        "retries": 0
+      },
+      "webkit": {
+        "configured": 86,
+        "executed": 84,
+        "pass": 84,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 2,
+        "retries": 0
+      }
+    },
+    "skippedCases": [
+      {
+        "engine": "firefox",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+        "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+      }
+    ],
+    "testSourcesSha256": "56a51c2b22a7e4b42bbb2e4072ccdd7a19e8ec55777fa71b651efaac5df2b217",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "collectors": {
+    "ledger": "artifacts/phase-1-6b/collector-resolution-ledger.json",
+    "resolutions": 10,
+    "evidenceHashReferences": 53
+  },
+  "unresolvedAutomatedFailures": [],
+  "interpretation": "Original failures remain failures in their source reports. Each affected case has a separate successful confirmation. Incomplete attempts are excluded from final totals. The old traces cannot prove the cause of every timing delay, browser teardown stall or change in audio playback. The collector ledger records equivalent limits on historical timing data."
+}

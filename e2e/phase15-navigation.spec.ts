@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 test.setTimeout(60_000);
 async function openApp(page: Page, name: string) {
@@ -10,6 +11,7 @@ async function openApp(page: Page, name: string) {
 async function enter(page: Page) {
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
 }
 
 test('Calendar Escape cancels only the active editor and preserves the original event', async ({ page }) => {

@@ -1,9 +1,11 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 // Production UI only. Saved JSON is observed read-only; no debug/store injection.
 async function enterFiles(page: Page) {
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await page.getByRole('button', { name: 'Search', exact: true }).click();
   await page.getByRole('textbox', { name: 'Search phone', exact: true }).fill('Files');
   await page.locator('.search-results').getByRole('button', { name: 'Files', exact: true }).click();

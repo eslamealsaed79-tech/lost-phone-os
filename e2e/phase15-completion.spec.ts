@@ -1,8 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 async function enter(page: Page, query = '') {
   await page.goto('./' + query);
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
 }
 async function open(page: Page, name: string) {
   await page.getByRole('button', { name: 'Go home', exact: true }).click();

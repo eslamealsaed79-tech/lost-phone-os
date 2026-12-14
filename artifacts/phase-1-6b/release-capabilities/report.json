@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-11T21:49:56.089Z",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Headless Chromium on Windows. Explicit capability fixtures, not physical device or native OS installation verification.",
+  "cases": [
+    {
+      "name": "compact-desktop-manual-rotation",
+      "status": "PASS",
+      "checks": [
+        "1366×480 desktop keeps visible frame and fits viewport",
+        "Manual landscape keeps native pinch policy",
+        "Saved manual orientation follows actual mobile viewport after resize/reload"
+      ]
+    },
+    {
+      "name": "unsupported-fullscreen-ios-guidance",
+      "status": "PASS",
+      "checks": [
+        "Unsupported API does not block Enter phone",
+        "Help toggle explains fallback",
+        "iPhone UA shows Share / Add to Home Screen instructions"
+      ]
+    },
+    {
+      "name": "deferred-install-prompt",
+      "status": "PASS",
+      "checks": [
+        "Adaptive Enter phone gesture enters real browser fullscreen",
+        "Synthetic beforeinstallprompt deferred until user clicks Install Qamar",
+        "Accepted outcome shown without claiming OS launch",
+        "Synthetic appinstalled updates installation UI"
+      ]
+    },
+    {
+      "name": "standalone-capability-fixture",
+      "status": "PASS",
+      "checks": [
+        "Synthetic standalone capability selects edge-to-edge standalone layout",
+        "Real-system-bars policy retained",
+        "Installed guidance recognized without Fullscreen API"
+      ]
+    }
+  ],
+  "failures": []
+}

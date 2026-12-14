@@ -1,0 +1,470 @@
+{
+  "at": "2026-12-12T03:51:10.252Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [],
+  "captures": [],
+  "system": [
+    {
+      "engine": "chromium",
+      "browserVersion": "159.0.8154.6",
+      "status": "PASS",
+      "checks": [
+        "Published-checkpoint exported save imported through UI without losing selected thread or message draft",
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Deterministic same-frame synthetic quick home swipe commits from safe-area bar (explicit fixture)",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "stages": [
+        {
+          "name": "entry",
+          "startedAt": "2026-12-12T03:51:13.344Z",
+          "startedMs": 1797047473344,
+          "finishedAt": "2026-12-12T03:51:14.515Z",
+          "elapsedMs": 1171
+        },
+        {
+          "name": "published-save-import",
+          "startedAt": "2026-12-12T03:51:14.515Z",
+          "startedMs": 1797047474515,
+          "finishedAt": "2026-12-12T03:51:15.670Z",
+          "elapsedMs": 1155
+        },
+        {
+          "name": "fullscreen-entry-exit",
+          "startedAt": "2026-12-12T03:51:15.670Z",
+          "startedMs": 1797047475670,
+          "finishedAt": "2026-12-12T03:51:17.293Z",
+          "elapsedMs": 1623
+        },
+        {
+          "name": "messages-draft",
+          "startedAt": "2026-12-12T03:51:17.293Z",
+          "startedMs": 1797047477293,
+          "finishedAt": "2026-12-12T03:51:19.679Z",
+          "elapsedMs": 2386
+        },
+        {
+          "name": "keyboard-resize-rotation-reload",
+          "startedAt": "2026-12-12T03:51:19.679Z",
+          "startedMs": 1797047479679,
+          "finishedAt": "2026-12-12T03:51:20.398Z",
+          "elapsedMs": 719
+        },
+        {
+          "name": "post-resize-native-gesture",
+          "startedAt": "2026-12-12T03:51:20.398Z",
+          "startedMs": 1797047480398,
+          "finishedAt": "2026-12-12T03:51:20.740Z",
+          "elapsedMs": 342
+        },
+        {
+          "name": "synthetic-quick-home-fixture",
+          "startedAt": "2026-12-12T03:51:20.740Z",
+          "startedMs": 1797047480740,
+          "finishedAt": "2026-12-12T03:51:22.472Z",
+          "elapsedMs": 1732
+        },
+        {
+          "name": "calculator",
+          "startedAt": "2026-12-12T03:51:22.472Z",
+          "startedMs": 1797047482472,
+          "finishedAt": "2026-12-12T03:51:25.124Z",
+          "elapsedMs": 2652
+        },
+        {
+          "name": "service-worker-controller",
+          "startedAt": "2026-12-12T03:51:25.124Z",
+          "startedMs": 1797047485124,
+          "finishedAt": "2026-12-12T03:51:25.133Z",
+          "elapsedMs": 9
+        },
+        {
+          "name": "service-worker-cache",
+          "startedAt": "2026-12-12T03:51:25.133Z",
+          "startedMs": 1797047485133,
+          "finishedAt": "2026-12-12T03:51:25.156Z",
+          "elapsedMs": 23
+        },
+        {
+          "name": "offline-summary",
+          "startedAt": "2026-12-12T03:51:25.156Z",
+          "startedMs": 1797047485156,
+          "finishedAt": "2026-12-12T03:51:25.445Z",
+          "elapsedMs": 289
+        },
+        {
+          "name": "offline-reload-preservation",
+          "startedAt": "2026-12-12T03:51:25.445Z",
+          "startedMs": 1797047485445,
+          "finishedAt": "2026-12-12T03:51:28.158Z",
+          "elapsedMs": 2713
+        },
+        {
+          "name": "complete",
+          "startedAt": "2026-12-12T03:51:28.158Z",
+          "startedMs": 1797047488158,
+          "finishedAt": "2026-12-12T03:51:28.159Z",
+          "elapsedMs": 1
+        }
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 709.4000000953674,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 730.8000001907349,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 749.6000001430511,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 804.8000001907349,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home",
+      "syntheticQuickGesture": {
+        "owner": "home",
+        "elapsedMs": 24.59999990463257,
+        "x": 195,
+        "y": 795,
+        "fixture": "same-frame synthetic pointer stream; not physical touch"
+      }
+    },
+    {
+      "engine": "firefox",
+      "browserVersion": "159.0",
+      "status": "PASS",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Deterministic same-frame synthetic quick home swipe commits from safe-area bar (explicit fixture)",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "stages": [
+        {
+          "name": "entry",
+          "startedAt": "2026-12-12T03:51:34.627Z",
+          "startedMs": 1797047494627,
+          "finishedAt": "2026-12-12T03:51:36.563Z",
+          "elapsedMs": 1936
+        },
+        {
+          "name": "fullscreen-entry-exit",
+          "startedAt": "2026-12-12T03:51:36.563Z",
+          "startedMs": 1797047496563,
+          "finishedAt": "2026-12-12T03:51:37.845Z",
+          "elapsedMs": 1282
+        },
+        {
+          "name": "messages-draft",
+          "startedAt": "2026-12-12T03:51:37.845Z",
+          "startedMs": 1797047497845,
+          "finishedAt": "2026-12-12T03:51:41.674Z",
+          "elapsedMs": 3829
+        },
+        {
+          "name": "keyboard-resize-rotation-reload",
+          "startedAt": "2026-12-12T03:51:41.674Z",
+          "startedMs": 1797047501674,
+          "finishedAt": "2026-12-12T03:51:43.121Z",
+          "elapsedMs": 1447
+        },
+        {
+          "name": "post-resize-native-gesture",
+          "startedAt": "2026-12-12T03:51:43.121Z",
+          "startedMs": 1797047503121,
+          "finishedAt": "2026-12-12T03:51:44.086Z",
+          "elapsedMs": 965
+        },
+        {
+          "name": "synthetic-quick-home-fixture",
+          "startedAt": "2026-12-12T03:51:44.086Z",
+          "startedMs": 1797047504086,
+          "finishedAt": "2026-12-12T03:51:46.014Z",
+          "elapsedMs": 1928
+        },
+        {
+          "name": "calculator",
+          "startedAt": "2026-12-12T03:51:46.014Z",
+          "startedMs": 1797047506014,
+          "finishedAt": "2026-12-12T03:51:48.074Z",
+          "elapsedMs": 2060
+        },
+        {
+          "name": "service-worker-controller",
+          "startedAt": "2026-12-12T03:51:48.074Z",
+          "startedMs": 1797047508074,
+          "finishedAt": "2026-12-12T03:51:48.079Z",
+          "elapsedMs": 5
+        },
+        {
+          "name": "service-worker-cache",
+          "startedAt": "2026-12-12T03:51:48.079Z",
+          "startedMs": 1797047508079,
+          "finishedAt": "2026-12-12T03:51:48.084Z",
+          "elapsedMs": 5
+        },
+        {
+          "name": "offline-summary",
+          "startedAt": "2026-12-12T03:51:48.084Z",
+          "startedMs": 1797047508084,
+          "finishedAt": "2026-12-12T03:51:48.141Z",
+          "elapsedMs": 57
+        },
+        {
+          "name": "offline-reload-preservation",
+          "startedAt": "2026-12-12T03:51:48.141Z",
+          "startedMs": 1797047508141,
+          "finishedAt": "2026-12-12T03:51:50.671Z",
+          "elapsedMs": 2530
+        },
+        {
+          "name": "complete",
+          "startedAt": "2026-12-12T03:51:50.671Z",
+          "startedMs": 1797047510671,
+          "finishedAt": "2026-12-12T03:51:50.671Z",
+          "elapsedMs": 0
+        }
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 1575,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 1594,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 1613,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 1713,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home",
+      "syntheticQuickGesture": {
+        "owner": "home",
+        "elapsedMs": 16,
+        "x": 195,
+        "y": 795,
+        "fixture": "same-frame synthetic pointer stream; not physical touch"
+      }
+    },
+    {
+      "engine": "webkit",
+      "browserVersion": "27.2",
+      "status": "PASS",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Native home gesture owns post-resize visual bar coordinates with CSS safe-area fixture (47px/34px); actual browser stream selected home",
+        "Deterministic same-frame synthetic quick home swipe commits from safe-area bar (explicit fixture)",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ],
+      "stages": [
+        {
+          "name": "entry",
+          "startedAt": "2026-12-12T03:51:53.783Z",
+          "startedMs": 1797047513783,
+          "finishedAt": "2026-12-12T03:51:58.298Z",
+          "elapsedMs": 4515
+        },
+        {
+          "name": "fullscreen-entry-exit",
+          "startedAt": "2026-12-12T03:51:58.298Z",
+          "startedMs": 1797047518298,
+          "finishedAt": "2026-12-12T03:52:00.212Z",
+          "elapsedMs": 1914
+        },
+        {
+          "name": "messages-draft",
+          "startedAt": "2026-12-12T03:52:00.212Z",
+          "startedMs": 1797047520212,
+          "finishedAt": "2026-12-12T03:52:04.727Z",
+          "elapsedMs": 4515
+        },
+        {
+          "name": "keyboard-resize-rotation-reload",
+          "startedAt": "2026-12-12T03:52:04.727Z",
+          "startedMs": 1797047524727,
+          "finishedAt": "2026-12-12T03:52:05.543Z",
+          "elapsedMs": 816
+        },
+        {
+          "name": "post-resize-native-gesture",
+          "startedAt": "2026-12-12T03:52:05.543Z",
+          "startedMs": 1797047525543,
+          "finishedAt": "2026-12-12T03:52:06.168Z",
+          "elapsedMs": 625
+        },
+        {
+          "name": "synthetic-quick-home-fixture",
+          "startedAt": "2026-12-12T03:52:06.168Z",
+          "startedMs": 1797047526168,
+          "finishedAt": "2026-12-12T03:52:08.490Z",
+          "elapsedMs": 2322
+        },
+        {
+          "name": "calculator",
+          "startedAt": "2026-12-12T03:52:08.490Z",
+          "startedMs": 1797047528490,
+          "finishedAt": "2026-12-12T03:52:11.009Z",
+          "elapsedMs": 2519
+        },
+        {
+          "name": "service-worker-controller",
+          "startedAt": "2026-12-12T03:52:11.009Z",
+          "startedMs": 1797047531009,
+          "finishedAt": "2026-12-12T03:52:11.015Z",
+          "elapsedMs": 6
+        },
+        {
+          "name": "service-worker-cache",
+          "startedAt": "2026-12-12T03:52:11.015Z",
+          "startedMs": 1797047531015,
+          "finishedAt": "2026-12-12T03:52:11.039Z",
+          "elapsedMs": 24
+        },
+        {
+          "name": "offline-summary",
+          "startedAt": "2026-12-12T03:52:11.039Z",
+          "startedMs": 1797047531039,
+          "finishedAt": "2026-12-12T03:52:11.140Z",
+          "elapsedMs": 101
+        },
+        {
+          "name": "offline-reload-preservation",
+          "startedAt": "2026-12-12T03:52:11.140Z",
+          "startedMs": 1797047531140,
+          "finishedAt": "2026-12-12T03:52:14.279Z",
+          "elapsedMs": 3139
+        },
+        {
+          "name": "complete",
+          "startedAt": "2026-12-12T03:52:14.279Z",
+          "startedMs": 1797047534279,
+          "finishedAt": "2026-12-12T03:52:14.279Z",
+          "elapsedMs": 0
+        }
+      ],
+      "gesturePointerEvents": [
+        {
+          "type": "pointermove",
+          "time": 1121,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointerdown",
+          "time": 1147,
+          "x": 195,
+          "y": 795
+        },
+        {
+          "type": "pointermove",
+          "time": 1156,
+          "x": 195,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "time": 1173,
+          "x": 195,
+          "y": 395
+        }
+      ],
+      "gestureOutcome": "home",
+      "syntheticQuickGesture": {
+        "owner": "home",
+        "elapsedMs": 12,
+        "x": 195,
+        "y": 795,
+        "fixture": "same-frame synthetic pointer stream; not physical touch"
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "executionPolicy": "One browser page at a time; no case retries; original failures remain in their original reports",
+  "installManifest": {
+    "display": "standalone",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
+    "icons": [
+      {
+        "src": "icons/qamar-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "favicon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      }
+    ],
+    "validation": "PNG dimensions checked; manifest install metadata served under scoped preview. OS installation remains unverified."
+  },
+  "browserVersion": "159.0.8154.6",
+  "finishedAt": "2026-12-12T03:52:14.546Z",
+  "counts": {
+    "configured": 0,
+    "executed": 0,
+    "pass": 0,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0
+  }
+}

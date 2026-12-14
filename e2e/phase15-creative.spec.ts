@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 // These scenarios traverse several lazy modules on the one-worker Windows host.
 test.setTimeout(60_000);
@@ -14,6 +15,7 @@ test('Midan preserves complete images and usable actions in feed, comments and p
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await openApp(page, 'Midan');
   const post = page.locator('[data-social-post="post-2"]');
   const verifyImageAndActions = async () => {
@@ -41,6 +43,7 @@ test('Photos layout survives reload and keeps selection, albums and restoration 
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await openApp(page, 'Photos');
   const app = page.locator('.app-photos');
   await expect(app.locator('.photo-grid > button').first()).toBeVisible();
@@ -71,6 +74,7 @@ test('Maps search, keyboard pan and zoom persist without remote tiles or locatio
   const origin = new URL(page.url()).origin;
   page.on('request', request => { if (!request.url().startsWith('data:') && !request.url().startsWith('blob:') && new URL(request.url()).origin !== origin) remoteRequests.push(request.url()); });
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await page.exposeFunction('recordLocationRequest', (method: string) => permissions.push(method));
   await page.evaluate(() => {
     for (const method of ['getCurrentPosition', 'watchPosition'] as const) navigator.geolocation[method] = (() => { void (window as unknown as { recordLocationRequest: (name: string) => Promise<void> }).recordLocationRequest(method); return 0; }) as Geolocation[typeof method];
@@ -101,6 +105,7 @@ test('Browser has touch-sized controls and distinct local templates with working
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await openApp(page, 'Browser');
   const address = page.getByRole('textbox', { name: 'Address or fictional search', exact: true });
   for (const [layout, url] of [['campus', 'campus.example/department/notices'], ['cafe', 'beanandbrick.example/menu'], ['news', 'district.example/community/book-swap'], ['transit', 'dayra.example/campus-route'], ['forum', 'students.example/topics/transit-seminar']]) {
@@ -128,6 +133,7 @@ test('Browser has touch-sized controls and distinct local templates with working
 test('Voice detail date, elapsed time and back link stay legible in both themes', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   for (const theme of ['Light', 'Dark']) {
     await openApp(page, 'Settings');
     if (!await page.getByRole('button', { name: theme, exact: true }).count()) await page.locator('.app-settings').getByRole('button', { name: /Appearance/ }).click();

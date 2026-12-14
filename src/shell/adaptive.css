@@ -1,0 +1,116 @@
+/* The viewport is the device on phones, tablets and immersive displays.
+   No transform/zoom is applied to layout or gesture coordinates. */
+html, body, #root { width:100%; min-height:100%; margin:0; }
+body { overscroll-behavior:none; }
+.qamar-shell { --safe-top:0px; --safe-bottom:0px; --safe-left:0px; --safe-right:0px; }
+.qamar-shell .device { width:min(430px, calc(100vw - 44px)); max-width:430px; height:min(880px, calc(var(--visual-height, 100dvh) - 44px)); }
+.qamar-shell .screen { container-type:size; container-name:qamar-screen; }
+.qamar-shell .status-bar { padding-inline:max(16px, var(--safe-left)) max(16px, var(--safe-right)); }
+.qamar-shell .status-bar button { min-width:44px; }
+.qamar-shell .status-right { justify-content:flex-end; }
+.qamar-shell .status-bar[data-real-bars="true"] button { gap:8px; }
+.qamar-shell .status-bar small { font-size:12px; }
+.qamar-shell .app-view { padding-inline:var(--safe-left) var(--safe-right); }
+.qamar-shell .overlay { padding-inline:var(--safe-left) var(--safe-right); }
+.qamar-shell .home-screen { padding-inline:max(17px, var(--safe-left)) max(17px, var(--safe-right)); }
+.qamar-shell .lock-screen { padding-inline:max(18px, var(--safe-left)) max(18px, var(--safe-right)); overflow-y:auto; overscroll-behavior:contain; }
+.qamar-shell .intro-scrim { padding: max(16px, var(--safe-top)) max(16px, var(--safe-right)) max(16px, var(--safe-bottom)) max(16px, var(--safe-left)); }
+.qamar-shell .intro-card { max-height:100%; }
+.qamar-shell .folder-scrim { overflow:auto; }
+.qamar-shell .home-indicator { left:var(--safe-left); right:var(--safe-right); }
+.qamar-shell .help-handle { left:calc(8px + var(--safe-left)); width:44px; }
+.qamar-shell .hardware-lock { width:28px; height:44px; min-height:44px; right:var(--safe-right); top:calc(44px + var(--safe-top)); background:transparent; color:var(--muted); display:grid; place-items:center; }
+.qamar-shell .hardware-lock svg { width:15px; height:15px; }
+.qamar-shell .wallpaper-active .hardware-lock { color:white; }
+.qamar-shell .game-actions button { white-space:normal; text-align:start; }
+.qamar-shell .game-help-details p { overflow-wrap:anywhere; }
+
+html:not([data-display-mode="framed"]) .qamar-shell {
+  --safe-top:env(safe-area-inset-top, 0px); --safe-bottom:env(safe-area-inset-bottom, 0px);
+  --safe-left:env(safe-area-inset-left, 0px); --safe-right:env(safe-area-inset-right, 0px);
+  position:fixed; top:var(--visual-top, 0px); left:var(--visual-left, 0px);
+  width:var(--visual-width, 100vw); height:var(--visual-height, 100dvh);
+  min-height:0; padding:0; background:var(--surface); overflow:hidden;
+}
+html:not([data-display-mode="framed"]) .qamar-shell .device,
+html:not([data-display-mode="framed"]) .qamar-shell .device[data-interface-orientation="landscape"] {
+  width:100%; max-width:none; height:100%; padding:0; border-radius:0; box-shadow:none;
+}
+html:not([data-display-mode="framed"]) .qamar-shell .device-bezel { padding:0; border-radius:0; box-shadow:none; }
+html:not([data-display-mode="framed"]) .qamar-shell .screen { border-radius:0; }
+html:not([data-display-mode="framed"]) .qamar-shell .screen:after { box-shadow:none; }
+html:not([data-display-mode="framed"]) .qamar-shell .sensor { display:none; }
+/* Keep browser zoom available while the shell owns single-finger gestures. */
+.qamar-shell .home-screen, .qamar-shell .status-bar, .qamar-shell .home-indicator,
+.qamar-shell .cc-head, .qamar-shell .folder-sheet h2, .qamar-shell .lock-screen { touch-action:pinch-zoom; }
+.qamar-shell .app-view { touch-action:pan-y pinch-zoom; }
+.qamar-shell .switcher-cards { touch-action:pan-x pinch-zoom; }
+.qamar-shell .device[data-interface-orientation="landscape"] .home-screen { touch-action:pan-y pinch-zoom; }
+/* Preserve desktop framing even when legacy window-height queries match.
+   The screen's own container handles compact content within this frame. */
+html[data-display-mode="framed"] .qamar-shell { padding:22px; min-height:var(--visual-height, 100dvh); }
+html[data-display-mode="framed"] .qamar-shell .device {
+  width:min(430px, calc(100vw - 44px)); max-width:430px;
+  height:min(880px, calc(var(--visual-height, 100dvh) - 44px));
+  padding:7px; border-radius:45px;
+  box-shadow:0 34px 85px #0009, 0 2px 3px #ffffff26 inset;
+}
+html[data-display-mode="framed"] .qamar-shell .device[data-interface-orientation="landscape"] {
+  width:min(880px, calc(100vw - 44px)); max-width:880px;
+  height:min(430px, calc(var(--visual-height, 100dvh) - 44px));
+}
+html[data-display-mode="framed"] .qamar-shell .device-bezel {
+  padding:4px; border-radius:39px; box-shadow:0 0 0 1px #3e424b, 0 0 0 3px #08090c;
+}
+html[data-display-mode="framed"] .qamar-shell .screen { border-radius:35px; }
+html[data-display-mode="framed"] .qamar-shell .sensor { display:block; }
+/* At safe-area devices the real home affordance already occupies the inset.
+   The Qamar button remains reachable above it as a fallback for OS gestures. */
+html[data-system-bars="real"] .qamar-shell .home-indicator button:first-child:after { width:50px; }
+
+/* Reflow home components when the screen itself is wide/short, including
+   desktop fullscreen and a framed interface rotated from Help. */
+@container qamar-screen (min-width:600px) {
+  .qamar-shell .home-screen { padding-inline:max(32px, var(--safe-left)) max(32px, var(--safe-right)); }
+  .qamar-shell .calendar-widget { max-width:300px; width:42%; }
+  .qamar-shell .home-page-grid { grid-template-columns:repeat(6,minmax(0,1fr)); gap:22px; }
+  .qamar-shell .dock { width:min(520px,100%); align-self:center; }
+  .qamar-shell .app-label { max-width:110px; }
+  .qamar-shell .switcher-card { flex-basis: min(380px,60%); }
+  .qamar-shell .control-center { max-width:680px; margin-inline:auto; }
+  .qamar-shell .search-results, .qamar-shell .search-head { max-width:760px; margin-inline:auto; }
+  .qamar-shell .game-menu { max-width:780px; margin-inline:auto; }
+}
+@container qamar-screen (max-height:500px) {
+  .qamar-shell .home-screen { display:grid; grid-template-columns: minmax(0,1fr) minmax(180px,2fr); grid-template-rows:1fr auto auto; column-gap:18px; row-gap:0; overflow-y:auto; touch-action:pan-y pinch-zoom; padding-top:calc(48px + var(--safe-top)); }
+  .qamar-shell .calendar-widget { grid-column:1; grid-row:1; width:100%; max-width:220px; min-height:80px; align-self:start; margin:0; padding:8px 12px; }
+  .qamar-shell .home-pages { grid-column:2; grid-row:1 / 4; height:auto; min-height:170px; }
+  .qamar-shell .home-page-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px 7px; }
+  .qamar-shell .home-search { grid-column:1; margin-top:2px; justify-self:center; }
+  .qamar-shell .page-dots { grid-column:1; justify-content:center; margin:0; }
+  .qamar-shell .dock { grid-column:1 / 3; width:min(440px,100%); justify-self:center; padding:6px; }
+  .qamar-shell .app-icon, .qamar-shell .dock .app-icon { width:44px; height:44px; border-radius:12px; }
+  .qamar-shell .app-icon svg { width:28px; height:28px; }
+  .qamar-shell .app-folder { width:44px; height:44px; }
+  .qamar-shell .app-label { font-size:11px; }
+  .qamar-shell .lock-screen:not(.keypad-visible) { padding-top:calc(48px + var(--safe-top)); }
+  .qamar-shell .lock-clock { font-size:46px; margin:2px 0; }
+  .qamar-shell .lock-notifications { margin-top:10px; max-width:600px; }
+  .qamar-shell .lock-notification { min-height:44px; padding:6px 12px; }
+  .qamar-shell .lock-notification:nth-child(n+2) { display:none; }
+  .qamar-shell .keypad-visible { justify-content:start; padding-top:calc(48px + var(--safe-top)); }
+  .qamar-shell .passcode { max-width:380px; }
+  .qamar-shell .passcode>svg { display:none; }
+  .qamar-shell .passcode h2 { margin:0 0 6px; font-size:16px; }
+  .qamar-shell .pass-dots { margin-bottom:8px; }
+  .qamar-shell .num-grid { gap:3px 12px; }
+  .qamar-shell .num-grid button { width:65px; height:44px; min-height:44px; font-size:22px; border-radius:15px; }
+  .qamar-shell .pass-error { margin:2px 0; height:auto; }
+}
+@container qamar-screen (max-width:399px) and (max-height:600px) {
+  .qamar-shell .home-screen { padding-top:calc(48px + var(--safe-top)); }
+  .qamar-shell .calendar-widget { min-height:90px; margin-bottom:12px; padding:8px 12px; }
+  .qamar-shell .home-page-grid { gap:12px 7px; }
+  .qamar-shell .home-pages { min-height:160px; }
+  .qamar-shell .app-icon { width:50px; height:50px; }
+}

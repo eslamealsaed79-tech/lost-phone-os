@@ -1,0 +1,101 @@
+{
+  "startedAt": "2026-12-12T03:55:42.440Z",
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "--workers=1",
+    "--retries=0",
+    "--reporter=list,json",
+    "--output=artifacts/phase-1-6b/verification/production-complete-01/results"
+  ],
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "development": false,
+  "environment": "Windows headless desktop browser engines; emulated viewports/touch; no physical devices",
+  "workers": 1,
+  "retries": 0,
+  "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358",
+  "testSources": [
+    {
+      "name": "e2e/browser-mode.ts",
+      "sha256": "bbe51c3df257ec92a11b64d213ecb78ba5d64848283dad769cbd64dbcf362f1e"
+    },
+    {
+      "name": "e2e/native-motion.spec.ts",
+      "sha256": "06b40128b00bf5733b61a55c4a8974d2ae223dc7d4e25ed4100cdd994030a97d"
+    },
+    {
+      "name": "e2e/phase15-accessibility.spec.ts",
+      "sha256": "0c540c2c985611067162065b30cc48b266741c30047861a3502a484c1f9c6c73"
+    },
+    {
+      "name": "e2e/phase15-attachments-completion.spec.ts",
+      "sha256": "5180d9b3b81ccdcab0350af001b50ccc7d6202ed388e938b8cce76440039ed96"
+    },
+    {
+      "name": "e2e/phase15-completion.spec.ts",
+      "sha256": "139ee9d36e6b9086a47e27b702497183904af947c3ce58b1a2b9bbc79c5dfba4"
+    },
+    {
+      "name": "e2e/phase15-creative.spec.ts",
+      "sha256": "dc96d0075e44404c06d2177c4e7bf0e818d806b78f4adf720f4f57285ecca993"
+    },
+    {
+      "name": "e2e/phase15-files-completion.spec.ts",
+      "sha256": "7767ff8af58684c4e93d8e0206212eeb64e3930c50f99f79bec36dda7c56b753"
+    },
+    {
+      "name": "e2e/phase15-messages.spec.ts",
+      "sha256": "e2584d4a7fb501af59595fb31fa10edd32509fd11f4ecaa29a37bbb21ca1bb6e"
+    },
+    {
+      "name": "e2e/phase15-navigation.spec.ts",
+      "sha256": "4863b0c3e8a8b2313599a2937234e4bdc75da176495428edb7615a7453a9fb85"
+    },
+    {
+      "name": "e2e/phase15-rotation.spec.ts",
+      "sha256": "77acd2c6d1cc45c8b76e5b473ba91d7a5db05583ba9a0d804981c4ac4bf5f9d9"
+    },
+    {
+      "name": "e2e/phase15-shell-completion.spec.ts",
+      "sha256": "1b8b7bd6a33d3a2093d6cf4ab89bfaef9dd5c7f56655d9c174659c101f6e3135"
+    },
+    {
+      "name": "e2e/phase15-shell.spec.ts",
+      "sha256": "888d53f5060b6bfb67df11a469f74a0fd4a0d2da4ad4e1f4460212d7a5128c2c"
+    },
+    {
+      "name": "e2e/phase15-social.spec.ts",
+      "sha256": "2e71428e273e75637d69db30118eee286cb269ec79227a40fd126cf40a53311f"
+    },
+    {
+      "name": "e2e/phase15-supplemental.spec.ts",
+      "sha256": "616bf5143fb9245b77f600cd4fbc0dd1d324fdfe04b24fce14a4561715866600"
+    },
+    {
+      "name": "e2e/phone-smoke.spec.ts",
+      "sha256": "16e83129a529a73c488cc2bf2f65f76fd36cc6d620ea15cc4c3031cff0bef3ba"
+    },
+    {
+      "name": "e2e/realism-interactions.spec.ts",
+      "sha256": "97e163e2d4d75a9687586272f64f3127860598196edf45ec4a36e6de039f96ab"
+    },
+    {
+      "name": "e2e/responsive.spec.ts",
+      "sha256": "cd5e00b6377bf2c453e000d0864491db654512ee461316cfd0f6bfef82fd8e88"
+    }
+  ],
+  "testSourcesSha256": "d3e9353ac40926c1f1adf3f0ce87304d904c4b40dbf85822b824507c6368723c",
+  "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+  "finishedAt": "2026-12-12T04:34:51.983Z",
+  "exitCode": 1,
+  "testSourcesUnchanged": true,
+  "stats": {
+    "startTime": "2026-12-12T03:55:43.858Z",
+    "duration": 2347897.634,
+    "expected": 261,
+    "skipped": 3,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

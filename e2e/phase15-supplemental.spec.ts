@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 // Supplemental acceptance gaps only; all mutations use the normal optimized UI.
 // Saved state is observed read-only to establish event ordering and cancellation.
@@ -11,6 +12,7 @@ test.afterEach(({ page }) => { expect(errors.get(page)).toEqual([]); });
 async function enter(page: Page) {
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
 }
 async function openApp(page: Page, name: string) {
   await page.getByRole('button', { name: 'Go home', exact: true }).click();

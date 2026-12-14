@@ -1,0 +1,207 @@
+[
+  {
+    "file": "e2e/phone-smoke.spec.ts",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/phone-smoke.spec.ts.snapshot",
+    "sha256": "16e83129a529a73c488cc2bf2f65f76fd36cc6d620ea15cc4c3031cff0bef3ba"
+  },
+  {
+    "file": "scripts/phase16b-finalize.mjs",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/phase16b-finalize.mjs.snapshot",
+    "sha256": "45020572e369ff7d9e43ae990fdcbbe7dc515d56c185becf32521a7505ec8ef4"
+  },
+  {
+    "file": "RESUME.md",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/RESUME.md.snapshot",
+    "sha256": "1de9b4d46b46a73d9a1b4d7971899199ab392c68f8430441bd2566ff19af33ad"
+  },
+  {
+    "file": "docs/phase-1-6b-acceptance.md",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/phase-1-6b-acceptance.md.snapshot",
+    "sha256": "cb53dc934a0b84823a3f7260fd99e304246633e2060169c193d9acb202110bec"
+  },
+  {
+    "file": "docs/phase-1-6b-adaptive.md",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/phase-1-6b-adaptive.md.snapshot",
+    "sha256": "1b66b9b00818f8319a4b995e78281de3ffb4b882c49dca3c4b4f0cf861004f3a"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/checkpoint-audit.json",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/checkpoint-audit.json.snapshot",
+    "sha256": "107e5bd005466a9fcd8f6c5b9619d4d9b67fab9dd8f6af7f72b0c2b3068dd850"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/integrity-final.json",
+    "preserved": "artifacts/phase-1-6b/verification/recovery-20261214/integrity-final.json.snapshot",
+    "sha256": "9e19df4efab3868f0fb219a60262bf8a9b486407aa5f760396c336f3db162d72"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+    "sha256": "e429b4582a6fb1af906b101d7321459084b28e3505d004e94cde056f7c35cabf"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/run.json",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/run.json",
+    "sha256": "9061337f5bcc8140a0f0eddd713263eb86eaa4851c1248f25fceaad93f51df4a"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/run.log",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/run.log",
+    "sha256": "01b554b3345e75fc500d2c59d960cb55ba2e72022b8a0fd0fd200882edb6e58e"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/.last-run.json",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/.last-run.json",
+    "sha256": "a309d4b7c6865b3d8f5e7813806f8edcf425285df32767b4568688b1273d5098"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium/protected-note-locked.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium/protected-note-locked.png",
+    "sha256": "ef20a90b2ea4c13e74f838ad0e04ab2d1347b3a4590a252ca134e1187c05cd29"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium/protected-note-redacted-switcher.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-chromium/protected-note-redacted-switcher.png",
+    "sha256": "5eda7153ac972f0737091743642c9e4c7339e4e26e1c5747ed836e99f6cfea72"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-firefox/protected-note-locked.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-firefox/protected-note-locked.png",
+    "sha256": "670658a3af9292a790348525e3e2efd92fc684addad51fed74ec708728235eb7"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-firefox/protected-note-redacted-switcher.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-firefox/protected-note-redacted-switcher.png",
+    "sha256": "ab462a13196629c730401e0b2b2d36fc06afbc078df1ef53963a1c80fd7851c5"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-webkit/protected-note-locked.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-webkit/protected-note-locked.png",
+    "sha256": "ebaa7d55d162902d3077679d47f01471a294fda8a1218a7bd7b4b91b27e62472"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-webkit/protected-note-redacted-switcher.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-shell-completion-A-4f102-rom-background-and-switcher-webkit/protected-note-redacted-switcher.png",
+    "sha256": "cbcebbbf31c46a033dd8b1424a00bd121769a49d7f780d02e0a69f993b31ff23"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-chromium/wallpaper-dark-restored.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-chromium/wallpaper-dark-restored.png",
+    "sha256": "8a295bc0e52c319a1d9916c23f66f96eb37405596ada2e8f21a8b2e9269f7f7b"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-chromium/wallpaper-light.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-chromium/wallpaper-light.png",
+    "sha256": "00b35c3177057c59b582655b233fef0fa53a2a6f80706a399c7fd3c6104c6532"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-firefox/wallpaper-dark-restored.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-firefox/wallpaper-dark-restored.png",
+    "sha256": "2e7af0ba21f14ff1bc8fd249d2c668825769a2efc492b1201e74bdded62a0940"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-firefox/wallpaper-light.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-firefox/wallpaper-light.png",
+    "sha256": "00eaf6dcbff34369d6c343d5769b460049a40a03a6e6527d9f54c8a230365946"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-webkit/wallpaper-dark-restored.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-webkit/wallpaper-dark-restored.png",
+    "sha256": "399b49fe65b6b1c77dcd9fba184c441204d66f616acf2cd16642c904b248c08b"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-webkit/wallpaper-light.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-02-8a5db--with-legible-Home-controls-webkit/wallpaper-light.png",
+    "sha256": "c7695227f59b1d7f4617098b6ccb84e9cf70b149b841720c2a09bd13945642fe"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-chromium/unlocked-notification-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-chromium/unlocked-notification-route.png",
+    "sha256": "176b28d47734e18a854381e99e18cddc8aebc9ea8b9c64c97a03e0b654bdc70e"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-firefox/unlocked-notification-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-firefox/unlocked-notification-route.png",
+    "sha256": "e9d7db325cb3805e2562da4f3d9c9e4eb86f2c5c98d9e34f8e093bc9556f7cfe"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-webkit/unlocked-notification-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-03-e5082-until-unlock-and-emits-once-webkit/unlocked-notification-route.png",
+    "sha256": "e03781d5533c8068460642ee1ad95cbc7cbca3c6fabaaa120a4238859b6d1029"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium/control-center-real-player-paused.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-chromium/control-center-real-player-paused.png",
+    "sha256": "195340acb3924938e653ad2c9733447a760d24caf5664d9a0850ee1359016338"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/control-center-real-player-paused.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-firefox/control-center-real-player-paused.png",
+    "sha256": "758bda8e2cc79d3c7b7c11e651cd774b45d58a595cc88a79c454c8b644e5c211"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-webkit/control-center-real-player-paused.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-AC-04-51ab8-e-actual-Voice-Memos-player-webkit/control-center-real-player-paused.png",
+    "sha256": "351d6c6787a304a7c473ea339fb69c37685461ba178688b38356d2922b6ac3b8"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-chromium/edge-scroll-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-chromium/edge-scroll-route.png",
+    "sha256": "27ea67195bb21ea46e5cafb2971f2a29c628d43f5a54d0d5d28c738245996f33"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-firefox/edge-scroll-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-firefox/edge-scroll-route.png",
+    "sha256": "7934e95368ae8cbe3d8e2bc66d74fecf69fa0eeaec856b814335de6cb91ab186"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-webkit/edge-scroll-route.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phase15-supplemental-deskt-5b417-urrent-app-and-detail-route-webkit/edge-scroll-route.png",
+    "sha256": "6e2b8c771a95eba408c4703bc7af9052395d58ac2cf83686bb42a8f04c358462"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+    "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+    "sha256": "7ac6b2a36e017a01b8c98a55e9f1489cd81047dc07371ad15ec7f58534e652d2"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+    "sha256": "d4087063c2f29b3498c8e3d6048b10e15c522a6b1b6088b34d8fea3bb7dccd88"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/error-context.md",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/error-context.md",
+    "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/test-failed-1.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/test-failed-1.png",
+    "sha256": "3c2c5c1ffa9851130f37ff89f9380c54ac6c0c98ea4845dd443733a7879ab11e"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/trace.zip",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-firefox/trace.zip",
+    "sha256": "3826abe0cfd8be172f6d5a3d8be5d306d28d387df08b2d8b4f682301a674892e"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/error-context.md",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/error-context.md",
+    "sha256": "ca95831bfd903cc6fc2e399fb3e42c1788bf92c74f5d9294be81d63a06fe4de1"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/test-failed-1.png",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/test-failed-1.png",
+    "sha256": "6db8bfcec42c4e5370635d06107c78978a1a430372424349328b6a1f76218af2"
+  },
+  {
+    "file": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/trace.zip",
+    "preserved": "artifacts/phase-1-6b/verification/production-complete-01/results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-webkit/trace.zip",
+    "sha256": "c3c244d5d7a87d544ed7b9cbf32d144c2a5e3c3e1eba193d53732e165858e0e2"
+  }
+]

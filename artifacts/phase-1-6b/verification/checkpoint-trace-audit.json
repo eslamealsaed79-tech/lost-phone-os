@@ -1,0 +1,1490 @@
+[
+  {
+    "case": "phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('dialog', { name: 'Control Center', exact: true })\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 690646.265,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 690796.204,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 690798.259,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 691601.581,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 691648.005,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 691650.459,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 691651.388,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 691657.452,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 691664.529,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 691667.201,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 693605.307,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 693605.533,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-creative-Browser-h-2790e-plates-with-working-history-firefox",
+    "errors": [
+      "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 320\nReceived:    1366"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 872289.186,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 872412.163,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 872412.945,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 873029.313,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 873087.095,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 873089.662,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 873091.266,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 873094.617,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 873098.469,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 873101.191,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 874112.613,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 874112.647,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox",
+    "errors": [
+      "Error: expect(received).toBeLessThanOrEqual(expected)\n\nExpected: <= 320\nReceived:    1366"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 843435.636,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 843507.437,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 843509.475,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 844032.812,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 845436.209,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 845438.235,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 845439.135,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 845445.226,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 845448.751,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 845450.155,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 846982.722,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 846982.77,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.qamar-calendar-editor')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 978135.913,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 978250.005,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 978252.797,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 978968.357,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 980859.725,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 980870.357,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 980881.246,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 981293.209,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 981368.949,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 981372.775,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 982364.875,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 982364.903,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.mail-file-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 1002780.11,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1002991.466,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1002991.848,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1004575.221,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1004713.964,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1004716.724,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1004717.583,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1004722.135,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1004732.381,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1004735.188,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1006113.042,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1006113.099,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.attachment-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 983588.092,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 983674.015,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 983674.919,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 984792.293,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 986461.94,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 986462.898,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 986463.212,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 986465.109,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 986467.776,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 986469.005,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 987317.575,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 987317.634,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.attachment-picker')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 1013402.949,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1013525.176,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1013526.777,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1014615.32,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1014705.367,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1014709.049,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1014709.841,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1014713.808,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1014724.233,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1014726.108,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1015741.871,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1015741.993,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit",
+    "errors": [
+      "Test timeout of 30000ms exceeded.",
+      "Error: expect(locator).toBeInViewport() failed\n\nLocator: getByRole('button', { name: 'Go home', exact: true })\nExpected: in viewport\nError: Test timeout of 30000ms exceeded.\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1710050.777,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1710053.848,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"userAgent\"",
+        "time": 1710053.975,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1710054.863,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screen\"",
+        "time": 1710055.57,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"isMobile\"",
+        "time": 1710058.28,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1710059.933,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"deviceScaleFactor\"",
+        "time": 1710061.22,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1710065.113,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1710067.516,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1710275.08,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1710275.132,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox",
+    "errors": [
+      "Test timeout of 60000ms exceeded."
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Click",
+        "time": 1083785.679,
+        "params": {
+          "locator": "getByRole('button', { name: 'Go home', exact: true })"
+        }
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Click",
+        "time": 1084237.118,
+        "params": {
+          "locator": "getByRole('button', { name: 'Home page 1', exact: true })"
+        }
+      },
+      {
+        "type": "before",
+        "method": "expect",
+        "title": "Expect \"toHaveCount\"",
+        "time": 1085049.424,
+        "params": {
+          "locator": "locator('.home-screen .app-grid .app-item')",
+          "expected": "8"
+        }
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1091099.413,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1091614.379,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1091618.157,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1091619.368,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1091624.506,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1091637.088,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1091642.579,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1093984.69,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1093984.761,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-shell-completion-A-6e65b-observable-controls-persist-chromium",
+    "errors": [
+      "Test timeout of 60000ms exceeded."
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 356795.677,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 356799.995,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"userAgent\"",
+        "time": 356800.533,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 356804.003,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screen\"",
+        "time": 356805.653,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"isMobile\"",
+        "time": 356815.05,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 356824.91,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"deviceScaleFactor\"",
+        "time": 356830.009,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 356842.696,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 356854.956,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 361532.761,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 361532.819,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.help-overlay')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 1118334.83,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1118669.434,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1118672.338,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1119570.957,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1119663.283,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1119666.782,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1119671.655,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1119681.577,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1119701.381,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1119710.365,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1121089.643,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1121089.711,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox",
+    "errors": [
+      "Tearing down \"context\" exceeded the test timeout of 30000ms.",
+      "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\eslam\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\eslam\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-XwPTKk -juggler-pipe -silent\n<launched> pid=29564\n[pid=29564][err] *** You are running in headless mode.\n[pid=29564][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 125: unreachable code after return statement\n[pid=29564][out] \n[pid=29564][out] Juggler listening to the pipe\n[pid=29564][err] [WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.\n[pid=29564][out] Crash Annotation GraphicsCriticalError: |[0][GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt (t=5.61517)"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 1230482.176,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "afterEach hook",
+        "time": 1230483.374,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "expect",
+        "title": "No uncaught browser errors",
+        "time": 1230493.99,
+        "params": {
+          "expected": "[]"
+        }
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1230502.795,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1230506.087,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1230654.198,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"screenshot\"",
+        "time": 1260587.89,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1265650.013,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1265668.231,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1265687.246,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1295015.925,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1295016.288,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium",
+    "errors": [
+      "Error: expect(locator).toBeVisible() failed\n\nLocator:  locator('.home-screen')\nExpected: visible\nReceived: hidden\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 458829.407,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 458833.346,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"userAgent\"",
+        "time": 458833.418,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 458835.137,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screen\"",
+        "time": 458836.165,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"isMobile\"",
+        "time": 458839.249,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 458840.381,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"deviceScaleFactor\"",
+        "time": 458843.507,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 458863.085,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 458868.127,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 475989.393,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 475990.54,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox",
+    "errors": [
+      "Tearing down \"context\" exceeded the test timeout of 60000ms."
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "After Hooks",
+        "time": 1333149.916,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "afterEach hook",
+        "time": 1333150.751,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "expect",
+        "title": "No uncaught browser errors",
+        "time": 1333154.325,
+        "params": {
+          "expected": "[]"
+        }
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1333156.397,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1333157.39,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1333271.723,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"screenshot\"",
+        "time": 1393358.56,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1394755.248,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1394769.596,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1394793.283,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1397708.448,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1397708.5,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox",
+    "errors": [
+      "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.app-clock').locator('.alarm-editor')\nExpected: 0\nReceived: 1\nTimeout:  7000ms\n\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "expect",
+        "title": "No uncaught browser errors",
+        "time": 1359137.567,
+        "params": {
+          "expected": "[]"
+        }
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"page\"",
+        "time": 1359137.939,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"context\"",
+        "time": 1359138.109,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "pw:api",
+        "title": "Close context",
+        "time": 1359383.859,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 1359407.696,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 1359409.218,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 1359409.912,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 1359412.671,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 1359415.217,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 1359416.983,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 1360101.023,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 1360101.057,
+        "params": {}
+      }
+    ]
+  },
+  {
+    "case": "realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium",
+    "errors": [
+      "Test timeout of 60000ms exceeded.",
+      "Error: locator.click: Test timeout of 60000ms exceeded.\n"
+    ],
+    "lastActions": [
+      {
+        "type": "before",
+        "method": "test.attach",
+        "title": "Attach \"error-context\"",
+        "time": 608590.022,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"baseURL\"",
+        "time": 608599.246,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"userAgent\"",
+        "time": 608599.316,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"viewport\"",
+        "time": 608599.765,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screen\"",
+        "time": 608600.134,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"isMobile\"",
+        "time": 608617.012,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"hasTouch\"",
+        "time": 608618.559,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"deviceScaleFactor\"",
+        "time": 608621.28,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "hook",
+        "title": "Worker Cleanup",
+        "time": 608624.857,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browser\"",
+        "time": 608626.954,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"browserName\"",
+        "time": 613100.824,
+        "params": {}
+      },
+      {
+        "type": "before",
+        "method": "fixture",
+        "title": "Fixture \"screenshot\"",
+        "time": 613100.932,
+        "params": {}
+      }
+    ]
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "at": "2026-12-14T19:58:40.049Z",
+  "branch": "codex/phase-1-6b-adaptive-fullscreen",
+  "sourceSha256": "01c1a67b5795b7ae9f43e29043ac6c95af939f8de0544353b941d030775b7062",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358",
+  "appMatrix": {
+    "configured": 360,
+    "executed": 360,
+    "pass": 360,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/release-matrix-complete/report.json"
+  },
+  "production": {
+    "configured": 267,
+    "executed": 264,
+    "pass": 264,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 3,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+    "sha256": "fa58ea5785171379b59575088c3e36b13119df6d76b9b5b0929cab9f5423f42e",
+    "workers": 1,
+    "engines": {
+      "chromium": {
+        "configured": 95,
+        "executed": 95,
+        "pass": 95,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 0,
+        "retries": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "executed": 85,
+        "pass": 85,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 1,
+        "retries": 0
+      },
+      "webkit": {
+        "configured": 86,
+        "executed": 84,
+        "pass": 84,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 2,
+        "retries": 0
+      }
+    },
+    "skippedCases": [
+      {
+        "engine": "firefox",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+        "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+      }
+    ],
+    "testSourcesSha256": "56a51c2b22a7e4b42bbb2e4072ccdd7a19e8ec55777fa71b651efaac5df2b217",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "adaptiveSystem": {
+    "configured": 3,
+    "executed": 3,
+    "pass": 3,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/release-system-complete/report.json"
+  },
+  "developmentGate": {
+    "configured": 3,
+    "executed": 3,
+    "pass": 3,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/development-final.json",
+    "sha256": "3a4c0812263b56d85300976099535ad3969a9cfb0714086eafa171d510d960de",
+    "workers": 1,
+    "basis": "Reused completed development run on its own Vite server. The original report, native-motion spec and configuration match the checkpoint."
+  },
+  "syntheticCapabilities": {
+    "configured": 4,
+    "executed": 4,
+    "pass": 4,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/release-capabilities/report.json",
+    "binding": "The capability collector references release-matrix/binding.json."
+  },
+  "unit": {
+    "configured": 238,
+    "executed": 238,
+    "pass": 238,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/refreshed-unit.json",
+    "files": 24
+  },
+  "lint": {
+    "command": "rtk proxy npm run lint -- --format=json",
+    "startedAt": "2026-12-12T03:53:54.791Z",
+    "completedAt": "2026-12-12T03:53:56.619Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-lint.log",
+    "diagnostics": {
+      "errors": 0,
+      "warnings": 4168
+    }
+  },
+  "typecheck": {
+    "command": "rtk proxy npm run typecheck",
+    "startedAt": "2026-12-12T03:53:52.167Z",
+    "completedAt": "2026-12-12T03:53:54.791Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-typecheck.log"
+  },
+  "build": {
+    "command": "rtk npm run build",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/integrity-rebuild.log",
+    "report": "artifacts/phase-1-6b/verification/integrity-rebuild.json",
+    "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+    "files": 107,
+    "mismatches": 0
+  },
+  "firefoxProbe": {
+    "configured": 2,
+    "executed": 2,
+    "pass": 2,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/browser-mode-probe/report.json",
+    "sha256": "ad4f6a54b53e86932aa92bd909c814d93dceebaf36dec7773bf8053872415e0a",
+    "workers": 1,
+    "testSourcesSha256": "d3e9353ac40926c1f1adf3f0ce87304d904c4b40dbf85822b824507c6368723c",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "gestureProbe": {
+    "configured": 3,
+    "executed": 3,
+    "pass": 3,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/gesture-02/report.json",
+    "sha256": "9b218cea2844ab88d2c092cc1540b842870272cd19f9166e47cd31623aa3b273",
+    "workers": 1,
+    "testSourcesSha256": "56a51c2b22a7e4b42bbb2e4072ccdd7a19e8ec55777fa71b651efaac5df2b217",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "historicalProduction": {
+    "log": "artifacts/phase-1-6b/verification/production-release.log",
+    "sha256": "1581e8f56c8364b543602f35d3038f480a80bd0dca338662474d6b8abba0d245",
+    "recordedPasses": 237,
+    "recordedFailures": 16,
+    "recordedSkips": 3,
+    "unrecordedCases": 11,
+    "completed": false,
+    "retries": 0,
+    "notes": "Log ends after test256/267 and cannot establish a complete production run."
+  },
+  "firstCompleteRun": {
+    "configured": 267,
+    "executed": 264,
+    "pass": 261,
+    "fail": 3,
+    "flaky": 0,
+    "skip": 3,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/production-complete-01/report.json",
+    "sha256": "e429b4582a6fb1af906b101d7321459084b28e3505d004e94cde056f7c35cabf",
+    "workers": 1,
+    "engines": {
+      "chromium": {
+        "configured": 95,
+        "executed": 95,
+        "pass": 94,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 0,
+        "retries": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "executed": 85,
+        "pass": 84,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 1,
+        "retries": 0
+      },
+      "webkit": {
+        "configured": 86,
+        "executed": 84,
+        "pass": 83,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 2,
+        "retries": 0
+      }
+    },
+    "skippedCases": [
+      {
+        "engine": "firefox",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+        "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+      }
+    ],
+    "testSourcesSha256": "d3e9353ac40926c1f1adf3f0ce87304d904c4b40dbf85822b824507c6368723c",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "resolutionLedger": "artifacts/phase-1-6b/verification/resolution-ledger.json",
+  "physicalDevices": {
+    "performed": false,
+    "pass": 0,
+    "fail": 0,
+    "status": "No physical devices verified"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-12T03:35:46.713Z",
+  "purpose": "Immutable copies of original failure evidence retained from ignored test-results; original files left in place.",
+  "files": [
+    {
+      "original": "test-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/error-context.md",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/error-context.md",
+      "bytes": 602,
+      "sha256": "4a063a2566ec3665cafae89e39b541b638dac2536f5aa42758ec9060d98598e1"
+    },
+    {
+      "original": "test-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/test-failed-1.png",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/test-failed-1.png",
+      "bytes": 62742,
+      "sha256": "b548cb50d0632f272d207f271ffddee21e117a28706f15d9131acc1436d01513"
+    },
+    {
+      "original": "test-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/trace.zip",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/trace.zip",
+      "bytes": 74527,
+      "sha256": "d281ab880bb64e89bd361d64c410f92365ec2489b04444f24bbbbd849dd8f6b9"
+    },
+    {
+      "original": "test-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/error-context.md",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/error-context.md",
+      "bytes": 7784,
+      "sha256": "4b2392c6e825efe6196b97a34520b759ef75fe608ca5d06daffa0337b53fd4d7"
+    },
+    {
+      "original": "test-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/test-failed-1.png",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/test-failed-1.png",
+      "bytes": 11092,
+      "sha256": "d1a8cc828c68458cbe2149667c77ce4e3756d0ecca6effead72a2310f54ed14d"
+    },
+    {
+      "original": "test-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/trace.zip",
+      "preserved": "artifacts/phase-1-6b/verification/historical-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/trace.zip",
+      "bytes": 15508,
+      "sha256": "db360129f726db4d7f3e0aa9e0901a86a0fc7e8c17f01c9a526caf9fd8da5adf"
+    }
+  ]
+}

@@ -1,0 +1,4246 @@
+{
+  "format": "qamar-save",
+  "schemaVersion": 3,
+  "exportedAt": "2026-12-11T21:31:52.310Z",
+  "warning": "Fictional local save; contains spoilers.",
+  "snapshot": {
+    "version": 2,
+    "schemaVersion": 3,
+    "packageId": "maya-hassan-phone",
+    "packageVersion": 1,
+    "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+    "epoch": 0,
+    "revision": 19,
+    "sequence": 21,
+    "writerId": "67297c71-3b8d-4518-b182-f4f73160f5b1",
+    "content": {
+      "schemaVersion": 1,
+      "id": "maya-hassan-phone",
+      "name": "Maya Hassan · April 2025 · realism demo",
+      "owner": {
+        "id": "maya",
+        "displayName": "Maya Hassan",
+        "displayNameAr": "مايا حسن",
+        "initials": "MH",
+        "phoneNumber": "010 •••• 1000",
+        "email": "maya@qamar.example",
+        "city": "Cairo"
+      },
+      "system": {
+        "startedAt": "2025-04-16T10:42:00+02:00",
+        "locale": "en-EG",
+        "timezone": "Africa/Cairo"
+      },
+      "appearance": {
+        "wallpaper": "assets/photos/photo-03.jpg",
+        "lockScreenWallpaper": "assets/photos/photo-01.jpg",
+        "accent": "#6c5ce7",
+        "defaultMode": "light"
+      },
+      "settings": {
+        "language": "en",
+        "brightness": 0.92,
+        "volume": 0.65,
+        "wifi": true,
+        "bluetooth": true,
+        "airplaneMode": false,
+        "doNotDisturb": false,
+        "rotationLock": true,
+        "flashlight": false,
+        "virtualBattery": 76,
+        "fictionalPasscode": "0426"
+      },
+      "apps": [
+        {
+          "id": "messages",
+          "label": {
+            "en": "Messages",
+            "ar": "الرسائل"
+          },
+          "icon": "✉",
+          "tint": "#2f9e6f"
+        },
+        {
+          "id": "photos",
+          "label": {
+            "en": "Photos",
+            "ar": "الصور"
+          },
+          "icon": "◉",
+          "tint": "#e47f54"
+        },
+        {
+          "id": "notes",
+          "label": {
+            "en": "Notes",
+            "ar": "الملاحظات"
+          },
+          "icon": "▤",
+          "tint": "#e2b93b"
+        },
+        {
+          "id": "files",
+          "label": {
+            "en": "Files",
+            "ar": "الملفات"
+          },
+          "icon": "▣",
+          "tint": "#4c8dd9"
+        },
+        {
+          "id": "phone",
+          "label": {
+            "en": "Phone",
+            "ar": "الهاتف"
+          },
+          "icon": "⌕",
+          "tint": "#51ad74"
+        },
+        {
+          "id": "contacts",
+          "label": {
+            "en": "Contacts",
+            "ar": "جهات الاتصال"
+          },
+          "icon": "♙",
+          "tint": "#6a88bc"
+        },
+        {
+          "id": "mail",
+          "label": {
+            "en": "Mail",
+            "ar": "البريد"
+          },
+          "icon": "✉",
+          "tint": "#5d83d0"
+        },
+        {
+          "id": "browser",
+          "label": {
+            "en": "Browser",
+            "ar": "المتصفح"
+          },
+          "icon": "◌",
+          "tint": "#4b9ac8"
+        },
+        {
+          "id": "social",
+          "label": {
+            "en": "Midan",
+            "ar": "ميدان"
+          },
+          "icon": "◎",
+          "tint": "#e05d7a"
+        },
+        {
+          "id": "maps",
+          "label": {
+            "en": "Maps",
+            "ar": "الخرائط"
+          },
+          "icon": "⌖",
+          "tint": "#57a68b"
+        },
+        {
+          "id": "voice-memos",
+          "label": {
+            "en": "Voice Memos",
+            "ar": "المذكرات الصوتية"
+          },
+          "icon": "◖",
+          "tint": "#c06b8b"
+        },
+        {
+          "id": "calendar",
+          "label": {
+            "en": "Calendar",
+            "ar": "التقويم"
+          },
+          "icon": "▦",
+          "tint": "#d95f59"
+        },
+        {
+          "id": "clock",
+          "label": {
+            "en": "Clock",
+            "ar": "الساعة"
+          },
+          "icon": "◷",
+          "tint": "#525a73"
+        },
+        {
+          "id": "calculator",
+          "label": {
+            "en": "Calculator",
+            "ar": "الحاسبة"
+          },
+          "icon": "⊞",
+          "tint": "#50586e"
+        },
+        {
+          "id": "settings",
+          "label": {
+            "en": "Settings",
+            "ar": "الإعدادات"
+          },
+          "icon": "⚙",
+          "tint": "#697385"
+        }
+      ],
+      "homeScreen": {
+        "folders": [
+          {
+            "id": "folder-utilities",
+            "title": {
+              "en": "Utilities",
+              "ar": "أدوات"
+            },
+            "appIds": [
+              "calculator",
+              "clock",
+              "voice-memos"
+            ]
+          }
+        ],
+        "pages": [
+          {
+            "id": "page-1",
+            "items": [
+              {
+                "type": "widget",
+                "widgetKind": "calendar"
+              },
+              {
+                "type": "app",
+                "appId": "notes"
+              },
+              {
+                "type": "app",
+                "appId": "files"
+              },
+              {
+                "type": "app",
+                "appId": "mail"
+              },
+              {
+                "type": "app",
+                "appId": "social"
+              },
+              {
+                "type": "app",
+                "appId": "calendar"
+              },
+              {
+                "type": "app",
+                "appId": "maps"
+              },
+              {
+                "type": "app",
+                "appId": "settings"
+              },
+              {
+                "type": "app",
+                "appId": "contacts"
+              }
+            ]
+          },
+          {
+            "id": "page-2",
+            "items": [
+              {
+                "type": "folder",
+                "folderId": "folder-utilities"
+              }
+            ]
+          }
+        ],
+        "dock": [
+          "phone",
+          "messages",
+          "browser",
+          "photos"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "sara",
+          "name": "Sara Hassan",
+          "nameAr": "سارة حسن",
+          "relationship": "friend",
+          "phone": "010 •••• 1021",
+          "initials": "SH",
+          "avatarColor": "#2f6f74",
+          "favorite": true,
+          "online": true,
+          "email": "sara@qamar.example"
+        },
+        {
+          "id": "omar",
+          "name": "Omar Khaled",
+          "nameAr": "عمر خالد",
+          "relationship": "university",
+          "phone": "010 •••• 1022",
+          "initials": "OK",
+          "avatarColor": "#8f5b46",
+          "favorite": true,
+          "online": false,
+          "email": "omar@qamar.example"
+        },
+        {
+          "id": "mariam",
+          "name": "Mariam Adel",
+          "nameAr": "مريم عادل",
+          "relationship": "friend",
+          "phone": "010 •••• 1023",
+          "initials": "MA",
+          "avatarColor": "#6f5b8d",
+          "favorite": false,
+          "online": true,
+          "email": "mariam@qamar.example"
+        },
+        {
+          "id": "youssef",
+          "name": "Youssef Nabil",
+          "nameAr": "يوسف نبيل",
+          "relationship": "friend",
+          "phone": "010 •••• 1024",
+          "initials": "YN",
+          "avatarColor": "#b97953",
+          "favorite": false,
+          "online": false,
+          "email": "youssef@qamar.example"
+        },
+        {
+          "id": "salma",
+          "name": "Salma Fathy",
+          "nameAr": "سلمى فتحي",
+          "relationship": "university",
+          "phone": "010 •••• 1025",
+          "initials": "SF",
+          "avatarColor": "#44708c",
+          "favorite": false,
+          "online": false,
+          "email": "salma@qamar.example"
+        },
+        {
+          "id": "mama",
+          "name": "Mama",
+          "nameAr": "ماما",
+          "relationship": "family",
+          "phone": "010 •••• 1026",
+          "initials": "م",
+          "avatarColor": "#8f7550",
+          "favorite": true,
+          "online": false,
+          "email": "mama@qamar.example"
+        },
+        {
+          "id": "baba",
+          "name": "Baba",
+          "nameAr": "بابا",
+          "relationship": "family",
+          "phone": "010 •••• 1027",
+          "initials": "ب",
+          "avatarColor": "#a15c72",
+          "favorite": false,
+          "online": false,
+          "email": "baba@qamar.example"
+        },
+        {
+          "id": "nada",
+          "name": "Nada Samir",
+          "nameAr": "ندى سمير",
+          "relationship": "friend",
+          "phone": "010 •••• 1028",
+          "initials": "NS",
+          "avatarColor": "#4b7d63",
+          "favorite": false,
+          "online": false,
+          "email": "nada@qamar.example"
+        },
+        {
+          "id": "kareem",
+          "name": "Kareem Mostafa",
+          "nameAr": "كريم مصطفى",
+          "relationship": "work",
+          "phone": "010 •••• 1029",
+          "initials": "KM",
+          "avatarColor": "#7b5a77",
+          "favorite": false,
+          "online": false,
+          "email": "kareem@qamar.example"
+        },
+        {
+          "id": "laila",
+          "name": "Laila Magdy",
+          "nameAr": "ليلى مجدي",
+          "relationship": "friend",
+          "phone": "010 •••• 1030",
+          "initials": "LM",
+          "avatarColor": "#b07a3d",
+          "favorite": false,
+          "online": true,
+          "email": "laila@qamar.example"
+        },
+        {
+          "id": "ahmed",
+          "name": "Ahmed Rashed",
+          "nameAr": "أحمد راشد",
+          "relationship": "university",
+          "phone": "010 •••• 1031",
+          "initials": "AR",
+          "avatarColor": "#4f6687",
+          "favorite": false,
+          "online": false,
+          "email": "ahmed@qamar.example"
+        },
+        {
+          "id": "delivery",
+          "name": "Wadi Delivery",
+          "nameAr": "وادي للتوصيل",
+          "relationship": "service",
+          "phone": "010 •••• 1032",
+          "initials": "WD",
+          "avatarColor": "#92705e",
+          "favorite": false,
+          "online": false,
+          "email": "delivery@qamar.example"
+        },
+        {
+          "id": "campus",
+          "name": "Campus District",
+          "nameAr": "ساحة الجامعة",
+          "relationship": "service",
+          "phone": "010 •••• 1033",
+          "email": "editor@district.example",
+          "initials": "CD",
+          "avatarColor": "#557b7b"
+        },
+        {
+          "id": "library",
+          "name": "Library Square",
+          "nameAr": "مكتبة الساحة",
+          "relationship": "service",
+          "phone": "010 •••• 1034",
+          "email": "loans@library.example",
+          "initials": "LS",
+          "avatarColor": "#917747"
+        }
+      ],
+      "conversations": [
+        {
+          "id": "conv-sara",
+          "participantIds": [
+            "maya",
+            "sara"
+          ],
+          "title": "Sara Hassan",
+          "titleAr": "سارة حسن",
+          "channel": "messages",
+          "pinned": true,
+          "messageIds": [
+            "conv-sara-msg-1",
+            "conv-sara-msg-2",
+            "conv-sara-msg-3",
+            "conv-sara-msg-4",
+            "conv-sara-msg-5",
+            "conv-sara-msg-6",
+            "conv-sara-msg-7",
+            "conv-sara-msg-8",
+            "conv-sara-msg-9",
+            "conv-sara-msg-10",
+            "conv-sara-msg-11",
+            "conv-sara-msg-12",
+            "conv-sara-msg-13",
+            "conv-sara-msg-14",
+            "conv-sara-msg-15",
+            "conv-sara-msg-16",
+            "conv-sara-msg-17"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-omar",
+          "participantIds": [
+            "maya",
+            "omar"
+          ],
+          "title": "Omar Khaled",
+          "titleAr": "عمر خالد",
+          "channel": "messages",
+          "pinned": true,
+          "messageIds": [
+            "conv-omar-msg-1",
+            "conv-omar-msg-2",
+            "conv-omar-msg-3",
+            "conv-omar-msg-4",
+            "conv-omar-msg-5",
+            "conv-omar-msg-6",
+            "conv-omar-msg-7",
+            "conv-omar-msg-8",
+            "conv-omar-msg-9",
+            "conv-omar-msg-10"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-mariam",
+          "participantIds": [
+            "maya",
+            "mariam"
+          ],
+          "title": "Mariam Adel",
+          "titleAr": "مريم عادل",
+          "channel": "messages",
+          "messageIds": [
+            "conv-mariam-msg-1",
+            "conv-mariam-msg-2",
+            "conv-mariam-msg-3",
+            "conv-mariam-msg-4",
+            "conv-mariam-msg-5",
+            "conv-mariam-msg-6",
+            "conv-mariam-msg-7"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-youssef",
+          "participantIds": [
+            "maya",
+            "youssef"
+          ],
+          "title": "Youssef Nabil",
+          "titleAr": "يوسف نبيل",
+          "channel": "messages",
+          "messageIds": [
+            "conv-youssef-msg-1",
+            "conv-youssef-msg-2",
+            "conv-youssef-msg-3",
+            "conv-youssef-msg-4",
+            "conv-youssef-msg-5",
+            "conv-youssef-msg-6"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-salma",
+          "participantIds": [
+            "maya",
+            "salma"
+          ],
+          "title": "Salma Fathy",
+          "titleAr": "سلمى فتحي",
+          "channel": "messages",
+          "messageIds": [
+            "conv-salma-msg-1",
+            "conv-salma-msg-2",
+            "conv-salma-msg-3",
+            "conv-salma-msg-4",
+            "conv-salma-msg-5",
+            "conv-salma-msg-6",
+            "conv-salma-msg-7"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-mama",
+          "participantIds": [
+            "maya",
+            "mama"
+          ],
+          "title": "Mama",
+          "titleAr": "ماما",
+          "channel": "messages",
+          "messageIds": [
+            "conv-mama-msg-1",
+            "conv-mama-msg-2",
+            "conv-mama-msg-3",
+            "conv-mama-msg-4",
+            "conv-mama-msg-5",
+            "conv-mama-msg-6",
+            "conv-mama-msg-7",
+            "conv-mama-msg-8",
+            "conv-mama-msg-9"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-baba",
+          "participantIds": [
+            "maya",
+            "baba"
+          ],
+          "title": "Baba",
+          "titleAr": "بابا",
+          "channel": "messages",
+          "messageIds": [
+            "conv-baba-msg-1",
+            "conv-baba-msg-2",
+            "conv-baba-msg-3",
+            "conv-baba-msg-4",
+            "conv-baba-msg-5",
+            "conv-baba-msg-6"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-nada",
+          "participantIds": [
+            "maya",
+            "nada"
+          ],
+          "title": "Nada Samir",
+          "titleAr": "ندى سمير",
+          "channel": "messages",
+          "messageIds": [
+            "conv-nada-msg-1",
+            "conv-nada-msg-2",
+            "conv-nada-msg-3",
+            "conv-nada-msg-4",
+            "conv-nada-msg-5",
+            "conv-nada-msg-6",
+            "conv-nada-msg-7"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-kareem",
+          "participantIds": [
+            "maya",
+            "kareem"
+          ],
+          "title": "Kareem Mostafa",
+          "titleAr": "كريم مصطفى",
+          "channel": "messages",
+          "messageIds": [
+            "conv-kareem-msg-1",
+            "conv-kareem-msg-2",
+            "conv-kareem-msg-3",
+            "conv-kareem-msg-4",
+            "conv-kareem-msg-5",
+            "conv-kareem-msg-6",
+            "conv-kareem-msg-7",
+            "conv-kareem-msg-8",
+            "conv-kareem-msg-9"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-laila",
+          "participantIds": [
+            "maya",
+            "laila"
+          ],
+          "title": "Laila Magdy",
+          "titleAr": "ليلى مجدي",
+          "channel": "messages",
+          "messageIds": [
+            "conv-laila-msg-1",
+            "conv-laila-msg-2",
+            "conv-laila-msg-3",
+            "conv-laila-msg-4",
+            "conv-laila-msg-5",
+            "conv-laila-msg-6",
+            "conv-laila-msg-7"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "conv-project-group",
+          "participantIds": [
+            "maya",
+            "omar",
+            "salma",
+            "mariam"
+          ],
+          "title": "Transit project 🚇",
+          "titleAr": "مشروع المترو 🚇",
+          "channel": "messages",
+          "messageIds": [
+            "conv-project-group-msg-1",
+            "conv-project-group-msg-2",
+            "conv-project-group-msg-3",
+            "conv-project-group-msg-4",
+            "conv-project-group-msg-5",
+            "conv-project-group-msg-6",
+            "conv-project-group-msg-7",
+            "conv-project-group-msg-8",
+            "conv-project-group-msg-9",
+            "conv-project-group-msg-10",
+            "conv-project-group-msg-11",
+            "conv-project-group-msg-12"
+          ],
+          "unreadCount": 2
+        },
+        {
+          "id": "dm-laila",
+          "participantIds": [
+            "maya",
+            "laila"
+          ],
+          "title": "Laila Magdy",
+          "titleAr": "ليلى مجدي",
+          "channel": "midan",
+          "messageIds": [
+            "dm-laila-msg-1",
+            "dm-laila-msg-2",
+            "dm-laila-msg-3",
+            "dm-laila-msg-4",
+            "dm-laila-msg-5"
+          ],
+          "unreadCount": 0
+        },
+        {
+          "id": "dm-nada",
+          "participantIds": [
+            "maya",
+            "nada"
+          ],
+          "title": "Nada Samir",
+          "titleAr": "ندى سمير",
+          "channel": "midan",
+          "messageIds": [
+            "dm-nada-msg-1",
+            "dm-nada-msg-2",
+            "dm-nada-msg-3",
+            "dm-nada-msg-4",
+            "dm-nada-msg-5"
+          ],
+          "unreadCount": 1
+        }
+      ],
+      "messages": [
+        {
+          "id": "conv-sara-msg-1",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "يا بنتي فين الشاحن اللي كان معاكي",
+          "createdAt": "2025-04-14T18:22:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-2",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "بتاع اللابتوب مش الموبايل 😂",
+          "createdAt": "2025-04-14T18:23:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-3",
+          "conversationId": "conv-sara",
+          "senderId": "maya",
+          "text": "في الشنطة الزرقا، هجيبه بكرة",
+          "createdAt": "2025-04-14T18:40:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-4",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "أنا عند الكافيه خلاص، خدي وقتك",
+          "createdAt": "2025-04-15T16:41:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-5",
+          "conversationId": "conv-sara",
+          "senderId": "maya",
+          "text": "نازلة من المحطة، عشر دقايق",
+          "createdAt": "2025-04-15T16:48:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-6",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "طلبتلك آيس لاتيه، نفس بتاع كل مرة",
+          "createdAt": "2025-04-15T17:05:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-7",
+          "conversationId": "conv-sara",
+          "senderId": "maya",
+          "text": "وصلت البيت؟",
+          "createdAt": "2025-04-15T18:37:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-8",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "لسه في الطريق 😭 الزحمة فظيعة",
+          "createdAt": "2025-04-15T19:12:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-9",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "انتي صاحية",
+          "createdAt": "2025-04-15T22:43:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-10",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "مايااا",
+          "createdAt": "2025-04-15T22:44:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-11",
+          "conversationId": "conv-sara",
+          "senderId": "maya",
+          "text": "ايه ياعم 😂",
+          "createdAt": "2025-04-15T22:47:00+02:00",
+          "status": "read",
+          "reactions": [
+            "😂"
+          ]
+        },
+        {
+          "id": "conv-sara-msg-12",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "هتنزلي بكرة؟",
+          "createdAt": "2025-04-15T22:48:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-13",
+          "conversationId": "conv-sara",
+          "senderId": "maya",
+          "text": "غالبا اه بس عندي تسليم",
+          "createdAt": "2025-04-15T23:02:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-14",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "طب السبت تلاتة ونص زي ما اتفقنا",
+          "createdAt": "2025-04-15T23:03:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-15",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "صباح الخير يا نومة",
+          "createdAt": "2025-04-16T09:14:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-sara-msg-16",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "بصي الإيصال ده، نسينا نطلب حاجة لمريم 😂",
+          "createdAt": "2025-04-16T09:42:00+02:00",
+          "status": "read",
+          "attachments": [
+            {
+              "id": "attachment-sara-receipt",
+              "kind": "image",
+              "name": "Cafe receipt · 15 April",
+              "src": "assets/phase-1-5/receipt-render.png",
+              "photoId": "photo-receipt"
+            }
+          ]
+        },
+        {
+          "id": "conv-sara-msg-17",
+          "conversationId": "conv-sara",
+          "senderId": "sara",
+          "text": "هكلمك بعد ما اخلص",
+          "createdAt": "2025-04-16T09:43:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-1",
+          "conversationId": "conv-omar",
+          "senderId": "omar",
+          "text": "معاكي آخر نسخة من الاستبيان؟",
+          "createdAt": "2025-04-13T14:12:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-2",
+          "conversationId": "conv-omar",
+          "senderId": "maya",
+          "text": "أيوه، بظبط أسماء المحطات بس",
+          "createdAt": "2025-04-13T14:39:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-3",
+          "conversationId": "conv-omar",
+          "senderId": "maya",
+          "text": "خمس دقايق وهبعتها",
+          "createdAt": "2025-04-13T14:41:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-4",
+          "conversationId": "conv-omar",
+          "senderId": "omar",
+          "text": "وصلت. عمود الوقت بالدقايق صح؟",
+          "createdAt": "2025-04-13T15:08:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-5",
+          "conversationId": "conv-omar",
+          "senderId": "maya",
+          "text": "صح، مش ساعات",
+          "createdAt": "2025-04-13T15:17:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-6",
+          "conversationId": "conv-omar",
+          "senderId": "omar",
+          "text": "القاعة اتغيرت، كتبت في الجروب",
+          "createdAt": "2025-04-15T16:24:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-7",
+          "conversationId": "conv-omar",
+          "senderId": "maya",
+          "text": "شفت الميل دلوقتي، هعدل أول سلايد",
+          "createdAt": "2025-04-15T16:49:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-8",
+          "conversationId": "conv-omar",
+          "senderId": "omar",
+          "text": "تمام. أنا هاخد جزء الاقتراحات",
+          "createdAt": "2025-04-15T18:12:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-9",
+          "conversationId": "conv-omar",
+          "senderId": "maya",
+          "text": "وأنا المقدمة والأرقام",
+          "createdAt": "2025-04-15T18:14:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-omar-msg-10",
+          "conversationId": "conv-omar",
+          "senderId": "omar",
+          "text": "داخل سكشن، مش هعرف أرد قبل الضهر",
+          "createdAt": "2025-04-16T09:01:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-1",
+          "conversationId": "conv-mariam",
+          "senderId": "mariam",
+          "text": "مش عارفة أختار فيلم خفيف",
+          "createdAt": "2025-04-12T21:06:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-2",
+          "conversationId": "conv-mariam",
+          "senderId": "maya",
+          "text": "أي حاجة أقل من ساعتين بالله عليكي 😂",
+          "createdAt": "2025-04-12T21:37:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-3",
+          "conversationId": "conv-mariam",
+          "senderId": "mariam",
+          "text": "طب انتي كده صعبتيها",
+          "createdAt": "2025-04-12T21:38:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-4",
+          "conversationId": "conv-mariam",
+          "senderId": "mariam",
+          "text": "العرض يوم الخميس خلاص؟",
+          "createdAt": "2025-04-14T19:52:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-5",
+          "conversationId": "conv-mariam",
+          "senderId": "maya",
+          "text": "أيوه ١١، لسه القاعة هنتأكد منها",
+          "createdAt": "2025-04-14T20:16:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-6",
+          "conversationId": "conv-mariam",
+          "senderId": "mariam",
+          "text": "نزلت نسخة السلايدز، تسلم إيدك",
+          "createdAt": "2025-04-15T18:06:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mariam-msg-7",
+          "conversationId": "conv-mariam",
+          "senderId": "maya",
+          "text": "بصي على الجراف الأخير وقوليلي واضح ولا لأ",
+          "createdAt": "2025-04-15T18:10:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-1",
+          "conversationId": "conv-youssef",
+          "senderId": "maya",
+          "text": "اللابتوب بيعمل صوت غريب أول ما بفتحه",
+          "createdAt": "2025-04-10T12:18:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-2",
+          "conversationId": "conv-youssef",
+          "senderId": "youssef",
+          "text": "من المروحة غالبا، متحطيهوش على المخدة",
+          "createdAt": "2025-04-10T13:52:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-3",
+          "conversationId": "conv-youssef",
+          "senderId": "youssef",
+          "text": "جربيه على الترابيزة وقوليلي",
+          "createdAt": "2025-04-10T13:53:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-4",
+          "conversationId": "conv-youssef",
+          "senderId": "maya",
+          "text": "أحسن فعلا 😂",
+          "createdAt": "2025-04-10T20:17:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-5",
+          "conversationId": "conv-youssef",
+          "senderId": "youssef",
+          "text": "يبقى محتاج يتنضف بعد التسليم",
+          "createdAt": "2025-04-11T09:24:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-youssef-msg-6",
+          "conversationId": "conv-youssef",
+          "senderId": "maya",
+          "text": "أول ما أخلص هجيبهولك، شكرا بجد",
+          "createdAt": "2025-04-11T11:02:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-1",
+          "conversationId": "conv-salma",
+          "senderId": "salma",
+          "text": "الهايلايتر الأصفر وقع مني عندك؟",
+          "createdAt": "2025-04-14T10:08:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-2",
+          "conversationId": "conv-salma",
+          "senderId": "maya",
+          "text": "لقيته جنب الدفتر، معايا",
+          "createdAt": "2025-04-14T10:44:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-3",
+          "conversationId": "conv-salma",
+          "senderId": "salma",
+          "text": "حلو، متنسيهوش بكرة",
+          "createdAt": "2025-04-14T10:46:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-4",
+          "conversationId": "conv-salma",
+          "senderId": "maya",
+          "text": "في الشنطة خلاص",
+          "createdAt": "2025-04-15T08:12:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-5",
+          "conversationId": "conv-salma",
+          "senderId": "salma",
+          "text": "بطلة",
+          "createdAt": "2025-04-15T08:14:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-6",
+          "conversationId": "conv-salma",
+          "senderId": "salma",
+          "text": "الجراف الأزرق أوضح من الأخضر على فكرة",
+          "createdAt": "2025-04-15T20:28:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-salma-msg-7",
+          "conversationId": "conv-salma",
+          "senderId": "maya",
+          "text": "متفقة، هثبت الأزرق",
+          "createdAt": "2025-04-15T20:45:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-1",
+          "conversationId": "conv-mama",
+          "senderId": "mama",
+          "text": "وانتي راجعة هاتي لبن وعيش لو سمحتي",
+          "createdAt": "2025-04-14T19:47:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-2",
+          "conversationId": "conv-mama",
+          "senderId": "mama",
+          "text": "وخلي بالك متتأخريش",
+          "createdAt": "2025-04-14T19:49:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-3",
+          "conversationId": "conv-mama",
+          "senderId": "maya",
+          "text": "حاضر يا ماما أنا في الطريق",
+          "createdAt": "2025-04-14T20:08:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-4",
+          "conversationId": "conv-mama",
+          "senderId": "maya",
+          "text": "هجيب لبن وعيش وقهوة، صح؟",
+          "createdAt": "2025-04-14T20:09:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-5",
+          "conversationId": "conv-mama",
+          "senderId": "mama",
+          "text": "أيوه يا حبيبتي، القهوة لو المحل فاتح",
+          "createdAt": "2025-04-14T20:13:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-6",
+          "conversationId": "conv-mama",
+          "senderId": "mama",
+          "text": "صباح الخير يا حبيبتي",
+          "createdAt": "2025-04-15T07:31:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-7",
+          "conversationId": "conv-mama",
+          "senderId": "maya",
+          "text": "صباح النور ❤️",
+          "createdAt": "2025-04-15T09:06:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-8",
+          "conversationId": "conv-mama",
+          "senderId": "mama",
+          "text": "كلي حاجة قبل ما تنزلي ومتسيبيش الفطار",
+          "createdAt": "2025-04-16T08:25:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-mama-msg-9",
+          "conversationId": "conv-mama",
+          "senderId": "maya",
+          "text": "حاضر والله، عملت توست",
+          "createdAt": "2025-04-16T08:41:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-1",
+          "conversationId": "conv-baba",
+          "senderId": "baba",
+          "text": "العربية هتفضل في الصيانة للاتنين",
+          "createdAt": "2025-04-11T18:20:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-2",
+          "conversationId": "conv-baba",
+          "senderId": "maya",
+          "text": "ولا يهمك، هروح بالمترو",
+          "createdAt": "2025-04-11T18:54:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-3",
+          "conversationId": "conv-baba",
+          "senderId": "baba",
+          "text": "ابعتيلي لما توصلي",
+          "createdAt": "2025-04-11T18:55:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-4",
+          "conversationId": "conv-baba",
+          "senderId": "maya",
+          "text": "وصلت الكلية يا بابا",
+          "createdAt": "2025-04-12T10:11:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-5",
+          "conversationId": "conv-baba",
+          "senderId": "baba",
+          "text": "تمام يا بطلة، ربنا يوفقك",
+          "createdAt": "2025-04-12T10:35:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-baba-msg-6",
+          "conversationId": "conv-baba",
+          "senderId": "maya",
+          "text": "يارب ❤️",
+          "createdAt": "2025-04-12T10:39:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-1",
+          "conversationId": "conv-nada",
+          "senderId": "nada",
+          "text": "عملت الكيكة ومطلعتش كارثة المرة دي",
+          "createdAt": "2025-04-13T15:01:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-2",
+          "conversationId": "conv-nada",
+          "senderId": "nada",
+          "text": "التطور رهيب 😂",
+          "createdAt": "2025-04-13T15:02:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-3",
+          "conversationId": "conv-nada",
+          "senderId": "maya",
+          "text": "أخيرااا، سيبيلي حتة",
+          "createdAt": "2025-04-13T16:18:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-4",
+          "conversationId": "conv-nada",
+          "senderId": "nada",
+          "text": "لو لحقتي، أخويا واقف جنبها",
+          "createdAt": "2025-04-13T16:24:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-5",
+          "conversationId": "conv-nada",
+          "senderId": "maya",
+          "text": "خلاص راحت علينا",
+          "createdAt": "2025-04-13T16:25:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-6",
+          "conversationId": "conv-nada",
+          "senderId": "nada",
+          "text": "عاملة إيه في التسليم؟",
+          "createdAt": "2025-04-15T13:09:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-nada-msg-7",
+          "conversationId": "conv-nada",
+          "senderId": "maya",
+          "text": "كويس بس محتاجة يوم ٤٨ ساعة",
+          "createdAt": "2025-04-15T13:43:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-1",
+          "conversationId": "conv-kareem",
+          "senderId": "kareem",
+          "text": "Morning Maya. New brief is on mail, no need to check it during class.",
+          "createdAt": "2025-04-14T10:03:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-2",
+          "conversationId": "conv-kareem",
+          "senderId": "maya",
+          "text": "Thanks! I can work on it tonight.",
+          "createdAt": "2025-04-14T13:26:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-3",
+          "conversationId": "conv-kareem",
+          "senderId": "kareem",
+          "text": "Perfect. Footer is the main change.",
+          "createdAt": "2025-04-14T14:51:00+02:00",
+          "status": "read",
+          "attachments": [
+            {
+              "id": "attachment-audio-fallback",
+              "kind": "audio",
+              "name": "English synthetic playback sample",
+              "src": "assets/audio/memo-1.wav"
+            }
+          ]
+        },
+        {
+          "id": "conv-kareem-msg-4",
+          "conversationId": "conv-kareem",
+          "senderId": "kareem",
+          "text": "Can you send the updated footer before 2? Client asked for the smaller logo.",
+          "createdAt": "2025-04-15T11:05:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-5",
+          "conversationId": "conv-kareem",
+          "senderId": "maya",
+          "text": "Yep, give me 20 min",
+          "createdAt": "2025-04-15T11:39:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-6",
+          "conversationId": "conv-kareem",
+          "senderId": "maya",
+          "text": "Sent it on mail. Check when free",
+          "createdAt": "2025-04-15T12:01:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-7",
+          "conversationId": "conv-kareem",
+          "senderId": "kareem",
+          "text": "Looks good. Thanks!",
+          "createdAt": "2025-04-15T14:13:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-8",
+          "conversationId": "conv-kareem",
+          "senderId": "kareem",
+          "text": "Review moved to Sunday at 14:30, updated invite coming.",
+          "createdAt": "2025-04-15T14:14:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-kareem-msg-9",
+          "conversationId": "conv-kareem",
+          "senderId": "maya",
+          "text": "Got it, Sunday works.",
+          "createdAt": "2025-04-15T14:29:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-1",
+          "conversationId": "conv-laila",
+          "senderId": "laila",
+          "text": "عارفة مكتبة الساحة بتقفل امتى؟",
+          "createdAt": "2025-04-09T20:17:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-2",
+          "conversationId": "conv-laila",
+          "senderId": "maya",
+          "text": "ستة غالبا، بس الجمعة بدري",
+          "createdAt": "2025-04-09T21:04:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-3",
+          "conversationId": "conv-laila",
+          "senderId": "laila",
+          "text": "تمام هلحق أعدي بكرة",
+          "createdAt": "2025-04-09T21:06:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-4",
+          "conversationId": "conv-laila",
+          "senderId": "laila",
+          "text": "لقيت الكتاب اللي كنت بدور عليه!",
+          "createdAt": "2025-04-12T17:20:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-5",
+          "conversationId": "conv-laila",
+          "senderId": "maya",
+          "text": "يا سلام، ابقي قوليلي رأيك لما تخلصيه",
+          "createdAt": "2025-04-12T18:14:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-6",
+          "conversationId": "conv-laila",
+          "senderId": "laila",
+          "text": "ده ٤٠٠ صفحة، اديني فرصة 😂",
+          "createdAt": "2025-04-12T18:15:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-laila-msg-7",
+          "conversationId": "conv-laila",
+          "senderId": "maya",
+          "text": "خلاص هسألك في الصيف",
+          "createdAt": "2025-04-12T18:17:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-1",
+          "conversationId": "conv-project-group",
+          "senderId": "omar",
+          "text": "عملت فولدر للنسخة الأخيرة، محدش يغير الأسامي لو سمحتم",
+          "createdAt": "2025-04-14T16:02:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-2",
+          "conversationId": "conv-project-group",
+          "senderId": "salma",
+          "text": "اسم final_final بقى؟ 😂",
+          "createdAt": "2025-04-14T16:07:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-3",
+          "conversationId": "conv-project-group",
+          "senderId": "maya",
+          "text": "لا المرة دي بجد final",
+          "createdAt": "2025-04-14T16:18:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-4",
+          "conversationId": "conv-project-group",
+          "senderId": "omar",
+          "text": "يا جماعة الدكتور قال الخميس 11",
+          "createdAt": "2025-04-15T16:20:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-5",
+          "conversationId": "conv-project-group",
+          "senderId": "salma",
+          "text": "هو مش كانت في A102؟",
+          "createdAt": "2025-04-15T16:21:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-6",
+          "conversationId": "conv-project-group",
+          "senderId": "omar",
+          "text": "لا B204، شوفوا الميل",
+          "createdAt": "2025-04-15T16:22:00+02:00",
+          "status": "read",
+          "attachments": [
+            {
+              "id": "attachment-room-notice",
+              "kind": "document",
+              "name": "Updated seminar room.pdf",
+              "src": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+              "fileId": "file-seminar-notice"
+            }
+          ]
+        },
+        {
+          "id": "conv-project-group-msg-7",
+          "conversationId": "conv-project-group",
+          "senderId": "mariam",
+          "text": "لسه شايفاه، حد معاه آخر version؟",
+          "createdAt": "2025-04-15T17:58:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-8",
+          "conversationId": "conv-project-group",
+          "senderId": "maya",
+          "text": "ثواني",
+          "createdAt": "2025-04-15T18:01:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-9",
+          "conversationId": "conv-project-group",
+          "senderId": "maya",
+          "text": "دي النسخة اللي اتفقنا عليها",
+          "createdAt": "2025-04-15T18:03:00+02:00",
+          "status": "read",
+          "replyToId": "conv-project-group-msg-7"
+        },
+        {
+          "id": "conv-project-group-msg-10",
+          "conversationId": "conv-project-group",
+          "senderId": "salma",
+          "text": "تسلم إيدك",
+          "createdAt": "2025-04-16T08:54:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "conv-project-group-msg-11",
+          "conversationId": "conv-project-group",
+          "senderId": "omar",
+          "text": "أنا في سكشن دلوقتي هراجع بعدين",
+          "createdAt": "2025-04-16T09:01:00+02:00",
+          "status": "delivered"
+        },
+        {
+          "id": "conv-project-group-msg-12",
+          "conversationId": "conv-project-group",
+          "senderId": "mariam",
+          "text": "الجراف واضح، بس كبروا العنوان سنة",
+          "createdAt": "2025-04-16T09:19:00+02:00",
+          "status": "delivered"
+        },
+        {
+          "id": "dm-laila-msg-1",
+          "conversationId": "dm-laila",
+          "senderId": "laila",
+          "text": "لقيت مرجع الإضاءة اللي كنت بقولك عليه",
+          "createdAt": "2025-04-15T21:17:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-laila-msg-2",
+          "conversationId": "dm-laila",
+          "senderId": "maya",
+          "text": "حلو أوي، حفظتيه منين؟",
+          "createdAt": "2025-04-15T21:34:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-laila-msg-3",
+          "conversationId": "dm-laila",
+          "senderId": "laila",
+          "text": "مرجع قديم للشارع، مش صورة من عندي",
+          "createdAt": "2025-04-16T08:01:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-laila-msg-4",
+          "conversationId": "dm-laila",
+          "senderId": "laila",
+          "text": "عايزة أجرب أصور كده بعد التسليم",
+          "createdAt": "2025-04-16T08:02:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-laila-msg-5",
+          "conversationId": "dm-laila",
+          "senderId": "maya",
+          "text": "نجرب عند ممشى القناة يوم فاضي",
+          "createdAt": "2025-04-16T08:34:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-nada-msg-1",
+          "conversationId": "dm-nada",
+          "senderId": "maya",
+          "text": "اللون ده حلو في آخر بوست",
+          "createdAt": "2025-04-14T22:15:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-nada-msg-2",
+          "conversationId": "dm-nada",
+          "senderId": "nada",
+          "text": "ده فلتر قديم عندي والله",
+          "createdAt": "2025-04-14T22:18:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-nada-msg-3",
+          "conversationId": "dm-nada",
+          "senderId": "nada",
+          "text": "هشوف اسمه وأقولك",
+          "createdAt": "2025-04-14T22:19:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-nada-msg-4",
+          "conversationId": "dm-nada",
+          "senderId": "maya",
+          "text": "تمام، مفيش استعجال",
+          "createdAt": "2025-04-14T22:23:00+02:00",
+          "status": "read"
+        },
+        {
+          "id": "dm-nada-msg-5",
+          "conversationId": "dm-nada",
+          "senderId": "nada",
+          "text": "لقيته، اسمه warm 2، قللي الcontrast بس",
+          "createdAt": "2025-04-16T10:09:00+02:00",
+          "status": "delivered"
+        }
+      ],
+      "photos": [
+        {
+          "id": "photo-1",
+          "src": "assets/photos/photo-01.jpg",
+          "alt": "Three cups of coffee held over a table",
+          "caption": "Saved inspiration · Morning coffee",
+          "capturedAt": "2025-04-16T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": true,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-2",
+          "src": "assets/photos/photo-02.jpg",
+          "alt": "An open notebook and pen on a desk",
+          "caption": "Saved inspiration · Ideas before class",
+          "capturedAt": "2025-04-15T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 676
+        },
+        {
+          "id": "photo-3",
+          "src": "assets/photos/photo-03.jpg",
+          "alt": "A sunset over layered mountain ridges",
+          "caption": "Saved inspiration · Sunset wallpaper",
+          "capturedAt": "2025-04-14T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-4",
+          "src": "assets/photos/photo-04.jpg",
+          "alt": "Colorful houses overlooking the sea",
+          "caption": "Saved inspiration · Travel inspiration",
+          "capturedAt": "2025-04-13T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 1355
+        },
+        {
+          "id": "photo-5",
+          "src": "assets/photos/photo-05.jpg",
+          "alt": "A close-up of green fern leaves",
+          "caption": "Saved inspiration · All the greens",
+          "capturedAt": "2025-04-12T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 1349
+        },
+        {
+          "id": "photo-6",
+          "src": "assets/photos/photo-06.jpg",
+          "alt": "A cafe interior with wooden tables",
+          "caption": "Saved inspiration · Our quiet coffee corner",
+          "capturedAt": "2025-04-11T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 595
+        },
+        {
+          "id": "photo-7",
+          "src": "assets/photos/photo-07.jpg",
+          "alt": "A colorful freshly prepared meal",
+          "caption": "Saved inspiration · Dinner ideas",
+          "capturedAt": "2025-04-10T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-8",
+          "src": "assets/photos/photo-08.jpg",
+          "alt": "Small waves beneath a pink sunset",
+          "caption": "Saved inspiration · Sea at sunset",
+          "capturedAt": "2025-04-09T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": true,
+          "width": 900,
+          "height": 1350
+        },
+        {
+          "id": "photo-9",
+          "src": "assets/photos/photo-09.jpg",
+          "alt": "Bookshelves filled with books",
+          "caption": "Saved inspiration · Library afternoon",
+          "capturedAt": "2025-04-08T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 528
+        },
+        {
+          "id": "photo-10",
+          "src": "assets/photos/photo-10.jpg",
+          "alt": "A notebook and laptop on a work desk",
+          "caption": "Saved inspiration · Study desk, finally tidy",
+          "capturedAt": "2025-04-07T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-11",
+          "src": "assets/photos/photo-11.jpg",
+          "alt": "A sandy beach and clear blue water",
+          "caption": "Saved inspiration · Sea day",
+          "capturedAt": "2025-04-06T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 598
+        },
+        {
+          "id": "photo-12",
+          "src": "assets/photos/photo-12.jpg",
+          "alt": "Yellow flowers against a blue sky",
+          "caption": "Saved inspiration · Flowers for Mum",
+          "capturedAt": "2025-04-05T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-13",
+          "src": "assets/photos/photo-13.jpg",
+          "alt": "Glass buildings against the sky",
+          "caption": "Saved inspiration · Looking up",
+          "capturedAt": "2025-04-04T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-14",
+          "src": "assets/photos/photo-14.jpg",
+          "alt": "Freshly baked bread",
+          "caption": "Saved inspiration · Bakery stop",
+          "capturedAt": "2025-04-03T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 599
+        },
+        {
+          "id": "photo-15",
+          "src": "assets/photos/photo-15.jpg",
+          "alt": "A bowl of pasta with fresh vegetables",
+          "caption": "Saved inspiration · Tried a new recipe",
+          "capturedAt": "2025-04-02T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": true,
+          "width": 900,
+          "height": 601
+        },
+        {
+          "id": "photo-16",
+          "src": "assets/photos/photo-16.jpg",
+          "alt": "A cat looking toward the camera",
+          "caption": "Saved inspiration · Neighbourhood cat",
+          "capturedAt": "2025-04-01T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 619
+        },
+        {
+          "id": "photo-17",
+          "src": "assets/photos/photo-17.jpg",
+          "alt": "Piano keys photographed up close",
+          "caption": "Saved inspiration · Practice break",
+          "capturedAt": "2025-03-31T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-18",
+          "src": "assets/photos/photo-18.jpg",
+          "alt": "Mountains beneath a starry sky",
+          "caption": "Saved inspiration · Saved for a future trip",
+          "capturedAt": "2025-03-30T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 601
+        },
+        {
+          "id": "photo-19",
+          "src": "assets/photos/photo-19.jpg",
+          "alt": "A notebook on a study table",
+          "caption": "Saved inspiration · Presentation notes",
+          "capturedAt": "2025-03-29T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-20",
+          "src": "assets/photos/photo-20.jpg",
+          "alt": "Breakfast toast with fresh fruit",
+          "caption": "Saved inspiration · Slow Saturday breakfast",
+          "capturedAt": "2025-03-28T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 1164
+        },
+        {
+          "id": "photo-21",
+          "src": "assets/photos/photo-21.jpg",
+          "alt": "Sunlight falling through a forest",
+          "caption": "Saved inspiration · Walk after the rain",
+          "capturedAt": "2025-03-27T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 599
+        },
+        {
+          "id": "photo-22",
+          "src": "assets/photos/photo-22.jpg",
+          "alt": "The ocean stretching to the horizon",
+          "caption": "Saved inspiration · Blue all the way",
+          "capturedAt": "2025-03-26T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": true,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-23",
+          "src": "assets/photos/photo-23.jpg",
+          "alt": "A comfortable living room interior",
+          "caption": "Saved inspiration · Cosy corner",
+          "capturedAt": "2025-03-25T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 675
+        },
+        {
+          "id": "photo-24",
+          "src": "assets/photos/photo-24.jpg",
+          "alt": "A dramatic mountain landscape",
+          "caption": "Saved inspiration · Wallpaper ideas",
+          "capturedAt": "2025-03-24T06:00:00.000Z",
+          "location": "Saved licensed image",
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "favorite": false,
+          "width": 900,
+          "height": 600
+        },
+        {
+          "id": "photo-cafe-cups",
+          "src": "assets/phase-1-5/shot-01-cafe-cups.jpg",
+          "alt": "Two unfinished iced lattes and a cinnamon pastry on a worn brown cafe table",
+          "caption": "Coffee after class",
+          "capturedAt": "2025-04-15T17:08:00+02:00",
+          "width": 900,
+          "height": 1200,
+          "albumIds": [
+            "album-camera-roll"
+          ],
+          "assetId": "shot-01",
+          "placeId": "place-1"
+        },
+        {
+          "id": "photo-cairo-street",
+          "src": "assets/phase-1-5/cairo-street.jpg",
+          "alt": "Saved street reference by Martin Doudoroff, Cairo 2023",
+          "caption": "Saved Cairo street reference · 2023",
+          "capturedAt": "2023-03-22T11:09:00+02:00",
+          "width": 960,
+          "height": 1055,
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "assetId": "cairo-street"
+        },
+        {
+          "id": "photo-cairo-night",
+          "src": "assets/phase-1-5/cairo-night.jpg",
+          "alt": "Saved night street reference by Vyacheslav Argenberg, Cairo 2007",
+          "caption": "Saved Cairo night reference · 2007",
+          "capturedAt": "2007-06-14T23:56:14+03:00",
+          "width": 960,
+          "height": 640,
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "assetId": "cairo-night"
+        },
+        {
+          "id": "photo-metro-reference",
+          "src": "assets/phase-1-5/metro-interior.jpg",
+          "alt": "Saved empty metro carriage reference by Reem Al-Kashif, 2016",
+          "caption": "Saved metro interior reference · 2016",
+          "capturedAt": "2016-12-09T16:11:02+02:00",
+          "width": 720,
+          "height": 1200,
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "assetId": "metro-interior"
+        },
+        {
+          "id": "photo-cairo-traffic",
+          "src": "assets/phase-1-5/cairo-traffic.jpg",
+          "alt": "Saved traffic reference by Tim Adams, Cairo 2019",
+          "caption": "Saved traffic reference · 2019",
+          "capturedAt": "2019-12-24T11:13:22+02:00",
+          "width": 960,
+          "height": 434,
+          "albumIds": [
+            "album-camera-roll",
+            "album-inspiration"
+          ],
+          "assetId": "cairo-traffic"
+        },
+        {
+          "id": "photo-receipt",
+          "src": "assets/phase-1-5/receipt-render.png",
+          "alt": "Original rendered Bean & Brick receipt, 15 April 17:22, 185 EGP",
+          "caption": "Bean & Brick receipt",
+          "capturedAt": "2025-04-15T17:22:00+02:00",
+          "width": 700,
+          "height": 1000,
+          "albumIds": [
+            "album-camera-roll",
+            "album-screenshots"
+          ],
+          "assetId": "receipt-render",
+          "placeId": "place-1"
+        },
+        {
+          "id": "photo-seminar-notice",
+          "src": "assets/phase-1-5/seminar-room-render.png",
+          "alt": "Original rendered seminar notice: Thursday 17 April 11:00–12:30, B204",
+          "caption": "Room update · Thursday",
+          "capturedAt": "2025-04-15T16:10:00+02:00",
+          "width": 1000,
+          "height": 700,
+          "albumIds": [
+            "album-camera-roll",
+            "album-screenshots"
+          ],
+          "assetId": "seminar-room-render",
+          "placeId": "place-2"
+        },
+        {
+          "id": "photo-dayra-plan",
+          "src": "assets/phase-1-5/dayra-timetable-render.png",
+          "alt": "Original rendered Dayra plan for Saturday coffee, arrival15:30",
+          "caption": "Saturday route plan",
+          "capturedAt": "2025-04-15T18:45:00+02:00",
+          "width": 700,
+          "height": 1000,
+          "albumIds": [
+            "album-camera-roll",
+            "album-screenshots"
+          ],
+          "assetId": "dayra-timetable-render",
+          "placeId": "place-1"
+        },
+        {
+          "id": "photo-project-chat",
+          "src": "assets/phase-1-5/shot-08-project-chat.png",
+          "alt": "Actual Transit project chat screenshot: Salma asks A102, Omar confirms B204, Maya shares the agreed version",
+          "caption": "Project room update",
+          "capturedAt": "2025-04-16T10:42:00+02:00",
+          "width": 390,
+          "height": 760,
+          "albumIds": [
+            "album-camera-roll",
+            "album-screenshots"
+          ],
+          "category": "screenshot",
+          "assetId": "shot-08"
+        },
+        {
+          "id": "photo-calendar-reminder",
+          "src": "assets/phase-1-5/shot-09-calendar-reminder.png",
+          "alt": "Actual Calendar screenshot: Transit presentation Thursday 17 April 11:00–12:30 in B204, reminder10:30 Africa/Cairo",
+          "caption": "Thursday presentation reminder",
+          "capturedAt": "2025-04-16T10:42:00+02:00",
+          "width": 390,
+          "height": 760,
+          "albumIds": [
+            "album-camera-roll",
+            "album-screenshots"
+          ],
+          "category": "screenshot",
+          "assetId": "shot-09",
+          "placeId": "place-2"
+        },
+        {
+          "id": "video-cairo-dawn-reference",
+          "kind": "video",
+          "src": "assets/phase-1-5/cairo-dawn-reference.mp4",
+          "posterSrc": "assets/phase-1-5/cairo-dawn-reference-poster.jpg",
+          "durationSeconds": 7.007,
+          "alt": "Saved historical Cairo dawn footage by Wex Major98, 2020",
+          "caption": "Saved dawn reference · 2020",
+          "capturedAt": "2020-04-16T05:30:00+02:00",
+          "width": 640,
+          "height": 360,
+          "albumIds": [
+            "album-camera-roll",
+            "album-videos",
+            "album-inspiration"
+          ],
+          "assetId": "cairo-dawn-reference"
+        },
+        {
+          "id": "video-desert-road-reference",
+          "kind": "video",
+          "src": "assets/phase-1-5/desert-road-reference.mp4",
+          "posterSrc": "assets/phase-1-5/desert-road-reference-poster.jpg",
+          "durationSeconds": 8.015,
+          "alt": "Saved historical desert-road footage by Faris El-Gwely, 2019",
+          "caption": "Saved road reference · 2019",
+          "capturedAt": "2019-12-12T12:00:00+02:00",
+          "width": 640,
+          "height": 360,
+          "albumIds": [
+            "album-camera-roll",
+            "album-videos",
+            "album-inspiration"
+          ],
+          "assetId": "desert-road-reference"
+        }
+      ],
+      "albums": [
+        {
+          "id": "album-camera-roll",
+          "title": "Library",
+          "titleAr": "المكتبة",
+          "kind": "album",
+          "photoIds": [
+            "photo-1",
+            "photo-2",
+            "photo-3",
+            "photo-4",
+            "photo-5",
+            "photo-6",
+            "photo-7",
+            "photo-8",
+            "photo-9",
+            "photo-10",
+            "photo-11",
+            "photo-12",
+            "photo-13",
+            "photo-14",
+            "photo-15",
+            "photo-16",
+            "photo-17",
+            "photo-18",
+            "photo-19",
+            "photo-20",
+            "photo-21",
+            "photo-22",
+            "photo-23",
+            "photo-24",
+            "photo-cafe-cups",
+            "photo-cairo-street",
+            "photo-cairo-night",
+            "photo-metro-reference",
+            "photo-cairo-traffic",
+            "photo-receipt",
+            "photo-seminar-notice",
+            "photo-dayra-plan",
+            "photo-project-chat",
+            "photo-calendar-reminder",
+            "video-cairo-dawn-reference",
+            "video-desert-road-reference"
+          ]
+        },
+        {
+          "id": "album-inspiration",
+          "title": "Saved inspiration & references",
+          "titleAr": "صور ومراجع محفوظة",
+          "kind": "album",
+          "photoIds": [
+            "photo-1",
+            "photo-2",
+            "photo-3",
+            "photo-4",
+            "photo-5",
+            "photo-6",
+            "photo-7",
+            "photo-8",
+            "photo-9",
+            "photo-10",
+            "photo-11",
+            "photo-12",
+            "photo-13",
+            "photo-14",
+            "photo-15",
+            "photo-16",
+            "photo-17",
+            "photo-18",
+            "photo-19",
+            "photo-20",
+            "photo-21",
+            "photo-22",
+            "photo-23",
+            "photo-24",
+            "photo-cairo-street",
+            "photo-cairo-night",
+            "photo-metro-reference",
+            "photo-cairo-traffic",
+            "video-cairo-dawn-reference",
+            "video-desert-road-reference"
+          ]
+        },
+        {
+          "id": "album-screenshots",
+          "title": "Documents & screenshots",
+          "titleAr": "مستندات ولقطات شاشة",
+          "kind": "album",
+          "photoIds": [
+            "photo-receipt",
+            "photo-seminar-notice",
+            "photo-dayra-plan",
+            "photo-project-chat",
+            "photo-calendar-reminder"
+          ]
+        },
+        {
+          "id": "album-videos",
+          "title": "Videos",
+          "titleAr": "فيديوهات",
+          "kind": "album",
+          "photoIds": [
+            "video-cairo-dawn-reference",
+            "video-desert-road-reference"
+          ]
+        },
+        {
+          "id": "album-weekends",
+          "title": "Weekends",
+          "titleAr": "ويك إند",
+          "kind": "album",
+          "photoIds": []
+        },
+        {
+          "id": "album-favorites",
+          "title": "Favorites",
+          "titleAr": "المفضلة",
+          "kind": "favorites",
+          "photoIds": [
+            "photo-1",
+            "photo-8",
+            "photo-15",
+            "photo-22"
+          ]
+        },
+        {
+          "id": "album-deleted",
+          "title": "Recently Deleted",
+          "titleAr": "المحذوفة مؤخرًا",
+          "kind": "recently-deleted",
+          "photoIds": []
+        }
+      ],
+      "notes": [
+        {
+          "id": "note-1",
+          "title": "حاجات البيت",
+          "body": "لبن\nعيش بلدي\nقهوة\nفاكهة",
+          "folderId": "folder-personal",
+          "createdAt": "2025-04-14T20:15:00+02:00",
+          "updatedAt": "2025-04-14T20:24:00+02:00",
+          "pinned": true,
+          "checklist": [
+            {
+              "id": "grocery-0",
+              "label": "لبن",
+              "complete": true
+            },
+            {
+              "id": "grocery-1",
+              "label": "عيش بلدي",
+              "complete": true
+            },
+            {
+              "id": "grocery-2",
+              "label": "قهوة",
+              "complete": false
+            },
+            {
+              "id": "grocery-3",
+              "label": "فاكهة",
+              "complete": false
+            }
+          ]
+        },
+        {
+          "id": "note-2",
+          "title": "Presentation intro",
+          "body": "أول سلايد: ليه اخترنا المترو؟\nبعدها أرقام الاستبيان، وبعدين عمر ياخد الاقتراحات.\nالخميس ١٧ أبريل، ١١ الصبح، B204.\nأكبر عنوان الجراف الأخير قبل ما أطبع.",
+          "folderId": "folder-work",
+          "createdAt": "2025-04-13T19:18:00+02:00",
+          "updatedAt": "2025-04-16T09:27:00+02:00",
+          "pinned": true
+        },
+        {
+          "id": "note-3",
+          "title": "حاجات قبل الخميس",
+          "body": "أكلم تيتة\nأشحن اللابتوب\nأرجع الهايلايتر لسلمى\nأنزل نسخة PDF من السلايدز",
+          "createdAt": "2025-04-14T21:50:00+02:00",
+          "updatedAt": "2025-04-15T08:10:00+02:00"
+        },
+        {
+          "id": "note-4",
+          "title": "Books to borrow",
+          "body": "Ask Laila about the long novel.\nReturn the library book on Friday before closing.",
+          "createdAt": "2025-04-12T18:22:00+02:00",
+          "updatedAt": "2025-04-12T18:22:00+02:00"
+        },
+        {
+          "id": "note-5",
+          "title": "Saturday",
+          "body": "Coffee with Sara · Bean & Brick\n19 April · 15:30 · 2 guests\nB&B-0419\nLeave campus station around 15:05. Route plan saved in Photos.",
+          "createdAt": "2025-04-15T18:41:00+02:00",
+          "updatedAt": "2025-04-16T08:35:00+02:00"
+        },
+        {
+          "id": "note-6",
+          "title": "Kitchen shelf",
+          "body": "84cm ×32cm\nMeasure the gap next to the kettle again before buying anything.",
+          "createdAt": "2025-03-27T13:00:00+02:00",
+          "updatedAt": "2025-03-27T13:00:00+02:00"
+        },
+        {
+          "id": "note-7",
+          "title": "Old rehearsal order",
+          "body": "Old version: charts then intro. Replaced by note2.",
+          "createdAt": "2025-04-10T22:10:00+02:00",
+          "updatedAt": "2025-04-13T19:20:00+02:00",
+          "deletedAt": "2025-04-13T19:21:00+02:00"
+        },
+        {
+          "id": "note-8",
+          "title": "Private note",
+          "body": "Ideas for Mum’s birthday:\nFlowers, chocolate cake, handwritten card. Ask Baba which day she is free.",
+          "folderId": "folder-personal",
+          "locked": true,
+          "lockedPasscode": "0426",
+          "createdAt": "2025-03-20T20:00:00+02:00",
+          "updatedAt": "2025-04-12T17:10:00+02:00"
+        },
+        {
+          "id": "note-work-footer",
+          "title": "Footer change",
+          "body": "Smaller logo. Keep the contact line on one row. Revised version sent to Kareem15 April 12:00.",
+          "folderId": "folder-work",
+          "createdAt": "2025-04-15T11:13:00+02:00",
+          "updatedAt": "2025-04-15T12:02:00+02:00"
+        }
+      ],
+      "noteFolders": [
+        {
+          "id": "folder-personal",
+          "name": "Personal",
+          "nameAr": "شخصي"
+        },
+        {
+          "id": "folder-work",
+          "name": "Work & study",
+          "nameAr": "شغل ودراسة"
+        }
+      ],
+      "files": [
+        {
+          "id": "root-docs",
+          "name": "On My Phone",
+          "kind": "folder",
+          "modifiedAt": "2025-04-16T08:00:00+02:00"
+        },
+        {
+          "id": "root-downloads",
+          "name": "Downloads",
+          "kind": "folder",
+          "modifiedAt": "2025-04-15T14:20:00+02:00"
+        },
+        {
+          "id": "file-receipt",
+          "name": "cafe-receipt.pdf",
+          "kind": "pdf",
+          "parentId": "root-downloads",
+          "sizeLabel": "2 KB",
+          "modifiedAt": "2025-04-15T17:22:00+02:00",
+          "preview": "Bean & Brick\n15 April 2025 17:22\n2 iced lattes150 EGP + pastry35 EGP\nTotal185 EGP",
+          "src": "assets/phase-1-5/cafe-receipt-enhanced.pdf",
+          "previewPages": [
+            "assets/phase-1-5/cafe-receipt-enhanced-page.png"
+          ]
+        },
+        {
+          "id": "file-slides",
+          "name": "Transit presentation.pptx",
+          "kind": "document",
+          "parentId": "root-docs",
+          "sizeLabel": "3.2 MB",
+          "modifiedAt": "2025-04-15T12:30:00+02:00",
+          "preview": "Cairo transit presentation\n1. Everyday routes\n2. A student journey\n3. Better connections\nSeminar: Thursday, B204.",
+          "src": "assets/documents/seminar-notes.pdf"
+        },
+        {
+          "id": "file-itinerary",
+          "name": "Ain Sokhna weekend.txt",
+          "kind": "text",
+          "parentId": "root-docs",
+          "sizeLabel": "4 KB",
+          "modifiedAt": "2025-04-11T10:00:00+02:00",
+          "preview": "Friday · 08:00 · leave Cairo\n09:30 · breakfast near the beach\n18:00 · sunset walk\nSaturday · 16:00 · drive home",
+          "src": "assets/documents/weekend-plan.txt"
+        },
+        {
+          "id": "file-photo",
+          "name": "IMG_0420.jpg",
+          "kind": "image",
+          "parentId": "root-docs",
+          "sizeLabel": "2.1 MB",
+          "modifiedAt": "2025-04-10T17:50:00+02:00",
+          "preview": "assets/photos/photo-01.jpg",
+          "src": "assets/photos/photo-01.jpg"
+        },
+        {
+          "id": "file-locked",
+          "name": "Old journal",
+          "kind": "folder",
+          "parentId": "root-docs",
+          "modifiedAt": "2025-03-12T21:00:00+02:00",
+          "locked": true,
+          "lockedPasscode": "0426"
+        },
+        {
+          "id": "file-cv",
+          "name": "Maya Hassan CV.pdf",
+          "kind": "pdf",
+          "parentId": "root-docs",
+          "sizeLabel": "1.1 MB",
+          "modifiedAt": "2025-03-05T16:15:00+02:00",
+          "src": "assets/documents/maya-cv.pdf",
+          "preview": "Maya Hassan\nMedia student and junior designer\nmaya.hassan@example.com\nCairo University - student projects and visual communication."
+        },
+        {
+          "id": "file-journal-page",
+          "name": "A good day.txt",
+          "kind": "text",
+          "parentId": "file-locked",
+          "modifiedAt": "2025-03-12T21:00:00+02:00",
+          "preview": "A slow walk, good coffee, and a call with Mum. Remember the small things.",
+          "locked": true,
+          "lockedPasscode": "1704"
+        },
+        {
+          "id": "file-seminar-notice",
+          "name": "Updated seminar room.pdf",
+          "kind": "pdf",
+          "parentId": "root-downloads",
+          "src": "assets/phase-1-5/seminar-notice-enhanced.pdf",
+          "previewPages": [
+            "assets/phase-1-5/seminar-notice-enhanced-page.png"
+          ],
+          "modifiedAt": "2025-04-15T16:10:00+02:00",
+          "preview": "Thursday 17 April 11:00–12:30, B204",
+          "sizeLabel": "2 KB"
+        },
+        {
+          "id": "file-dayra-plan",
+          "name": "Saturday route.png",
+          "kind": "image",
+          "parentId": "root-docs",
+          "src": "assets/phase-1-5/dayra-timetable-render.png",
+          "modifiedAt": "2025-04-15T18:45:00+02:00",
+          "preview": "Campus station15:05 → Bean & Brick15:30",
+          "sizeLabel": "48 KB"
+        }
+      ],
+      "emails": [
+        {
+          "id": "email-1",
+          "threadId": "thread-seminar",
+          "senderName": "Nour Institute · Department",
+          "senderEmail": "notices@campus.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Updated seminar room — Thursday",
+          "body": "Thursday 17 April,11:00–12:30, B204. Please bring the final slides. The previous room A102 is no longer available. The updated department notice is attached.",
+          "sentAt": "2025-04-15T16:00:00+02:00",
+          "folder": "inbox",
+          "unread": true,
+          "attachments": [
+            {
+              "id": "mail-room-notice",
+              "name": "Updated room notice.pdf",
+              "kind": "pdf",
+              "sizeLabel": "2 KB",
+              "src": "assets/phase-1-5/seminar-notice-enhanced.pdf"
+            }
+          ]
+        },
+        {
+          "id": "email-2",
+          "threadId": "thread-seminar",
+          "senderName": "Maya Hassan",
+          "senderEmail": "maya@qamar.example",
+          "recipientName": "Nour Institute · Department",
+          "recipientEmail": "notices@campus.example",
+          "subject": "Re: Updated seminar room — Thursday",
+          "body": "Thanks for the update. Our group will bring the final slides and survey charts.",
+          "sentAt": "2025-04-15T16:51:00+02:00",
+          "folder": "sent"
+        },
+        {
+          "id": "email-3",
+          "threadId": "thread-footer",
+          "senderName": "Maya Hassan",
+          "senderEmail": "maya@qamar.example",
+          "recipientName": "Kareem Mostafa",
+          "recipientEmail": "kareem@studio.example",
+          "subject": "Revised footer — smaller logo",
+          "body": "Hi Kareem, the footer is updated. The logo is smaller and the contact line fits on one row. Please check before the client review. Thanks, Maya",
+          "sentAt": "2025-04-15T12:00:00+02:00",
+          "folder": "sent"
+        },
+        {
+          "id": "email-4",
+          "threadId": "thread-footer",
+          "senderName": "Kareem Mostafa",
+          "senderEmail": "kareem@studio.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Re: Revised footer — smaller logo",
+          "body": "Looks good, thanks. We will use this version. Review is now Sunday 20 April at14:30; the new invite follows.",
+          "sentAt": "2025-04-15T14:12:00+02:00",
+          "folder": "inbox",
+          "unread": false
+        },
+        {
+          "id": "email-5",
+          "threadId": "thread-booking",
+          "senderName": "Bean & Brick",
+          "senderEmail": "tables@beanandbrick.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Your table · Saturday 19 April 15:30",
+          "body": "Reservation B&B-0419: Saturday 19 April 2025,15:30,2 guests, campus district branch. We will hold the table for15 minutes. Your booking contains no payment details. See our local page for the menu.",
+          "sentAt": "2025-04-16T08:30:00+02:00",
+          "folder": "inbox",
+          "unread": true
+        },
+        {
+          "id": "email-6",
+          "threadId": "thread-receipt",
+          "senderName": "Bean & Brick",
+          "senderEmail": "receipts@beanandbrick.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Receipt BB-0415-1722",
+          "body": "15 April 2025,17:22. Two iced lattes150 EGP and one cinnamon pastry35 EGP. Total185 EGP. Thank you for visiting.",
+          "sentAt": "2025-04-15T17:24:00+02:00",
+          "folder": "inbox",
+          "unread": false,
+          "attachments": [
+            {
+              "id": "mail-receipt",
+              "name": "Bean & Brick receipt.pdf",
+              "kind": "pdf",
+              "sizeLabel": "2 KB",
+              "src": "assets/phase-1-5/cafe-receipt-enhanced.pdf"
+            }
+          ]
+        },
+        {
+          "id": "email-7",
+          "threadId": "thread-library",
+          "senderName": "Library Square",
+          "senderEmail": "loans@library.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Return reminder · Friday 18 April",
+          "body": "Your borrowed book is due Friday 18 April. Friday opening hours are10:00–14:00. Please use the desk inside the main entrance.",
+          "sentAt": "2025-04-15T10:02:00+02:00",
+          "folder": "inbox",
+          "unread": false
+        },
+        {
+          "id": "email-8",
+          "threadId": "thread-review-old",
+          "senderName": "Kareem Mostafa",
+          "senderEmail": "kareem@studio.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Canceled: Friday footer review",
+          "body": "The Friday 18 April 14:30 review is canceled. Please use the new Sunday 20 April 14:30 invitation instead. No meeting on Friday.",
+          "sentAt": "2025-04-15T14:15:00+02:00",
+          "folder": "archive",
+          "unread": false
+        },
+        {
+          "id": "email-9",
+          "threadId": "thread-review-new",
+          "senderName": "Kareem Mostafa",
+          "senderEmail": "kareem@studio.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Updated invitation: Sunday footer review",
+          "body": "Sunday 20 April 2025,14:30–15:00. Review the approved smaller-logo footer and collect final comments. Replaces the canceled Friday slot.",
+          "sentAt": "2025-04-15T14:16:00+02:00",
+          "folder": "inbox",
+          "unread": false
+        },
+        {
+          "id": "email-10",
+          "threadId": "thread-wadi-order",
+          "senderName": "Wadi Store",
+          "senderEmail": "orders@wadi.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Notebook order W-0414 · collected",
+          "body": "Your notebook and blue pens were collected on14 April at18:05. Order W-0414 is complete. No account or payment details are included here.",
+          "sentAt": "2025-04-14T18:08:00+02:00",
+          "folder": "archive"
+        },
+        {
+          "id": "email-11",
+          "threadId": "thread-family",
+          "senderName": "Baba",
+          "senderEmail": "baba@qamar.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "الصور القديمة",
+          "body": "يا مايا، بفكر أجمع صور السفر القديمة في فولدر واحد. لما تفضي بعد التسليم فكّريني نرتبهم سوا. بالتوفيق يوم الخميس.",
+          "sentAt": "2025-04-14T21:02:00+02:00",
+          "folder": "inbox",
+          "unread": false
+        },
+        {
+          "id": "email-12",
+          "threadId": "thread-draft-library",
+          "senderName": "Maya Hassan",
+          "senderEmail": "maya@qamar.example",
+          "recipientName": "Library Square",
+          "recipientEmail": "loans@library.example",
+          "subject": "Question about Friday opening",
+          "body": "Hello, is the returns desk open until14:00 this Friday?",
+          "sentAt": "2025-04-16T09:12:00+02:00",
+          "folder": "drafts"
+        },
+        {
+          "id": "email-13",
+          "threadId": "thread-community",
+          "senderName": "Campus District Bulletin",
+          "senderEmail": "editor@district.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "Saturday courtyard book swap",
+          "body": "Community book swap Saturday 19 April,11:00–13:00 at Library Square courtyard. Bring one book in good condition. Free entry; details in the local bulletin.",
+          "sentAt": "2025-04-13T12:20:00+02:00",
+          "folder": "inbox",
+          "unread": false
+        },
+        {
+          "id": "email-14",
+          "threadId": "thread-spam",
+          "senderName": "Weekend picks",
+          "senderEmail": "newsletter@weekend.example",
+          "recipientName": "Maya Hassan",
+          "recipientEmail": "maya@qamar.example",
+          "subject": "A little reading for the weekend",
+          "body": "This week: a new reading list, a short walk and something homemade. You have already moved this newsletter to trash.",
+          "sentAt": "2025-04-10T07:30:00+02:00",
+          "folder": "trash"
+        }
+      ],
+      "browserPages": [
+        {
+          "id": "page-cairo-transit",
+          "url": "dayra.example/campus-route",
+          "host": "dayra.example",
+          "title": "Dayra · Campus route",
+          "summary": "Campus station to Bean & Brick in about25 minutes.",
+          "body": "Walk and local shuttle plan for the fictional campus district.",
+          "accent": "#217b85",
+          "layout": "transit",
+          "sections": [
+            {
+              "title": "Route D2",
+              "body": "Campus station → Library Square → Canal Walk → Cafe lane",
+              "rows": [
+                "15:05 · Campus station north exit",
+                "15:12 · Library Square",
+                "15:22 · Canal Walk",
+                "15:30 · Bean & Brick"
+              ]
+            },
+            {
+              "title": "Travel note",
+              "body": "2.1 km combined walking and local shuttle. Allow extra time for traffic. This is an authored plan, not live tracking."
+            }
+          ],
+          "links": [
+            {
+              "label": "Open saved route",
+              "placeId": "place-1"
+            },
+            {
+              "label": "Saved route sheet",
+              "fileId": "file-dayra-plan"
+            },
+            {
+              "label": "Cafe menu",
+              "pageId": "page-coffee"
+            }
+          ]
+        },
+        {
+          "id": "page-coffee",
+          "url": "beanandbrick.example/menu",
+          "host": "beanandbrick.example",
+          "title": "Bean & Brick · menu",
+          "summary": "Coffee, pastry and a small table near campus.",
+          "body": "Coffee and bakery · Campus district ·08:00–22:00",
+          "accent": "#735541",
+          "layout": "cafe",
+          "sections": [
+            {
+              "title": "Coffee",
+              "body": "Fresh coffee, simple drinks.",
+              "rows": [
+                "Iced latte ·75 EGP",
+                "Filter coffee ·55 EGP",
+                "Tea ·30 EGP"
+              ]
+            },
+            {
+              "title": "Bakery",
+              "body": "Small daily selection.",
+              "rows": [
+                "Cinnamon pastry ·35 EGP",
+                "Plain croissant ·40 EGP"
+              ]
+            }
+          ],
+          "links": [
+            {
+              "label": "Reservation B&B-0419",
+              "pageId": "page-coffee-booking"
+            },
+            {
+              "label": "Find the cafe",
+              "placeId": "place-1"
+            },
+            {
+              "label": "Getting here",
+              "pageId": "page-cairo-transit"
+            }
+          ]
+        },
+        {
+          "id": "page-coffee-booking",
+          "url": "beanandbrick.example/reservation/bb-0419",
+          "host": "beanandbrick.example",
+          "title": "Bean & Brick · your table",
+          "summary": "Saturday 19 April 15:30 ·2 guests ·B&B-0419.",
+          "body": "Saved reservation reference. No sign-in or payment form.",
+          "accent": "#735541",
+          "layout": "cafe",
+          "sections": [
+            {
+              "title": "B&B-0419",
+              "body": "Maya ·2 guests ·Saturday 19 April 2025 ·15:30. Campus district branch. Table held15 minutes."
+            },
+            {
+              "title": "Need to plan the route?",
+              "body": "Allow about25 minutes from campus station using the saved Dayra plan."
+            }
+          ],
+          "links": [
+            {
+              "label": "Menu",
+              "pageId": "page-coffee"
+            },
+            {
+              "label": "Dayra route",
+              "pageId": "page-cairo-transit"
+            }
+          ]
+        },
+        {
+          "id": "page-university",
+          "url": "campus.example/department/notices",
+          "host": "campus.example",
+          "title": "Nour Institute · Department bulletin",
+          "summary": "Thursday seminar room updated to B204.",
+          "body": "Student department bulletin ·15 April 2025",
+          "accent": "#2c6472",
+          "layout": "campus",
+          "sections": [
+            {
+              "title": "Transit seminar",
+              "body": "Thursday 17 April 11:00–12:30. Room B204 replaces A102. Bring final slides and survey charts."
+            },
+            {
+              "title": "Library",
+              "body": "Friday opening10:00–14:00; normal weekday hours09:00–18:00."
+            }
+          ],
+          "links": [
+            {
+              "label": "Room notice",
+              "fileId": "file-seminar-notice"
+            },
+            {
+              "label": "Campus map",
+              "placeId": "place-2"
+            },
+            {
+              "label": "Student discussion",
+              "pageId": "page-forum"
+            }
+          ]
+        },
+        {
+          "id": "page-news",
+          "url": "district.example/community/book-swap",
+          "host": "district.example",
+          "title": "District Bulletin · Courtyard book swap",
+          "summary": "Neighbors share books at Library Square on Saturday morning.",
+          "body": "Community desk ·13 April 2025",
+          "accent": "#8a3e3e",
+          "layout": "news",
+          "sections": [
+            {
+              "title": "Bring a book, take a book",
+              "body": "Saturday 19 April 11:00–13:00. The courtyard beside Library Square will host a small free book swap. Volunteers ask visitors to bring books in good condition."
+            },
+            {
+              "title": "Getting there",
+              "body": "The courtyard is beside the library entrance. It is separate from the afternoon cafe booking."
+            }
+          ],
+          "links": [
+            {
+              "label": "Library Square",
+              "placeId": "place-5"
+            },
+            {
+              "label": "Local transit",
+              "pageId": "page-cairo-transit"
+            }
+          ]
+        },
+        {
+          "id": "page-shop",
+          "url": "wadi.example/orders/w-0414",
+          "host": "wadi.example",
+          "title": "Wadi Store · Order W-0414",
+          "summary": "Notebook and blue pens ·collected14 April 18:05.",
+          "body": "Saved local order record; no payment/account details.",
+          "accent": "#5268a0",
+          "layout": "shop",
+          "sections": [
+            {
+              "title": "Order items",
+              "body": "Collected from the campus district counter.",
+              "rows": [
+                "1 × A5 notebook",
+                "2 × blue pens",
+                "Status ·Collected14 April 18:05"
+              ]
+            },
+            {
+              "title": "Store hours",
+              "body": "09:00–20:00 except Friday 12:00–18:00."
+            }
+          ],
+          "links": [
+            {
+              "label": "Store on map",
+              "placeId": "place-7"
+            },
+            {
+              "label": "Local bulletin",
+              "pageId": "page-news"
+            }
+          ]
+        },
+        {
+          "id": "page-forum",
+          "url": "students.example/topics/transit-seminar",
+          "host": "students.example",
+          "title": "Student corner · Thursday seminar",
+          "summary": "Room update and presentation checks from the project group.",
+          "body": "Local student discussion ·15 April 2025",
+          "accent": "#79638a",
+          "layout": "forum",
+          "sections": [
+            {
+              "title": "omar.k ·16:25",
+              "body": "The department email says B204 now. Please do not go to A102."
+            },
+            {
+              "title": "salma.f ·16:32",
+              "body": "Thanks! Has anyone tested the projector connection?"
+            },
+            {
+              "title": "maya.h ·18:07",
+              "body": "Bringing the PDF backup as well as the slides."
+            }
+          ],
+          "links": [
+            {
+              "label": "Official bulletin",
+              "pageId": "page-university"
+            },
+            {
+              "label": "Room notice",
+              "fileId": "file-seminar-notice"
+            }
+          ]
+        }
+      ],
+      "browserBookmarks": [
+        {
+          "id": "bookmark-1",
+          "pageId": "page-coffee",
+          "title": "Bean & Brick"
+        },
+        {
+          "id": "bookmark-2",
+          "pageId": "page-cairo-transit",
+          "title": "Dayra campus route"
+        }
+      ],
+      "browserHistory": [
+        {
+          "id": "history-1",
+          "pageId": "page-university",
+          "visitedAt": "2025-04-15T16:46:00+02:00"
+        },
+        {
+          "id": "history-2",
+          "pageId": "page-coffee-booking",
+          "visitedAt": "2025-04-16T08:33:00+02:00"
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "post-1",
+          "authorId": "sara",
+          "authorName": "Sara Hassan",
+          "authorHandle": "@sara.h",
+          "avatarColor": "#2f6f74",
+          "createdAt": "2025-04-15T18:20:00+02:00",
+          "caption": "احنا بنخرج عشان نجيب قهوة وبنرجع بعد٤ ساعات 😂",
+          "likes": 84,
+          "comments": [
+            {
+              "id": "c1",
+              "authorName": "Maya",
+              "text": "المرة الجاية انتي اللي هتختاري المكان"
+            },
+            {
+              "id": "c2",
+              "authorName": "Sara",
+              "text": "اتفقنا"
+            }
+          ],
+          "taggedIds": [
+            "maya"
+          ]
+        },
+        {
+          "id": "post-2",
+          "authorId": "maya",
+          "authorName": "Maya Hassan",
+          "authorHandle": "@maya.h",
+          "avatarColor": "#557b7b",
+          "createdAt": "2025-04-14T09:10:00+02:00",
+          "caption": "Saved this desk setup for later. Mine looks nothing like it before a deadline.",
+          "likes": 42,
+          "comments": [],
+          "imageSrc": "assets/photos/photo-10.jpg",
+          "liked": true
+        },
+        {
+          "id": "post-3",
+          "authorId": "laila",
+          "authorName": "Laila Magdy",
+          "authorHandle": "@lailam",
+          "avatarColor": "#b07a3d",
+          "createdAt": "2025-04-12T20:45:00+02:00",
+          "caption": "محاولة أقرأ فصل واحد قبل النوم. صحيت والكتاب على وشي.",
+          "likes": 53,
+          "comments": []
+        },
+        {
+          "id": "post-4",
+          "authorId": "nada",
+          "authorName": "Nada Samir",
+          "authorHandle": "@nada.s",
+          "avatarColor": "#4b7d63",
+          "createdAt": "2025-04-13T15:04:00+02:00",
+          "caption": "أول كيكة متتحرقش. إنجاز يستحق بوست لوحده بصراحة.",
+          "likes": 67,
+          "comments": [
+            {
+              "id": "c4",
+              "authorName": "Maya",
+              "text": "سيبيلي حتة!"
+            }
+          ]
+        },
+        {
+          "id": "post-5",
+          "authorId": "sara",
+          "authorName": "Sara Hassan",
+          "authorHandle": "@sara.h",
+          "avatarColor": "#2f6f74",
+          "createdAt": "2025-04-10T21:16:00+02:00",
+          "caption": "كل مرة أقول هنزل بدري وأفضل أدور على المفاتيح ربع ساعة.",
+          "likes": 31,
+          "comments": []
+        },
+        {
+          "id": "post-6",
+          "authorId": "maya",
+          "authorName": "Maya Hassan",
+          "authorHandle": "@maya.h",
+          "avatarColor": "#557b7b",
+          "createdAt": "2025-04-09T19:28:00+02:00",
+          "caption": "ألوان محفوظة عشان المشروع، مش صورة من عندي.",
+          "likes": 25,
+          "comments": [],
+          "imageSrc": "assets/photos/photo-18.jpg",
+          "saved": true
+        },
+        {
+          "id": "post-7",
+          "authorId": "laila",
+          "authorName": "Laila Magdy",
+          "authorHandle": "@lailam",
+          "avatarColor": "#b07a3d",
+          "createdAt": "2025-04-15T21:05:00+02:00",
+          "caption": "خلصنا اليوم أخيرااا. بكرة محتاج يبدأ بعد الضهر.",
+          "likes": 48,
+          "comments": []
+        },
+        {
+          "id": "post-8",
+          "authorId": "omar",
+          "authorName": "Omar Khaled",
+          "authorHandle": "@omar.k",
+          "avatarColor": "#8f5b46",
+          "createdAt": "2025-04-15T19:22:00+02:00",
+          "caption": "One more chart and we can stop calling it final_final.",
+          "likes": 12,
+          "comments": [],
+          "visibility": "private"
+        },
+        {
+          "id": "post-9",
+          "authorId": "maya",
+          "authorName": "Maya Hassan",
+          "authorHandle": "@maya.h",
+          "avatarColor": "#557b7b",
+          "createdAt": "2025-04-03T22:00:00+02:00",
+          "caption": "Old study checklist. Keeping this in the archive.",
+          "likes": 8,
+          "comments": [],
+          "archived": true,
+          "visibility": "private"
+        },
+        {
+          "id": "post-10",
+          "authorId": "sara",
+          "authorName": "Sara Hassan",
+          "authorHandle": "@sara.h",
+          "avatarColor": "#2f6f74",
+          "createdAt": "2025-04-08T12:09:00+02:00",
+          "caption": "كتاب مستعمل وكوباية شاي. الخطة الوحيدة اللي مشت زي ما اتفقت.",
+          "likes": 39,
+          "comments": [],
+          "saved": true
+        }
+      ],
+      "mapPlaces": [
+        {
+          "id": "place-1",
+          "name": "Bean & Brick",
+          "category": "Cafe",
+          "address": "Cafe lane · campus district",
+          "x": 72,
+          "y": 62,
+          "favorite": true
+        },
+        {
+          "id": "place-2",
+          "name": "Nour Institute · B204",
+          "category": "University",
+          "address": "Campus north court",
+          "x": 28,
+          "y": 31,
+          "favorite": true
+        },
+        {
+          "id": "place-3",
+          "name": "Seventeen Bakery",
+          "category": "Bakery",
+          "address": "Library lane · campus district",
+          "x": 50,
+          "y": 64
+        },
+        {
+          "id": "place-4",
+          "name": "Campus Station",
+          "category": "Transit",
+          "address": "North exit · station square",
+          "x": 20,
+          "y": 54,
+          "favorite": true
+        },
+        {
+          "id": "place-5",
+          "name": "Library Square",
+          "category": "Library",
+          "address": "Courtyard entrance · campus district",
+          "x": 43,
+          "y": 45,
+          "favorite": true
+        },
+        {
+          "id": "place-6",
+          "name": "Canal Walk",
+          "category": "Park",
+          "address": "East bank path · campus district",
+          "x": 65,
+          "y": 48
+        },
+        {
+          "id": "place-7",
+          "name": "Wadi Store",
+          "category": "Shop",
+          "address": "Market lane · campus district",
+          "x": 36,
+          "y": 72
+        }
+      ],
+      "voiceMemos": [
+        {
+          "id": "memo-1",
+          "title": "English synthetic sample · Grocery ideas",
+          "createdAt": "2025-04-15T06:00:00.000Z",
+          "durationSeconds": 9.625,
+          "waveform": [
+            0.78701,
+            0.83244,
+            0.84208,
+            0.39016,
+            0.01505,
+            0,
+            0.02104,
+            0.77405,
+            0.84108,
+            0.03341,
+            0.74232,
+            0.78729,
+            0.7436,
+            0.61458,
+            0.54532,
+            1,
+            0.87306,
+            0.81233,
+            0.86618,
+            0.51904,
+            0,
+            0,
+            0.5526,
+            0.9149,
+            0.8979,
+            0.53968,
+            0.96107,
+            0.72265,
+            0.61425,
+            0.22932,
+            0,
+            0
+          ],
+          "src": "assets/audio/memo-1.wav"
+        },
+        {
+          "id": "memo-2",
+          "title": "English synthetic sample · Project intro take 2",
+          "createdAt": "2025-04-14T06:00:00.000Z",
+          "durationSeconds": 10.92,
+          "waveform": [
+            0.77594,
+            0.76969,
+            0.68762,
+            0.05637,
+            0.59352,
+            0.49982,
+            0,
+            0,
+            0.60773,
+            1,
+            0.71179,
+            0.64217,
+            0.91369,
+            0.80849,
+            0.58479,
+            0.60299,
+            0.56601,
+            0,
+            0,
+            0.59911,
+            0.76648,
+            0.81797,
+            0.6546,
+            0.88096,
+            0.63065,
+            0.80552,
+            0.73166,
+            0.84351,
+            0.791,
+            0.44597,
+            0,
+            0
+          ],
+          "src": "assets/audio/memo-2.wav"
+        },
+        {
+          "id": "memo-3",
+          "title": "English synthetic sample · Voice note from Sara",
+          "createdAt": "2025-04-13T06:00:00.000Z",
+          "durationSeconds": 9.81,
+          "waveform": [
+            0.71553,
+            1,
+            0.21666,
+            0,
+            0,
+            0.67451,
+            0.99612,
+            0.82068,
+            0.7831,
+            0.68815,
+            0.99397,
+            0.27664,
+            0,
+            0,
+            0.66333,
+            0.64168,
+            0.7285,
+            0.01971,
+            0.65859,
+            0.85638,
+            0.72389,
+            0.44222,
+            0.0046,
+            0,
+            0.07913,
+            0.96392,
+            0.74008,
+            0.88927,
+            0.69009,
+            0.32379,
+            0,
+            0
+          ],
+          "src": "assets/audio/memo-3.wav"
+        },
+        {
+          "id": "memo-4",
+          "title": "English synthetic sample · Reminder for Thursday",
+          "createdAt": "2025-04-12T06:00:00.000Z",
+          "durationSeconds": 10.255,
+          "waveform": [
+            0.85877,
+            1,
+            0.42881,
+            0.54076,
+            0.40373,
+            0,
+            0,
+            0.52077,
+            0.80193,
+            0.82128,
+            0.58241,
+            0.64452,
+            0.48837,
+            0.01491,
+            0,
+            0.29199,
+            0.87137,
+            0.91658,
+            0.57503,
+            0.74783,
+            0.7416,
+            0.68308,
+            0.62989,
+            0.5045,
+            0.0298,
+            0,
+            0.4504,
+            0.91388,
+            0.67009,
+            0.30457,
+            0,
+            0
+          ],
+          "src": "assets/audio/memo-4.wav"
+        },
+        {
+          "id": "memo-5",
+          "title": "English synthetic sample · Song idea",
+          "createdAt": "2025-04-11T06:00:00.000Z",
+          "durationSeconds": 11.52,
+          "waveform": [
+            0.60636,
+            0.84472,
+            0.70943,
+            0,
+            0,
+            0.7169,
+            0.67804,
+            1,
+            0.62193,
+            0.49321,
+            0.34857,
+            0.7254,
+            0.92642,
+            0.25207,
+            0,
+            0.06918,
+            0.61433,
+            0.82393,
+            0.78371,
+            0.97172,
+            0.6207,
+            0.72036,
+            0.68853,
+            0.16467,
+            0,
+            0.00002,
+            0.79777,
+            0.76211,
+            0.78081,
+            0.57698,
+            0,
+            0
+          ],
+          "src": "assets/audio/memo-5.wav"
+        }
+      ],
+      "calendarEvents": [
+        {
+          "id": "event-1",
+          "title": "Transit presentation",
+          "location": "Nour Institute · B204",
+          "placeId": "place-2",
+          "startsAt": "2025-04-17T11:00:00+02:00",
+          "endsAt": "2025-04-17T12:30:00+02:00",
+          "calendar": "university",
+          "color": "#4778ad",
+          "reminderMinutes": 30,
+          "notes": "Room B204 replaces A102. Final slides, survey charts and PDF backup."
+        },
+        {
+          "id": "event-2",
+          "title": "Coffee with Sara",
+          "location": "Bean & Brick",
+          "placeId": "place-1",
+          "startsAt": "2025-04-19T15:30:00+02:00",
+          "endsAt": "2025-04-19T17:00:00+02:00",
+          "calendar": "personal",
+          "color": "#b86d4a",
+          "reminderMinutes": 30,
+          "notes": "2 guests ·B&B-0419 ·Dayra route leaves campus station 15:05."
+        },
+        {
+          "id": "event-3",
+          "title": "Dentist appointment",
+          "location": "District clinic",
+          "startsAt": "2025-04-22T18:00:00+02:00",
+          "endsAt": "2025-04-22T18:45:00+02:00",
+          "calendar": "personal",
+          "color": "#4b8977",
+          "reminderMinutes": 60
+        },
+        {
+          "id": "event-library",
+          "title": "Return library book",
+          "location": "Library Square",
+          "placeId": "place-5",
+          "startsAt": "2025-04-18T11:00:00+02:00",
+          "endsAt": "2025-04-18T11:20:00+02:00",
+          "calendar": "personal",
+          "color": "#a47e42",
+          "reminderMinutes": 30,
+          "notes": "Friday returns desk closes14:00."
+        },
+        {
+          "id": "event-work-cancelled",
+          "title": "Footer review · canceled",
+          "startsAt": "2025-04-18T14:30:00+02:00",
+          "endsAt": "2025-04-18T15:00:00+02:00",
+          "calendar": "work",
+          "color": "#7c7e86",
+          "status": "cancelled",
+          "notes": "Moved to Sunday 20 April 14:30. No Friday meeting."
+        },
+        {
+          "id": "event-work-review",
+          "title": "Footer review",
+          "startsAt": "2025-04-20T14:30:00+02:00",
+          "endsAt": "2025-04-20T15:00:00+02:00",
+          "calendar": "work",
+          "color": "#8a669a",
+          "status": "scheduled",
+          "previousStartsAt": "2025-04-18T14:30:00+02:00",
+          "reminderMinutes": 15,
+          "notes": "Review smaller-logo footer with Kareem. Replaces Friday invite."
+        },
+        {
+          "id": "event-past-cafe",
+          "title": "Coffee after class",
+          "location": "Bean & Brick",
+          "placeId": "place-1",
+          "startsAt": "2025-04-15T16:55:00+02:00",
+          "endsAt": "2025-04-15T18:30:00+02:00",
+          "calendar": "personal",
+          "color": "#b86d4a",
+          "notes": "Sara ·receipt185 EGP at17:22."
+        },
+        {
+          "id": "event-mama-birthday",
+          "title": "Mama’s birthday",
+          "startsAt": "2025-04-23T00:00:00+02:00",
+          "endsAt": "2025-04-24T00:00:00+02:00",
+          "calendar": "personal",
+          "color": "#ad6585",
+          "allDay": true,
+          "reminderMinutes": 720
+        },
+        {
+          "id": "event-book-swap",
+          "title": "Courtyard book swap",
+          "location": "Library Square",
+          "placeId": "place-5",
+          "startsAt": "2025-04-19T11:00:00+02:00",
+          "endsAt": "2025-04-19T13:00:00+02:00",
+          "calendar": "personal",
+          "color": "#60844e",
+          "notes": "Optional morning event; separate from afternoon coffee."
+        }
+      ],
+      "callHistory": [
+        {
+          "id": "call-3",
+          "contactId": "omar",
+          "direction": "missed",
+          "startedAt": "2025-04-16T09:06:00+02:00",
+          "durationSeconds": 0
+        },
+        {
+          "id": "call-4",
+          "contactId": "baba",
+          "direction": "incoming",
+          "startedAt": "2025-04-15T20:31:00+02:00",
+          "durationSeconds": 281
+        },
+        {
+          "id": "call-2",
+          "contactId": "sara",
+          "direction": "outgoing",
+          "startedAt": "2025-04-15T16:50:00+02:00",
+          "durationSeconds": 42
+        },
+        {
+          "id": "call-5",
+          "contactId": "kareem",
+          "direction": "outgoing",
+          "startedAt": "2025-04-15T11:12:00+02:00",
+          "durationSeconds": 95
+        },
+        {
+          "id": "call-1",
+          "contactId": "mama",
+          "direction": "incoming",
+          "startedAt": "2025-04-14T20:10:00+02:00",
+          "durationSeconds": 162
+        },
+        {
+          "id": "call-6",
+          "contactId": "laila",
+          "direction": "missed",
+          "startedAt": "2025-04-13T18:24:00+02:00",
+          "durationSeconds": 0
+        },
+        {
+          "id": "call-7",
+          "contactId": "mariam",
+          "direction": "incoming",
+          "startedAt": "2025-04-12T19:04:00+02:00",
+          "durationSeconds": 432
+        },
+        {
+          "id": "call-8",
+          "contactId": "sara",
+          "direction": "incoming",
+          "startedAt": "2025-04-11T21:17:00+02:00",
+          "durationSeconds": 612
+        },
+        {
+          "id": "call-9",
+          "contactId": "mama",
+          "direction": "outgoing",
+          "startedAt": "2025-04-10T16:43:00+02:00",
+          "durationSeconds": 79
+        },
+        {
+          "id": "call-10",
+          "contactId": "youssef",
+          "direction": "outgoing",
+          "startedAt": "2025-04-10T13:59:00+02:00",
+          "durationSeconds": 121
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notification-1",
+          "appId": "messages",
+          "title": "Sara Hassan",
+          "body": "بصي الإيصال ده 😂",
+          "createdAt": "2025-04-16T09:42:00+02:00",
+          "conversationId": "conv-sara"
+        },
+        {
+          "id": "notification-2",
+          "appId": "calendar",
+          "title": "Presentation tomorrow",
+          "body": "Thursday 17 April 11:00 ·B204",
+          "createdAt": "2025-04-16T08:00:00+02:00"
+        }
+      ],
+      "socialProfiles": [
+        {
+          "id": "maya",
+          "contactId": "maya",
+          "name": "Maya Hassan",
+          "handle": "@maya.h",
+          "bio": "بين المحاضرات والشغل والقهوة",
+          "followingIds": [
+            "sara",
+            "laila",
+            "nada",
+            "omar",
+            "campus"
+          ]
+        },
+        {
+          "id": "sara",
+          "contactId": "sara",
+          "name": "Sara Hassan",
+          "handle": "@sara.h",
+          "bio": "قهوة وكتب ومواضيع ملهاش لازمة",
+          "followingIds": [
+            "maya",
+            "laila",
+            "nada",
+            "campus"
+          ]
+        },
+        {
+          "id": "laila",
+          "contactId": "laila",
+          "name": "Laila Magdy",
+          "handle": "@lailam",
+          "bio": "بقرأ ببطء وبنسى أصور",
+          "followingIds": [
+            "maya",
+            "sara",
+            "campus"
+          ]
+        },
+        {
+          "id": "nada",
+          "contactId": "nada",
+          "name": "Nada Samir",
+          "handle": "@nada.s",
+          "bio": "تجارب في المطبخ وألوان زيادة",
+          "followingIds": [
+            "maya",
+            "sara",
+            "laila"
+          ]
+        },
+        {
+          "id": "omar",
+          "contactId": "omar",
+          "name": "Omar Khaled",
+          "handle": "@omar.k",
+          "bio": "Mostly class notes",
+          "followingIds": [
+            "maya",
+            "campus"
+          ],
+          "private": true
+        },
+        {
+          "id": "campus",
+          "name": "Campus District",
+          "handle": "@campus.corner",
+          "bio": "Notices, local plans and small community events",
+          "followingIds": []
+        }
+      ],
+      "socialStories": [
+        {
+          "id": "story-laila-1",
+          "authorId": "laila",
+          "mediaSrc": "assets/phase-1-5/cairo-night.jpg",
+          "mediaKind": "photo",
+          "caption": "مرجع قديم لإضاءة الشارع، محفوظ من زمان",
+          "createdAt": "2025-04-15T21:10:00+02:00",
+          "expiresAt": "2025-04-16T21:10:00+02:00",
+          "durationSeconds": 7
+        },
+        {
+          "id": "story-sara-1",
+          "authorId": "sara",
+          "mediaSrc": "assets/phase-1-5/dayra-timetable-render.png",
+          "mediaKind": "photo",
+          "caption": "السبت٣ ونص بقى، من غير تأخير 😂",
+          "createdAt": "2025-04-16T09:10:00+02:00",
+          "expiresAt": "2025-04-17T09:10:00+02:00",
+          "durationSeconds": 7
+        },
+        {
+          "id": "story-maya-1",
+          "authorId": "maya",
+          "mediaSrc": "assets/phase-1-5/seminar-room-render.png",
+          "mediaKind": "photo",
+          "caption": "آخر تعديل للقاعة، يارب آخر تعديل بجد",
+          "createdAt": "2025-04-15T18:14:00+02:00",
+          "expiresAt": "2025-04-16T18:14:00+02:00",
+          "durationSeconds": 6,
+          "highlight": true
+        }
+      ],
+      "mapRoutes": [
+        {
+          "id": "route-coffee",
+          "fromPlaceId": "place-4",
+          "toPlaceId": "place-1",
+          "mode": "shuttle",
+          "durationMinutes": 25,
+          "distanceKm": 2.1,
+          "points": [
+            {
+              "x": 20,
+              "y": 54
+            },
+            {
+              "x": 20,
+              "y": 45
+            },
+            {
+              "x": 43,
+              "y": 45
+            },
+            {
+              "x": 65,
+              "y": 45
+            },
+            {
+              "x": 65,
+              "y": 62
+            },
+            {
+              "x": 72,
+              "y": 62
+            }
+          ]
+        },
+        {
+          "id": "route-seminar",
+          "fromPlaceId": "place-4",
+          "toPlaceId": "place-2",
+          "mode": "walk",
+          "durationMinutes": 12,
+          "distanceKm": 0.8,
+          "points": [
+            {
+              "x": 20,
+              "y": 54
+            },
+            {
+              "x": 20,
+              "y": 31
+            },
+            {
+              "x": 28,
+              "y": 31
+            }
+          ]
+        }
+      ],
+      "mapVisits": [
+        {
+          "id": "visit-cafe-apr15",
+          "placeId": "place-1",
+          "arrivedAt": "2025-04-15T16:55:00+02:00",
+          "departedAt": "2025-04-15T18:30:00+02:00"
+        },
+        {
+          "id": "visit-campus-apr15",
+          "placeId": "place-2",
+          "arrivedAt": "2025-04-15T09:04:00+02:00",
+          "departedAt": "2025-04-15T15:43:00+02:00"
+        },
+        {
+          "id": "visit-store-apr14",
+          "placeId": "place-7",
+          "arrivedAt": "2025-04-14T17:58:00+02:00",
+          "departedAt": "2025-04-14T18:07:00+02:00"
+        }
+      ]
+    },
+    "now": "2025-04-16T08:42:09.009Z",
+    "settings": {
+      "language": "en",
+      "brightness": 0.92,
+      "volume": 0.65,
+      "wifi": true,
+      "bluetooth": true,
+      "airplaneMode": false,
+      "doNotDisturb": false,
+      "rotationLock": true,
+      "flashlight": false,
+      "virtualBattery": 76,
+      "fictionalPasscode": "0426",
+      "theme": "light",
+      "wallpaper": "assets/photos/photo-03.jpg"
+    },
+    "current": "messages",
+    "recent": [
+      "messages",
+      "settings"
+    ],
+    "locked": false,
+    "appState": {
+      "clock": {
+        "runtime": {
+          "schemaVersion": 1,
+          "timer": {
+            "id": "countdown",
+            "totalMs": 60000,
+            "remainingMs": 60000,
+            "deadline": null,
+            "status": "idle",
+            "generation": 0
+          },
+          "stopwatch": {
+            "elapsedMs": 0,
+            "anchor": null,
+            "running": false,
+            "laps": []
+          },
+          "alarms": [
+            {
+              "id": "wake-up",
+              "time": "07:30",
+              "label": "",
+              "enabled": true,
+              "repeat": "daily",
+              "nextAt": "2025-04-17T05:30:00.000Z",
+              "revision": 0
+            }
+          ],
+          "alerts": [],
+          "sound": false
+        }
+      },
+      "settings": {
+        "section": ""
+      },
+      "messages": {
+        "selected": "conv-sara",
+        "drafts": {
+          "conv-sara": "Adaptive draft kept local"
+        }
+      }
+    },
+    "notifications": [
+      {
+        "id": "notification-1",
+        "appId": "messages",
+        "title": "Sara Hassan",
+        "body": "بصي الإيصال ده 😂",
+        "createdAt": "2025-04-16T09:42:00+02:00",
+        "conversationId": "conv-sara"
+      },
+      {
+        "id": "notification-2",
+        "appId": "calendar",
+        "title": "Presentation tomorrow",
+        "body": "Thursday 17 April 11:00 ·B204",
+        "createdAt": "2025-04-16T08:00:00+02:00"
+      }
+    ],
+    "call": null,
+    "journal": [
+      {
+        "eventId": "f2064332-020c-4a13-abaa-1a3ba17c347f",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 1,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "ADVANCE_CLOCK"
+        },
+        "causeId": "27f8081c-1f4e-4857-8c61-380a55f44319"
+      },
+      {
+        "eventId": "8abc6565-bd8b-45ed-8167-ab3f54e22def",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 2,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "MIGRATE_CLOCK"
+        },
+        "causeId": "f8fbe5a6-9ea8-4349-ad5b-e683d982daf2"
+      },
+      {
+        "eventId": "70a8c373-8c2a-43b5-a3e1-b4c8ae75702e",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 3,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:alarm:wake-up:0:2025-04-17T05:30:00.000Z"
+      },
+      {
+        "eventId": "9f1ae547-8ef6-411f-9734-de83fe2846c9",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 4,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-1:2025-04-17T11:00:00+02:00:30"
+      },
+      {
+        "eventId": "e4e35523-6799-47c6-90e9-29485a0c0bac",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 5,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-2:2025-04-19T15:30:00+02:00:30"
+      },
+      {
+        "eventId": "9880a303-dec3-4288-ad0f-258a61030c95",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 6,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-3:2025-04-22T18:00:00+02:00:60"
+      },
+      {
+        "eventId": "47b4e75e-f713-4c18-a67b-4671dc270b47",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 7,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-library:2025-04-18T11:00:00+02:00:30"
+      },
+      {
+        "eventId": "52882aa4-d633-4c3d-bf91-afdb00415106",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 8,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-work-review:2025-04-20T14:30:00+02:00:15"
+      },
+      {
+        "eventId": "d1f192b3-167d-4166-a158-a4c5c23ee46f",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 9,
+        "atVirtual": "2025-04-16T08:42:00.000Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SCHEDULE_JOB"
+        },
+        "causeId": "schedule:reminder:event-mama-birthday:2025-04-23T00:00:00+02:00:720"
+      },
+      {
+        "eventId": "b50d983d-2b8a-4770-87a3-8647f305f365",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 10,
+        "atVirtual": "2025-04-16T08:42:01.001Z",
+        "type": "APP_OPENED",
+        "payload": {
+          "appId": "settings"
+        },
+        "causeId": "fbfff19e-181b-48d4-acb4-ef470145bcd6"
+      },
+      {
+        "eventId": "9067e9fc-820f-4c5b-a3d7-aa3e909f8bc0",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 11,
+        "atVirtual": "2025-04-16T08:42:01.001Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SET_APP_VALUE"
+        },
+        "causeId": "a1f0ed57-af87-486e-bbcc-7a6e92b0d974"
+      },
+      {
+        "eventId": "da32bc85-1a1c-434d-b161-10fc495df2d5",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 12,
+        "atVirtual": "2025-04-16T08:42:03.007Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SET_APP_VALUE"
+        },
+        "causeId": "2915758a-5c7b-4758-8ed5-6a372fe09349"
+      },
+      {
+        "eventId": "c0800c53-2eda-4944-a5dc-6117baf4ca7e",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 13,
+        "atVirtual": "2025-04-16T08:42:03.007Z",
+        "type": "APP_CLOSED",
+        "payload": {
+          "appId": "settings"
+        },
+        "causeId": "d04fa930-f0eb-4123-a48e-4d5c2008cca4"
+      },
+      {
+        "eventId": "887b5bf8-3373-44af-9264-1ac2cd307cf2",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 14,
+        "atVirtual": "2025-04-16T08:42:05.010Z",
+        "type": "APP_OPENED",
+        "payload": {
+          "appId": "messages"
+        },
+        "causeId": "02436d4c-bd9f-45b8-a48d-8e455425357e"
+      },
+      {
+        "eventId": "e4bce917-1f0b-4bd4-b280-e1858a6537d2",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 15,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SET_APP_VALUE"
+        },
+        "causeId": "3e49a227-c367-44f7-a1e0-c46cf35a0163"
+      },
+      {
+        "eventId": "4dc9091c-88ff-48c6-b856-3c1d132eaa0a",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 16,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "CONVERSATION_OPENED",
+        "payload": {
+          "conversationId": "conv-sara"
+        },
+        "causeId": "6300a553-0a94-4826-adf7-8a2dd49c865d"
+      },
+      {
+        "eventId": "caac6cb7-4d3b-460a-ab12-17d95590d0e5",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 17,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "MESSAGE_READ",
+        "payload": {
+          "conversationId": "conv-sara",
+          "messageId": "conv-sara-msg-16"
+        },
+        "causeId": "4d4dc62b-79d1-4d97-a963-8d6d095930b8"
+      },
+      {
+        "eventId": "09968daf-ad8d-49d4-ad78-625cbf742f7c",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 18,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "MESSAGE_VIEWED",
+        "payload": {
+          "conversationId": "conv-sara",
+          "messageId": "conv-sara-msg-16"
+        },
+        "causeId": "4d4dc62b-79d1-4d97-a963-8d6d095930b8"
+      },
+      {
+        "eventId": "3bf69fe5-bf66-4cb3-8426-58624d4c3c37",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 19,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "MESSAGE_READ",
+        "payload": {
+          "conversationId": "conv-sara",
+          "messageId": "conv-sara-msg-17"
+        },
+        "causeId": "7850e859-d79f-4b90-977d-6db3d8ac1603"
+      },
+      {
+        "eventId": "b9075759-2f79-44f0-9b63-f34a413ae818",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 20,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "MESSAGE_VIEWED",
+        "payload": {
+          "conversationId": "conv-sara",
+          "messageId": "conv-sara-msg-17"
+        },
+        "causeId": "7850e859-d79f-4b90-977d-6db3d8ac1603"
+      },
+      {
+        "eventId": "a2539818-ad58-4658-b81e-ebfa2cf9f617",
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "packageVersion": 1,
+        "sequence": 21,
+        "atVirtual": "2025-04-16T08:42:06.238Z",
+        "type": "COMMAND_COMMITTED",
+        "payload": {
+          "kind": "SET_APP_VALUE"
+        },
+        "causeId": "df2ba015-96c0-43b4-9320-88b574eca15b"
+      }
+    ],
+    "jobs": [
+      {
+        "jobId": "alarm:wake-up:0:2025-04-17T05:30:00.000Z",
+        "idempotencyKey": "alarm:wake-up:0:2025-04-17T05:30:00.000Z",
+        "kind": "time:alarm",
+        "payload": {
+          "alarmId": "wake-up",
+          "revision": 0
+        },
+        "dueVirtualAt": "2025-04-17T05:30:00.000Z",
+        "sequence": 3,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-1:2025-04-17T11:00:00+02:00:30",
+        "idempotencyKey": "reminder:event-1:2025-04-17T11:00:00+02:00:30",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-1",
+          "startsAt": "2025-04-17T11:00:00+02:00",
+          "reminderMinutes": 30
+        },
+        "dueVirtualAt": "2025-04-17T08:30:00.000Z",
+        "sequence": 4,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-2:2025-04-19T15:30:00+02:00:30",
+        "idempotencyKey": "reminder:event-2:2025-04-19T15:30:00+02:00:30",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-2",
+          "startsAt": "2025-04-19T15:30:00+02:00",
+          "reminderMinutes": 30
+        },
+        "dueVirtualAt": "2025-04-19T13:00:00.000Z",
+        "sequence": 5,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-3:2025-04-22T18:00:00+02:00:60",
+        "idempotencyKey": "reminder:event-3:2025-04-22T18:00:00+02:00:60",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-3",
+          "startsAt": "2025-04-22T18:00:00+02:00",
+          "reminderMinutes": 60
+        },
+        "dueVirtualAt": "2025-04-22T15:00:00.000Z",
+        "sequence": 6,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-library:2025-04-18T11:00:00+02:00:30",
+        "idempotencyKey": "reminder:event-library:2025-04-18T11:00:00+02:00:30",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-library",
+          "startsAt": "2025-04-18T11:00:00+02:00",
+          "reminderMinutes": 30
+        },
+        "dueVirtualAt": "2025-04-18T08:30:00.000Z",
+        "sequence": 7,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-work-review:2025-04-20T14:30:00+02:00:15",
+        "idempotencyKey": "reminder:event-work-review:2025-04-20T14:30:00+02:00:15",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-work-review",
+          "startsAt": "2025-04-20T14:30:00+02:00",
+          "reminderMinutes": 15
+        },
+        "dueVirtualAt": "2025-04-20T12:15:00.000Z",
+        "sequence": 8,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      },
+      {
+        "jobId": "reminder:event-mama-birthday:2025-04-23T00:00:00+02:00:720",
+        "idempotencyKey": "reminder:event-mama-birthday:2025-04-23T00:00:00+02:00:720",
+        "kind": "time:reminder",
+        "payload": {
+          "eventId": "event-mama-birthday",
+          "startsAt": "2025-04-23T00:00:00+02:00",
+          "reminderMinutes": 720
+        },
+        "dueVirtualAt": "2025-04-22T10:00:00.000Z",
+        "sequence": 9,
+        "sessionId": "db3df406-a7fd-4403-b05b-27442d8f3d75",
+        "packageId": "maya-hassan-phone",
+        "epoch": 0,
+        "state": "queued"
+      }
+    ],
+    "completedJobKeys": [],
+    "committedCommands": [
+      "27f8081c-1f4e-4857-8c61-380a55f44319",
+      "f8fbe5a6-9ea8-4349-ad5b-e683d982daf2",
+      "schedule:alarm:wake-up:0:2025-04-17T05:30:00.000Z",
+      "schedule:reminder:event-1:2025-04-17T11:00:00+02:00:30",
+      "schedule:reminder:event-2:2025-04-19T15:30:00+02:00:30",
+      "schedule:reminder:event-3:2025-04-22T18:00:00+02:00:60",
+      "schedule:reminder:event-library:2025-04-18T11:00:00+02:00:30",
+      "schedule:reminder:event-work-review:2025-04-20T14:30:00+02:00:15",
+      "schedule:reminder:event-mama-birthday:2025-04-23T00:00:00+02:00:720",
+      "fbfff19e-181b-48d4-acb4-ef470145bcd6",
+      "a1f0ed57-af87-486e-bbcc-7a6e92b0d974",
+      "2915758a-5c7b-4758-8ed5-6a372fe09349",
+      "d04fa930-f0eb-4123-a48e-4d5c2008cca4",
+      "02436d4c-bd9f-45b8-a48d-8e455425357e",
+      "3e49a227-c367-44f7-a1e0-c46cf35a0163",
+      "6300a553-0a94-4826-adf7-8a2dd49c865d",
+      "4d4dc62b-79d1-4d97-a963-8d6d095930b8",
+      "7850e859-d79f-4b90-977d-6db3d8ac1603",
+      "df2ba015-96c0-43b4-9320-88b574eca15b"
+    ],
+    "journalPruned": 0
+  }
+}

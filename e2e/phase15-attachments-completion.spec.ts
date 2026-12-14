@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 async function open(page: Page, name: string) {
   await page.getByRole('button', { name: 'Go home', exact: true }).click();
@@ -13,6 +14,7 @@ test('AC-055 known internal message URLs route locally and unknown URLs remain i
   const origin = new URL(page.url()).origin;
   page.on('request', request => { if (/^https?:/.test(request.url()) && new URL(request.url()).origin !== origin) external.push(request.url()); });
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await open(page, 'Messages');
   await page.locator('.conversation-row').filter({ hasText: 'Sara Hassan' }).click();
   const text = 'الطريق (dayra.example/campus-route)، unknown.example/private';
@@ -38,6 +40,7 @@ test('AC-055 ready inline audio attachment decodes, plays, pauses and resumes wi
   const origin = new URL(page.url()).origin;
   page.on('request', request => { if (/^https?:/.test(request.url()) && new URL(request.url()).origin !== origin) external.push(request.url()); });
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await open(page, 'Messages');
   await page.locator('.conversation-row').filter({ hasText: 'Kareem' }).click();
   const audio = page.locator('.app-messages .attachment audio');

@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-11T21:47:53.938Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [],
+  "captures": [],
+  "system": [
+    {
+      "engine": "chromium",
+      "status": "PASS",
+      "checks": [
+        "Published-checkpoint exported save imported through UI without losing selected thread or message draft",
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Bottom home gesture continues at post-resize visual bar coordinates with CSS safe-area fixture (47px/34px)",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ]
+    },
+    {
+      "engine": "firefox",
+      "status": "FAIL",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)"
+      ],
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.home-screen') to be visible\u001b[22m\n\u001b[2m    36 × locator resolved to hidden <section hidden=\"\" class=\"home-screen\">…</section>\u001b[22m\n"
+    },
+    {
+      "engine": "webkit",
+      "status": "PASS",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Bottom home gesture continues at post-resize visual bar coordinates with CSS safe-area fixture (47px/34px)",
+        "Complete offline package, offline reload, lazy app route, calculator value + draft + save identity preserved"
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "engine": "firefox",
+      "id": "system",
+      "message": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.home-screen') to be visible\u001b[22m\n\u001b[2m    36 × locator resolved to hidden <section hidden=\"\" class=\"home-screen\">…</section>\u001b[22m\n"
+    }
+  ],
+  "installManifest": {
+    "display": "standalone",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
+    "icons": [
+      {
+        "src": "icons/qamar-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "favicon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      }
+    ],
+    "validation": "PNG dimensions checked; manifest install metadata served under scoped preview. OS installation remains unverified."
+  },
+  "browserVersion": "159.0.8154.6",
+  "finishedAt": "2026-12-11T21:51:36.235Z"
+}

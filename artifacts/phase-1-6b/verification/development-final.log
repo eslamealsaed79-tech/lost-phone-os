@@ -1,0 +1,14 @@
+
+Running 3 tests using 1 worker
+
+(node:10868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (9.2s)
+(node:11208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [firefox] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (37.8s)
+(node:2980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [webkit] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (1.3m)
+
+  3 passed (2.9m)

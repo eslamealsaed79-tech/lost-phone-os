@@ -1,0 +1,127 @@
+{
+  "verification": "Windows headless Chromium browser verification; no Android or iOS physical installation performed",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "manifest": {
+    "url": "http://127.0.0.1:4186/lost-phone-os/manifest.webmanifest",
+    "errors": [],
+    "data": "{\n  \"name\": \"Qamar OS\",\n  \"short_name\": \"Qamar\",\n  \"id\": \"./\",\n  \"start_url\": \"./\",\n  \"scope\": \"./\",\n  \"display\": \"standalone\",\n  \"display_override\": [\"standalone\", \"minimal-ui\"],\n  \"description\": \"A fictional smartphone experience that becomes your screen.\",\n  \"background_color\": \"#f7f8fc\",\n  \"theme_color\": \"#f7f8fc\",\n  \"icons\": [\n    { \"src\": \"icons/qamar-192.png\", \"sizes\": \"192x192\", \"type\": \"image/png\", \"purpose\": \"any\" },\n    { \"src\": \"icons/qamar-512.png\", \"sizes\": \"512x512\", \"type\": \"image/png\", \"purpose\": \"any\" },\n    { \"src\": \"icons/qamar-maskable-512.png\", \"sizes\": \"512x512\", \"type\": \"image/png\", \"purpose\": \"maskable\" },\n    { \"src\": \"favicon.svg\", \"sizes\": \"any\", \"type\": \"image/svg+xml\", \"purpose\": \"any\" }\n  ]\n}\n",
+    "parsed": {
+      "scope": "http://127.0.0.1:4186/lost-phone-os/"
+    },
+    "manifest": {
+      "backgroundColor": "rgba(247,248,252,1)",
+      "description": "A fictional smartphone experience that becomes your screen.",
+      "display": "kStandalone",
+      "displayOverrides": [
+        "kStandalone",
+        "kMinimalUi"
+      ],
+      "icons": [
+        {
+          "url": "http://127.0.0.1:4186/lost-phone-os/icons/qamar-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        },
+        {
+          "url": "http://127.0.0.1:4186/lost-phone-os/icons/qamar-512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        },
+        {
+          "url": "http://127.0.0.1:4186/lost-phone-os/icons/qamar-maskable-512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        },
+        {
+          "url": "http://127.0.0.1:4186/lost-phone-os/favicon.svg",
+          "sizes": "0x0",
+          "type": "image/svg+xml"
+        }
+      ],
+      "id": "http://127.0.0.1:4186/",
+      "name": "Qamar OS",
+      "orientation": "DEFAULT",
+      "preferRelatedApplications": false,
+      "scope": "http://127.0.0.1:4186/lost-phone-os/",
+      "startUrl": "http://127.0.0.1:4186/lost-phone-os/",
+      "themeColor": "rgba(247,248,252,1)"
+    }
+  },
+  "installability": {
+    "installabilityErrors": []
+  },
+  "icons": [
+    {
+      "src": "icons/qamar-192.png",
+      "width": 192,
+      "height": 192,
+      "purpose": "any"
+    },
+    {
+      "src": "icons/qamar-512.png",
+      "width": 512,
+      "height": 512,
+      "purpose": "any"
+    },
+    {
+      "src": "icons/qamar-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "purpose": "maskable"
+    }
+  ],
+  "files": [
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "1e23a7344f5c1714a5b15b3a86921fb72feb739c3a5f81c7bf132f87485c0834"
+    },
+    {
+      "path": "icons/qamar-192.png",
+      "sha256": "8088f49422eb171e1b7d0624c745737ad9506578160392fba66741e56c468776"
+    },
+    {
+      "path": "icons/qamar-512.png",
+      "sha256": "924ca89ad14a2c814cc7fe2f65de7fbca8387a5457b69ba21f5194a9fd0c0c13"
+    },
+    {
+      "path": "icons/qamar-maskable-512.png",
+      "sha256": "10d195a683d44b4ee1862672651ee0dc0f1897d11210d2ac5f98d3a7eb4bbe1e"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "4ca43ad467420ddfa3fb0fb4fb655e65edc19229707b99efc59ee0cab14bd60c"
+    }
+  ],
+  "finalArtifactBinding": {
+    "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+    "workerVersion": "0e1a3181a8c585296570",
+    "method": "Read-only comparison of manifest and icon bytes in the final release dist to the HTTP bytes recorded by the earlier CDP check. Prior CDP proof is reused only for these byte-identical resources. No new browser check or physical installation is claimed.",
+    "files": [
+      {
+        "path": "manifest.webmanifest",
+        "matchesEarlierCDPHTTP": true,
+        "sha256": "1e23a7344f5c1714a5b15b3a86921fb72feb739c3a5f81c7bf132f87485c0834"
+      },
+      {
+        "path": "icons/qamar-192.png",
+        "matchesEarlierCDPHTTP": true,
+        "sha256": "8088f49422eb171e1b7d0624c745737ad9506578160392fba66741e56c468776"
+      },
+      {
+        "path": "icons/qamar-512.png",
+        "matchesEarlierCDPHTTP": true,
+        "sha256": "924ca89ad14a2c814cc7fe2f65de7fbca8387a5457b69ba21f5194a9fd0c0c13"
+      },
+      {
+        "path": "icons/qamar-maskable-512.png",
+        "matchesEarlierCDPHTTP": true,
+        "sha256": "10d195a683d44b4ee1862672651ee0dc0f1897d11210d2ac5f98d3a7eb4bbe1e"
+      },
+      {
+        "path": "icons/apple-touch-icon.png",
+        "matchesEarlierCDPHTTP": true,
+        "sha256": "4ca43ad467420ddfa3fb0fb4fb655e65edc19229707b99efc59ee0cab14bd60c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+
+Running 3 tests using 1 worker
+
+(node:3208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (3.7s)
+(node:41864) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [firefox] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (1.0m)
+(node:37668) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [webkit] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection (24.8s)
+
+
+  1) [chromium] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1
+    Call log:
+      - navigating to "http://127.0.0.1:4188/lost-phone-os/?dev=1", waiting until "load"
+
+
+      25 | async function enter(page: Page) {
+      26 |   await page.addInitScript(() => localStorage.setItem('qamar-intro', '1'));
+    > 27 |   await page.goto('./?dev=1');
+         |              ^
+      28 |   await expect(page.locator('.home-screen')).toBeVisible();
+      29 | }
+      30 |
+        at enter (C:\Users\eslam\.codex\worktrees\phase-1-6b\lost-phone-os\e2e\native-motion.spec.ts:27:14)
+        at C:\Users\eslam\.codex\worktrees\phase-1-6b\lost-phone-os\e2e\native-motion.spec.ts:281:3
+
+    Error: No uncaught browser errors
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+    + ]
+
+      13 | });
+      14 | test.afterEach(({ page }) => {
+    > 15 |   expect.soft(browserErrors.get(page) ?? [], 'No uncaught browser errors').toEqual([]);
+         |                                                                            ^
+      16 | });
+      17 |
+      18 | const save = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('qamar-runtime-v2')!) as {
+        at C:\Users\eslam\.codex\worktrees\phase-1-6b\lost-phone-os\e2e\native-motion.spec.ts:15:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\native-motion.spec.ts:280:1 › locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection 
+  2 passed (2.0m)

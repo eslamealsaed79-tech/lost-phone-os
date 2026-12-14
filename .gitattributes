@@ -1,2 +1,11 @@
 public/** -text
 *.pdf binary
+artifacts/phase-1-6b/** -text
+src/apps/adaptive.css text eol=lf
+src/shell/adaptive.css text eol=lf
+src/shell/display.test.ts text eol=lf
+src/shell/display.ts text eol=lf
+src/shell/pwa-install.css text eol=lf
+src/shell/pwa-install.test.tsx text eol=lf
+src/shell/pwa-install.ts text eol=lf
+src/shell/PwaInstall.tsx text eol=lf

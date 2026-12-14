@@ -1,0 +1,3381 @@
+{
+  "at": "2026-12-11T21:32:30.130Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "9917e538e0c8a4e45462a907c5977060214d710b0dff6dcdb31516032d33e68a",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [
+    {
+      "variant": "small-phone-en-light",
+      "id": "messages",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "photos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "notes",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Recently deleted",
+            "width": 119.03125
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "files",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "phone",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "contacts",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "mail",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Trash",
+            "width": 43.40625
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "browser",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "social",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "maps",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 92
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 110.40000915527344
+          }
+        ],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "voice-memos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "calendar",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "clock",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "calculator",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-light",
+      "id": "settings",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "messages",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "FAIL",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "error": "page.waitForFunction: Timeout 7000ms exceeded."
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "photos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "notes",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Recently deleted",
+            "width": 119.03125
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "files",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "phone",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "contacts",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "mail",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Trash",
+            "width": 43.40625
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "browser",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "social",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "maps",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 92
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 110.40000915527344
+          }
+        ],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "voice-memos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "calendar",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "clock",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "calculator",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "id": "settings",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "en",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "ltr",
+        "language": "en",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "messages",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "photos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "notes",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "المحذوفة مؤخرًا",
+            "width": 105.734375
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "files",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "phone",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "contacts",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "mail",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "الأرشيف",
+            "width": 56.078125
+          },
+          {
+            "text": "المحذوفات",
+            "width": 69.109375
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "browser",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "social",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "maps",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 92
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "Campus Station",
+            "width": 110.40000915527344
+          }
+        ],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "voice-memos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "calendar",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "clock",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "calculator",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "id": "settings",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "light",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "light",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "id": "messages",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "id": "photos",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "id": "notes",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [
+          {
+            "text": "المحذوفة مؤخرًا",
+            "width": 105.734375
+          }
+        ],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "id": "files",
+      "dimensions": [
+        320,
+        568
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      },
+      "detail": {
+        "innerWidth": 320,
+        "innerHeight": 568,
+        "visualHeight": 568,
+        "direction": "rtl",
+        "language": "ar",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        },
+        "appWidth": 320,
+        "appScrollWidth": 320,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false
+      }
+    }
+  ],
+  "captures": [
+    {
+      "variant": "small-phone-en-light",
+      "surface": "home",
+      "path": "captures/small-phone-en-light-home.png",
+      "sha256": "c54d418b3833a8d998c5137dafbef7a2c2856c57e68c05a00830d6d77e065b96"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "messages-root",
+      "path": "captures/small-phone-en-light-messages-root.png",
+      "sha256": "90bf28e6b835282d00f21f42c019e6bbe14c00a123368aecba42d87090063ef8"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "messages-detail",
+      "path": "captures/small-phone-en-light-messages-detail.png",
+      "sha256": "49fb1a9ec431fcf746166dd3629c8f36b8c0acbf7173a2f41ffe857ec0da85ec"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "photos-root",
+      "path": "captures/small-phone-en-light-photos-root.png",
+      "sha256": "95d75de2b1d9c47ad130456776a36e39ca53a035f182ea2295ae14203c6f3633"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "photos-detail",
+      "path": "captures/small-phone-en-light-photos-detail.png",
+      "sha256": "dd7bd558f11addd543a4aa456afff9df30389101b0eaabe5955bc693eb494890"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "notes-root",
+      "path": "captures/small-phone-en-light-notes-root.png",
+      "sha256": "8482eb97d0f37185ec1fe0c30e02c0565dac07fef8837200661124238fefddf4"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "notes-detail",
+      "path": "captures/small-phone-en-light-notes-detail.png",
+      "sha256": "56a5cd94ba0b7229d6e4852ac322c6a8cef625d6897b5551cee08d9829eac5f0"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "files-root",
+      "path": "captures/small-phone-en-light-files-root.png",
+      "sha256": "603e234589aed3d1afc99703e28aee55049592ecfa795e220b4f50e102ca15dc"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "files-detail",
+      "path": "captures/small-phone-en-light-files-detail.png",
+      "sha256": "084ded6c3e592fc03031fa35f22e6505eef3c94613517b600fafe68848e15407"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "phone-root",
+      "path": "captures/small-phone-en-light-phone-root.png",
+      "sha256": "a93fc03a2a18e23b368be80122652054d76a8959d569d927beeb09cdbfa9253a"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "phone-detail",
+      "path": "captures/small-phone-en-light-phone-detail.png",
+      "sha256": "5f64e8ec03ad3ed3cd0d414fa8330382fe4ddb0808d143a4e62763e4a6eab019"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "contacts-root",
+      "path": "captures/small-phone-en-light-contacts-root.png",
+      "sha256": "1b6c6531428fe686410b7c422e46ee309510140f3a71816ec47b7232dd24e339"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "contacts-detail",
+      "path": "captures/small-phone-en-light-contacts-detail.png",
+      "sha256": "d476e1c6d861e4dd00d7229c35becc0fdebfaf0599e37229e93aace0c9b40ba8"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "mail-root",
+      "path": "captures/small-phone-en-light-mail-root.png",
+      "sha256": "37d47770a765f2636d626a6244769bb9f6a24c73c7815fc3307e69c5fc8dfc5f"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "mail-detail",
+      "path": "captures/small-phone-en-light-mail-detail.png",
+      "sha256": "0d46989da3feba056e50cff28b798d5d7b1646a6cf630f340327ba2d8a4e08ac"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "browser-root",
+      "path": "captures/small-phone-en-light-browser-root.png",
+      "sha256": "5becd9b8b1a3d1379443815466a5b16738de500f8796751ff276d9ade5bdb009"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "browser-detail",
+      "path": "captures/small-phone-en-light-browser-detail.png",
+      "sha256": "444572d85de8f34aa1bda1caec4b1524144aadd7f9b9fc2982d6cae236b610d6"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "social-root",
+      "path": "captures/small-phone-en-light-social-root.png",
+      "sha256": "9052318628b5bd2fa2c89a188c69af5774359eeca5cf2199f14a6fc1443683b7"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "social-detail",
+      "path": "captures/small-phone-en-light-social-detail.png",
+      "sha256": "e4dd86b5f5eb4e97228cc4ab19180752b77cf7753e2410e505a7e1cb00233daa"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "maps-root",
+      "path": "captures/small-phone-en-light-maps-root.png",
+      "sha256": "a815345cb0ce4b12a53ad7403db00e05187b443ed72a9068188aa6f7550ff803"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "maps-detail",
+      "path": "captures/small-phone-en-light-maps-detail.png",
+      "sha256": "26b2b01264d7a97b2728b5b2ab67591c9d91bab5af23a48dbcc9dee52d38eba7"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "voice-memos-root",
+      "path": "captures/small-phone-en-light-voice-memos-root.png",
+      "sha256": "36796f19cb4c819837d16dd568c1ee6d799021a0db147d1a452c5f47f7c0a3ab"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "voice-memos-detail",
+      "path": "captures/small-phone-en-light-voice-memos-detail.png",
+      "sha256": "5b8ef8a9d71d4d252383ab6dff04991082686a90a13cf632feeac9db7b59f551"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "calendar-root",
+      "path": "captures/small-phone-en-light-calendar-root.png",
+      "sha256": "60f90b3b3f61c5915e68544787b1d99e39d443c9444dd83982c23f254d0a8937"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "calendar-detail",
+      "path": "captures/small-phone-en-light-calendar-detail.png",
+      "sha256": "f34993a9271bdd73352efad6924b9b83de8439ec55c880ea84d2d48156152bdf"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "clock-root",
+      "path": "captures/small-phone-en-light-clock-root.png",
+      "sha256": "38be601ca4fd96537608f4fe33b4f2bb7161d6ff4e820f022634af965e295058"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "clock-detail",
+      "path": "captures/small-phone-en-light-clock-detail.png",
+      "sha256": "28b5457ec85a8d9751ba3cdfa7206810b41bbd51ea8f0c9f08075166efdf6661"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "calculator-root",
+      "path": "captures/small-phone-en-light-calculator-root.png",
+      "sha256": "520dc77d73401050e82e7d8a16546d59eee845f2d6a69c0398f07a5283c9f102"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "calculator-detail",
+      "path": "captures/small-phone-en-light-calculator-detail.png",
+      "sha256": "3ca3cf4e0e4c720456f9bae37df04025d19ee085d478bb152f2d27a9c0f038dd"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "settings-root",
+      "path": "captures/small-phone-en-light-settings-root.png",
+      "sha256": "625f82d7bf9135f573143005516b9584a9690aef9018a9fefb83c1671982650a"
+    },
+    {
+      "variant": "small-phone-en-light",
+      "surface": "settings-detail",
+      "path": "captures/small-phone-en-light-settings-detail.png",
+      "sha256": "556ea8f84e3ce37c09c032ea50ce3e01263bbd3a74e75a713d22300829cf58a6"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "home",
+      "path": "captures/small-phone-en-dark-home.png",
+      "sha256": "c54d418b3833a8d998c5137dafbef7a2c2856c57e68c05a00830d6d77e065b96"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "messages-root",
+      "path": "captures/small-phone-en-dark-messages-root.png",
+      "sha256": "6cc0329abd266448b06343d2e5ec804e6b5f87b34b150eaf5a34037a32d0367c"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "messages-failure",
+      "path": "captures/small-phone-en-dark-messages-failure.png",
+      "sha256": "34a89cde734fb2936f6fa87c1f465c319418ccf8b323976baa2af4223f6d5a31"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "photos-root",
+      "path": "captures/small-phone-en-dark-photos-root.png",
+      "sha256": "f9eabf08072ee6482b985bf4f51c0a76a1e1714cc2bdaa25b9f19487217450ea"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "photos-detail",
+      "path": "captures/small-phone-en-dark-photos-detail.png",
+      "sha256": "617e84666fd83aa930fb84f3b178f59ea7cc778b8c8b135744380322eb15b8ce"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "notes-root",
+      "path": "captures/small-phone-en-dark-notes-root.png",
+      "sha256": "70e525ad072ac0ae4dc17b3968ed7ab7015f91fe53ee58214245918f119f1816"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "notes-detail",
+      "path": "captures/small-phone-en-dark-notes-detail.png",
+      "sha256": "3ea7549df89c2e55b65e83a5d369bea3b8d2c23228091a41e3a991e30c8bd046"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "files-root",
+      "path": "captures/small-phone-en-dark-files-root.png",
+      "sha256": "58fe7655ed2a36a18b06695a4aebb1fe73762eea1893ff59a18a713458f3d91e"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "files-detail",
+      "path": "captures/small-phone-en-dark-files-detail.png",
+      "sha256": "3037cd84c957066e9a40be2c8cf8ff17f2824aeeaae80bb2a0a5fd6e0bbe2a29"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "phone-root",
+      "path": "captures/small-phone-en-dark-phone-root.png",
+      "sha256": "9b133430689118770b9d8cff5c62766b89a587dab9480c2121b77b24b4ef774c"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "phone-detail",
+      "path": "captures/small-phone-en-dark-phone-detail.png",
+      "sha256": "d48d97321c1c10eb90089ea1b519e64965f5e2cac5e31b10cab5acc165d730d0"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "contacts-root",
+      "path": "captures/small-phone-en-dark-contacts-root.png",
+      "sha256": "af04e15c4598982e6ebb6a1947f2d83368c34f9ca5ec9151ae90143c56e979b6"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "contacts-detail",
+      "path": "captures/small-phone-en-dark-contacts-detail.png",
+      "sha256": "e0fa21c70fc6ddbfa8aa673f2592baa2ff1c1e50c16b7c213345b2f31591d9bd"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "mail-root",
+      "path": "captures/small-phone-en-dark-mail-root.png",
+      "sha256": "20105515a44c3d799021a1d3d10a8e915c034ad2cbcc542b636f509550feb018"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "mail-detail",
+      "path": "captures/small-phone-en-dark-mail-detail.png",
+      "sha256": "9e835656a0b9b673601759bd8003e9ad542f5e23e65f4ae3be0e4d5f9478d1fc"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "browser-root",
+      "path": "captures/small-phone-en-dark-browser-root.png",
+      "sha256": "b7a73c3548ff0c772105d4313cd6e0a730811dc7080d41b0bcec796bd937802e"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "browser-detail",
+      "path": "captures/small-phone-en-dark-browser-detail.png",
+      "sha256": "ad0ebbbec169321274bb68689f4af8ed033e15a3eec5b9366349e925fd198104"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "social-root",
+      "path": "captures/small-phone-en-dark-social-root.png",
+      "sha256": "fc03bdd62ac5adc7df4f851c5235c811cf0e07c0a83abd06da2119c7b700d5c9"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "social-detail",
+      "path": "captures/small-phone-en-dark-social-detail.png",
+      "sha256": "fe2bf2bff4ce1ee01c88066c9c0a5cec9238e63dea28d9cc0c3556a9b51cca42"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "maps-root",
+      "path": "captures/small-phone-en-dark-maps-root.png",
+      "sha256": "7194ac1e9f65ba7d7bf9aa5c669fef86837552bea6c5e3c83c892e33ba114446"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "maps-detail",
+      "path": "captures/small-phone-en-dark-maps-detail.png",
+      "sha256": "98a0ee56eac65b76fce98f5fa29f28a9a0f5b5d199ef84a23ca1f2e35ab1e8d2"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "voice-memos-root",
+      "path": "captures/small-phone-en-dark-voice-memos-root.png",
+      "sha256": "4b9533237a0ea863e915cdc8b4da508d1aae71105bc00d264f8b8951922fb484"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "voice-memos-detail",
+      "path": "captures/small-phone-en-dark-voice-memos-detail.png",
+      "sha256": "a5b95de98449bb9c4b10d834c96fbeaaad72828cbef0047a878c5eb4acf054f0"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "calendar-root",
+      "path": "captures/small-phone-en-dark-calendar-root.png",
+      "sha256": "21088f4b6b77be2c24b3754e7820b5ae098a75050bcc9c2fa3660e6195dd3948"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "calendar-detail",
+      "path": "captures/small-phone-en-dark-calendar-detail.png",
+      "sha256": "0f626acefa4f973da83fdc61895c9be76e786af5fa99e47af4ca99d91856e0aa"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "clock-root",
+      "path": "captures/small-phone-en-dark-clock-root.png",
+      "sha256": "02291419f6addc34396e424d656171a84fbdeaa4c6551cc219848b7b1a094415"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "clock-detail",
+      "path": "captures/small-phone-en-dark-clock-detail.png",
+      "sha256": "7aaeee80fa399839f5ccddb49b4e35c0a7e294c7c6a43090b8be746e77e3af26"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "calculator-root",
+      "path": "captures/small-phone-en-dark-calculator-root.png",
+      "sha256": "dd94c9ccab1e8435edad2f3b59303d141103dddcbe4545c258f736b58ac8e5e5"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "calculator-detail",
+      "path": "captures/small-phone-en-dark-calculator-detail.png",
+      "sha256": "96288671ab8b26a3831e3b22f7c30d90abdb94ac79901d9036daf7f9dd24c8d3"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "settings-root",
+      "path": "captures/small-phone-en-dark-settings-root.png",
+      "sha256": "1ad35b3f81df2a63f02c87e3fafe2caea5c3766c88b7e85cfeca659b1104ae53"
+    },
+    {
+      "variant": "small-phone-en-dark",
+      "surface": "settings-detail",
+      "path": "captures/small-phone-en-dark-settings-detail.png",
+      "sha256": "70c06053edfd4fe4e979ce9a20d9c4b2a9f0e7c561d567c397f5289188f72d5f"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "home",
+      "path": "captures/small-phone-ar-light-home.png",
+      "sha256": "1ab99eb7fd0ee32db460a62dceb6f17df092e54212306a3bd88181a5b29a3165"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "messages-root",
+      "path": "captures/small-phone-ar-light-messages-root.png",
+      "sha256": "fdfec33aa21b595409890e98d8834268ee833a12369098908941f17f1c6a9cd8"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "messages-detail",
+      "path": "captures/small-phone-ar-light-messages-detail.png",
+      "sha256": "8074af216e8fcca648b4ec9e8a16cfda4d285d7186f4b4924ac49313be35c301"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "photos-root",
+      "path": "captures/small-phone-ar-light-photos-root.png",
+      "sha256": "75023d576686bf3d594e14131ef8861f4e20b4d04320a2d5715ad96e75d516a7"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "photos-detail",
+      "path": "captures/small-phone-ar-light-photos-detail.png",
+      "sha256": "f8c1ebe0d3653cab2722e2c32f6d6bd7bb6dbf6137ccdef7eeb51e4b1ebdfbf2"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "notes-root",
+      "path": "captures/small-phone-ar-light-notes-root.png",
+      "sha256": "d34c7c40025bb529b39765a19db8277c62e47b095dc817be07aea491616b4642"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "notes-detail",
+      "path": "captures/small-phone-ar-light-notes-detail.png",
+      "sha256": "3363551853cd41e3f80a47963d77e06735af52b8b8f752d8e8dd7bed8ee4bcae"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "files-root",
+      "path": "captures/small-phone-ar-light-files-root.png",
+      "sha256": "bb362b9fe0270171cad953f8cfc23117e2cf45001e0dee87b57963d593b26768"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "files-detail",
+      "path": "captures/small-phone-ar-light-files-detail.png",
+      "sha256": "92b26f423a5bd36e4e079328e981d369f8af56a567b366d3343c0dc860262722"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "phone-root",
+      "path": "captures/small-phone-ar-light-phone-root.png",
+      "sha256": "428e78390a4ba05725d6bca1f3183dd6a01cbb83cc2d394bfed8da3201de9395"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "phone-detail",
+      "path": "captures/small-phone-ar-light-phone-detail.png",
+      "sha256": "7daf78a62da6be972caa91253869ec358000c9aa155c5a67b19db5f386c67327"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "contacts-root",
+      "path": "captures/small-phone-ar-light-contacts-root.png",
+      "sha256": "e8ca3188fcb4e541d9358ca59b6323904870529ff6f62940ee650b57a3db1f64"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "contacts-detail",
+      "path": "captures/small-phone-ar-light-contacts-detail.png",
+      "sha256": "9c4669603757ef5d3640b42fd74331400ebf86d02ed5aaccdea7e4ef93b5fee6"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "mail-root",
+      "path": "captures/small-phone-ar-light-mail-root.png",
+      "sha256": "57db7b3341ebc5670b92268223194e464c75e8640984bd7570ca02f4028a57a9"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "mail-detail",
+      "path": "captures/small-phone-ar-light-mail-detail.png",
+      "sha256": "fe5ae22eb0efc857cf799b2295838d3a4ad64c977a0336a1f2e9346720af00ec"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "browser-root",
+      "path": "captures/small-phone-ar-light-browser-root.png",
+      "sha256": "3ea4bb8ead982c84d8821d74a9fde3bd1aa51e3cd0411d74e45163e4036e13ac"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "browser-detail",
+      "path": "captures/small-phone-ar-light-browser-detail.png",
+      "sha256": "7e300b592fd6814d0a562c8c9b38fee73478dda7518ad9c1f5457e778829954b"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "social-root",
+      "path": "captures/small-phone-ar-light-social-root.png",
+      "sha256": "3d7e7eaff82cdfa18471d83f257cfcb7e815a4cb0fc4362097fd55c5ccbd2c8f"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "social-detail",
+      "path": "captures/small-phone-ar-light-social-detail.png",
+      "sha256": "903e0702adbefb3cb8d9fab5425abd0a0a6fc90cb3d307e61de08e34f53b35cc"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "maps-root",
+      "path": "captures/small-phone-ar-light-maps-root.png",
+      "sha256": "9b21cf8b0ad84f1f2a41e9e26373ef96f25efdf3da2c87afe97d4661178155c8"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "maps-detail",
+      "path": "captures/small-phone-ar-light-maps-detail.png",
+      "sha256": "42c617d036449a367bd325ec4eb34017c67587c4c9363b736069f4f354804a45"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "voice-memos-root",
+      "path": "captures/small-phone-ar-light-voice-memos-root.png",
+      "sha256": "3bfb5d3e5be996fc6fc1d8b25d26857f6c8e007f614735ee0a8231c90ca2a661"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "voice-memos-detail",
+      "path": "captures/small-phone-ar-light-voice-memos-detail.png",
+      "sha256": "bf9a326721a98f1ad0a7cfcaa0e16b9423ecc2577a06626e498580fd650e9f57"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "calendar-root",
+      "path": "captures/small-phone-ar-light-calendar-root.png",
+      "sha256": "3fdec64dc82ab2a0e9b580d22ce2b6e66b0d69b5848aa16d04c244ccc54ba8dc"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "calendar-detail",
+      "path": "captures/small-phone-ar-light-calendar-detail.png",
+      "sha256": "a991e5da66b14379337debe58f9f4f056d0ae1cbe846a54064838fed0adbf48c"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "clock-root",
+      "path": "captures/small-phone-ar-light-clock-root.png",
+      "sha256": "aebfe999c13b82f70472d66350f0d19cd90102aa2ad01e600737fffde9b3430b"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "clock-detail",
+      "path": "captures/small-phone-ar-light-clock-detail.png",
+      "sha256": "1bc815e56c9869134a1ff42eb3dd1413a2b5b52573a03bac1dcbe059b73a74c4"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "calculator-root",
+      "path": "captures/small-phone-ar-light-calculator-root.png",
+      "sha256": "fe194ee7dd8655c61a3caae9a8410e2df572687b6a8073843cc33d4df868ef3c"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "calculator-detail",
+      "path": "captures/small-phone-ar-light-calculator-detail.png",
+      "sha256": "9fdea72befc84c9b4ae76a6c49d623084e49cd0aba796d2d5685723c3c1c15a6"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "settings-root",
+      "path": "captures/small-phone-ar-light-settings-root.png",
+      "sha256": "bfb0b210e5a21650b8654b094e583a49d948ae91396dcd152d512ebf795d6da0"
+    },
+    {
+      "variant": "small-phone-ar-light",
+      "surface": "settings-detail",
+      "path": "captures/small-phone-ar-light-settings-detail.png",
+      "sha256": "e2c843705a45df679826ac1f3faad6b37eced779a10a55898efea1da8f8d8489"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "home",
+      "path": "captures/small-phone-ar-dark-home.png",
+      "sha256": "1ab99eb7fd0ee32db460a62dceb6f17df092e54212306a3bd88181a5b29a3165"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "messages-root",
+      "path": "captures/small-phone-ar-dark-messages-root.png",
+      "sha256": "d2741c0e3ca4c207a6d0d55840656d739fa52f655a909a383893d090c9b4f8df"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "messages-detail",
+      "path": "captures/small-phone-ar-dark-messages-detail.png",
+      "sha256": "dc62e17733875c0599e2f87dc3dcb50795ea605a4eaa7d166c8af7c2d2872944"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "photos-root",
+      "path": "captures/small-phone-ar-dark-photos-root.png",
+      "sha256": "236aac827e10adb0bf925357916f1937970a86cf9855117812bb680197944076"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "photos-detail",
+      "path": "captures/small-phone-ar-dark-photos-detail.png",
+      "sha256": "e0f3b71266a4bdf175f161dbee4e358fea876b48c997cb2ba145741c00ef770d"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "notes-root",
+      "path": "captures/small-phone-ar-dark-notes-root.png",
+      "sha256": "d5271d59b95baf02e0da33b4800fed9e842c0c214c059b68d7ea8db9c293ab5b"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "notes-detail",
+      "path": "captures/small-phone-ar-dark-notes-detail.png",
+      "sha256": "cb47d8132914cd25ec07120d106797e8fc6ddbd4fc5d5bd00c4be03074d9ae49"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "files-root",
+      "path": "captures/small-phone-ar-dark-files-root.png",
+      "sha256": "6a00b4b1b34affa3988a3b36c297cbe74ac535bf5ae1c6ab7810d6b126bc8667"
+    },
+    {
+      "variant": "small-phone-ar-dark",
+      "surface": "files-detail",
+      "path": "captures/small-phone-ar-dark-files-detail.png",
+      "sha256": "df3194f06db5d0b5e06945196dae4bf281ce1ad49e8b464f4398ed0f8a0b6a5c"
+    }
+  ],
+  "system": [],
+  "errors": [],
+  "failures": [
+    {
+      "variant": "small-phone-en-dark",
+      "id": "messages",
+      "message": "page.waitForFunction: Timeout 7000ms exceeded."
+    }
+  ],
+  "browserVersion": "159.0.8154.6"
+}

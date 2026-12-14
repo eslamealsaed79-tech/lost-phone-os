@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-11T21:55:31.712Z",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Headless Chromium on Windows. Explicit capability fixtures, not physical device or native OS installation verification.",
+  "cases": [
+    {
+      "name": "safe-area-quick-home",
+      "status": "PASS",
+      "syntheticQuickGesture": {
+        "owner": "home",
+        "elapsedMs": 22.800000190734863,
+        "x": 195,
+        "y": 795,
+        "fixture": "same-frame synthetic pointer stream; not physical touch"
+      },
+      "checks": [
+        "Deterministic same-frame synthetic quick swipe commits Home from bar above34px safe-area fixture"
+      ]
+    }
+  ],
+  "failures": []
+}

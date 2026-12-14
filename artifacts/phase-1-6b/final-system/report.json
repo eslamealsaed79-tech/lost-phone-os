@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-11T21:39:25.964Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "45093b1943fb8423dc99fd3338291fb2bc1a2da82d75318864cd8455a9716567",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [],
+  "captures": [],
+  "system": [
+    {
+      "engine": "chromium",
+      "status": "FAIL",
+      "checks": [
+        "Published-checkpoint exported save imported through UI without losing selected thread or message draft",
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Bottom home gesture continues at post-resize visual bar coordinates with CSS safe-area fixture (47px/34px)"
+      ],
+      "error": "locator.waitFor: Error: strict mode violation: getByText('Ready for offline use') resolved to 2 elements:\n    1) <p>For offline play, keep Qamar open online until Of…</p> aka getByText('For offline play, keep Qamar')\n    2) <p role=\"status\">Ready for offline use · 104/104</p> aka getByText('Ready for offline use · 104/')\n\nCall log:\n\u001b[2m  - waiting for getByText('Ready for offline use') to be visible\u001b[22m\n"
+    },
+    {
+      "engine": "firefox",
+      "status": "FAIL",
+      "checks": [
+        "Real Fullscreen API entry from existing UI gesture",
+        "Real Fullscreen API exit, layout restored",
+        "Viewport keyboard resize + landscape + reload preserve message draft (OS keyboard unverified)",
+        "Bottom home gesture continues at post-resize visual bar coordinates with CSS safe-area fixture (47px/34px)"
+      ],
+      "error": "page.waitForFunction: Timeout 20000ms exceeded."
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "engine": "chromium",
+      "id": "system",
+      "message": "locator.waitFor: Error: strict mode violation: getByText('Ready for offline use') resolved to 2 elements:\n    1) <p>For offline play, keep Qamar open online until Of…</p> aka getByText('For offline play, keep Qamar')\n    2) <p role=\"status\">Ready for offline use · 104/104</p> aka getByText('Ready for offline use · 104/')\n\nCall log:\n\u001b[2m  - waiting for getByText('Ready for offline use') to be visible\u001b[22m\n"
+    },
+    {
+      "engine": "firefox",
+      "id": "system",
+      "message": "page.waitForFunction: Timeout 20000ms exceeded."
+    }
+  ],
+  "browserVersion": "159.0.8154.6"
+}

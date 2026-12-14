@@ -156,24 +156,38 @@ test('fictional call controls preserve contact and speaker state', async ({ page
 
 test('pointer gestures page Home, return Home, open multitasking and pull notifications', async ({ page }) => {
   await enter(page);
-  const screen = (await page.locator('.screen').boundingBox())!;
+  const settle = () => expect(page.locator('.screen')).toHaveAttribute('data-motion-count', '0');
   const swipe = async (x1: number, y1: number, x2: number, y2: number, hold = false) => {
-    await page.mouse.move(screen.x + x1, screen.y + y1);
+    await page.mouse.move(x1, y1);
     await page.mouse.down();
-    await page.mouse.move(screen.x + x2, screen.y + y2, { steps: hold ? 4 : 1 });
+    // A quick Home swipe needs real samples: a single mouse move can spend
+    // >420ms in a busy browser and be interpreted as the deliberate held swipe.
+    await page.mouse.move(x2, y2, { steps: 4 });
     if (hold) await page.waitForTimeout(450); // Deliberate physical swipe-and-hold duration.
     await page.mouse.up();
   };
-  await swipe(screen.width * .8, 420, screen.width * .2, 420);
+  // Motion publishes its count when a spring first starts. On fresh Home the
+  // counter is absent. Once we move, require an explicit zero after every flight.
+  await expect(page.locator('.screen:not([data-motion-count]), .screen[data-motion-count="0"]')).toBeVisible();
+  const screen = (await page.locator('.screen').boundingBox())!;
+  await swipe(screen.x + screen.width * .8, screen.y + screen.height * .5, screen.x + screen.width * .2, screen.y + screen.height * .5);
   await expect(page.getByRole('button', { name: 'Home page 2', exact: true })).toHaveAttribute('aria-current', 'page');
+  const homeSwipe = async (hold = false) => {
+    await settle();
+    const bar = (await page.locator('.home-indicator').boundingBox())!;
+    await swipe(bar.x + bar.width / 2, bar.y + bar.height / 2, bar.x + bar.width / 2, bar.y - 210, hold);
+  };
   await openApp(page, 'Messages');
-  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 210);
+  await homeSwipe();
   await expect(page.locator('.home-screen')).toBeVisible();
   await openApp(page, 'Messages');
-  await swipe(screen.width / 2, screen.height - 12, screen.width / 2, screen.height - 210, true);
+  await homeSwipe(true);
   await expect(page.locator('.switcher-overlay')).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
-  await swipe(45, 20, 45, screen.height * .45);
+  await settle();
+  const status = (await page.locator('.status-bar').boundingBox())!;
+  const currentScreen = (await page.locator('.screen').boundingBox())!;
+  await swipe(status.x + 45, status.y + status.height / 2, status.x + 45, currentScreen.y + currentScreen.height * .45);
   await expect(page.locator('.notifications-overlay')).toBeVisible();
 });
 

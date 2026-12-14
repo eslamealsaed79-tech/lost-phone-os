@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-12T03:55:00.973Z",
+  "environment": "Windows desktop, local installed dependencies, serial static checks and one Vitest worker; no browser/device claim",
+  "typecheck": {
+    "command": "rtk proxy npm run typecheck",
+    "startedAt": "2026-12-12T03:53:52.167Z",
+    "completedAt": "2026-12-12T03:53:54.791Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-typecheck.log"
+  },
+  "lint": {
+    "command": "rtk proxy npm run lint -- --format=json",
+    "startedAt": "2026-12-12T03:53:54.791Z",
+    "completedAt": "2026-12-12T03:53:56.619Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-lint.log",
+    "diagnostics": {
+      "errors": 0,
+      "warnings": 4168
+    }
+  },
+  "build": {
+    "command": "rtk npm run build",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/integrity-rebuild.log",
+    "report": "artifacts/phase-1-6b/verification/integrity-rebuild.json",
+    "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+    "files": 107,
+    "mismatches": 0
+  },
+  "unit": {
+    "command": "rtk proxy npm test -- --maxWorkers=1 --reporter=default --reporter=json --outputFile=artifacts/phase-1-6b/verification/refreshed-unit.json",
+    "startedAt": "2026-12-12T03:53:56.620Z",
+    "completedAt": "2026-12-12T03:55:00.929Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-unit.log",
+    "raw": "artifacts/phase-1-6b/verification/refreshed-unit.json",
+    "counts": {
+      "configured": 238,
+      "pass": 238,
+      "fail": 0,
+      "flaky": 0,
+      "skip": 0
+    },
+    "retriesConfigured": 0,
+    "testFiles": 24
+  }
+}

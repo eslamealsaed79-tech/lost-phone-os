@@ -1,0 +1,192 @@
+{
+  "at": "2026-12-11T22:29:20.502Z",
+  "baseURL": "http://127.0.0.1:4186/lost-phone-os/",
+  "artifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "environment": "Windows headless Chromium; viewport, pointer and touch emulation; real production UI; no application-state injection",
+  "limitations": [
+    "No physical Android or iPhone",
+    "Native installation prompts and launch not verified",
+    "Keyboard resize is a viewport simulation, not an OS IME",
+    "No physical safe-area/notch, real system bars or screen reader verification"
+  ],
+  "cases": [
+    {
+      "variant": "large-phone-ar-dark",
+      "id": "messages",
+      "dimensions": [
+        430,
+        932
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 430,
+        "innerHeight": 932,
+        "visualHeight": 932,
+        "direction": "rtl",
+        "language": "ar",
+        "displayMode": "adaptive",
+        "systemBars": "real",
+        "themeColor": "#111317",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 932
+        },
+        "appWidth": 430,
+        "appScrollWidth": 430,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false,
+        "motionCount": "0"
+      },
+      "detail": {
+        "innerWidth": 430,
+        "innerHeight": 932,
+        "visualHeight": 932,
+        "direction": "rtl",
+        "language": "ar",
+        "displayMode": "adaptive",
+        "systemBars": "real",
+        "themeColor": "#111317",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 932
+        },
+        "appWidth": 430,
+        "appScrollWidth": 430,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false,
+        "motionCount": "0"
+      }
+    },
+    {
+      "variant": "phone-landscape-ar-dark",
+      "id": "messages",
+      "dimensions": [
+        844,
+        390
+      ],
+      "language": "ar",
+      "theme": "dark",
+      "status": "PASS",
+      "root": {
+        "innerWidth": 844,
+        "innerHeight": 390,
+        "visualHeight": 390,
+        "direction": "rtl",
+        "language": "ar",
+        "displayMode": "adaptive",
+        "systemBars": "real",
+        "themeColor": "#111317",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        },
+        "appWidth": 844,
+        "appScrollWidth": 844,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false,
+        "motionCount": "0"
+      },
+      "detail": {
+        "innerWidth": 844,
+        "innerHeight": 390,
+        "visualHeight": 390,
+        "direction": "rtl",
+        "language": "ar",
+        "displayMode": "adaptive",
+        "systemBars": "real",
+        "themeColor": "#111317",
+        "theme": "dark",
+        "screen": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        },
+        "appWidth": 844,
+        "appScrollWidth": 844,
+        "horizontalOverflow": false,
+        "transform": "none",
+        "deviceTransform": "none",
+        "fakeSensorVisible": false,
+        "controlsOutsideScreen": [],
+        "debugBridge": false,
+        "motionCount": "0"
+      }
+    }
+  ],
+  "captures": [
+    {
+      "variant": "large-phone-ar-dark",
+      "surface": "home",
+      "path": "captures/large-phone-ar-dark-home.png",
+      "sha256": "c647d2329b0208f20535e675b9e0c3f70a222c11dbe890887577fc560c1394f8"
+    },
+    {
+      "variant": "phone-landscape-ar-dark",
+      "surface": "home",
+      "path": "captures/phone-landscape-ar-dark-home.png",
+      "sha256": "fe85b74541c8d1d3e36e7dbb69d3cb59638afe03e2cfe3a0996a431cd2bc1962"
+    }
+  ],
+  "system": [],
+  "errors": [],
+  "failures": [],
+  "installManifest": {
+    "display": "standalone",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
+    "icons": [
+      {
+        "src": "icons/qamar-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/qamar-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "favicon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      }
+    ],
+    "validation": "PNG dimensions checked; manifest install metadata served under scoped preview. OS installation remains unverified."
+  },
+  "browserVersion": "159.0.8154.6",
+  "finishedAt": "2026-12-11T22:29:41.222Z"
+}

@@ -1,0 +1,157 @@
+/* App layouts respond to the space inside the shell, including a resized visual
+   viewport. No presentation transform changes pointer or gesture coordinates. */
+.qamar-shell .app-content {
+  container: qamar-app / size;
+  min-width: 0;
+}
+.qamar-shell .app-content > * { min-width: 0; }
+.qamar-shell .app-content :is(input, textarea, select) { max-width: 100%; }
+.qamar-shell .app-content :is(.file-toolbar, .mail-thread-actions, .mail-reply-actions, .calendar-action-strip, .phone-actions, .midan-profile-actions) {
+  flex-wrap: wrap;
+}
+.qamar-shell .app-content :is(.file-type, .mail-avatar, .phone-avatar, .midan-avatar) { flex-shrink: 0; }
+.qamar-shell .app-content :is(.note-card b, .phone-detail h2, .qamar-event-detail h2, .district-sheet h2, .midan-author b, .midan-subhead > div) {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.qamar-shell .qamar-maps { min-height: 0; }
+.qamar-shell .qamar-calculator { overflow: auto; overscroll-behavior: contain; }
+.qamar-shell .qamar-photo-viewer .photo-caption { overflow-wrap: anywhere; }
+.qamar-shell .qamar-photo-viewer .photo-actions { flex-wrap: wrap; }
+.qamar-shell .qamar-photo-viewer .photo-actions button { flex: 1 0 40px; }
+.qamar-shell .thread .thread-profile { flex-shrink: 0; min-width: 0; }
+.qamar-shell .thread .thread-profile b { min-width: 0; overflow-wrap: anywhere; }
+.qamar-shell .thread .message-list { min-height: 0; }
+.qamar-shell .thread :is(.detail-sheet, .contact-picker, .attachment-picker) { min-height: 0; overflow: auto; }
+.qamar-shell .thread :is(.contact-picker, .attachment-picker) { max-height: 45cqh; flex-shrink: 1; }
+.qamar-shell .thread .attachment :is(audio, video) { max-width: 100%; }
+.qamar-shell .q-mail.compose-mail textarea { min-height: 130px; height: 45cqh; }
+.qamar-shell .note-editor > textarea { min-height: 120px; }
+.qamar-shell .document-renderer :is(audio, video) { max-height: 60cqh; }
+.qamar-shell .photo-share-list { max-height: 55cqh; }
+.qamar-shell .resource-dialog { max-height: calc(100cqh - 32px); overflow: auto; }
+
+/* iOS must not zoom the page when a compact search/composer receives focus.
+   Keep the note title's existing larger type. */
+@media (pointer: coarse) {
+  .qamar-shell .app-view .app-content :is(input, textarea, select) { font-size: max(16px, 1em); }
+  .qamar-shell .app-view .app-content .note-editor > input { font-size: 22px; }
+}
+
+@container qamar-app (max-width: 360px) {
+  .qamar-shell .qamar-photos .photos-tabs { gap: 1px; padding-inline: 6px; }
+  .qamar-shell .qamar-photos .photos-tabs button { padding-inline: 7px; }
+  .qamar-shell .qamar-photos .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .qamar-shell .qamar-photos .section-title-row { flex-wrap: wrap; }
+  .qamar-shell .qamar-calendar .calendar-tabs { gap: 0; padding-inline: 6px; }
+  .qamar-shell .qamar-calendar .calendar-tabs button { padding-inline: 10px; }
+  .qamar-shell .qamar-calendar .weekday-row,
+  .qamar-shell .qamar-calendar .month-grid { padding-inline: 2px; gap: 0; }
+  .qamar-shell .qamar-calendar .month-grid button { min-width: 0; }
+  .qamar-shell .qamar-clock .clock-tabs { padding-inline: 4px; gap: 0; }
+  .qamar-shell .qamar-clock .clock-tabs button { padding-inline: 8px; }
+  .qamar-shell .q-browser .browser-toolbar { flex-wrap: wrap; }
+  .qamar-shell .q-browser .browser-toolbar button { min-width: 44px; }
+  .qamar-shell .q-browser .site-cafe .site-sections { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .qamar-shell .q-mail .mail-thread-actions button { font-size: 12px; }
+  .qamar-shell .qamar-phone .phone-actions button { flex-basis: calc(50% - 8px); }
+  .qamar-shell .midan-tabs { overflow-x: auto; }
+  .qamar-shell .midan-tabs > button { padding-inline: 5px; font-size: 11px; }
+  .qamar-shell .midan-profile-hero { gap: 10px; }
+  .qamar-shell .midan-profile-numbers { gap: 5px; }
+}
+
+@container qamar-app (min-width: 600px) {
+  .qamar-shell .qamar-photos .photo-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .qamar-shell .photo-albums-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .qamar-shell .folder-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .qamar-shell .qamar-calendar .month-grid button { border-radius: 12px; }
+  .qamar-shell .qamar-phone .phone-keypad { justify-content: center; }
+  .qamar-shell .midan-post-list { max-width: 720px; margin-inline: auto; }
+  .qamar-shell .q-browser .site-intro,
+  .qamar-shell .q-browser .site-sections,
+  .qamar-shell .q-browser .site-links { max-width: 860px; margin-inline: auto; }
+}
+
+/* Landscape and the on-screen keyboard reduce app space independently of the
+   browser window. Preserve 44px targets and let content scroll if it cannot fit. */
+@container qamar-app (max-height: 360px) {
+  .qamar-shell .thread { padding-block-start: 44px; }
+  .qamar-shell .thread > .inline-back {
+    position: absolute; inset-block-start: 0; inset-inline-start: 0;
+    min-height: 44px; width: 38%; padding-inline: 8px; font-size: 13px;
+  }
+  .qamar-shell .thread .thread-profile {
+    position: absolute; inset-block-start: 0; inset-inline: 38% 0;
+    width: 62%; min-height: 44px; padding: 3px 8px; gap: 7px;
+  }
+  .qamar-shell .thread .thread-profile .avatar { width: 30px; height: 30px; font-size: 12px; }
+  .qamar-shell .thread .thread-profile b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .qamar-shell .thread .thread-profile small { display: none; }
+  .qamar-shell .thread .thread-search { flex-shrink: 0; }
+  .qamar-shell .thread .thread-search .search-field { margin-block: 2px; }
+  .qamar-shell .thread:has(.compose textarea:focus) .thread-search { display: none; }
+  .qamar-shell .thread .compose { padding-block: 4px; }
+  .qamar-shell .thread .compose textarea { max-height: 72px; }
+  .qamar-shell .midan-dm { position: relative; padding-block-start: 44px; }
+  .qamar-shell .midan-dm > .midan-back {
+    position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 38%;
+    height: 44px; padding-inline: 8px; font-size: 13px !important;
+  }
+  .qamar-shell .midan-dm > .thread { padding-block-start: 0; }
+  .qamar-shell .midan-dm > .thread > .thread-profile { inset-block-start: -44px; }
+  .qamar-shell .note-editor { gap: 8px; }
+  .qamar-shell .qamar-voice .waveform { height: 64px; margin-block: 8px; }
+  .qamar-shell .qamar-voice .voice-hero { padding-block: 8px; }
+  .qamar-shell .qamar-voice .voice-hero h2 { margin-block: 4px; font-size: 20px; }
+  .qamar-shell .qamar-voice .voice-transport-actions .voice-play-toggle { width: 48px; height: 48px; }
+  .qamar-shell .midan-story-media { min-height: 80px; }
+  .qamar-shell .midan-story-media > img,
+  .qamar-shell .midan-story-media video { max-height: 60cqh; }
+  .qamar-shell .qamar-photo-viewer .photo-caption { max-height: 30cqh; overflow: auto; padding-block: 4px; }
+  .qamar-shell .qamar-phone .dial-grid { gap: 4px 20px; }
+  .qamar-shell .qamar-phone .dial-grid button { width: 44px; height: 44px; }
+  .qamar-shell .qamar-phone .dial-number { min-height: 44px; padding-block: 2px; }
+  .qamar-shell .qamar-phone .dial-actions { margin-block-start: 4px; }
+  .qamar-shell .qamar-clock .world-main { padding-block: 8px; }
+  .qamar-shell .qamar-clock .stopwatch { padding-block: 10px; gap: 8px; }
+  .qamar-shell .qamar-clock .stopwatch output { font-size: 40px; }
+}
+
+@container qamar-app (min-width: 500px) and (max-height: 360px) {
+  .qamar-shell .qamar-phone .phone-keypad {
+    display: grid; grid-template-columns: minmax(160px, 1fr) minmax(170px, 1fr);
+    grid-template-rows: 1fr 1fr auto; gap: 4px 16px; padding-block: 6px;
+  }
+  .qamar-shell .qamar-phone .dial-number { grid-column: 1; grid-row: 1; align-self: end; }
+  .qamar-shell .qamar-phone .dial-actions { grid-column: 1; grid-row: 2; align-self: start; margin: 0; gap: 8px; }
+  .qamar-shell .qamar-phone .dial-grid { grid-column: 2; grid-row: 1 / 4; gap: 4px 12px; justify-self: center; }
+  .qamar-shell .qamar-phone .phone-feedback { grid-column: 1; grid-row: 3; margin: 0; }
+  .qamar-shell .qamar-calculator {
+    display: grid; grid-template-columns: minmax(130px, .8fr) minmax(250px, 1.2fr);
+    grid-template-rows: 44px minmax(110px, 1fr) auto;
+    column-gap: 16px; min-height: 244px;
+  }
+  .qamar-shell .qamar-calculator .calc-toolbar { grid-column: 1; grid-row: 1; }
+  .qamar-shell .qamar-calculator .calc-display { grid-column: 1; grid-row: 2; height: auto; min-height: 0; }
+  .qamar-shell .qamar-calculator .calc-status { grid-column: 1; grid-row: 3; }
+  .qamar-shell .qamar-calculator .calc-keys {
+    grid-column: 2; grid-row: 1 / 4; min-height: 224px; gap: 4px;
+    grid-template-rows: repeat(5, minmax(44px, 1fr));
+  }
+  .qamar-shell .qamar-calculator .calc-history { grid-column: 1 / -1; grid-row: 2; }
+  .qamar-shell .qamar-maps .district-map { inset-inline-end: 44%; }
+  .qamar-shell .qamar-maps .district-map-art { inset: -10% -12% 0; }
+  .qamar-shell .qamar-maps .district-search { inset-inline-end: calc(44% + 8px); }
+  .qamar-shell .qamar-maps .district-controls {
+    inset-inline: 12px auto; top: 72px; flex-direction: row;
+  }
+  .qamar-shell .qamar-maps .district-controls button { border-bottom: 0; border-inline-end: 1px solid var(--separator); }
+  .qamar-shell .qamar-maps .district-controls button:last-child { border-inline-end: 0; }
+  .qamar-shell .qamar-maps .map-scale { top: auto; bottom: 12px; }
+  .qamar-shell .qamar-maps .district-sheet {
+    inset-inline: auto 0; width: 44%; height: 100%; max-height: 100%; min-height: 0;
+    border-radius: 16px 0 0 16px; padding-inline: 12px;
+  }
+  .qamar-shell [dir=rtl] .qamar-maps .district-sheet { border-radius: 0 16px 16px 0; }
+}

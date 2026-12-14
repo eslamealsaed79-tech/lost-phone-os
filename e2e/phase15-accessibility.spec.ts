@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 // Each scenario traverses several lazy app modules on this low-worker Windows host.
 test.setTimeout(60_000);
@@ -6,6 +7,7 @@ test.setTimeout(60_000);
 async function enter(page: Page) {
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
 }
 async function openApp(page: Page, name: string) {
   await page.getByRole('button', { name: 'Go home', exact: true }).click();

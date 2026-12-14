@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { enterBrowserMode } from './browser-mode';
 
 // Run against the optimized preview, with PLAYWRIGHT_BASE_URL pointing at its
 // /lost-phone-os/ base. No developer bridge, save injection, or mocked playback.
@@ -23,6 +24,7 @@ async function enter(page: Page) {
   await expect(page.locator('script[type="module"][src]').first()).toHaveAttribute('src', /\/assets\/[^/]+-[\w-]+\.js$/);
   expect(await page.evaluate(() => '__qamar' in window), 'Production has no developer bridge').toBe(false);
   await page.getByRole('button', { name: 'Enter phone', exact: true }).click();
+  await enterBrowserMode(page);
   await expect(page.locator('.home-screen')).toBeVisible();
 }
 

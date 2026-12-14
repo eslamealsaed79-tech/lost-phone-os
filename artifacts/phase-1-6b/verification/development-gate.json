@@ -1,0 +1,357 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--workers=1",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\playwright.config.ts",
+    "rootDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/e2e",
+        "testIgnore": [
+          "**/responsive.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4188/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "testIgnore": "**/responsive.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4188/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "snapshotDir": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e",
+        "testIgnore": "**/responsive.spec.ts",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4188/lost-phone-os/",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "native-motion.spec.ts",
+      "file": "native-motion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection",
+          "ok": false,
+          "tags": [
+            "dev-injection"
+          ],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3652,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4188/lost-phone-os/?dev=1\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4188/lost-phone-os/?dev=1\", waiting until \"load\"\u001b[22m\n\n    at enter (C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts:27:14)\n    at C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts:281:3",
+                    "location": {
+                      "file": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts",
+                      "column": 14,
+                      "line": 27
+                    },
+                    "snippet": " \u001b[90m 25 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m enter(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m) {\n \u001b[90m 26 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddInitScript(() \u001b[33m=>\u001b[39m localStorage\u001b[33m.\u001b[39msetItem(\u001b[32m'qamar-intro'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'1'\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'./?dev=1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.home-screen'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m }\n \u001b[90m 30 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts",
+                        "column": 14,
+                        "line": 27
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4188/lost-phone-os/?dev=1\", waiting until \"load\"\u001b[22m\n\n\n  25 | async function enter(page: Page) {\n  26 |   await page.addInitScript(() => localStorage.setItem('qamar-intro', '1'));\n> 27 |   await page.goto('./?dev=1');\n     |              ^\n  28 |   await expect(page.locator('.home-screen')).toBeVisible();\n  29 | }\n  30 |\n    at enter (C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts:27:14)\n    at C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts:281:3"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts",
+                        "column": 76,
+                        "line": 15
+                      },
+                      "message": "Error: No uncaught browser errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  13 | });\n  14 | test.afterEach(({ page }) => {\n> 15 |   expect.soft(browserErrors.get(page) ?? [], 'No uncaught browser errors').toEqual([]);\n     |                                                                            ^\n  16 | });\n  17 |\n  18 | const save = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('qamar-runtime-v2')!) as {\n    at C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts:15:76"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T21:40:47.854Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results\\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results\\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\test-results\\native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\eslam\\.codex\\worktrees\\phase-1-6b\\lost-phone-os\\e2e\\native-motion.spec.ts",
+                    "column": 14,
+                    "line": 27
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 60311,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T21:40:54.759Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24844,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T21:42:19.392Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d2d5a76ddc4d7711dd36-cd94310df8cb890d1925",
+          "file": "native-motion.spec.ts",
+          "line": 280,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T21:40:43.972Z",
+    "duration": 121821.61799999999,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

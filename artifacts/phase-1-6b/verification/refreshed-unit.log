@@ -1,0 +1,66 @@
+
+> lost-phone-os@0.1.0 test
+> vitest run --maxWorkers=1 --reporter=default --reporter=json --outputFile=artifacts/phase-1-6b/verification/refreshed-unit.json
+
+
+ RUN  v5.1.2 C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os
+
+ ✓ src/core/time-services.test.ts (11 tests) 4934ms
+   ✓ one scheduler for timers and clocks (5)
+     ✓ fires a countdown once without Clock mounted, including a large background time jump 573ms
+     ✓ pauses by deadline, resumes only remaining duration and reset cancels old jobs 348ms
+     ✓ preserves a pending deadline through validated export/import but resets cancel its generation 648ms
+     ✓ anchors stopwatch, laps and pause to shared virtual instants instead of a component interval 348ms
+     ✓ migrates baseline clock data once and rejects malformed runtime values 831ms
+   ✓ IANA dates and alarms (4)
+     ✓ converts Cairo before/after DST and rejects the nonexistent spring hour 406ms
+     ✓ schedules a daily local time past the current instant, skipping a DST gap safely 466ms
+     ✓ fires one-shot alarms away from Clock and snoozes/dismisses each occurrence only once 486ms
+     ✓ deduplicates daily alarm snooze and cancels queued jobs when deleted 541ms
+ ✓ src/apps/maps/maps-phone.test.tsx (10 tests) 2476ms
+   ✓ offline map geography and actual visibility (4)
+     ✓ adds decorative buildings and greenery without changing the authored map pins or visits 363ms
+     ✓ records selected deep-linked place only in the unlocked foreground, then opens a planned route 455ms
+     ✓ keeps favorite, map zoom and pan; actual visit timeline emits once after display 490ms
+ ✓ src/apps/clock/clock-calendar.test.tsx (5 tests) 2351ms
+   ✓ Clock shared state UI (2)
+     ✓ pauses stopwatch exactly and shows a timer alert after returning from another app 512ms
+     ✓ creates, edits and deletes a working alarm without a native confirm 518ms
+   ✓ Calendar local dates and committed views (3)
+     ✓ creates an event in Cairo time, preserves category/reminder and emits only the actual detail view 563ms
+     ✓ rejects bad ranges and DST gap inputs with explicit error feedback 391ms
+     ✓ cancels then deletes through a scoped accessible dialog and removes scheduled reminder 364ms
+ ✓ src/core/communications-integration.test.ts (11 tests) 1823ms
+   ✓ committed send and deterministic delivery integration (7)
+     ✓ cancels replies on reset and overlapping package IDs, while restoring pending jobs on reload 322ms
+ ✓ src/apps/photos/photos-calculator.test.tsx (10 tests) 788ms
+ ✓ src/apps/browser/browser-mail.test.tsx (15 tests) 1346ms
+ ✓ src/apps/social/social.test.tsx (9 tests) 853ms
+ ✓ src/core/kernel.test.ts (18 tests) 617ms
+ ✓ src/apps/notes/notes-files.test.tsx (6 tests) 433ms
+ ✓ src/content/phase15-validation.test.ts (29 tests) 412ms
+ ✓ src/core/runtime.test.ts (21 tests) 640ms
+ ✓ src/core/review.test.ts (10 tests) 184ms
+ ✓ src/content/content.test.ts (12 tests) 87ms
+ ✓ src/shell/FocusScope.test.tsx (7 tests) 202ms
+ ✓ src/shell/motion.test.ts (8 tests) 205ms
+ ✓ src/apps/voice/voice.test.tsx (2 tests) 413ms
+ ✓ src/content/phase-1-5-fixture.test.ts (10 tests) 46ms
+ ✓ src/shell/pwa-install.test.tsx (2 tests) 41ms
+ ✓ src/core/media.test.ts (17 tests) 43ms
+ ✓ src/shell/display.test.ts (3 tests) 53ms
+ ✓ src/core/communications.test.ts (4 tests) 10ms
+ ✓ src/core/core.test.ts (3 tests) 10ms
+ ✓ src/core/access.test.ts (8 tests) 10ms
+ ✓ src/apps/messages/internal-message-text.test.ts (7 tests) 11ms
+
+ Test Files  24 passed (24)
+      Tests  238 passed (238)
+   Start at  05:53:59
+   Duration  61.34s (environment 57%, tests 35%, import 6%, transform 2%)
+
+Environment  jsdom was created 24 times · 29.31s total, 57% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+JSON report written to C:/Users/eslam/.codex/worktrees/phase-1-6b/lost-phone-os/artifacts/phase-1-6b/verification/refreshed-unit.json

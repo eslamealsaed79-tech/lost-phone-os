@@ -1,0 +1,472 @@
+{
+  "at": "2026-12-12T03:32:20.619Z",
+  "phase": "1.6B",
+  "branch": "codex/phase-1-6b-adaptive-fullscreen",
+  "publishedBase": "98fc34d88c271beb4f03333f16d249020effc06c",
+  "expectedSuite": {
+    "configured": 267,
+    "executable": 264,
+    "capabilitySkips": 3,
+    "projects": {
+      "chromium": {
+        "configured": 95,
+        "capabilitySkips": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "capabilitySkips": 1
+      },
+      "webkit": {
+        "configured": 86,
+        "capabilitySkips": 2
+      }
+    },
+    "skipReasons": [
+      "Firefox and WebKit: browser-owned touch injection requires Chromium CDP.",
+      "WebKit: Playwright mobile WebKit has no mouse.wheel."
+    ]
+  },
+  "originalRun": {
+    "log": "artifacts/phase-1-6b/verification/production-release.log",
+    "sha256": "1581e8f56c8364b543602f35d3038f480a80bd0dca338662474d6b8abba0d245",
+    "recordedPasses": 237,
+    "recordedFailures": 16,
+    "recordedSkips": 3,
+    "unrecordedCases": 11,
+    "completed": false,
+    "retries": 0,
+    "notes": "Log ends after test256/267 and cannot establish a complete production run."
+  },
+  "failureCases": [
+    {
+      "case": "phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/trace.zip",
+        "traceSha256": "72b5a6b65e14a1b60ab71f4b74a28df82296367c66c32e9a78f089bc8a3cf159",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-accessibility-moda-8b9a2-and-excludes-suspended-apps-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Control Center retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after the real entry gesture; leave fullscreen through public Help and wait for exit before testing app keyboard scope.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-creative-Browser-h-2790e-plates-with-working-history-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/trace.zip",
+        "traceSha256": "50436aba1447fd17aaadb6354f50ca8504996463e1506b680937fc00f03feef1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Browser-h-2790e-plates-with-working-history-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Native fullscreen replaces the configured viewport",
+      "traceFinding": "Document scrollWidth is 1366, expected <=320.",
+      "correction": "Exit fullscreen through public Help and verify configured viewport restoration before layout assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/trace.zip",
+        "traceSha256": "a8541fe77221d8294625477cdac4e91de933fb3fd58fb9fba90ac7d45cc9861b",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-creative-Midan-pre-14b66-n-feed-comments-and-profile-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Native fullscreen replaces the configured viewport",
+      "traceFinding": "Document scrollWidth is 1366, expected <=320.",
+      "correction": "Exit fullscreen through public Help and verify configured viewport restoration before layout assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/trace.zip",
+        "traceSha256": "d43ebd259260a8b925e1b7e249664e02e2b46bf20031a91e3178b0a75453f7f3",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Calenda-496d7-reserves-the-original-event-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Calendar editor retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original keyboard Back and original-title assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/trace.zip",
+        "traceSha256": "dd20f9f8aea94dbc57a3f747ccdeafa6f5aaa269c2ac3a3c1ea3c8a4a93b2339",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Mail-Es-07d25-aving-the-same-unsent-draft-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Mail file picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/draft/Back assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/trace.zip",
+        "traceSha256": "19e815f9830486a6d5a8e1bbe838dfa33a310f29a94c0582514ac61a77426cb1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Message-25c37-ead-and-preserves-the-draft-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Attachment picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/detail/preview/draft/Back assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/trace.zip",
+        "traceSha256": "fcefe14febd174ea0c0fe7759895319668fa28ec2349d073c4c3223b47bb077d",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-navigation-Midan-D-e3d5c-fore-returning-to-its-inbox-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "DM attachment picker retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after real entry; preserve original picker/detail/draft/Back assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/trace.zip",
+        "traceSha256": "f0f36ddae41877d8f86ad0871af86e23719750e87e2eae019a457b1e61d4be5f",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-rotation-AC-097-vi-0dfd7-n-lock-while-fitting-mobile-webkit/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario time budget exhausted",
+      "traceFinding": "All intermediate layout/orientation assertions succeed. Final Go home toBeInViewport starts 72ms before the 30000ms deadline.",
+      "correction": "Use a 60000ms aggregate budget for the multi-overlay/reload/resize scenario; retain viewport and rotation-lock assertions and run serially.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/trace.zip",
+        "traceSha256": "f9b50947660e0bd2126522f3f986f63e7c3b572abcd8fd7e7abd461e2d1c3059",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-66727-ery-Utilities-item-launches-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario deadline and fullscreen viewport",
+      "traceFinding": "All 15 app and 3 Utilities launches reach final Home item count at ~60s. Timeout records no failed individual assertion.",
+      "correction": "Leave fullscreen with shared helper and serialize verification. Preserve final item count and all launch assertions; investigate further if serial deadline persists.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-shell-completion-A-6e65b-observable-controls-persist-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/trace.zip",
+        "traceSha256": "1a3c55a00e5ad39462e88c5f6b3407054bbf3d70ab8102b9807347cb04a07120",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-completion-A-6e65b-observable-controls-persist-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Aggregate scenario time budget exhausted under parallel load",
+      "traceFinding": "Controls and 69 slider keypresses pass. Second reload starts t319476 and takes about30s; final locale assertions run at t349799 near/exceeding60000ms.",
+      "correction": "Use one browser worker and avoid simultaneous browser collectors; preserve all controls/key inputs/reloads. Increase a scoped aggregate budget only if a serial trace still proves bounded successful progress.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/trace.zip",
+        "traceSha256": "565760bc66703635400d5acb1002cb97c3678e529b8bba06c17de18587cdd739",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phase15-shell-localized-se-6ac77-and-accessible-cancellation-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Localized Help retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode before language change; preserve reset cancellation and keyboard close assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/trace.zip",
+        "traceSha256": "744d8ddd6b9b42554b1857b581461efc05209526b3c91b633338837b9150bf81",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-fictional-call-9bcb5-e-contact-and-speaker-state-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Firefox context teardown timeout",
+      "traceFinding": "Functional connected/speaker/end-call assertions finish at t1230654; only context.close exceeds30000ms. Browser logs include SWGL framebuffer/cache errors.",
+      "correction": "Serialize browser workload and confirm complete test including context teardown. Do not weaken call assertions or label earlier interrupted results passed.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/trace.zip",
+        "traceSha256": "1b04b8923645782b7397d961ae8180ed79f95cce749aa278b46a3942859cc5dc",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/phone-smoke-pointer-gestur-e76a6-king-and-pull-notifications-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Gesture geometry/timing harness",
+      "traceFinding": "Home remains hidden after pointer swipe starting from a cached pre-launch screen bound; native-move scheduling took hundreds of milliseconds.",
+      "correction": "Derive fresh gesture coordinates from rendered Home bar and current screen after layout/motion settlement. Keep real pointer events and hold-vs-release distinction.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/trace.zip",
+        "traceSha256": "51e11e57cd5e100411f0d5321e15df3a181e965e025a6980243723bb2a293b61",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-001-b9263-ow-blur-cancel-a-held-press-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Firefox context teardown timeout",
+      "traceFinding": "All movement/slop/blur cancellation assertions finish; context.close alone exceeds60000ms.",
+      "correction": "Serialize browser workload and confirm complete test including teardown. Retain all cancellation assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/trace.zip",
+        "traceSha256": "f4cea5ee2360ea8e94262d19169220e6bdf3282f6128a2093c174e4560329ef5",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-002-c4db1-ditor-without-leaving-Clock-firefox/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Browser fullscreen owns Escape",
+      "traceFinding": "Clock alarm editor retains count 1 after Escape.",
+      "correction": "Use enterBrowserMode after actual entry. Preserve keyboard and leading-edge Back behavior assertions.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    },
+    {
+      "case": "realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium",
+      "originalEvidence": {
+        "trace": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/trace.zip",
+        "traceSha256": "a2a06622188bc9ca59bba11f8796106df097fff1e0f1cc701847bb51658b51b1",
+        "context": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/error-context.md",
+        "screenshot": "artifacts/phase-1-6b/verification/production-release-results/realism-interactions-R-003-114d7-eal-audio-and-stops-at-Home-chromium/test-failed-1.png",
+        "errors": []
+      },
+      "category": "Pause control disappears after actual playback advances",
+      "traceFinding": "Play begins t550161; currentTime>.2 is established t551528. Pause recording selector then disappears and times out. The old trace does not record the native pause reason or visibility transition.",
+      "correction": "Run the full production suite serially and confirm actual Play/Pause/seek/Home/single-player assertions. The source pauses media when document visibility becomes hidden, but that possible cause remains unproven for this old trace; do not claim it as a measured cause.",
+      "resolutionVerification": "Pending complete serial production suite; this audit does not reclassify original failures."
+    }
+  ],
+  "integrityGaps": [
+    "Existing collector binding hashes107 dist/HTTP files but does not bind final build inputs. Capture source manifest before and after rebuild, verify unchanged inputs, then compare rebuilt dist bytes to tested artifact and all107 HTTP responses.",
+    "Original review script maps confirmations over only original executed cases. It must enforce exactly360 unique expected app/variant pairs with no omissions or duplicates.",
+    "Legacy reports and traces stay immutable. The final report must name authoritative complete reports and report their exact pass/fail/flaky/skip counts separately from historical attempts."
+  ],
+  "physicalDevices": "No actual Android or iPhone was connected or used by this audit. All browser evidence is desktop automation and emulation.",
+  "boundaries": "No merge into main, deployment or Phase1.6C authorized.",
+  "otherAttempts": [
+    {
+      "id": "production-before-freeze-interrupted",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-gate-interrupted-before-freeze.log",
+          "bytes": 4083,
+          "sha256": "ce15b0681cce8b51cc1fe8a3979cb74750f05be291198037996d88c067ee33f5"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 25,
+        "recordedFailures": 0,
+        "recordedSkips": 0,
+        "unrecordedCases": 242,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "observedFailure": "No failed case is recorded. Log ends after Chromium test25 without a suite summary.",
+      "causeConfidence": "Interruption is established by incomplete log. Original stop mechanism and artifact identity are not recorded in this log, so no application cause or final-build result is inferred.",
+      "correction": "Freeze and HTTP-bind the production artifact before starting a new suite; run the entire267-case suite to a final machine-readable result.",
+      "resolutionVerification": "Pending authoritative complete final production report; original25 records remain historical."
+    },
+    {
+      "id": "production-output-collision-interrupted",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-gate-output-collision.log",
+          "bytes": 3767,
+          "sha256": "fecd9dcf4cba399927b4f1fd5478a44626a43fbf6b0397fa8b7405849d6074bd"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/trace.zip",
+          "bytes": 74527,
+          "sha256": "d281ab880bb64e89bd361d64c410f92365ec2489b04444f24bbbbd849dd8f6b9"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-all-15-apps--c6f5c-rn-and-suspended-navigation-chromium/error-context.md",
+          "bytes": 602,
+          "sha256": "4a063a2566ec3665cafae89e39b541b638dac2536f5aa42758ec9060d98598e1"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 21,
+        "recordedFailures": 1,
+        "recordedSkips": 0,
+        "unrecordedCases": 245,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "failedCase": "[chromium] native-motion.spec.ts:392 all15 apps retain working local interactions, Home return, and suspended navigation",
+      "observedFailure": "browserContext.close: ENOENT opening test-results/.playwright-artifacts-0/traces/d2d5a76ddc4d7711dd36-acf530d792a2d53f4929-recording24.trace",
+      "traceFinding": "All15 app actions, final Settings state equality and No uncaught browser errors assertion complete; failure occurs during context teardown while writing the trace.",
+      "causeConfidence": "Missing trace output is proven; the historical file name labels an output collision. The saved trace cannot identify which other process removed the file.",
+      "correction": "Use a unique output directory and JSON/log path per invocation, keep original trace folders immutable, and run browser suites serially with no shared output mutation.",
+      "resolutionVerification": "Pending complete final production report including teardown; no application assertions were removed."
+    },
+    {
+      "id": "production-final-interrupted-server404",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/production-final.log",
+          "bytes": 4246,
+          "sha256": "30ca513a2e96ec872835db4779e66e9a95a561a1e5e8c404137deacdd9790ba5"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-results/phase15-attachments-comple-9cb7c-d-unknown-URLs-remain-inert-chromium/trace.zip",
+          "bytes": 10757,
+          "sha256": "2dcf3e7a820c05b5309c82f3ad8e31683547b75ba4326f4ff45f74fea70e75c6"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/production-results/phase15-attachments-comple-9cb7c-d-unknown-URLs-remain-inert-chromium/error-context.md",
+          "bytes": 5597,
+          "sha256": "e7a2cd7098ea6c22d310ef1a3e3631a864285f4687ad8bc2f163cbe662cf630c"
+        }
+      ],
+      "counts": {
+        "configured": 267,
+        "recordedPasses": 24,
+        "recordedFailures": 1,
+        "recordedSkips": 0,
+        "unrecordedCases": 242,
+        "complete": false,
+        "flaky": "No final JSON; log alone cannot classify flaky status."
+      },
+      "failedCase": "[chromium] phase15-attachments-completion.spec.ts:10 AC-055 known internal message URLs route locally and unknown URLs remain inert",
+      "observedFailure": "30000ms timeout waiting to click Enter phone.",
+      "traceFinding": {
+        "documentRequest": "GET http://127.0.0.1:4186/lost-phone-os/",
+        "at": "2026-12-11T21:45:57.562Z",
+        "httpStatus": 404,
+        "bodyBytes": 0,
+        "console": "Failed to load resource: the server responded with a status of404(Not Found)",
+        "result": "The document did not load the application, so the Enter phone control never existed."
+      },
+      "causeConfidence": "HTTP404 is proven by original1-trace.network. The exact reason the preview had no document at that instant is absent from evidence; do not infer an app timing defect or rebuild overlap as proven.",
+      "correction": "Require HTTP200 and compare every served response to the frozen build manifest before browser execution; never rebuild or replace dist while verification runs.",
+      "resolutionVerification": "Pending complete final production suite on bound artifact; original404 and timeout retained."
+    },
+    {
+      "id": "development-server-stopped-original",
+      "evidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/development-gate.json",
+          "bytes": 15087,
+          "sha256": "21c85ee02814c6be78ac17c9860ef70986732042cc406c22661267727ebdc53b"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/development-gate-server-stopped.log",
+          "bytes": 4340,
+          "sha256": "e143fd67042d9405d9c4053d827e30aa335e4c14adbe947abe7fd2045462a94f"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/historical-results/native-motion-locking-or-a-e3e41--can-navigate-dev-injection-chromium/trace.zip",
+          "bytes": 15508,
+          "sha256": "db360129f726db4d7f3e0aa9e0901a86a0fc7e8c17f01c9a526caf9fd8da5adf"
+        }
+      ],
+      "counts": {
+        "configured": 3,
+        "pass": 2,
+        "fail": 1,
+        "flaky": 0,
+        "skip": 0,
+        "complete": true
+      },
+      "failedCase": "[chromium] native-motion.spec.ts:280 locking or an incoming call during a held gesture cancels it before release can navigate @dev-injection",
+      "observedFailure": [
+        "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4188/lost-phone-os/?dev=1",
+        "Secondary afterEach error: Failed to read localStorage property from Window: Access is denied for this document."
+      ],
+      "causeConfidence": "Connection refusal before app navigation is proven. The secondary localStorage exception occurs on the failed browser error document, not a loaded Qamar page. The original log title says server stopped; its stop process is not captured.",
+      "correction": "Restart the dedicated Vite development server, verify it is reachable, and rerun all3 DEV-only injection cases using separate output from production.",
+      "resolutionEvidence": [
+        {
+          "path": "artifacts/phase-1-6b/verification/development-final.json",
+          "bytes": 9801,
+          "sha256": "3a4c0812263b56d85300976099535ad3969a9cfb0714086eafa171d510d960de"
+        },
+        {
+          "path": "artifacts/phase-1-6b/verification/development-final.log",
+          "bytes": 1048,
+          "sha256": "0f2157558bdb58875c4a876d572f88e0dd236c84732d067f628b981bcfc73d62"
+        }
+      ],
+      "resolutionCounts": {
+        "pass": 3,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 0,
+        "configured": 3
+      },
+      "resolutionVerification": "Existing complete development-final report passes all3 cases with zero retries/failures/flakes/skips. Final source binding and any refreshed development gate are assigned by root verification."
+    }
+  ],
+  "historicalEvidencePreservation": {
+    "manifest": "artifacts/phase-1-6b/verification/historical-results/preservation-manifest.json",
+    "note": "Two original failure folders were copied byte-for-byte from ignored test-results into tracked evidence; original files were not removed or rewritten."
+  },
+  "auditUpdatedAt": "2026-12-12T03:36:28.293Z",
+  "staticReview": {
+    "at": "2026-12-12T03:38:49.107Z",
+    "scope": [
+      "Changed e2e specs and e2e/browser-mode.ts",
+      "scripts/phase16b-verify.mjs",
+      "scripts/phase16b-finalize.mjs",
+      "scripts/phase16b-review.mjs",
+      "scripts/phase16b-integrity.mjs"
+    ],
+    "findings": {
+      "assertions": "Every original E2E assertion is retained; changes add public fullscreen exit/normalization or fresh pointer geometry. No additional capability skip, fixme, retries or expect timeout was introduced.",
+      "rotationBudget": "Only the overall rotation scenario deadline changes from30000ms to60000ms; original per-assertion deadlines remain.",
+      "fullscreenHelper": "After actual entry, helper exits through public Help Toggle immersive mode, waits document.fullscreenElement false, non-fullscreen root display mode, exact configured viewport dimensions, and closed Help. Existing call sites execute in English before locale changes.",
+      "fullscreenTimingLimit": "Helper checks fullscreen after two rAFs; app does not await native requestFullscreen. Targeted Firefox probes must establish current engine entry/exit timing before full suite. No mocks replace fullscreen.",
+      "runner": "Unique attempt directory refuses overwrite. One worker, zero retries, separate report/log/results, source hashes before and after browser execution. Unexpected startup failure retains its attempt directory.",
+      "finalizer": "Requires exact360 configured app/variant pairs, allPASS and zero errors/failures; exact267 production records and264PASS/3SKIP/0FAIL/0FLAKY, one attempt and no retry;3 system and4 capability passes with same artifact hash.",
+      "sourceBinding": "Independent build copies all hashed build-input bytes, builds with same installed locked dependencies in fresh project, compares every rebuilt file to frozen tested107-file artifact and HTTP bytes. Git canonical blob hashes and actual checkout bytes are distinguished."
+    },
+    "suggestedFinalizationChecks": [
+      "Bind production run.workerSha256 to matrix binding sw.js SHA256.",
+      "Require errors/failures arrays empty for system and synthetic capability reports.",
+      "Resolve the additional historical production attempts against the complete final report as well as the16 latest failures."
+    ],
+    "browserValidation": "Pending matrix completion, targeted Firefox probes and complete production-complete-01 serial suite."
+  },
+  "collectorLedgerReview": {
+    "at": "2026-12-12T03:56:22.612Z",
+    "ledger": "artifacts/phase-1-6b/collector-resolution-ledger.json",
+    "resolutions": 10,
+    "evidenceHashReferences": 53,
+    "mismatches": [],
+    "finalMatrixCases": 360,
+    "finalMatrixPassed": 360,
+    "finalSystemCases": 3,
+    "finalSystemPassed": 3,
+    "findings": "Ledger distinguishes changed preliminary artifacts from same-artifact confirmations and explicitly states missing original telemetry/screenshots. Final360 matrix pairs and3 systems are independent zero-retry results; original failures retain FAIL."
+  }
+}

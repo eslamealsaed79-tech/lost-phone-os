@@ -1,0 +1,14 @@
+
+Running 3 tests using 1 worker
+
+(node:13420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (9.6s)
+(node:27632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [firefox] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (11.0s)
+(node:2360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [webkit] › e2e\phone-smoke.spec.ts:157:1 › pointer gestures page Home, return Home, open multitasking and pull notifications (12.7s)
+
+  3 passed (38.8s)

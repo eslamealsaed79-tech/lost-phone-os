@@ -4,6 +4,8 @@ import App from './App';
 import './styles.css';
 import './polish.css';
 import './shell/shell.css';
+import './shell/adaptive.css';
+import './apps/adaptive.css';
 import { registerOfflineSupport } from './core/offline';
 import { initializeCommunications } from './core/communications-runtime';
 import { initializeTimeServices } from './core/time-services';

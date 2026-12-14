@@ -97,6 +97,15 @@ export function useNativeMotion(screenRef: RefObject<HTMLElement | null>, view: 
       screen.querySelectorAll<HTMLElement>('[data-press]').forEach(node => delete node.dataset.press);
     };
     const visibility = () => { if (document.hidden) clear(); };
+    // A held pointer belongs to its starting geometry. Rotation, keyboard
+    // resizing and fullscreen cannot carry that pointer into the next layout.
+    let width=screen.clientWidth, height=screen.clientHeight;
+    const sizeObserver=new ResizeObserver(()=>{
+      if(width===screen.clientWidth&&height===screen.clientHeight)return;
+      width=screen.clientWidth;height=screen.clientHeight;
+      clear();iconRects.current.clear();folderTargets.current.clear();folderRect.current=null;
+    });
+    sizeObserver.observe(screen);
     window.addEventListener('blur', clear); document.addEventListener('visibilitychange', visibility); media.addEventListener('change', clear);
     // App-local Back actions also use the shell's directional transition.
     const click = (event: MouseEvent) => {
@@ -116,7 +125,7 @@ export function useNativeMotion(screenRef: RefObject<HTMLElement | null>, view: 
       route = key;
     });
     observer.observe(screen.querySelector('.device-workspace')!, { childList: true, subtree: true, attributes:true, attributeFilter:['data-motion-route'] });
-    return () => { observer.disconnect(); screen.removeEventListener('click', click, true); window.removeEventListener('blur', clear); document.removeEventListener('visibilitychange', visibility); media.removeEventListener('change', clear); cancelAnimationFrame(drawFrame.current); clear(); motion.current = null; };
+    return () => { observer.disconnect(); sizeObserver.disconnect(); screen.removeEventListener('click', click, true); window.removeEventListener('blur', clear); document.removeEventListener('visibilitychange', visibility); media.removeEventListener('change', clear); cancelAnimationFrame(drawFrame.current); clear(); motion.current = null; };
   }, [screenRef]);
 
   useLayoutEffect(() => {
@@ -212,16 +221,23 @@ export function useNativeMotion(screenRef: RefObject<HTMLElement | null>, view: 
     if (press.current) press.current.dataset.press = '';
     if (v.blocked || target.closest('input,textarea,select,[contenteditable="true"],audio,video,[role="slider"]')) return;
     const r = screen.getBoundingClientRect(), x = event.clientX-r.left, y = event.clientY-r.top;
+    // Read the actual controls so safe-area insets, browser bars and rotation
+    // use the same coordinate space as the player's finger.
+    const status=screen.querySelector('.status-bar')?.getBoundingClientRect();
+    const navigation=screen.querySelector('.home-indicator')?.getBoundingClientRect();
+    const content=screen.querySelector('.app-view:not([hidden]) .app-content')?.getBoundingClientRect();
+    const topEnd=status?status.bottom-r.top+3:47;
+    const homeStart=navigation?navigation.top-r.top-4:r.height-34;
     let kind: Kind | undefined; let node: HTMLElement | null = null;
     if (v.locked && !v.pass) { kind = 'unlock'; node = screen.querySelector('.lock-screen'); }
     else if (v.panel !== 'none') {
       const card = target.closest<HTMLElement>('.switcher-card');
       if (card) { kind = 'card'; node = card; }
-      else if (target.closest('.cc-head') || (y < 90 && !target.closest('button,input'))) { kind = 'panel'; node = screen.querySelector('.overlay'); }
+      else if (target.closest('.cc-head') || (y < topEnd+43 && !target.closest('button,input'))) { kind = 'panel'; node = screen.querySelector('.overlay'); }
     } else if (v.folder) { if (target.closest('.folder-sheet h2') || target.classList.contains('folder-scrim')) { kind = 'folder'; node = screen.querySelector('.folder-sheet'); } }
-    else if (y < 47) kind = 'top';
-    else if (y > r.height - 34) { kind = 'home'; node = screen.querySelector(v.current ? `.app-${v.current}` : '.home-page-track'); }
-    else if (v.current && (v.ar ? x > r.width - 18 : x < 18)) { kind = 'back'; node = screen.querySelector(`.app-${v.current} .app-content`); }
+    else if (y < topEnd) kind = 'top';
+    else if (y > homeStart) { kind = 'home'; node = screen.querySelector(v.current ? `.app-${v.current}` : '.home-page-track'); }
+    else if (v.current && (v.ar ? x > (content?content.right-r.left:r.width) - 18 : x < (content?content.left-r.left:0) + 18)) { kind = 'back'; node = screen.querySelector(`.app-${v.current} .app-content`); }
     else if (!v.current) { kind = 'page'; node = screen.querySelector('.home-page-track'); }
     if (!kind) return;
     drag.current = { id: event.pointerId, x, y, lastX: event.clientX, lastY: event.clientY, time: event.timeStamp, start: event.timeStamp, vx: 0, vy: 0, width: r.width, height: r.height, kind, active: false, node: node ?? undefined, origin: node ? motion.current?.read(node) ?? rest : rest, card: node?.dataset.appId as AppId, dx: 0, dy: 0, view: v };

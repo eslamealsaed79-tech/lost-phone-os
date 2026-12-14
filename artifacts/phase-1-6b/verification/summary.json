@@ -1,0 +1,117 @@
+{
+  "updatedAt": "2026-12-14T19:58:40.049Z",
+  "base": "98fc34d88c271beb4f03333f16d249020effc06c",
+  "branch": "codex/phase-1-6b-adaptive-fullscreen",
+  "releaseArtifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "workerVersion": "0e1a3181a8c585296570",
+  "typecheck": {
+    "command": "rtk npm run typecheck; also included in final npm run build",
+    "exitCode": 0
+  },
+  "build": {
+    "command": "rtk npm run build",
+    "exitCode": 0,
+    "servedFiles": 107,
+    "offlinePayloadFiles": 104
+  },
+  "unit": {
+    "configured": 238,
+    "executed": 238,
+    "pass": 238,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/refreshed-unit.json",
+    "files": 24
+  },
+  "lint": {
+    "command": "rtk proxy npm run lint -- --format=json",
+    "startedAt": "2026-12-12T03:53:54.791Z",
+    "completedAt": "2026-12-12T03:53:56.619Z",
+    "exitCode": 0,
+    "log": "artifacts/phase-1-6b/verification/refreshed-lint.log",
+    "diagnostics": {
+      "errors": 0,
+      "warnings": 4168
+    }
+  },
+  "developmentGate": {
+    "configured": 3,
+    "executed": 3,
+    "pass": 3,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 0,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/development-final.json",
+    "sha256": "3a4c0812263b56d85300976099535ad3969a9cfb0714086eafa171d510d960de",
+    "workers": 1,
+    "basis": "Reused completed development run on its own Vite server. The original report, native-motion spec and configuration match the checkpoint."
+  },
+  "productionGate": {
+    "configured": 267,
+    "executed": 264,
+    "pass": 264,
+    "fail": 0,
+    "flaky": 0,
+    "skip": 3,
+    "retries": 0,
+    "report": "artifacts/phase-1-6b/verification/production-complete-02/report.json",
+    "sha256": "fa58ea5785171379b59575088c3e36b13119df6d76b9b5b0929cab9f5423f42e",
+    "workers": 1,
+    "engines": {
+      "chromium": {
+        "configured": 95,
+        "executed": 95,
+        "pass": 95,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 0,
+        "retries": 0
+      },
+      "firefox": {
+        "configured": 86,
+        "executed": 85,
+        "pass": 85,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 1,
+        "retries": 0
+      },
+      "webkit": {
+        "configured": 86,
+        "executed": 84,
+        "pass": 84,
+        "fail": 0,
+        "flaky": 0,
+        "skip": 2,
+        "retries": 0
+      }
+    },
+    "skippedCases": [
+      {
+        "engine": "firefox",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available",
+        "reason": "CDP touch injection is Chromium-specific; deterministic gesture streams run on every engine."
+      },
+      {
+        "engine": "webkit",
+        "title": "native app wheel scrolling is retained without shell gestures or accidental navigation",
+        "reason": "Playwright mobile WebKit does not support mouse.wheel; native touch scrolling is covered in Chromium only."
+      }
+    ],
+    "testSourcesSha256": "56a51c2b22a7e4b42bbb2e4072ccdd7a19e8ec55777fa71b651efaac5df2b217",
+    "configSha256": "be4e568e78ac828a7cc15e069f2b2f9adc944df5507cb245679fc7a0ec66a099",
+    "workerSha256": "2f7e1a7669b308f9b000be90c4fd53a8cba754116c5975ddbdc801471c580358"
+  },
+  "physicalDeviceVerification": "Not performed",
+  "publication": "Isolated branch handoff. No change to main or live deployment.",
+  "fullResults": "final-results.json",
+  "resolutions": "resolution-ledger.json"
+}

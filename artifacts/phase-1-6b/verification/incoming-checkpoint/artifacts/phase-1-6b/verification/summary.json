@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-12-11T21:56:48.110Z",
+  "base": "98fc34d88c271beb4f03333f16d249020effc06c",
+  "branch": "codex/phase-1-6b-adaptive-fullscreen",
+  "releaseArtifactSha256": "e75a2ce54cf96167a44b287680cf174a0d5ceef5c73db76a1255f8704e54b41d",
+  "workerVersion": "0e1a3181a8c585296570",
+  "typecheck": {
+    "command": "rtk npm run typecheck; also included in final npm run build",
+    "exitCode": 0
+  },
+  "build": {
+    "command": "rtk npm run build",
+    "exitCode": 0,
+    "servedFiles": 107,
+    "offlinePayloadFiles": 104
+  },
+  "unit": {
+    "command": "rtk npm test",
+    "exitCode": 0,
+    "passed": 238,
+    "testFiles": 24,
+    "notes": "Worker teardown timeout warnings under concurrent browser load; test process exited0 and all238 tests passed."
+  },
+  "lint": {
+    "exitCode": 0,
+    "raw": "lint.json",
+    "notes": "Existing repository/artifact warnings; no errors."
+  },
+  "developmentGate": {
+    "command": "QAMAR_DEV_INJECTION=1 PLAYWRIGHT_BASE_URL=http://127.0.0.1:4188/lost-phone-os/ playwright test --workers=1 with separate output",
+    "exitCode": 0,
+    "passed": 3,
+    "raw": "development-final.json"
+  },
+  "productionGate": {
+    "status": "running",
+    "raw": "production-release.json",
+    "localWorkers": 2,
+    "notes": "Existing CI config remains workers1. Failed unchanged cases will be investigated and rerun serial with isolated evidence."
+  },
+  "physicalDeviceVerification": "Not performed",
+  "publication": "Local only; no push/main merge/deploy."
+}

@@ -1,0 +1,32 @@
+
+Running 267 tests using 1 worker
+
+(node:43296) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok   1 [chromium] › e2e\native-motion.spec.ts:79:1 › pointer panel focus has no ring or tap highlight; keyboard focus remains visible and trapped (7.9s)
+  ok   2 [chromium] › e2e\native-motion.spec.ts:111:1 › Home follows the finger, cancels without navigation, and suppresses a swipe-generated icon click (5.2s)
+  ok   3 [chromium] › e2e\native-motion.spec.ts:130:1 › a short fling commits while the same short drag held still settles back (2.2s)
+  ok   4 [chromium] › e2e\native-motion.spec.ts:140:1 › browser-owned touch capture survives icon-to-screen transfer, and native touch scrolling remains available (7.8s)
+  ok   5 [chromium] › e2e\native-motion.spec.ts:181:1 › cancelled shade, Control Center, and lock gestures preserve navigation and settings (8.2s)
+  ok   6 [chromium] › e2e\native-motion.spec.ts:201:1 › interrupted launches, reversals, and panel replacement settle to the latest route (10.0s)
+  ok   7 [chromium] › e2e\native-motion.spec.ts:230:1 › App Switcher card cancellation preserves recents and an upward fling dismisses only its app (7.2s)
+  ok   8 [chromium] › e2e\native-motion.spec.ts:249:1 › production lock during a held gesture cancels it before release can navigate (5.5s)
+  ok   9 [chromium] › e2e\native-motion.spec.ts:327:1 › nested Back cancellation preserves a draft and committed Back dismisses only one local layer (6.2s)
+  ok  10 [chromium] › e2e\native-motion.spec.ts:346:1 › native app wheel scrolling is retained without shell gestures or accidental navigation (4.5s)
+  ok  11 [chromium] › e2e\native-motion.spec.ts:360:1 › RTL pagination and nested Back follow the leading edge and preserve Arabic content (6.7s)
+  ok  12 [chromium] › e2e\native-motion.spec.ts:378:1 › reduced motion has immediate usable navigation and no running shell transitions (3.6s)
+  ok  13 [chromium] › e2e\native-motion.spec.ts:392:1 › all 15 apps retain working local interactions, Home return, and suspended navigation (1.1m)
+  ok  14 [chromium] › e2e\phase15-accessibility.spec.ts:36:1 › modal keyboard scope wraps, returns focus and excludes suspended apps (8.1s)
+  ok  15 [chromium] › e2e\phase15-accessibility.spec.ts:59:1 › dark incoming messages, recording titles and mail body meet normal text contrast (10.6s)
+  ok  16 [chromium] › e2e\phase15-accessibility.spec.ts:74:1 › reduced motion and responsive 200 percent zoom equivalent retain working controls (4.8s)
+  x   17 [chromium] › e2e\phase15-attachments-completion.spec.ts:10:1 › AC-055 known internal message URLs route locally and unknown URLs remain inert (33.6s)
+(node:38948) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  18 [chromium] › e2e\phase15-attachments-completion.spec.ts:35:1 › AC-055 ready inline audio attachment decodes, plays, pauses and resumes without external requests (12.9s)
+  ok  19 [chromium] › e2e\phase15-completion.spec.ts:14:1 › AC-022/098 production ignores dev query and keeps privileged controls outside Settings (12.4s)
+  ok  20 [chromium] › e2e\phase15-completion.spec.ts:30:1 › AC-072 note title checklist pin folder ordering and restore survive reload (12.7s)
+  ok  21 [chromium] › e2e\phase15-completion.spec.ts:59:1 › AC-063 normalized contact search and SMS routing stay inside the phone (3.9s)
+  ok  22 [chromium] › e2e\phase15-completion.spec.ts:76:1 › AC-089 local map search and keyboard pan require no external tiles or permissions (3.2s)
+  ok  23 [chromium] › e2e\phase15-completion.spec.ts:96:1 › AC-046 incoming reply moves an older thread below pinned threads and updates unread timestamp (11.4s)
+  ok  24 [chromium] › e2e\phase15-creative.spec.ts:13:1 › Midan preserves complete images and usable actions in feed, comments and profile (5.0s)
+  ok  25 [chromium] › e2e\phase15-creative.spec.ts:40:1 › Photos layout survives reload and keeps selection, albums and restoration available at 320px (6.3s)

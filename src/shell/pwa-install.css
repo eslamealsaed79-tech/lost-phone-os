@@ -1,0 +1,5 @@
+.qamar-shell .pwa-install{margin-block:18px;border:1px solid var(--separator);border-radius:12px;padding:12px;background:var(--surface-raised)}
+.qamar-shell .pwa-install h3{font-size:15px;margin:0 0 8px}
+.qamar-shell .pwa-install p{margin-block:8px;overflow-wrap:anywhere}
+.qamar-shell .pwa-install button{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 0;color:var(--accent);text-align:start;font-size:14px}
+.qamar-shell .pwa-install button svg{width:20px;height:20px;flex:none}
